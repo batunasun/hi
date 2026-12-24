@@ -2064,7 +2064,7 @@ window.Quarto = {
 </section>
 <section id="tab3" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="tab3">3-р хавсралт. <span class="math inline">\(\varphi(x)\)</span>, <span class="math inline">\(\Phi_0(x)\)</span> функцийг Python дээр бодох</h2>
-<p>Энэ хавсралтыг орчуулагч нэмэв. Доорх кодод Python-ы стандарт сан л хэрэглэх тул нэмж суулгах зүйлгүй. Код бүрийн доор гаралтыг нь өгөв. Кодуудыг дарааллаар нь ажиллуулна (дараагийнх нь өмнө тодорхойлсон функцийг ашиглана).</p>
+<p>Энэ хавсралтыг орчуулагч нэмж боловсруулав. Доорх Python кодод зөвхөн стандарт сангийн функцүүдийг ашигласан тул нэмэлт сан суулгах шаардлагагүй. Код бүрийн доор гаралтыг нь өгөв. Кодуудыг дарааллаар нь ажиллуулна (дараагийнх нь өмнө тодорхойлсон функцийг ашиглана).</p>
 <section id="функцүүдийг-тодорхойлох" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="функцүүдийг-тодорхойлох">Функцүүдийг тодорхойлох</h3>
 <p><span class="math inline">\(\Phi_0(x)\)</span> интеграл элементар функцээр илэрхийлэгдэхгүй. Түүнийг Python-ы <code>math.erf</code> алдааны функц <span class="math inline">\(\operatorname{erf}(z)=\dfrac2{\sqrt\pi}\displaystyle\int\limits_0^ze^{-u^2}\,du\)</span>-ээр бодно. <span class="math inline">\(t=u\sqrt2\)</span> орлуулга хийвэл <span class="math display">\[
@@ -2088,14 +2088,16 @@ Phi0(0.67) = 0.2486
 Phi0(-2)   = -0.4772</code></pre>
 <p>Интегралыг тоон аргаар шууд бодож шалгая. <span class="math inline">\([0,x]\)</span> хэрчмийг <span class="math inline">\(n\)</span> (тэгш) хэсэгт хувааж Симпсоны томьёог хэрэглэнэ:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> Phi0_simpson(x, n<span class="op">=</span><span class="dv">100</span>):</span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    h <span class="op">=</span> x <span class="op">/</span> n</span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    s <span class="op">=</span> phi(<span class="dv">0</span>) <span class="op">+</span> phi(x)</span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>    s <span class="op">+=</span> <span class="dv">4</span> <span class="op">*</span> <span class="bu">sum</span>(phi(k <span class="op">*</span> h) <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n, <span class="dv">2</span>))</span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    s <span class="op">+=</span> <span class="dv">2</span> <span class="op">*</span> <span class="bu">sum</span>(phi(k <span class="op">*</span> h) <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">2</span>, n, <span class="dv">2</span>))</span>
-<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> s <span class="op">*</span> h <span class="op">/</span> <span class="dv">3</span></span>
-<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> x <span class="kw">in</span> (<span class="fl">0.5</span>, <span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>):</span>
-<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(x, <span class="ss">f"</span><span class="sc">{</span>Phi0(x)<span class="sc">:.10f}</span><span class="ss">"</span>, <span class="ss">f"</span><span class="sc">{</span>Phi0_simpson(x)<span class="sc">:.10f}</span><span class="ss">"</span>)</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> n <span class="op">&lt;=</span> <span class="dv">0</span> <span class="kw">or</span> n <span class="op">%</span> <span class="dv">2</span> <span class="op">!=</span> <span class="dv">0</span>:</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>        <span class="cf">raise</span> <span class="pp">ValueError</span>(<span class="st">"n нь эерэг тэгш тоо байх ёстой"</span>)</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>    h <span class="op">=</span> x <span class="op">/</span> n</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    s <span class="op">=</span> phi(<span class="dv">0</span>) <span class="op">+</span> phi(x)</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>    s <span class="op">+=</span> <span class="dv">4</span> <span class="op">*</span> <span class="bu">sum</span>(phi(k <span class="op">*</span> h) <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n, <span class="dv">2</span>))</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>    s <span class="op">+=</span> <span class="dv">2</span> <span class="op">*</span> <span class="bu">sum</span>(phi(k <span class="op">*</span> h) <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">2</span>, n, <span class="dv">2</span>))</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> s <span class="op">*</span> h <span class="op">/</span> <span class="dv">3</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> x <span class="kw">in</span> (<span class="fl">0.5</span>, <span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>):</span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(x, <span class="ss">f"</span><span class="sc">{</span>Phi0(x)<span class="sc">:.10f}</span><span class="ss">"</span>, <span class="ss">f"</span><span class="sc">{</span>Phi0_simpson(x)<span class="sc">:.10f}</span><span class="ss">"</span>)</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
 <pre class="text"><code>0.5 0.1914624613 0.1914624613
 1 0.3413447461 0.3413447461
 2 0.4772498681 0.4772498680
@@ -2148,7 +2150,7 @@ Phi0, x = 1.9: 0.4713 0.4719 0.4726 0.4732 0.4738 0.4744 0.4750 0.4756 0.4761 0.
 засвартай:    0.7489
 яг утга:      0.7458</code></pre>
 <p>Номын бодолтод <span class="math inline">\(x_2\)</span>-ыг <span class="math inline">\(0{,}67\)</span> гэж тоймлосон тул <span class="math inline">\(0{,}7258\)</span> гарсан.</p>
-<p>«Засвартай» мөрөнд завсрыг хоёр талаас нь <span class="math inline">\(\dfrac12\)</span>-оор өргөсгөв (<span class="math inline">\(m_1-\frac12\)</span>, <span class="math inline">\(m_2+\frac12\)</span>). Дискрет хэмжигдэхүүнийг тасралтгүйгээр сольж байгаа тул энэ засвар ойролцооллыг мэдэгдэхүйц нарийвчилдаг.</p>
+<p>«Засвартай» мөрөнд завсрыг хоёр талаас нь <span class="math inline">\(\dfrac12\)</span>-оор өргөсгөв (<span class="math inline">\(m_1-\frac12\)</span>, <span class="math inline">\(m_2+\frac12\)</span>). Дискрет хэмжигдэхүүнийг тасралтгүйгээр сольж байгаа тул ийм засвар хийнэ. Энэ жишээнд абсолют алдаа <span class="math inline">\(0{,}0210\)</span>-ээс <span class="math inline">\(0{,}0032\)</span> болж, ойролцоогоор 7 дахин багасав.</p>
 </section>
 <section id="нормал-тархалт" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="нормал-тархалт">Нормал тархалт</h3>
@@ -2176,7 +2178,7 @@ P(|X - a| &lt; 3 сигма) = 0.9973</code></pre>
 <span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"n ="</span>, ceil((x <span class="op">/</span> <span class="fl">0.02</span>)<span class="op">**</span><span class="dv">2</span>))</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
 <pre class="text"><code>x = 1.6449
 n = 6764</code></pre>
-<p>Бодолтод хүснэгтийн тоймлосон <span class="math inline">\(x=1{,}65\)</span> утгыг ашигласан тул <span class="math inline">\(n=6807\)</span> гарсан; хоёулаа «7000 орчим» гэсэн хариунд нийцнэ.</p>
+<p>Стандарт нормал тархалтын урвуу функцээр бодоход хамгийн бага бүхэл утга <span class="math inline">\(n=6764\)</span> байна. Харин бодолтод хэрэглэсэн хүснэгтийн тоймлосон <span class="math inline">\(x=1{,}65\)</span> утгаар <span class="math inline">\(n=6807\)</span> гарна (<span class="math inline">\(82{,}5^2=6806{,}25\)</span>). Хоёр үр дүн хоёулаа эх номын «7000 орчим» гэсэн хариунд нийцнэ.</p>
 
 
 </section>
