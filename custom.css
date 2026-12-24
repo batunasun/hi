@@ -129,3 +129,18 @@ main pre { max-width: 100%; overflow-x: auto; }
 .book-def { border-left: 4px solid #237a70; background: rgba(35, 122, 112, .06); padding: .7em 1em .1em; margin: 1.3em 0; }
 body.quarto-dark .book-def { border-color: #5cc4b7; background: rgba(92, 196, 183, .08); }
 .book-theorem > p:first-child > strong { color: #237a70; }
+
+/* Зүүн цэс: "Бодлогын хариу", "Хавсралт", "Толь"-ийг бүлгүүдээс ялгах */
+#quarto-sidebar .sidebar-item-section:has(a[href$="ans-1.html"]) { border-top: 1px solid #c9d3d1; margin-top: .8em; padding-top: .8em; }
+#quarto-sidebar .sidebar-item-section:has(a[href$="ans-1.html"]) > .sidebar-item-container .menu-text,
+#quarto-sidebar .sidebar-item a[href$="app.html"] .menu-text,
+#quarto-sidebar .sidebar-item a[href$="glossary.html"] .menu-text { color: #237a70; font-weight: 600; }
+body.quarto-dark #quarto-sidebar .sidebar-item-section:has(a[href$="ans-1.html"]) { border-color: #4a5553; }
+body.quarto-dark #quarto-sidebar .sidebar-item-section:has(a[href$="ans-1.html"]) > .sidebar-item-container .menu-text,
+body.quarto-dark #quarto-sidebar .sidebar-item a[href$="app.html"] .menu-text,
+body.quarto-dark #quarto-sidebar .sidebar-item a[href$="glossary.html"] .menu-text { color: #5cc4b7; }
+
+/* Өмнөх үг: эх номын мэдээллийг эвхэх */
+details.src-book { margin: .2em 0 .8em; }
+details.src-book > summary { cursor: pointer; font-weight: 600; color: #237a70; margin-bottom: .4em; }
+body.quarto-dark details.src-book > summary { color: #5cc4b7; }

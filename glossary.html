@@ -1,0 +1,2971 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Нэр томьёоны толь – Дээд математикийн бодлогын хураамж</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./app.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Олдсонгүй",
+    "search-matching-documents-text": "хуудас олдлоо",
+    "search-copy-link-title": "Хайлтын холбоосыг хуулах",
+    "search-hide-matches-text": "Нэмэлт илэрцийг нуух",
+    "search-more-match-text": "илэрц энэ хуудсанд нэмж бий",
+    "search-more-matches-text": "илэрц энэ хуудсанд нэмж бий",
+    "search-clear-button-title": "Арилгах",
+    "search-text-placeholder": "Хайх",
+    "search-detached-cancel-button-title": "Болих",
+    "search-submit-button-title": "Хайх",
+    "search-label": "Хайх"
+  }
+}</script>
+<meta name="robots" content="noindex, nofollow">
+
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Үндсэн агуулга руу очих</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Хэрэгслийн мөр">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Гарчгийг нээх, хаах" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Байрлал"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./glossary.html">Нэр томьёоны толь</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Хайх" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Номын гарчиг">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Дээд математикийн бодлогын хураамж</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Харанхуй горим" aria-label="Харанхуй горим"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Хайх"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">1. Матриц ба тодорхойлогч</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Матрицууд дээр хийх үйлдлүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Тодорхойлогчууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Матрицын ранг</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Урвуу матриц. Матрицан тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">2. Шугаман тэгшитгэлийн систем</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Шугаман тэгшитгэлийн системийн шинжилгээ. Кронеккер–Капеллийн теорем. Гауссын арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Шугаман тэгшитгэлийн системийг урвуу матрицаар бодох. Крамерын томьёо</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Нэгэн төрлийн ба нэгэн төрлийн бус шугаман тэгшитгэлийн систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">3. Вектор алгебр</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.1 Вектор. Вектор дээр хийх шугаман үйлдэл. Векторыг задлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.2 Векторуудын скаляр үржвэр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.3 Векторуудын вектор үржвэр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.4 Векторуудын холимог үржвэр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">4. Хавтгай дахь аналитик геометр</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Хавтгай дахь координатын арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Хавтгай дахь шулуун</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Хоёрдугаар эрэмбийн муруй</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">5. Огторгуй дахь аналитик геометр</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Огторгуй дахь координатын арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Огторгуй дахь хавтгай</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Огторгуй дахь шулуун</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Огторгуй дахь шулуун ба хавтгай</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Хоёрдугаар эрэмбийн гадаргуу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">6. Функц ба хязгаар</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Функц ба түүний график</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Дараалал ба түүний чанар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Дарааллын хязгаар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.4 Функцийн хязгаар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.5 Функцийн тасралтгүй чанар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">7. Уламжлал ба түүний хэрэглээ</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.1 Функцийн уламжлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.2 Дифференциал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.3 Дундаж утгын теоремууд. Лопиталийн дүрэм. Тейлорын томьёо</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.4 Функцийг судлах ба графикийг байгуулах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">8. Тодорхой бус интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.1 Интегралчлалын үндсэн чанарууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.2 Интегралчлах үндсэн аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.3 Рационал бутархайг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.4 Иррационал функцийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.5 Тригонометр функцийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">9. Тодорхой интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.1 Бодох аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.2 Өргөтгөсөн интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.3 Тодорхой интегралын хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">10. Комплекс тоо</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10.1 Комплекс тоо, үндсэн ойлголт. Комплекс тооны геометр дүрслэл. Комплекс тооны бичлэгийн хэлбэрүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10.2 Комплекс тоон дээр хийх үйлдэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" aria-controls="quarto-sidebar-section-11" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-11-label">11. Олон хувьсагчийн функц</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-11" aria-labelledby="quarto-sidebar-section-11-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.1 Олон хувьсагчийн функцийн тухай ойлголт. Хоёр хувьсагчийн функцийн график ба түвшний шугам</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.2 Функцийн цэг дээрх хязгаар. Функцийн цэг ба олонлог дээрх тасралтгүй чанар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.3 Тухайн уламжлал. Бүтэн дифференциал. Функцийг шугамчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.4 Давхар ба далд функцийг дифференциалчлах. Гадаргуугийн шүргэгч ба нормаль</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.5 Дээд эрэмбийн тухайн уламжлал ба дифференциал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.6 Чиглэлээр авсан уламжлал. Градиент</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.7 Хоёр хувьсагчийн функцийн экстремум</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" aria-controls="quarto-sidebar-section-12" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-12-label">12. Цуваа</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-12" aria-labelledby="quarto-sidebar-section-12-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.1 Цувааны тухай ойлголт. Эерэг гишүүдтэй цуваа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.2 Тэмдэг хувьсах цуваа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.3 Зэрэгт цуваа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.4 Фурьегийн цуваа</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-13" aria-controls="quarto-sidebar-section-13" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-13-label">13. Нэгдүгээр эрэмбийн дифференциал тэгшитгэл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-13" aria-labelledby="quarto-sidebar-section-13-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.1 Үндсэн ойлголтууд. Хувьсагч нь ялгагдах тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.2 Нэгэн төрлийн дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.3 Шугаман тэгшитгэл. Бернуллийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.4 Бүтэн дифференциалт тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.5 Лагранж ба Клерогийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§1–§5-ын хяналтын ажил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.6 Дээд эрэмбийн дифференциал тэгшитгэлийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.7 Дээд эрэмбийн шугаман дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.8 Дифференциал тэгшитгэлийн системийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-test2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§6–§8-ын хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-14" aria-controls="quarto-sidebar-section-14" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-14-label">14. Давхар интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-14" aria-labelledby="quarto-sidebar-section-14-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.1 Хоёрлосон интеграл. Чанарууд ба бодох аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.2 Хоёрлосон интегралд хувьсагч солих</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.3 Хоёрлосон интегралын хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.4 Гурвалсан интеграл. Чанарууд, бодох арга, хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-15" aria-controls="quarto-sidebar-section-15" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-15-label">15. Муруй шугаман ба гадаргуун интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-15" aria-labelledby="quarto-sidebar-section-15-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.1 Нэгдүгээр төрлийн муруй шугаман интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.2 Хоёрдугаар төрлийн муруй шугаман интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.3 Гадаргуун интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-16" aria-controls="quarto-sidebar-section-16" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-16-label">16. Орны онол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-16" aria-labelledby="quarto-sidebar-section-16-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.1 Скаляр ба вектор орон. Түвшний гадаргуу. Вектор шугам</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.2 Вектор орны дивергенц ба ротор. Гамильтоны оператор</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.3 Вектор орны урсгал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.4 Вектор орны циркуляц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.5 Потенциал ба соленоид орон</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-17" aria-controls="quarto-sidebar-section-17" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-17-label">17. Магадлалын онол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-17" aria-labelledby="quarto-sidebar-section-17-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.1 Комбинаторикийн элементүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.2 Санамсаргүй үзэгдэл. Үзэгдэл дээр хийх үйлдлүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.3 Санамсаргүй үзэгдлийн магадлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.4 Нөхцөлт магадлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.5 Бүтэн магадлалын томьёо. Бейесийн томьёо</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.6 Бернуллийн туршилтын схем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.7 Бернуллийн схем дэх ойролцоо томьёонууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.8 Дискрет санамсаргүй хэмжигдэхүүн</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.9 Тасралтгүй санамсаргүй хэмжигдэхүүн</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.10 Санамсаргүй хэмжигдэхүүний тоон үзүүлэлтүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.11 Санамсаргүй хэмжигдэхүүний хамгийн чухал тархалтууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.12 Санамсаргүй хэмжигдэхүүний систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.13 Санамсаргүй хэмжигдэхүүний функц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.14 Магадлалын онолын хязгаарын теоремууд</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-18" aria-controls="quarto-sidebar-section-18" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-18-label">18. Комплекс хувьсагчийн функцийн онол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-18" aria-labelledby="quarto-sidebar-section-18-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.1 Комплекс хувьсагчийн үндсэн элементар функцүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.2 Аналитик функц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.3 Комплекс хувьсагчийн функцийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.4 Лораны цуваа. Тусгаарлагдсан онцгой цэгүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.5 Суутгал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-19" aria-controls="quarto-sidebar-section-19" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-19-label">19. Операторын тоолол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-19" aria-labelledby="quarto-sidebar-section-19-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.1 Оригиналын дүр. Лапласын хувиргалт. Дүрийг олох</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.2 Функцүүдийн хуниас. Дүрээр оригиналыг олох</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.3 Операторын тооллын хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-20" aria-controls="quarto-sidebar-section-20" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-20-label">Бодлогын хариу</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-20" aria-labelledby="quarto-sidebar-section-20-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-3.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-4.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-5.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-6.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-7.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">7-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-8.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">8-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-9.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">9-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">10-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">13-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">14-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-15.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">15-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-16.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-17.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">17-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-18.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-19.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19-р бүлгийн хариу</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./app.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Хавсралт</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./glossary.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Нэр томьёоны толь</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#gl-mn" id="toc-gl-mn" class="nav-link active" data-scroll-target="#gl-mn">Монгол – орос – англи</a>
+  <ul class="collapse">
+  <li><a href="#gl-mn-1" id="toc-gl-mn-1" class="nav-link" data-scroll-target="#gl-mn-1">А</a></li>
+  <li><a href="#gl-mn-2" id="toc-gl-mn-2" class="nav-link" data-scroll-target="#gl-mn-2">Б</a></li>
+  <li><a href="#gl-mn-3" id="toc-gl-mn-3" class="nav-link" data-scroll-target="#gl-mn-3">В</a></li>
+  <li><a href="#gl-mn-4" id="toc-gl-mn-4" class="nav-link" data-scroll-target="#gl-mn-4">Г</a></li>
+  <li><a href="#gl-mn-5" id="toc-gl-mn-5" class="nav-link" data-scroll-target="#gl-mn-5">Д</a></li>
+  <li><a href="#gl-mn-6" id="toc-gl-mn-6" class="nav-link" data-scroll-target="#gl-mn-6">Е</a></li>
+  <li><a href="#gl-mn-7" id="toc-gl-mn-7" class="nav-link" data-scroll-target="#gl-mn-7">Ж</a></li>
+  <li><a href="#gl-mn-8" id="toc-gl-mn-8" class="nav-link" data-scroll-target="#gl-mn-8">З</a></li>
+  <li><a href="#gl-mn-9" id="toc-gl-mn-9" class="nav-link" data-scroll-target="#gl-mn-9">И</a></li>
+  <li><a href="#gl-mn-10" id="toc-gl-mn-10" class="nav-link" data-scroll-target="#gl-mn-10">К</a></li>
+  <li><a href="#gl-mn-11" id="toc-gl-mn-11" class="nav-link" data-scroll-target="#gl-mn-11">Л</a></li>
+  <li><a href="#gl-mn-12" id="toc-gl-mn-12" class="nav-link" data-scroll-target="#gl-mn-12">М</a></li>
+  <li><a href="#gl-mn-13" id="toc-gl-mn-13" class="nav-link" data-scroll-target="#gl-mn-13">Н</a></li>
+  <li><a href="#gl-mn-14" id="toc-gl-mn-14" class="nav-link" data-scroll-target="#gl-mn-14">О</a></li>
+  <li><a href="#gl-mn-15" id="toc-gl-mn-15" class="nav-link" data-scroll-target="#gl-mn-15">Ө</a></li>
+  <li><a href="#gl-mn-16" id="toc-gl-mn-16" class="nav-link" data-scroll-target="#gl-mn-16">П</a></li>
+  <li><a href="#gl-mn-17" id="toc-gl-mn-17" class="nav-link" data-scroll-target="#gl-mn-17">Р</a></li>
+  <li><a href="#gl-mn-18" id="toc-gl-mn-18" class="nav-link" data-scroll-target="#gl-mn-18">С</a></li>
+  <li><a href="#gl-mn-19" id="toc-gl-mn-19" class="nav-link" data-scroll-target="#gl-mn-19">Т</a></li>
+  <li><a href="#gl-mn-20" id="toc-gl-mn-20" class="nav-link" data-scroll-target="#gl-mn-20">У</a></li>
+  <li><a href="#gl-mn-21" id="toc-gl-mn-21" class="nav-link" data-scroll-target="#gl-mn-21">Ү</a></li>
+  <li><a href="#gl-mn-22" id="toc-gl-mn-22" class="nav-link" data-scroll-target="#gl-mn-22">Ф</a></li>
+  <li><a href="#gl-mn-23" id="toc-gl-mn-23" class="nav-link" data-scroll-target="#gl-mn-23">Х</a></li>
+  <li><a href="#gl-mn-24" id="toc-gl-mn-24" class="nav-link" data-scroll-target="#gl-mn-24">Ц</a></li>
+  <li><a href="#gl-mn-25" id="toc-gl-mn-25" class="nav-link" data-scroll-target="#gl-mn-25">Ч</a></li>
+  <li><a href="#gl-mn-26" id="toc-gl-mn-26" class="nav-link" data-scroll-target="#gl-mn-26">Ш</a></li>
+  <li><a href="#gl-mn-27" id="toc-gl-mn-27" class="nav-link" data-scroll-target="#gl-mn-27">Э</a></li>
+  </ul></li>
+  <li><a href="#gl-ru" id="toc-gl-ru" class="nav-link" data-scroll-target="#gl-ru">Орос – монгол – англи</a>
+  <ul class="collapse">
+  <li><a href="#gl-ru-1" id="toc-gl-ru-1" class="nav-link" data-scroll-target="#gl-ru-1">А</a></li>
+  <li><a href="#gl-ru-2" id="toc-gl-ru-2" class="nav-link" data-scroll-target="#gl-ru-2">Б</a></li>
+  <li><a href="#gl-ru-3" id="toc-gl-ru-3" class="nav-link" data-scroll-target="#gl-ru-3">В</a></li>
+  <li><a href="#gl-ru-4" id="toc-gl-ru-4" class="nav-link" data-scroll-target="#gl-ru-4">Г</a></li>
+  <li><a href="#gl-ru-5" id="toc-gl-ru-5" class="nav-link" data-scroll-target="#gl-ru-5">Д</a></li>
+  <li><a href="#gl-ru-6" id="toc-gl-ru-6" class="nav-link" data-scroll-target="#gl-ru-6">Е</a></li>
+  <li><a href="#gl-ru-7" id="toc-gl-ru-7" class="nav-link" data-scroll-target="#gl-ru-7">З</a></li>
+  <li><a href="#gl-ru-8" id="toc-gl-ru-8" class="nav-link" data-scroll-target="#gl-ru-8">И</a></li>
+  <li><a href="#gl-ru-9" id="toc-gl-ru-9" class="nav-link" data-scroll-target="#gl-ru-9">К</a></li>
+  <li><a href="#gl-ru-10" id="toc-gl-ru-10" class="nav-link" data-scroll-target="#gl-ru-10">Л</a></li>
+  <li><a href="#gl-ru-11" id="toc-gl-ru-11" class="nav-link" data-scroll-target="#gl-ru-11">М</a></li>
+  <li><a href="#gl-ru-12" id="toc-gl-ru-12" class="nav-link" data-scroll-target="#gl-ru-12">Н</a></li>
+  <li><a href="#gl-ru-13" id="toc-gl-ru-13" class="nav-link" data-scroll-target="#gl-ru-13">О</a></li>
+  <li><a href="#gl-ru-14" id="toc-gl-ru-14" class="nav-link" data-scroll-target="#gl-ru-14">П</a></li>
+  <li><a href="#gl-ru-15" id="toc-gl-ru-15" class="nav-link" data-scroll-target="#gl-ru-15">Р</a></li>
+  <li><a href="#gl-ru-16" id="toc-gl-ru-16" class="nav-link" data-scroll-target="#gl-ru-16">С</a></li>
+  <li><a href="#gl-ru-17" id="toc-gl-ru-17" class="nav-link" data-scroll-target="#gl-ru-17">Т</a></li>
+  <li><a href="#gl-ru-18" id="toc-gl-ru-18" class="nav-link" data-scroll-target="#gl-ru-18">У</a></li>
+  <li><a href="#gl-ru-19" id="toc-gl-ru-19" class="nav-link" data-scroll-target="#gl-ru-19">Ф</a></li>
+  <li><a href="#gl-ru-20" id="toc-gl-ru-20" class="nav-link" data-scroll-target="#gl-ru-20">Х</a></li>
+  <li><a href="#gl-ru-21" id="toc-gl-ru-21" class="nav-link" data-scroll-target="#gl-ru-21">Ц</a></li>
+  <li><a href="#gl-ru-22" id="toc-gl-ru-22" class="nav-link" data-scroll-target="#gl-ru-22">Ч</a></li>
+  <li><a href="#gl-ru-23" id="toc-gl-ru-23" class="nav-link" data-scroll-target="#gl-ru-23">Э</a></li>
+  <li><a href="#gl-ru-24" id="toc-gl-ru-24" class="nav-link" data-scroll-target="#gl-ru-24">Я</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-glossary" class="quarto-section-identifier">Нэр томьёоны толь</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Энэ номд хэрэглэсэн нэр томьёог монгол, орос, англи хэлээр, хоёр дарааллаар өгөв: эхлээд <a href="#gl-mn">монгол цагаан толгойгоор</a>, дараа нь <a href="#gl-ru">орос цагаан толгойгоор</a>.</p>
+<section id="gl-mn" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="gl-mn">Монгол – орос – англи</h2>
+<section id="gl-mn-1" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-1">А</h3>
+<ul>
+<li><strong>Абсолют нийлэлт</strong> (<em>Абсолютная сходимость</em>, <em>Absolute convergence</em>)</li>
+<li><strong>Адил талт гипербол</strong> (<em>Равносторонняя гипербола</em>, <em>Rectangular hyperbola</em>)</li>
+<li><strong>Алгебрын гүйцээлт</strong> (<em>Алгебраическое дополнение</em>, <em>Cofactor</em>)</li>
+<li><strong>Аналитик функц</strong> (<em>Аналитическая функция</em>, <em>Analytic function</em>)</li>
+<li><strong>Анхны нөхцөл</strong> (<em>Начальное условие</em>, <em>Initial condition</em>)</li>
+<li><strong>Аппликат</strong> (<em>Аппликата</em>, <em>Applicate (z-coordinate)</em>)</li>
+<li><strong>Асимметр</strong> (<em>Асимметрия</em>, <em>Skewness</em>)</li>
+<li><strong>Асимптот</strong> (<em>Асимптота</em>, <em>Asymptote</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-2" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-2">Б</h3>
+<ul>
+<li><strong>Бага хагас тэнхлэг</strong> (<em>Малая полуось</em>, <em>Semi-minor axis</em>)</li>
+<li><strong>Байгуулагч</strong> (<em>Образующая</em>, <em>Generatrix (ruling)</em>)</li>
+<li><strong>Байесын томьёо</strong> (<em>Формула Байеса</em>, <em>Bayes’ formula</em>)</li>
+<li><strong>Баруун (зүүн) гуравт</strong> (<em>Правая (левая) тройка</em>, <em>Right (left) triple</em>)</li>
+<li><strong>Бернуллийн схем</strong> (<em>Схема Бернулли</em>, <em>Bernoulli scheme</em>)</li>
+<li><strong>Бернуллийн тэгшитгэл</strong> (<em>Уравнение Бернулли</em>, <em>Bernoulli equation</em>)</li>
+<li><strong>Бином тархалт</strong> (<em>Биномиальное распределение</em>, <em>Binomial distribution</em>)</li>
+<li><strong>Бодит тэнхлэг</strong> (<em>Действительная ось</em>, <em>Transverse axis</em>)</li>
+<li><strong>Бодит хэсэг</strong> (<em>Действительная часть</em>, <em>Real part</em>)</li>
+<li><strong>Бөмбөрцөг</strong> (<em>Сфера</em>, <em>Sphere</em>)</li>
+<li><strong>Бөмбөрцөг координат</strong> (<em>Сферические координаты</em>, <em>Spherical coordinates</em>)</li>
+<li><strong>Бөхсөн / үл бөхөх матриц</strong> (<em>Вырожденная / невырожденная матрица</em>, <em>Singular / nonsingular matrix</em>)</li>
+<li><strong>Бүтэн дифференциал</strong> (<em>Полный дифференциал</em>, <em>Total differential</em>)</li>
+<li><strong>Бүтэн дифференциалт тэгшитгэл</strong> (<em>Уравнение в полных дифференциалах</em>, <em>Exact differential equation</em>)</li>
+<li><strong>Бүтэн магадлалын томьёо</strong> (<em>Формула полной вероятности</em>, <em>Law of total probability</em>)</li>
+<li><strong>Бүтэн өөрчлөлт</strong> (<em>Полное приращение</em>, <em>Total increment</em>)</li>
+<li><strong>Бүтэн уламжлал</strong> (<em>Полная производная</em>, <em>Total derivative</em>)</li>
+<li><strong>Бүхэл (бутархай) хэсэг</strong> (<em>Целая (дробная) часть</em>, <em>Integer (fractional) part</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-3" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-3">В</h3>
+<ul>
+<li><strong>Вектор</strong> (<em>Вектор</em>, <em>Vector</em>)</li>
+<li><strong>Вектор орны урсгал</strong> (<em>Поток векторного поля</em>, <em>Flux of a vector field</em>)</li>
+<li><strong>Вектор орон</strong> (<em>Векторное поле</em>, <em>Vector field</em>)</li>
+<li><strong>Вектор потенциал</strong> (<em>Векторный потенциал</em>, <em>Vector potential</em>)</li>
+<li><strong>Вектор үржвэр</strong> (<em>Векторное произведение</em>, <em>Cross product</em>)</li>
+<li><strong>Вектор шугам</strong> (<em>Векторная линия</em>, <em>Vector line</em>)</li>
+<li><strong>Векторын модуль (урт)</strong> (<em>Модуль (длина) вектора</em>, <em>Magnitude</em>)</li>
+<li><strong>Векторын тэнхлэг дээрх проекц</strong> (<em>Проекция вектора на ось</em>, <em>Projection onto an axis</em>)</li>
+<li><strong>Вольтеррын тэгшитгэл</strong> (<em>Уравнение Вольтерра</em>, <em>Volterra equation</em>)</li>
+<li><strong>Вронскийн тодорхойлогч</strong> (<em>Определитель Вронского</em>, <em>Wronskian</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-4" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-4">Г</h3>
+<ul>
+<li><strong>Гадаад нормаль</strong> (<em>Внешняя нормаль</em>, <em>Outward normal</em>)</li>
+<li><strong>Гадаргуугийн нормаль</strong> (<em>Нормаль к поверхности</em>, <em>Surface normal</em>)</li>
+<li><strong>Гадаргуун интеграл</strong> (<em>Поверхностный интеграл</em>, <em>Surface integral</em>)</li>
+<li><strong>Гадаргуун нэг холбоост муж</strong> (<em>Поверхностно односвязная область</em>, <em>Surface simply connected domain</em>)</li>
+<li><strong>Гадаргуун нягт</strong> (<em>Поверхностная плотность</em>, <em>Surface density</em>)</li>
+<li><strong>Гайхамшигт хязгаар</strong> (<em>Замечательный предел</em>, <em>Remarkable limit</em>)</li>
+<li><strong>Гамильтоны оператор (набла)</strong> (<em>Оператор Гамильтона (набла)</em>, <em>Nabla operator</em>)</li>
+<li><strong>Гармоник орон</strong> (<em>Гармоническое поле</em>, <em>Harmonic field</em>)</li>
+<li><strong>Гармоник функц</strong> (<em>Гармоническая функция</em>, <em>Harmonic function</em>)</li>
+<li><strong>Гаусс–Остроградскийн томьёо</strong> (<em>Формула Гаусса–Остроградского</em>, <em>Divergence theorem</em>)</li>
+<li><strong>Гауссын арга</strong> (<em>Метод Гаусса</em>, <em>Gaussian elimination</em>)</li>
+<li><strong>Гинжин шугам</strong> (<em>Цепная линия</em>, <em>Catenary</em>)</li>
+<li><strong>Гипербол</strong> (<em>Гипербола</em>, <em>Hyperbola</em>)</li>
+<li><strong>Гипербол функцүүд</strong> (<em>Гиперболические функции</em>, <em>Hyperbolic functions</em>)</li>
+<li><strong>Гиперболлог параболоид</strong> (<em>Гиперболический параболоид</em>, <em>Hyperbolic paraboloid</em>)</li>
+<li><strong>Гол (суурь) хувьсагч</strong> (<em>Главные (базисные) переменные</em>, <em>Basic variables</em>)</li>
+<li><strong>Гол хэсэг</strong> (<em>Главная часть ряда Лорана</em>, <em>Principal part</em>)</li>
+<li><strong>Градиент</strong> (<em>Градиент</em>, <em>Gradient</em>)</li>
+<li><strong>Гриний нөхцөл</strong> (<em>Условие Грина</em>, <em>Green’s condition</em>)</li>
+<li><strong>Гриний томьёо</strong> (<em>Формула Грина</em>, <em>Green’s formula</em>)</li>
+<li><strong>Гурвалжны дүрэм (Саррюсийн дүрэм)</strong> (<em>Правило треугольников</em>, <em>Rule of Sarrus</em>)</li>
+<li><strong>Гурвалсан интеграл</strong> (<em>Тройной интеграл</em>, <em>Triple integral</em>)</li>
+<li><strong>Гүйлгэмэл</strong> (<em>Размещение</em>, <em>Arrangement</em>)</li>
+<li><strong>Гүйцээлт минор</strong> (<em>Дополнительный минор</em>, <em>Complementary minor</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-5" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-5">Д</h3>
+<ul>
+<li><strong>Давхар интеграл</strong> (<em>Кратный интеграл</em>, <em>Multiple integral</em>)</li>
+<li><strong>Давхар функц</strong> (<em>Сложная функция</em>, <em>Composite function</em>)</li>
+<li><strong>Давхар хязгаар</strong> (<em>Двойной предел</em>, <em>Double limit</em>)</li>
+<li><strong>Даламберын шинжүүр</strong> (<em>Признак Даламбера</em>, <em>D’Alembert (ratio) test</em>)</li>
+<li><strong>Далд функц</strong> (<em>Неявная функция</em>, <em>Implicit function</em>)</li>
+<li><strong>Дараалал</strong> (<em>Последовательность</em>, <em>Sequence</em>)</li>
+<li><strong>Дараалсан интеграл</strong> (<em>Повторный интеграл</em>, <em>Iterated integral</em>)</li>
+<li><strong>Дараалсан хязгаар</strong> (<em>Повторный предел</em>, <em>Iterated limit</em>)</li>
+<li><strong>Диагональ матриц</strong> (<em>Диагональная матрица</em>, <em>Diagonal matrix</em>)</li>
+<li><strong>Дивергенц</strong> (<em>Дивергенция</em>, <em>Divergence</em>)</li>
+<li><strong>Директрис</strong> (<em>Директриса</em>, <em>Directrix</em>)</li>
+<li><strong>Дисперс</strong> (<em>Дисперсия</em>, <em>Variance</em>)</li>
+<li><strong>Дифференциал</strong> (<em>Дифференциал</em>, <em>Differential</em>)</li>
+<li><strong>Дифференциал бином</strong> (<em>Дифференциальный бином</em>, <em>Binomial differential</em>)</li>
+<li><strong>Дифференциал тэгшитгэлийн нормал систем</strong> (<em>Нормальная система дифференциальных уравнений</em>, <em>Normal system of differential equations</em>)</li>
+<li><strong>Дифференциалчлах</strong> (<em>Дифференцирование</em>, <em>Differentiation</em>)</li>
+<li><strong>Дифференциалын хэлбэрийн инвариант чанар</strong> (<em>Инвариантность формы дифференциала</em>, <em>Invariance of the differential</em>)</li>
+<li><strong>Доод шүргэгч</strong> (<em>Подкасательная</em>, <em>Subtangent</em>)</li>
+<li><strong>Дундаж квадрат хазайлт</strong> (<em>Среднее квадратическое отклонение</em>, <em>Root mean square deviation</em>)</li>
+<li><strong>Дундаж утгын теорем</strong> (<em>Теорема о среднем</em>, <em>Mean value theorem</em>)</li>
+<li><strong>Дурын тогтмолыг вариацлах арга</strong> (<em>Метод вариации произвольной постоянной</em>, <em>Variation of parameters</em>)</li>
+<li><strong>Дүр</strong> (<em>Изображение</em>, <em>Transform (image)</em>)</li>
+<li><strong>Дээд эрэмбийн уламжлал</strong> (<em>Производная высшего порядка</em>, <em>Higher-order derivative</em>)</li>
+<li><strong>Дээш (доош) гүдгэр</strong> (<em>Выпуклость вверх (вниз)</em>, <em>Concave down (up)</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-6" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-6">Е</h3>
+<ul>
+<li><strong>Ерөнхий интеграл</strong> (<em>Общий интеграл</em>, <em>General integral</em>)</li>
+<li><strong>Ерөнхий шийд</strong> (<em>Общее решение</em>, <em>General solution</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-7" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-7">Ж</h3>
+<ul>
+<li><strong>Жинхэнэ онцгой цэг</strong> (<em>Существенно особая точка</em>, <em>Essential singularity</em>)</li>
+<li><strong>Жиших шинжүүр</strong> (<em>Признак сравнения</em>, <em>Comparison test</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-8" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-8">З</h3>
+<ul>
+<li><strong>Зааглагдсан функц</strong> (<em>Ограниченная функция</em>, <em>Bounded function</em>)</li>
+<li><strong>Завсар</strong> (<em>Промежуток</em>, <em>Interval (any kind)</em>)</li>
+<li><strong>Задаргааны теорем</strong> (<em>Теорема о разложении</em>, <em>Expansion theorem</em>)</li>
+<li><strong>Зайлуулах арга</strong> (<em>Метод исключения</em>, <em>Elimination method</em>)</li>
+<li><strong>Зайлуулж болох онцгой цэг</strong> (<em>Устранимая особая точка</em>, <em>Removable singularity</em>)</li>
+<li><strong>Засагдах тасралт</strong> (<em>Устранимый разрыв</em>, <em>Removable discontinuity</em>)</li>
+<li><strong>Зөв (зөв биш) бутархай</strong> (<em>Правильная (неправильная) дробь</em>, <em>Proper (improper) fraction</em>)</li>
+<li><strong>Зөв (регуляр) хэсэг</strong> (<em>Правильная часть ряда Лорана</em>, <em>Regular part</em>)</li>
+<li><strong>Зэрэгт цуваа</strong> (<em>Степенной ряд</em>, <em>Power series</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-9" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-9">И</h3>
+<ul>
+<li><strong>Изоклин</strong> (<em>Изоклина</em>, <em>Isocline</em>)</li>
+<li><strong>Илтгэгч хэлбэр</strong> (<em>Показательная форма</em>, <em>Exponential form</em>)</li>
+<li><strong>Илтгэгч (экспоненциал) тархалт</strong> (<em>Показательное распределение</em>, <em>Exponential distribution</em>)</li>
+<li><strong>Илтгэгч-зэрэгт функц</strong> (<em>Степенно-показательная функция</em>, <em>Power-exponential function</em>)</li>
+<li><strong>Илэрхий шийд</strong> (<em>Тривиальное решение</em>, <em>Trivial solution</em>)</li>
+<li><strong>Инерцийн момент</strong> (<em>Момент инерции</em>, <em>Moment of inertia</em>)</li>
+<li><strong>Интеграл дундаж утга</strong> (<em>Интегральное среднее значение</em>, <em>Integral mean value</em>)</li>
+<li><strong>Интеграл муруй</strong> (<em>Интегральная кривая</em>, <em>Integral curve</em>)</li>
+<li><strong>Интеграл нийлбэр</strong> (<em>Интегральная сумма</em>, <em>Integral sum</em>)</li>
+<li><strong>Интеграл тэгшитгэл</strong> (<em>Интегральное уравнение</em>, <em>Integral equation</em>)</li>
+<li><strong>Интеграл шинжүүр</strong> (<em>Интегральный признак</em>, <em>Integral test</em>)</li>
+<li><strong>Интегралчлагдах комбинац</strong> (<em>Интегрируемая комбинация</em>, <em>Integrable combination</em>)</li>
+<li><strong>Интегралчлагч үржигдэхүүн</strong> (<em>Интегрирующий множитель</em>, <em>Integrating factor</em>)</li>
+<li><strong>Интегралчлах дараалал</strong> (<em>Порядок интегрирования</em>, <em>Order of integration</em>)</li>
+<li><strong>Интегралчлах муж</strong> (<em>Область интегрирования</em>, <em>Domain of integration</em>)</li>
+<li><strong>Интегралын доорх илэрхийлэл</strong> (<em>Подынтегральное выражение</em>, <em>Element of integration</em>)</li>
+<li><strong>Интегралын доорх функц</strong> (<em>Подынтегральная функция</em>, <em>Integrand</em>)</li>
+<li><strong>Их тооны хууль</strong> (<em>Закон больших чисел</em>, <em>Law of large numbers</em>)</li>
+<li><strong>Их хагас тэнхлэг</strong> (<em>Большая полуось</em>, <em>Semi-major axis</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-10" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-10">К</h3>
+<ul>
+<li><strong>Каноник тэгшитгэл</strong> (<em>Каноническое уравнение</em>, <em>Canonical equation</em>)</li>
+<li><strong>Квадрат матриц</strong> (<em>Квадратная матрица</em>, <em>Square matrix</em>)</li>
+<li><strong>Квантил</strong> (<em>Квантиль</em>, <em>Quantile</em>)</li>
+<li><strong>Клерогийн тэгшитгэл</strong> (<em>Уравнение Клеро</em>, <em>Clairaut equation</em>)</li>
+<li><strong>Коллинеар векторууд</strong> (<em>Коллинеарные векторы</em>, <em>Collinear vectors</em>)</li>
+<li><strong>Комбинаторик</strong> (<em>Комбинаторика</em>, <em>Combinatorics</em>)</li>
+<li><strong>Коммутатив (байр сэлгэдэг) матрицууд</strong> (<em>Коммутирующие матрицы</em>, <em>Commuting matrices</em>)</li>
+<li><strong>Компланар векторууд</strong> (<em>Компланарные векторы</em>, <em>Coplanar vectors</em>)</li>
+<li><strong>Комплекс тоо</strong> (<em>Комплексное число</em>, <em>Complex number</em>)</li>
+<li><strong>Комплекс тооны аргумент</strong> (<em>Аргумент комплексного числа</em>, <em>Argument</em>)</li>
+<li><strong>Комплекс тооны модуль</strong> (<em>Модуль комплексного числа</em>, <em>Modulus</em>)</li>
+<li><strong>Комплекс хувьсагчийн функц</strong> (<em>Функция комплексного переменного</em>, <em>Function of a complex variable</em>)</li>
+<li><strong>Конус</strong> (<em>Конус</em>, <em>Cone</em>)</li>
+<li><strong>Корреляцийн коэффициент</strong> (<em>Коэффициент корреляции</em>, <em>Correlation coefficient</em>)</li>
+<li><strong>Корреляцийн момент (ковариац)</strong> (<em>Корреляционный момент</em>, <em>Covariance</em>)</li>
+<li><strong>Кошийн бодлого</strong> (<em>Задача Коши</em>, <em>Cauchy problem</em>)</li>
+<li><strong>Кошийн интеграл томьёо</strong> (<em>Интегральная формула Коши</em>, <em>Cauchy integral formula</em>)</li>
+<li><strong>Кошийн шинжүүр</strong> (<em>Признак Коши</em>, <em>Cauchy (root) test</em>)</li>
+<li><strong>Коши–Риманы нөхцөл</strong> (<em>Условия Коши–Римана</em>, <em>Cauchy–Riemann equations</em>)</li>
+<li><strong>Крамерын томьёо</strong> (<em>Формулы Крамера</em>, <em>Cramer’s rule</em>)</li>
+<li><strong>Кронеккер–Капеллийн теорем</strong> (<em>Теорема Кронеккера–Капелли</em>, <em>Kronecker–Capelli theorem</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-11" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-11">Л</h3>
+<ul>
+<li><strong>Лагранжийн тэгшитгэл</strong> (<em>Уравнение Лагранжа</em>, <em>Lagrange equation</em>)</li>
+<li><strong>Лагранжийн үржигдэхүүн</strong> (<em>Множитель Лагранжа</em>, <em>Lagrange multiplier</em>)</li>
+<li><strong>Лапласын оператор</strong> (<em>Оператор Лапласа</em>, <em>Laplace operator</em>)</li>
+<li><strong>Лапласын хувиргалт</strong> (<em>Преобразование Лапласа</em>, <em>Laplace transform</em>)</li>
+<li><strong>Лемниската</strong> (<em>Лемниската</em>, <em>Lemniscate</em>)</li>
+<li><strong>Логарифм уламжлал</strong> (<em>Логарифмическая производная</em>, <em>Logarithmic derivative</em>)</li>
+<li><strong>Локаль экстремум</strong> (<em>Локальный экстремум</em>, <em>Local extremum</em>)</li>
+<li><strong>Лопиталийн дүрэм</strong> (<em>Правило Лопиталя</em>, <em>L’Hôpital’s rule</em>)</li>
+<li><strong>Лораны цуваа</strong> (<em>Ряд Лорана</em>, <em>Laurent series</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-12" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-12">М</h3>
+<ul>
+<li><strong>Математик дундаж</strong> (<em>Математическое ожидание</em>, <em>Expected value</em>)</li>
+<li><strong>Матриц</strong> (<em>Матрица</em>, <em>Matrix</em>)</li>
+<li><strong>Матрицан олон гишүүнт</strong> (<em>Матричный многочлен</em>, <em>Matrix polynomial</em>)</li>
+<li><strong>Матрицан тэгшитгэл</strong> (<em>Матричное уравнение</em>, <em>Matrix equation</em>)</li>
+<li><strong>Матрицын ранг</strong> (<em>Ранг матрицы</em>, <em>Rank</em>)</li>
+<li><strong>Матрицын элемент</strong> (<em>Элемент матрицы</em>, <em>Matrix element</em>)</li>
+<li><strong>Медиан</strong> (<em>Медиана</em>, <em>Median</em>)</li>
+<li><strong>Минор эмжих арга</strong> (<em>Метод окаймляющих миноров</em>, <em>Bordering minors method</em>)</li>
+<li><strong>Мод</strong> (<em>Мода</em>, <em>Mode</em>)</li>
+<li><strong>Мөрийн захын элемент</strong> (<em>Крайний элемент строки</em>, <em>Leading entry</em>)</li>
+<li><strong>Мөрөөр задлах</strong> (<em>Разложение по строке</em>, <em>Expansion along a row</em>)</li>
+<li><strong>Муаврын томьёо</strong> (<em>Формула Муавра</em>, <em>De Moivre’s formula</em>)</li>
+<li><strong>Муруй шугаман координат</strong> (<em>Криволинейные координаты</em>, <em>Curvilinear coordinates</em>)</li>
+<li><strong>Муруй шугаман сектор</strong> (<em>Криволинейный сектор</em>, <em>Curvilinear sector</em>)</li>
+<li><strong>Муруй шугаман трапец</strong> (<em>Криволинейная трапеция</em>, <em>Curvilinear trapezoid</em>)</li>
+<li><strong>Мушгиа шугам</strong> (<em>Винтовая линия</em>, <em>Helix</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-13" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-13">Н</h3>
+<ul>
+<li><strong>Налуу (босоо, хэвтээ) асимптот</strong> (<em>Наклонная (вертикальная, горизонтальная) асимптота</em>, <em>Oblique (vertical, horizontal) asymptote</em>)</li>
+<li><strong>Нийлдэг цуваа</strong> (<em>Сходящийся ряд</em>, <em>Convergent series</em>)</li>
+<li><strong>Нийлэлтийн муж</strong> (<em>Область сходимости</em>, <em>Region of convergence</em>)</li>
+<li><strong>Нийлэлтийн радиус</strong> (<em>Радиус сходимости</em>, <em>Radius of convergence</em>)</li>
+<li><strong>Нийцтэй (нийцгүй) систем</strong> (<em>Совместная (несовместная) система</em>, <em>Consistent (inconsistent) system</em>)</li>
+<li><strong>Нормал вектор</strong> (<em>Нормальный вектор</em>, <em>Normal vector</em>)</li>
+<li><strong>Нормал тархалт</strong> (<em>Нормальное распределение</em>, <em>Normal distribution</em>)</li>
+<li><strong>Нормаль</strong> (<em>Нормаль</em>, <em>Normal line</em>)</li>
+<li><strong>Нормчлох үржигдэхүүн</strong> (<em>Нормирующий множитель</em>, <em>Normalizing factor</em>)</li>
+<li><strong>Нөхцөлт магадлал</strong> (<em>Условная вероятность</em>, <em>Conditional probability</em>)</li>
+<li><strong>Нөхцөлт нийлэлт</strong> (<em>Условная сходимость</em>, <em>Conditional convergence</em>)</li>
+<li><strong>Нөхцөлт экстремум</strong> (<em>Условный экстремум</em>, <em>Constrained extremum</em>)</li>
+<li><strong>Нугаралтын цэг</strong> (<em>Точка перегиба</em>, <em>Inflection point</em>)</li>
+<li><strong>Нумын урт</strong> (<em>Длина дуги</em>, <em>Arc length</em>)</li>
+<li><strong>Нумын уртын дифференциал</strong> (<em>Дифференциал длины дуги</em>, <em>Arc length element</em>)</li>
+<li><strong>Ньютон–Лейбницийн томьёо</strong> (<em>Формула Ньютона–Лейбница</em>, <em>Newton–Leibniz formula</em>)</li>
+<li><strong>Нэг талын хязгаар</strong> (<em>Односторонний предел</em>, <em>One-sided limit</em>)</li>
+<li><strong>Нэг холбоост муж</strong> (<em>Односвязная область</em>, <em>Simply connected domain</em>)</li>
+<li><strong>Нэг хөндийт гиперболоид</strong> (<em>Однополостный гиперболоид</em>, <em>One-sheeted hyperboloid</em>)</li>
+<li><strong>Нэгдүгээр төрлийн муруй шугаман интеграл</strong> (<em>Криволинейный интеграл первого рода</em>, <em>Line integral of the first kind</em>)</li>
+<li><strong>Нэгдүгээр эрэмбийн дифференциал тэгшитгэл</strong> (<em>Дифференциальное уравнение первого порядка</em>, <em>First-order differential equation</em>)</li>
+<li><strong>Нэгж вектор, орт</strong> (<em>Единичный вектор, орт</em>, <em>Unit vector</em>)</li>
+<li><strong>Нэгж матриц</strong> (<em>Единичная матрица</em>, <em>Identity matrix</em>)</li>
+<li><strong>Нэгэн төрлийн бие</strong> (<em>Однородное тело</em>, <em>Homogeneous body</em>)</li>
+<li><strong>Нэгэн төрлийн бус шугаман тэгшитгэл</strong> (<em>Линейное неоднородное уравнение</em>, <em>Linear nonhomogeneous equation</em>)</li>
+<li><strong>Нэгэн төрлийн дифференциал тэгшитгэл</strong> (<em>Однородное дифференциальное уравнение</em>, <em>Homogeneous differential equation</em>)</li>
+<li><strong>Нэгэн төрлийн (нэгэн төрлийн бус) систем</strong> (<em>Однородная (неоднородная) система</em>, <em>Homogeneous (nonhomogeneous) system</em>)</li>
+<li><strong>Нэмэлт бодлого</strong> (<em>Дополнительные задачи</em>, <em>Additional problems</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-14" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-14">О</h3>
+<ul>
+<li><strong>Огторгуйн нэг холбоост муж</strong> (<em>Пространственно односвязная область</em>, <em>Spatially simply connected domain</em>)</li>
+<li><strong>Олон хувьсагчийн функц</strong> (<em>Функция нескольких переменных</em>, <em>Function of several variables</em>)</li>
+<li><strong>Онцгой шийд</strong> (<em>Особое решение</em>, <em>Singular solution</em>)</li>
+<li><strong>Операторын тоолол</strong> (<em>Операционное исчисление</em>, <em>Operational calculus</em>)</li>
+<li><strong>Операторын тэгшитгэл</strong> (<em>Операторное уравнение</em>, <em>Operator equation</em>)</li>
+<li><strong>Оригинал</strong> (<em>Оригинал</em>, <em>Original (preimage)</em>)</li>
+<li><strong>Орлуулах арга</strong> (<em>Метод подстановки</em>, <em>Substitution method</em>)</li>
+<li><strong>Орны ажил</strong> (<em>Работа поля</em>, <em>Work of a field</em>)</li>
+<li><strong>Орны онол</strong> (<em>Теория поля</em>, <em>Field theory</em>)</li>
+<li><strong>Орчин</strong> (<em>Окрестность</em>, <em>Neighbourhood</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-15" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-15">Ө</h3>
+<ul>
+<li><strong>Өнцгийн коэффициент</strong> (<em>Угловой коэффициент</em>, <em>Slope</em>)</li>
+<li><strong>Өөрчлөлт</strong> (<em>Приращение</em>, <em>Increment</em>)</li>
+<li><strong>Өргөтгөсөн интеграл</strong> (<em>Несобственный интеграл</em>, <em>Improper integral</em>)</li>
+<li><strong>Өргөтгөсөн матриц</strong> (<em>Расширенная матрица системы</em>, <em>Augmented matrix</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-16" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-16">П</h3>
+<ul>
+<li><strong>Парабол</strong> (<em>Парабола</em>, <em>Parabola</em>)</li>
+<li><strong>Параллель огтлолын арга</strong> (<em>Метод параллельных сечений</em>, <em>Method of parallel sections</em>)</li>
+<li><strong>Параметрт хэлбэрээр өгөгдсөн функц</strong> (<em>Функция, заданная параметрически</em>, <em>Parametric function</em>)</li>
+<li><strong>Потенциал орон</strong> (<em>Потенциальное поле</em>, <em>Potential field</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-17" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-17">Р</h3>
+<ul>
+<li><strong>Радиус вектор</strong> (<em>Радиус-вектор</em>, <em>Position vector</em>)</li>
+<li><strong>Рекуррент томьёо</strong> (<em>Рекуррентная формула</em>, <em>Recurrence formula</em>)</li>
+<li><strong>Рекуррент харьцааны арга</strong> (<em>Метод рекуррентных соотношений</em>, <em>Recurrence method</em>)</li>
+<li><strong>Ротор</strong> (<em>Ротор</em>, <em>Curl</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-18" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-18">С</h3>
+<ul>
+<li><strong>Санамсаргүй үзэгдэл</strong> (<em>Случайное событие</em>, <em>Random event</em>)</li>
+<li><strong>Санамсаргүй хэмжигдэхүүн</strong> (<em>Случайная величина</em>, <em>Random variable</em>)</li>
+<li><strong>Сарнидаг цуваа</strong> (<em>Расходящийся ряд</em>, <em>Divergent series</em>)</li>
+<li><strong>Сарнилт</strong> (<em>Расходимость (дивергенция)</em>, <em>Divergence</em>)</li>
+<li><strong>Скаляр орон</strong> (<em>Скалярное поле</em>, <em>Scalar field</em>)</li>
+<li><strong>Скаляр үржвэр</strong> (<em>Скалярное произведение</em>, <em>Dot product</em>)</li>
+<li><strong>Солбисон шулуунууд</strong> (<em>Скрещивающиеся прямые</em>, <em>Skew lines</em>)</li>
+<li><strong>Соленоид орон</strong> (<em>Соленоидальное поле</em>, <em>Solenoidal field</em>)</li>
+<li><strong>Статик момент</strong> (<em>Статический момент</em>, <em>Static moment</em>)</li>
+<li><strong>Стационар цэг</strong> (<em>Стационарная точка</em>, <em>Stationary point</em>)</li>
+<li><strong>Стоксын томьёо</strong> (<em>Формула Стокса</em>, <em>Stokes formula</em>)</li>
+<li><strong>Сул гишүүд</strong> (<em>Свободные члены</em>, <em>Constant terms</em>)</li>
+<li><strong>Суурь минор</strong> (<em>Базисный минор</em>, <em>Basic minor</em>)</li>
+<li><strong>Суурь шийдүүдийн систем</strong> (<em>Фундаментальная система решений</em>, <em>Fundamental system of solutions</em>)</li>
+<li><strong>Суутгал</strong> (<em>Вычет</em>, <em>Residue</em>)</li>
+<li><strong>Сэжигтэй (критик) цэг</strong> (<em>Критическая точка</em>, <em>Critical point</em>)</li>
+<li><strong>Сэлгэмэл</strong> (<em>Перестановка</em>, <em>Permutation</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-19" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-19">Т</h3>
+<ul>
+<li><strong>Тархалтын нягт</strong> (<em>Плотность распределения</em>, <em>Probability density</em>)</li>
+<li><strong>Тархалтын функц</strong> (<em>Функция распределения</em>, <em>Distribution function</em>)</li>
+<li><strong>Тархалтын хууль</strong> (<em>Закон распределения</em>, <em>Distribution law</em>)</li>
+<li><strong>Тасралтгүй чанар</strong> (<em>Непрерывность</em>, <em>Continuity</em>)</li>
+<li><strong>Тасралтын цэг</strong> (<em>Точка разрыва</em>, <em>Discontinuity point</em>)</li>
+<li><strong>Тахир шугам</strong> (<em>Ломаная</em>, <em>Broken line</em>)</li>
+<li><strong>Тейлорын (Маклорены) томьёо</strong> (<em>Формула Тейлора (Маклорена)</em>, <em>Taylor (Maclaurin) formula</em>)</li>
+<li><strong>Тодорхой бус интеграл</strong> (<em>Неопределённый интеграл</em>, <em>Indefinite integral</em>)</li>
+<li><strong>Тодорхой интеграл</strong> (<em>Определённый интеграл</em>, <em>Definite integral</em>)</li>
+<li><strong>Тодорхой (тодорхойгүй) систем</strong> (<em>Определённая (неопределённая) система</em>, <em>Determinate (indeterminate) system</em>)</li>
+<li><strong>Тодорхойгүй коэффициентийн арга</strong> (<em>Метод неопределённых коэффициентов</em>, <em>Method of undetermined coefficients</em>)</li>
+<li><strong>Тодорхойгүй хэлбэр</strong> (<em>Неопределённость</em>, <em>Indeterminate form</em>)</li>
+<li><strong>Тодорхойлогдох муж</strong> (<em>Область определения</em>, <em>Domain</em>)</li>
+<li><strong>Тодорхойлогч</strong> (<em>Определитель</em>, <em>Determinant</em>)</li>
+<li><strong>Тойрог</strong> (<em>Окружность</em>, <em>Circle</em>)</li>
+<li><strong>Тоон цуваа</strong> (<em>Числовой ряд</em>, <em>Number series</em>)</li>
+<li><strong>Төвийн хязгаарын теорем</strong> (<em>Центральная предельная теорема</em>, <em>Central limit theorem</em>)</li>
+<li><strong>Төгсгөлгүй алслагдсан цэг</strong> (<em>Бесконечно удаленная точка</em>, <em>Point at infinity</em>)</li>
+<li><strong>Төгсгөлгүй бага (т.б.)</strong> (<em>Бесконечно малая (б.м.)</em>, <em>Infinitesimal</em>)</li>
+<li><strong>Төгсгөлгүй их (т.и.)</strong> (<em>Бесконечно большая (б.б.)</em>, <em>Infinitely large</em>)</li>
+<li><strong>Төсөөгийн теорем</strong> (<em>Теорема подобия</em>, <em>Similarity theorem</em>)</li>
+<li><strong>Туйл</strong> (<em>Полюс</em>, <em>Pole</em>)</li>
+<li><strong>Туйлын координат</strong> (<em>Полярные координаты</em>, <em>Polar coordinates</em>)</li>
+<li><strong>Туйлын тэнхлэг</strong> (<em>Полярная ось</em>, <em>Polar axis</em>)</li>
+<li><strong>Тусгаарлагдсан онцгой цэг</strong> (<em>Изолированная особая точка</em>, <em>Isolated singular point</em>)</li>
+<li><strong>Тухайн уламжлал</strong> (<em>Частная производная</em>, <em>Partial derivative</em>)</li>
+<li><strong>Тухайн утгын арга</strong> (<em>Метод частных значений</em>, <em>Method of particular values</em>)</li>
+<li><strong>Тухайн шийд</strong> (<em>Частное решение</em>, <em>Particular solution</em>)</li>
+<li><strong>Түвшний гадаргуу</strong> (<em>Поверхность уровня</em>, <em>Level surface</em>)</li>
+<li><strong>Түвшний шугам</strong> (<em>Линия уровня</em>, <em>Level line</em>)</li>
+<li><strong>Тэг матриц</strong> (<em>Нулевая матрица</em>, <em>Zero matrix</em>)</li>
+<li><strong>Тэгш (сондгой) функц</strong> (<em>Чётная (нечётная) функция</em>, <em>Even (odd) function</em>)</li>
+<li><strong>Тэгш хэмтэй матриц</strong> (<em>Симметричная матрица</em>, <em>Symmetric matrix</em>)</li>
+<li><strong>Тэмдэг сөөлжлөх цуваа</strong> (<em>Знакочередующийся ряд</em>, <em>Alternating series</em>)</li>
+<li><strong>Тэмдэг хувьсах цуваа</strong> (<em>Знакопеременный ряд</em>, <em>Series with terms of varying sign</em>)</li>
+<li><strong>Тэнцүү үйлчлэгч хүч</strong> (<em>Равнодействующая сила</em>, <em>Resultant force</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-20" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-20">У</h3>
+<ul>
+<li><strong>Уламжлал</strong> (<em>Производная</em>, <em>Derivative</em>)</li>
+<li><strong>Универсал тригонометр орлуулга</strong> (<em>Универсальная тригонометрическая подстановка</em>, <em>Universal trigonometric substitution</em>)</li>
+<li><strong>Урвуу матриц</strong> (<em>Обратная матрица</em>, <em>Inverse matrix</em>)</li>
+<li><strong>Урвуу функц</strong> (<em>Обратная функция</em>, <em>Inverse function</em>)</li>
+<li><strong>Урсгалын шугам</strong> (<em>Линия тока</em>, <em>Streamline</em>)</li>
+<li><strong>Утгын муж</strong> (<em>Область значений</em>, <em>Range</em>)</li>
+<li><strong>Уялдсан матриц</strong> (<em>Присоединенная матрица</em>, <em>Adjugate matrix</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-21" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-21">Ү</h3>
+<ul>
+<li><strong>Үет функц</strong> (<em>Периодическая функция</em>, <em>Periodic function</em>)</li>
+<li><strong>Үл тодорхой коэффициентийн арга</strong> (<em>Метод неопределенных коэффициентов</em>, <em>Method of undetermined coefficients</em>)</li>
+<li><strong>Үлдэгдэл гишүүн</strong> (<em>Остаточный член</em>, <em>Remainder term</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-22" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-22">Ф</h3>
+<ul>
+<li><strong>Фокал радиус</strong> (<em>Фокальный радиус</em>, <em>Focal radius</em>)</li>
+<li><strong>Фокус</strong> (<em>Фокус</em>, <em>Focus</em>)</li>
+<li><strong>Функц</strong> (<em>Функция</em>, <em>Function</em>)</li>
+<li><strong>Функцийн үсрэлт</strong> (<em>Скачок функции</em>, <em>Jump</em>)</li>
+<li><strong>Фурьегийн цуваа</strong> (<em>Ряд Фурье</em>, <em>Fourier series</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-23" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-23">Х</h3>
+<ul>
+<li><strong>Хавтгайн ерөнхий тэгшитгэл</strong> (<em>Общее уравнение плоскости</em>, <em>General equation of a plane</em>)</li>
+<li><strong>Хавтгайнуудын холбоос</strong> (<em>Связка плоскостей</em>, <em>Bundle of planes</em>)</li>
+<li><strong>Хамгийн бага квадратын арга</strong> (<em>Метод наименьших квадратов</em>, <em>Least squares method</em>)</li>
+<li><strong>Характеристик тэгшитгэл</strong> (<em>Характеристическое уравнение</em>, <em>Characteristic equation</em>)</li>
+<li><strong>Хевисайдын функц</strong> (<em>Функция Хевисайда</em>, <em>Heaviside function</em>)</li>
+<li><strong>Хоёр талст өнцөг</strong> (<em>Двугранный угол</em>, <em>Dihedral angle</em>)</li>
+<li><strong>Хоёр хөндийт гиперболоид</strong> (<em>Двуполостный гиперболоид</em>, <em>Two-sheeted hyperboloid</em>)</li>
+<li><strong>Хоёрдугаар төрлийн муруй шугаман интеграл</strong> (<em>Криволинейный интеграл второго рода</em>, <em>Line integral of the second kind</em>)</li>
+<li><strong>Хоёрдугаар эрэмбийн гадаргуу</strong> (<em>Поверхность второго порядка</em>, <em>Quadric surface</em>)</li>
+<li><strong>Хоёрдугаар эрэмбийн муруй</strong> (<em>Кривая второго порядка</em>, <em>Second-order curve (conic)</em>)</li>
+<li><strong>Хоёрлосон интеграл</strong> (<em>Двойной интеграл</em>, <em>Double integral</em>)</li>
+<li><strong>Хожимдлын теорем</strong> (<em>Теорема запаздывания</em>, <em>Delay theorem</em>)</li>
+<li><strong>Холимог уламжлал</strong> (<em>Смешанная производная</em>, <em>Mixed derivative</em>)</li>
+<li><strong>Холимог үржвэр</strong> (<em>Смешанное произведение</em>, <em>Triple product</em>)</li>
+<li><strong>Хосмог гипербол</strong> (<em>Сопряженная гипербола</em>, <em>Conjugate hyperbola</em>)</li>
+<li><strong>Хосмог тоо</strong> (<em>Сопряжённое число</em>, <em>Conjugate number</em>)</li>
+<li><strong>Хөвч</strong> (<em>Хорда</em>, <em>Chord</em>)</li>
+<li><strong>Хөрвүүлсэн матриц</strong> (<em>Транспонированная матрица</em>, <em>Transpose</em>)</li>
+<li><strong>Хувиргалтын якобиан</strong> (<em>Якобиан преобразования</em>, <em>Jacobian of the transformation</em>)</li>
+<li><strong>Хувьсагч нь ялгагдах тэгшитгэл</strong> (<em>Уравнение с разделяющимися переменными</em>, <em>Separable equation</em>)</li>
+<li><strong>Хувьсагч солих</strong> (<em>Замена переменной</em>, <em>Change of variable</em>)</li>
+<li><strong>Хуйлрал</strong> (<em>Вихрь</em>, <em>Vortex</em>)</li>
+<li><strong>Хуйлралгүй орон</strong> (<em>Безвихревое поле</em>, <em>Irrotational field</em>)</li>
+<li><strong>Хуниас</strong> (<em>Свертка</em>, <em>Convolution</em>)</li>
+<li><strong>Хуурмаг нэгж</strong> (<em>Мнимая единица</em>, <em>Imaginary unit</em>)</li>
+<li><strong>Хуурмаг тэнхлэг</strong> (<em>Мнимая ось</em>, <em>Conjugate axis</em>)</li>
+<li><strong>Хуурмаг хэсэг</strong> (<em>Мнимая часть</em>, <em>Imaginary part</em>)</li>
+<li><strong>Хүндийн төв</strong> (<em>Центр тяжести</em>, <em>Centroid</em>)</li>
+<li><strong>Хүснэгтийн интеграл</strong> (<em>Табличный интеграл</em>, <em>Table integral</em>)</li>
+<li><strong>Хүчний момент</strong> (<em>Момент силы</em>, <em>Moment of a force</em>)</li>
+<li><strong>Хүчний орны ажил</strong> (<em>Работа силового поля</em>, <em>Work of a force field</em>)</li>
+<li><strong>Хүчний шугам</strong> (<em>Силовая линия</em>, <em>Line of force</em>)</li>
+<li><strong>Хэсгийн нийлбэр</strong> (<em>Частичная сумма</em>, <em>Partial sum</em>)</li>
+<li><strong>Хэсэглэл</strong> (<em>Сочетание</em>, <em>Combination</em>)</li>
+<li><strong>Хэсэгчлэн интегралчлах</strong> (<em>Интегрирование по частям</em>, <em>Integration by parts</em>)</li>
+<li><strong>Хязгаар</strong> (<em>Предел</em>, <em>Limit</em>)</li>
+<li><strong>Хялбар бутархай</strong> (<em>Простейшая дробь</em>, <em>Partial fraction</em>)</li>
+<li><strong>Хяналтын ажил</strong> (<em>Контрольная работа</em>, <em>Test</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-24" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-24">Ц</h3>
+<ul>
+<li><strong>Цилиндр гадаргуу</strong> (<em>Цилиндрическая поверхность</em>, <em>Cylindrical surface</em>)</li>
+<li><strong>Цилиндр координат</strong> (<em>Цилиндрические координаты</em>, <em>Cylindrical coordinates</em>)</li>
+<li><strong>Циркуляц</strong> (<em>Циркуляция</em>, <em>Circulation</em>)</li>
+<li><strong>Цувааны ерөнхий гишүүн</strong> (<em>Общий член ряда</em>, <em>General term</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-25" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-25">Ч</h3>
+<ul>
+<li><strong>Чебышевийн тэнцэтгэл биш</strong> (<em>Неравенство Чебышева</em>, <em>Chebyshev’s inequality</em>)</li>
+<li><strong>Чиглүүлэгдсэн гадаргуу</strong> (<em>Ориентированная поверхность</em>, <em>Oriented surface</em>)</li>
+<li><strong>Чиглүүлэгч</strong> (<em>Направляющая</em>, <em>Directrix (of a cylinder)</em>)</li>
+<li><strong>Чиглүүлэгч косинусууд</strong> (<em>Направляющие косинусы</em>, <em>Direction cosines</em>)</li>
+<li><strong>Чиглэлийн орон</strong> (<em>Поле направлений</em>, <em>Direction field</em>)</li>
+<li><strong>Чиглэлт хэрчмийн арга</strong> (<em>Метод стрелок</em>, <em>Arrow method</em>)</li>
+<li><strong>Чиглэлээр авсан уламжлал</strong> (<em>Производная по направлению</em>, <em>Directional derivative</em>)</li>
+<li><strong>Чөлөөт хувьсагч</strong> (<em>Свободные переменные</em>, <em>Free variables</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-26" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-26">Ш</h3>
+<ul>
+<li><strong>Шалгах асуулт ба хүндэвтэр бодлого</strong> (<em>Контрольные вопросы и более сложные задачи</em>, <em>Review questions and harder problems</em>)</li>
+<li><strong>Шаталсан матриц</strong> (<em>Ступенчатая матрица</em>, <em>Echelon matrix</em>)</li>
+<li><strong>Шилжилтийн теорем</strong> (<em>Теорема смещения</em>, <em>Shift theorem</em>)</li>
+<li><strong>Шугаман нягт</strong> (<em>Линейная плотность</em>, <em>Linear density</em>)</li>
+<li><strong>Шугаман тэгшитгэлийн систем</strong> (<em>Система линейных уравнений</em>, <em>System of linear equations</em>)</li>
+<li><strong>Шугаман эвлүүлэг</strong> (<em>Линейная комбинация</em>, <em>Linear combination</em>)</li>
+<li><strong>Шулуунуудын багц</strong> (<em>Пучок прямых</em>, <em>Pencil of lines</em>)</li>
+<li><strong>Шулууны ерөнхий тэгшитгэл</strong> (<em>Общее уравнение прямой</em>, <em>General equation of a line</em>)</li>
+<li><strong>Шулууны нормал тэгшитгэл</strong> (<em>Нормальное уравнение прямой</em>, <em>Normal form of a line</em>)</li>
+<li><strong>Шулууны хэрчимт тэгшитгэл</strong> (<em>Уравнение прямой в отрезках</em>, <em>Intercept form of a line</em>)</li>
+<li><strong>Шулууны чиглүүлэгч вектор</strong> (<em>Направляющий вектор прямой</em>, <em>Direction vector of a line</em>)</li>
+<li><strong>Шүргэгч</strong> (<em>Касательная</em>, <em>Tangent line</em>)</li>
+<li><strong>Шүргэгч хавтгай</strong> (<em>Касательная плоскость</em>, <em>Tangent plane</em>)</li>
+</ul>
+</section>
+<section id="gl-mn-27" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-mn-27">Э</h3>
+<ul>
+<li><strong>Эйлерийн тэгшитгэл</strong> (<em>Уравнение Эйлера</em>, <em>Euler equation</em>)</li>
+<li><strong>Эквивалент матрицууд</strong> (<em>Эквивалентные матрицы</em>, <em>Equivalent matrices</em>)</li>
+<li><strong>Эксцентриситет</strong> (<em>Эксцентриситет</em>, <em>Eccentricity</em>)</li>
+<li><strong>Эксцесс</strong> (<em>Эксцесс</em>, <em>Kurtosis</em>)</li>
+<li><strong>Элементар хувиргалт</strong> (<em>Элементарные преобразования</em>, <em>Elementary operations</em>)</li>
+<li><strong>Эллипс</strong> (<em>Эллипс</em>, <em>Ellipse</em>)</li>
+<li><strong>Эллипсоид</strong> (<em>Эллипсоид</em>, <em>Ellipsoid</em>)</li>
+<li><strong>Эллиптик параболоид</strong> (<em>Эллиптический параболоид</em>, <em>Elliptic paraboloid</em>)</li>
+<li><strong>Эргэлтийн бие</strong> (<em>Тело вращения</em>, <em>Solid of revolution</em>)</li>
+<li><strong>Эргэлтийн гадаргуугийн талбай</strong> (<em>Площадь поверхности вращения</em>, <em>Area of a surface of revolution</em>)</li>
+<li><strong>Эрс монотон</strong> (<em>Строго монотонная</em>, <em>Strictly monotone</em>)</li>
+<li><strong>Эрэмбийг бууруулах</strong> (<em>Понижение порядка</em>, <em>Reduction of order</em>)</li>
+<li><strong>Эсрэг векторууд</strong> (<em>Противоположные векторы</em>, <em>Opposite vectors</em>)</li>
+<li><strong>Эх функц</strong> (<em>Первообразная</em>, <em>Antiderivative</em>)</li>
+</ul>
+</section>
+</section>
+<section id="gl-ru" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="gl-ru">Орос – монгол – англи</h2>
+<section id="gl-ru-1" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-1">А</h3>
+<ul>
+<li><strong>Абсолютная сходимость</strong> — абсолют нийлэлт (<em>absolute convergence</em>)</li>
+<li><strong>Алгебраическое дополнение</strong> — Алгебрын гүйцээлт (<em>Cofactor</em>)</li>
+<li><strong>Аналитическая функция</strong> — аналитик функц (<em>analytic function</em>)</li>
+<li><strong>Аппликата</strong> — аппликат (<em>applicate (z-coordinate)</em>)</li>
+<li><strong>Аргумент комплексного числа</strong> — комплекс тооны аргумент (<em>argument</em>)</li>
+<li><strong>Асимметрия</strong> — асимметр (<em>skewness</em>)</li>
+<li><strong>Асимптота</strong> — асимптот (<em>asymptote</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-2" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-2">Б</h3>
+<ul>
+<li><strong>Базисный минор</strong> — Суурь минор (<em>Basic minor</em>)</li>
+<li><strong>Безвихревое поле</strong> — хуйлралгүй орон (<em>irrotational field</em>)</li>
+<li><strong>Бесконечно большая (б.б.)</strong> — төгсгөлгүй их (т.и.) (<em>infinitely large</em>)</li>
+<li><strong>Бесконечно малая (б.м.)</strong> — төгсгөлгүй бага (т.б.) (<em>infinitesimal</em>)</li>
+<li><strong>Бесконечно удаленная точка</strong> — төгсгөлгүй алслагдсан цэг (<em>point at infinity</em>)</li>
+<li><strong>Биномиальное распределение</strong> — бином тархалт (<em>binomial distribution</em>)</li>
+<li><strong>Большая полуось</strong> — их хагас тэнхлэг (<em>semi-major axis</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-3" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-3">В</h3>
+<ul>
+<li><strong>Вектор</strong> — Вектор (<em>Vector</em>)</li>
+<li><strong>Векторная линия</strong> — вектор шугам (<em>vector line</em>)</li>
+<li><strong>Векторное поле</strong> — вектор орон (<em>vector field</em>)</li>
+<li><strong>Векторное произведение</strong> — Вектор үржвэр (<em>Cross product</em>)</li>
+<li><strong>Векторный потенциал</strong> — вектор потенциал (<em>vector potential</em>)</li>
+<li><strong>Винтовая линия</strong> — мушгиа шугам (<em>helix</em>)</li>
+<li><strong>Вихрь</strong> — хуйлрал (<em>vortex</em>)</li>
+<li><strong>Внешняя нормаль</strong> — гадаад нормаль (<em>outward normal</em>)</li>
+<li><strong>Выпуклость вверх (вниз)</strong> — дээш (доош) гүдгэр (<em>concave down (up)</em>)</li>
+<li><strong>Вырожденная / невырожденная матрица</strong> — Бөхсөн / үл бөхөх матриц (<em>Singular / nonsingular matrix</em>)</li>
+<li><strong>Вычет</strong> — суутгал (<em>residue</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-4" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-4">Г</h3>
+<ul>
+<li><strong>Гармоническая функция</strong> — гармоник функц (<em>harmonic function</em>)</li>
+<li><strong>Гармоническое поле</strong> — гармоник орон (<em>harmonic field</em>)</li>
+<li><strong>Гипербола</strong> — гипербол (<em>hyperbola</em>)</li>
+<li><strong>Гиперболические функции</strong> — гипербол функцүүд (<em>hyperbolic functions</em>)</li>
+<li><strong>Гиперболический параболоид</strong> — гиперболлог параболоид (<em>hyperbolic paraboloid</em>)</li>
+<li><strong>Главная часть ряда Лорана</strong> — гол хэсэг (<em>principal part</em>)</li>
+<li><strong>Главные (базисные) переменные</strong> — Гол (суурь) хувьсагч (<em>Basic variables</em>)</li>
+<li><strong>Градиент</strong> — градиент (<em>gradient</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-5" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-5">Д</h3>
+<ul>
+<li><strong>Двойной интеграл</strong> — хоёрлосон интеграл (<em>double integral</em>)</li>
+<li><strong>Двойной предел</strong> — давхар хязгаар (<em>double limit</em>)</li>
+<li><strong>Двугранный угол</strong> — хоёр талст өнцөг (<em>dihedral angle</em>)</li>
+<li><strong>Двуполостный гиперболоид</strong> — хоёр хөндийт гиперболоид (<em>two-sheeted hyperboloid</em>)</li>
+<li><strong>Действительная ось</strong> — бодит тэнхлэг (<em>transverse axis</em>)</li>
+<li><strong>Действительная часть</strong> — бодит хэсэг (<em>real part</em>)</li>
+<li><strong>Диагональная матрица</strong> — Диагональ матриц (<em>Diagonal matrix</em>)</li>
+<li><strong>Дивергенция</strong> — дивергенц (<em>divergence</em>)</li>
+<li><strong>Директриса</strong> — директрис (<em>directrix</em>)</li>
+<li><strong>Дисперсия</strong> — дисперс (<em>variance</em>)</li>
+<li><strong>Дифференциал</strong> — дифференциал (<em>differential</em>)</li>
+<li><strong>Дифференциал длины дуги</strong> — нумын уртын дифференциал (<em>arc length element</em>)</li>
+<li><strong>Дифференциальное уравнение первого порядка</strong> — нэгдүгээр эрэмбийн дифференциал тэгшитгэл (<em>first-order differential equation</em>)</li>
+<li><strong>Дифференциальный бином</strong> — дифференциал бином (<em>binomial differential</em>)</li>
+<li><strong>Дифференцирование</strong> — дифференциалчлах (<em>differentiation</em>)</li>
+<li><strong>Длина дуги</strong> — нумын урт (<em>arc length</em>)</li>
+<li><strong>Дополнительные задачи</strong> — Нэмэлт бодлого (<em>Additional problems</em>)</li>
+<li><strong>Дополнительный минор</strong> — Гүйцээлт минор (<em>Complementary minor</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-6" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-6">Е</h3>
+<ul>
+<li><strong>Единичная матрица</strong> — Нэгж матриц (<em>Identity matrix</em>)</li>
+<li><strong>Единичный вектор, орт</strong> — Нэгж вектор, орт (<em>Unit vector</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-7" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-7">З</h3>
+<ul>
+<li><strong>Задача Коши</strong> — Кошийн бодлого (<em>Cauchy problem</em>)</li>
+<li><strong>Закон больших чисел</strong> — их тооны хууль (<em>law of large numbers</em>)</li>
+<li><strong>Закон распределения</strong> — тархалтын хууль (<em>distribution law</em>)</li>
+<li><strong>Замена переменной</strong> — хувьсагч солих (<em>change of variable</em>)</li>
+<li><strong>Замечательный предел</strong> — гайхамшигт хязгаар (<em>remarkable limit</em>)</li>
+<li><strong>Знакопеременный ряд</strong> — тэмдэг хувьсах цуваа (<em>series with terms of varying sign</em>)</li>
+<li><strong>Знакочередующийся ряд</strong> — тэмдэг сөөлжлөх цуваа (<em>alternating series</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-8" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-8">И</h3>
+<ul>
+<li><strong>Изображение</strong> — дүр (<em>transform (image)</em>)</li>
+<li><strong>Изоклина</strong> — изоклин (<em>isocline</em>)</li>
+<li><strong>Изолированная особая точка</strong> — тусгаарлагдсан онцгой цэг (<em>isolated singular point</em>)</li>
+<li><strong>Инвариантность формы дифференциала</strong> — дифференциалын хэлбэрийн инвариант чанар (<em>invariance of the differential</em>)</li>
+<li><strong>Интегральная кривая</strong> — интеграл муруй (<em>integral curve</em>)</li>
+<li><strong>Интегральная сумма</strong> — интеграл нийлбэр (<em>integral sum</em>)</li>
+<li><strong>Интегральная формула Коши</strong> — Кошийн интеграл томьёо (<em>Cauchy integral formula</em>)</li>
+<li><strong>Интегральное среднее значение</strong> — интеграл дундаж утга (<em>integral mean value</em>)</li>
+<li><strong>Интегральное уравнение</strong> — интеграл тэгшитгэл (<em>integral equation</em>)</li>
+<li><strong>Интегральный признак</strong> — интеграл шинжүүр (<em>integral test</em>)</li>
+<li><strong>Интегрирование по частям</strong> — хэсэгчлэн интегралчлах (<em>integration by parts</em>)</li>
+<li><strong>Интегрируемая комбинация</strong> — интегралчлагдах комбинац (<em>integrable combination</em>)</li>
+<li><strong>Интегрирующий множитель</strong> — интегралчлагч үржигдэхүүн (<em>integrating factor</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-9" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-9">К</h3>
+<ul>
+<li><strong>Каноническое уравнение</strong> — каноник тэгшитгэл (<em>canonical equation</em>)</li>
+<li><strong>Касательная</strong> — шүргэгч (<em>tangent line</em>)</li>
+<li><strong>Касательная плоскость</strong> — шүргэгч хавтгай (<em>tangent plane</em>)</li>
+<li><strong>Квадратная матрица</strong> — Квадрат матриц (<em>Square matrix</em>)</li>
+<li><strong>Квантиль</strong> — квантил (<em>quantile</em>)</li>
+<li><strong>Коллинеарные векторы</strong> — Коллинеар векторууд (<em>Collinear vectors</em>)</li>
+<li><strong>Комбинаторика</strong> — комбинаторик (<em>combinatorics</em>)</li>
+<li><strong>Коммутирующие матрицы</strong> — Коммутатив (байр сэлгэдэг) матрицууд (<em>Commuting matrices</em>)</li>
+<li><strong>Компланарные векторы</strong> — Компланар векторууд (<em>Coplanar vectors</em>)</li>
+<li><strong>Комплексное число</strong> — комплекс тоо (<em>complex number</em>)</li>
+<li><strong>Контрольная работа</strong> — Хяналтын ажил (<em>Test</em>)</li>
+<li><strong>Контрольные вопросы и более сложные задачи</strong> — Шалгах асуулт ба хүндэвтэр бодлого (<em>Review questions and harder problems</em>)</li>
+<li><strong>Конус</strong> — конус (<em>cone</em>)</li>
+<li><strong>Корреляционный момент</strong> — корреляцийн момент (ковариац) (<em>covariance</em>)</li>
+<li><strong>Коэффициент корреляции</strong> — корреляцийн коэффициент (<em>correlation coefficient</em>)</li>
+<li><strong>Крайний элемент строки</strong> — Мөрийн захын элемент (<em>Leading entry</em>)</li>
+<li><strong>Кратный интеграл</strong> — давхар интеграл (<em>multiple integral</em>)</li>
+<li><strong>Кривая второго порядка</strong> — хоёрдугаар эрэмбийн муруй (<em>second-order curve (conic)</em>)</li>
+<li><strong>Криволинейная трапеция</strong> — муруй шугаман трапец (<em>curvilinear trapezoid</em>)</li>
+<li><strong>Криволинейные координаты</strong> — муруй шугаман координат (<em>curvilinear coordinates</em>)</li>
+<li><strong>Криволинейный интеграл второго рода</strong> — хоёрдугаар төрлийн муруй шугаман интеграл (<em>line integral of the second kind</em>)</li>
+<li><strong>Криволинейный интеграл первого рода</strong> — нэгдүгээр төрлийн муруй шугаман интеграл (<em>line integral of the first kind</em>)</li>
+<li><strong>Криволинейный сектор</strong> — муруй шугаман сектор (<em>curvilinear sector</em>)</li>
+<li><strong>Критическая точка</strong> — сэжигтэй (критик) цэг (<em>critical point</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-10" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-10">Л</h3>
+<ul>
+<li><strong>Лемниската</strong> — лемниската (<em>lemniscate</em>)</li>
+<li><strong>Линейная комбинация</strong> — Шугаман эвлүүлэг (<em>Linear combination</em>)</li>
+<li><strong>Линейная плотность</strong> — шугаман нягт (<em>linear density</em>)</li>
+<li><strong>Линейное неоднородное уравнение</strong> — нэгэн төрлийн бус шугаман тэгшитгэл (<em>linear nonhomogeneous equation</em>)</li>
+<li><strong>Линия тока</strong> — урсгалын шугам (<em>streamline</em>)</li>
+<li><strong>Линия уровня</strong> — түвшний шугам (<em>level line</em>)</li>
+<li><strong>Логарифмическая производная</strong> — логарифм уламжлал (<em>logarithmic derivative</em>)</li>
+<li><strong>Локальный экстремум</strong> — локаль экстремум (<em>local extremum</em>)</li>
+<li><strong>Ломаная</strong> — тахир шугам (<em>broken line</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-11" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-11">М</h3>
+<ul>
+<li><strong>Малая полуось</strong> — бага хагас тэнхлэг (<em>semi-minor axis</em>)</li>
+<li><strong>Математическое ожидание</strong> — математик дундаж (<em>expected value</em>)</li>
+<li><strong>Матрица</strong> — Матриц (<em>Matrix</em>)</li>
+<li><strong>Матричное уравнение</strong> — Матрицан тэгшитгэл (<em>Matrix equation</em>)</li>
+<li><strong>Матричный многочлен</strong> — Матрицан олон гишүүнт (<em>Matrix polynomial</em>)</li>
+<li><strong>Медиана</strong> — медиан (<em>median</em>)</li>
+<li><strong>Метод вариации произвольной постоянной</strong> — дурын тогтмолыг вариацлах арга (<em>variation of parameters</em>)</li>
+<li><strong>Метод Гаусса</strong> — Гауссын арга (<em>Gaussian elimination</em>)</li>
+<li><strong>Метод исключения</strong> — зайлуулах арга (<em>elimination method</em>)</li>
+<li><strong>Метод наименьших квадратов</strong> — хамгийн бага квадратын арга (<em>least squares method</em>)</li>
+<li><strong>Метод неопределенных коэффициентов</strong> — үл тодорхой коэффициентийн арга (<em>method of undetermined coefficients</em>)</li>
+<li><strong>Метод неопределённых коэффициентов</strong> — тодорхойгүй коэффициентийн арга (<em>method of undetermined coefficients</em>)</li>
+<li><strong>Метод окаймляющих миноров</strong> — Минор эмжих арга (<em>Bordering minors method</em>)</li>
+<li><strong>Метод параллельных сечений</strong> — параллель огтлолын арга (<em>method of parallel sections</em>)</li>
+<li><strong>Метод подстановки</strong> — орлуулах арга (<em>substitution method</em>)</li>
+<li><strong>Метод рекуррентных соотношений</strong> — Рекуррент харьцааны арга (<em>Recurrence method</em>)</li>
+<li><strong>Метод стрелок</strong> — чиглэлт хэрчмийн арга (<em>arrow method</em>)</li>
+<li><strong>Метод частных значений</strong> — тухайн утгын арга (<em>method of particular values</em>)</li>
+<li><strong>Мнимая единица</strong> — хуурмаг нэгж (<em>imaginary unit</em>)</li>
+<li><strong>Мнимая ось</strong> — хуурмаг тэнхлэг (<em>conjugate axis</em>)</li>
+<li><strong>Мнимая часть</strong> — хуурмаг хэсэг (<em>imaginary part</em>)</li>
+<li><strong>Множитель Лагранжа</strong> — Лагранжийн үржигдэхүүн (<em>Lagrange multiplier</em>)</li>
+<li><strong>Мода</strong> — мод (<em>mode</em>)</li>
+<li><strong>Модуль (длина) вектора</strong> — Векторын модуль (урт) (<em>Magnitude</em>)</li>
+<li><strong>Модуль комплексного числа</strong> — комплекс тооны модуль (<em>modulus</em>)</li>
+<li><strong>Момент инерции</strong> — инерцийн момент (<em>moment of inertia</em>)</li>
+<li><strong>Момент силы</strong> — Хүчний момент (<em>Moment of a force</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-12" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-12">Н</h3>
+<ul>
+<li><strong>Наклонная (вертикальная, горизонтальная) асимптота</strong> — налуу (босоо, хэвтээ) асимптот (<em>oblique (vertical, horizontal) asymptote</em>)</li>
+<li><strong>Направляющая</strong> — чиглүүлэгч (<em>directrix (of a cylinder)</em>)</li>
+<li><strong>Направляющие косинусы</strong> — Чиглүүлэгч косинусууд (<em>Direction cosines</em>)</li>
+<li><strong>Направляющий вектор прямой</strong> — шулууны чиглүүлэгч вектор (<em>direction vector of a line</em>)</li>
+<li><strong>Начальное условие</strong> — анхны нөхцөл (<em>initial condition</em>)</li>
+<li><strong>Неопределённость</strong> — тодорхойгүй хэлбэр (<em>indeterminate form</em>)</li>
+<li><strong>Неопределённый интеграл</strong> — тодорхой бус интеграл (<em>indefinite integral</em>)</li>
+<li><strong>Непрерывность</strong> — тасралтгүй чанар (<em>continuity</em>)</li>
+<li><strong>Неравенство Чебышева</strong> — Чебышевийн тэнцэтгэл биш (<em>Chebyshev’s inequality</em>)</li>
+<li><strong>Несобственный интеграл</strong> — өргөтгөсөн интеграл (<em>improper integral</em>)</li>
+<li><strong>Неявная функция</strong> — далд функц (<em>implicit function</em>)</li>
+<li><strong>Нормаль</strong> — нормаль (<em>normal line</em>)</li>
+<li><strong>Нормаль к поверхности</strong> — гадаргуугийн нормаль (<em>surface normal</em>)</li>
+<li><strong>Нормальная система дифференциальных уравнений</strong> — дифференциал тэгшитгэлийн нормал систем (<em>normal system of differential equations</em>)</li>
+<li><strong>Нормальное распределение</strong> — нормал тархалт (<em>normal distribution</em>)</li>
+<li><strong>Нормальное уравнение прямой</strong> — шулууны нормал тэгшитгэл (<em>normal form of a line</em>)</li>
+<li><strong>Нормальный вектор</strong> — нормал вектор (<em>normal vector</em>)</li>
+<li><strong>Нормирующий множитель</strong> — нормчлох үржигдэхүүн (<em>normalizing factor</em>)</li>
+<li><strong>Нулевая матрица</strong> — Тэг матриц (<em>Zero matrix</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-13" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-13">О</h3>
+<ul>
+<li><strong>Область значений</strong> — утгын муж (<em>range</em>)</li>
+<li><strong>Область интегрирования</strong> — интегралчлах муж (<em>domain of integration</em>)</li>
+<li><strong>Область определения</strong> — тодорхойлогдох муж (<em>domain</em>)</li>
+<li><strong>Область сходимости</strong> — нийлэлтийн муж (<em>region of convergence</em>)</li>
+<li><strong>Образующая</strong> — байгуулагч (<em>generatrix (ruling)</em>)</li>
+<li><strong>Обратная матрица</strong> — Урвуу матриц (<em>Inverse matrix</em>)</li>
+<li><strong>Обратная функция</strong> — урвуу функц (<em>inverse function</em>)</li>
+<li><strong>Общее решение</strong> — Ерөнхий шийд (<em>General solution</em>)</li>
+<li><strong>Общее уравнение плоскости</strong> — хавтгайн ерөнхий тэгшитгэл (<em>general equation of a plane</em>)</li>
+<li><strong>Общее уравнение прямой</strong> — шулууны ерөнхий тэгшитгэл (<em>general equation of a line</em>)</li>
+<li><strong>Общий интеграл</strong> — ерөнхий интеграл (<em>general integral</em>)</li>
+<li><strong>Общий член ряда</strong> — цувааны ерөнхий гишүүн (<em>general term</em>)</li>
+<li><strong>Ограниченная функция</strong> — зааглагдсан функц (<em>bounded function</em>)</li>
+<li><strong>Однополостный гиперболоид</strong> — нэг хөндийт гиперболоид (<em>one-sheeted hyperboloid</em>)</li>
+<li><strong>Однородная (неоднородная) система</strong> — Нэгэн төрлийн (нэгэн төрлийн бус) систем (<em>Homogeneous (nonhomogeneous) system</em>)</li>
+<li><strong>Однородное дифференциальное уравнение</strong> — нэгэн төрлийн дифференциал тэгшитгэл (<em>homogeneous differential equation</em>)</li>
+<li><strong>Однородное тело</strong> — нэгэн төрлийн бие (<em>homogeneous body</em>)</li>
+<li><strong>Односвязная область</strong> — нэг холбоост муж (<em>simply connected domain</em>)</li>
+<li><strong>Односторонний предел</strong> — нэг талын хязгаар (<em>one-sided limit</em>)</li>
+<li><strong>Окрестность</strong> — орчин (<em>neighbourhood</em>)</li>
+<li><strong>Окружность</strong> — тойрог (<em>circle</em>)</li>
+<li><strong>Оператор Гамильтона (набла)</strong> — Гамильтоны оператор (набла) (<em>nabla operator</em>)</li>
+<li><strong>Оператор Лапласа</strong> — Лапласын оператор (<em>Laplace operator</em>)</li>
+<li><strong>Операторное уравнение</strong> — операторын тэгшитгэл (<em>operator equation</em>)</li>
+<li><strong>Операционное исчисление</strong> — операторын тоолол (<em>operational calculus</em>)</li>
+<li><strong>Определённая (неопределённая) система</strong> — Тодорхой (тодорхойгүй) систем (<em>Determinate (indeterminate) system</em>)</li>
+<li><strong>Определённый интеграл</strong> — тодорхой интеграл (<em>definite integral</em>)</li>
+<li><strong>Определитель</strong> — Тодорхойлогч (<em>Determinant</em>)</li>
+<li><strong>Определитель Вронского</strong> — Вронскийн тодорхойлогч (<em>Wronskian</em>)</li>
+<li><strong>Оригинал</strong> — оригинал (<em>original (preimage)</em>)</li>
+<li><strong>Ориентированная поверхность</strong> — чиглүүлэгдсэн гадаргуу (<em>oriented surface</em>)</li>
+<li><strong>Особое решение</strong> — онцгой шийд (<em>singular solution</em>)</li>
+<li><strong>Остаточный член</strong> — үлдэгдэл гишүүн (<em>remainder term</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-14" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-14">П</h3>
+<ul>
+<li><strong>Парабола</strong> — парабол (<em>parabola</em>)</li>
+<li><strong>Первообразная</strong> — эх функц (<em>antiderivative</em>)</li>
+<li><strong>Перестановка</strong> — сэлгэмэл (<em>permutation</em>)</li>
+<li><strong>Периодическая функция</strong> — үет функц (<em>periodic function</em>)</li>
+<li><strong>Плотность распределения</strong> — тархалтын нягт (<em>probability density</em>)</li>
+<li><strong>Площадь поверхности вращения</strong> — эргэлтийн гадаргуугийн талбай (<em>area of a surface of revolution</em>)</li>
+<li><strong>Поверхностная плотность</strong> — гадаргуун нягт (<em>surface density</em>)</li>
+<li><strong>Поверхностно односвязная область</strong> — гадаргуун нэг холбоост муж (<em>surface simply connected domain</em>)</li>
+<li><strong>Поверхностный интеграл</strong> — гадаргуун интеграл (<em>surface integral</em>)</li>
+<li><strong>Поверхность второго порядка</strong> — хоёрдугаар эрэмбийн гадаргуу (<em>quadric surface</em>)</li>
+<li><strong>Поверхность уровня</strong> — түвшний гадаргуу (<em>level surface</em>)</li>
+<li><strong>Повторный интеграл</strong> — дараалсан интеграл (<em>iterated integral</em>)</li>
+<li><strong>Повторный предел</strong> — дараалсан хязгаар (<em>iterated limit</em>)</li>
+<li><strong>Подкасательная</strong> — доод шүргэгч (<em>subtangent</em>)</li>
+<li><strong>Подынтегральная функция</strong> — интегралын доорх функц (<em>integrand</em>)</li>
+<li><strong>Подынтегральное выражение</strong> — интегралын доорх илэрхийлэл (<em>element of integration</em>)</li>
+<li><strong>Показательная форма</strong> — илтгэгч хэлбэр (<em>exponential form</em>)</li>
+<li><strong>Показательное распределение</strong> — илтгэгч (экспоненциал) тархалт (<em>exponential distribution</em>)</li>
+<li><strong>Поле направлений</strong> — чиглэлийн орон (<em>direction field</em>)</li>
+<li><strong>Полная производная</strong> — бүтэн уламжлал (<em>total derivative</em>)</li>
+<li><strong>Полное приращение</strong> — бүтэн өөрчлөлт (<em>total increment</em>)</li>
+<li><strong>Полный дифференциал</strong> — бүтэн дифференциал (<em>total differential</em>)</li>
+<li><strong>Полюс</strong> — туйл (<em>pole</em>)</li>
+<li><strong>Полярная ось</strong> — туйлын тэнхлэг (<em>polar axis</em>)</li>
+<li><strong>Полярные координаты</strong> — туйлын координат (<em>polar coordinates</em>)</li>
+<li><strong>Понижение порядка</strong> — эрэмбийг бууруулах (<em>reduction of order</em>)</li>
+<li><strong>Порядок интегрирования</strong> — интегралчлах дараалал (<em>order of integration</em>)</li>
+<li><strong>Последовательность</strong> — дараалал (<em>sequence</em>)</li>
+<li><strong>Потенциальное поле</strong> — потенциал орон (<em>potential field</em>)</li>
+<li><strong>Поток векторного поля</strong> — вектор орны урсгал (<em>flux of a vector field</em>)</li>
+<li><strong>Правая (левая) тройка</strong> — Баруун (зүүн) гуравт (<em>Right (left) triple</em>)</li>
+<li><strong>Правило Лопиталя</strong> — Лопиталийн дүрэм (<em>L’Hôpital’s rule</em>)</li>
+<li><strong>Правило треугольников</strong> — Гурвалжны дүрэм (Саррюсийн дүрэм) (<em>Rule of Sarrus</em>)</li>
+<li><strong>Правильная (неправильная) дробь</strong> — зөв (зөв биш) бутархай (<em>proper (improper) fraction</em>)</li>
+<li><strong>Правильная часть ряда Лорана</strong> — зөв (регуляр) хэсэг (<em>regular part</em>)</li>
+<li><strong>Предел</strong> — хязгаар (<em>limit</em>)</li>
+<li><strong>Преобразование Лапласа</strong> — Лапласын хувиргалт (<em>Laplace transform</em>)</li>
+<li><strong>Признак Даламбера</strong> — Даламберын шинжүүр (<em>d’Alembert (ratio) test</em>)</li>
+<li><strong>Признак Коши</strong> — Кошийн шинжүүр (<em>Cauchy (root) test</em>)</li>
+<li><strong>Признак сравнения</strong> — жиших шинжүүр (<em>comparison test</em>)</li>
+<li><strong>Приращение</strong> — өөрчлөлт (<em>increment</em>)</li>
+<li><strong>Присоединенная матрица</strong> — Уялдсан матриц (<em>Adjugate matrix</em>)</li>
+<li><strong>Проекция вектора на ось</strong> — Векторын тэнхлэг дээрх проекц (<em>Projection onto an axis</em>)</li>
+<li><strong>Производная</strong> — уламжлал (<em>derivative</em>)</li>
+<li><strong>Производная высшего порядка</strong> — дээд эрэмбийн уламжлал (<em>higher-order derivative</em>)</li>
+<li><strong>Производная по направлению</strong> — чиглэлээр авсан уламжлал (<em>directional derivative</em>)</li>
+<li><strong>Промежуток</strong> — завсар (<em>interval (any kind)</em>)</li>
+<li><strong>Простейшая дробь</strong> — хялбар бутархай (<em>partial fraction</em>)</li>
+<li><strong>Пространственно односвязная область</strong> — огторгуйн нэг холбоост муж (<em>spatially simply connected domain</em>)</li>
+<li><strong>Противоположные векторы</strong> — Эсрэг векторууд (<em>Opposite vectors</em>)</li>
+<li><strong>Пучок прямых</strong> — шулуунуудын багц (<em>pencil of lines</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-15" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-15">Р</h3>
+<ul>
+<li><strong>Работа поля</strong> — орны ажил (<em>work of a field</em>)</li>
+<li><strong>Работа силового поля</strong> — хүчний орны ажил (<em>work of a force field</em>)</li>
+<li><strong>Равнодействующая сила</strong> — Тэнцүү үйлчлэгч хүч (<em>Resultant force</em>)</li>
+<li><strong>Равносторонняя гипербола</strong> — адил талт гипербол (<em>rectangular hyperbola</em>)</li>
+<li><strong>Радиус сходимости</strong> — нийлэлтийн радиус (<em>radius of convergence</em>)</li>
+<li><strong>Радиус-вектор</strong> — Радиус вектор (<em>Position vector</em>)</li>
+<li><strong>Разложение по строке</strong> — Мөрөөр задлах (<em>Expansion along a row</em>)</li>
+<li><strong>Размещение</strong> — гүйлгэмэл (<em>arrangement</em>)</li>
+<li><strong>Ранг матрицы</strong> — Матрицын ранг (<em>Rank</em>)</li>
+<li><strong>Расходимость (дивергенция)</strong> — сарнилт (<em>divergence</em>)</li>
+<li><strong>Расходящийся ряд</strong> — сарнидаг цуваа (<em>divergent series</em>)</li>
+<li><strong>Расширенная матрица системы</strong> — Өргөтгөсөн матриц (<em>Augmented matrix</em>)</li>
+<li><strong>Рекуррентная формула</strong> — рекуррент томьёо (<em>recurrence formula</em>)</li>
+<li><strong>Ротор</strong> — ротор (<em>curl</em>)</li>
+<li><strong>Ряд Лорана</strong> — Лораны цуваа (<em>Laurent series</em>)</li>
+<li><strong>Ряд Фурье</strong> — Фурьегийн цуваа (<em>Fourier series</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-16" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-16">С</h3>
+<ul>
+<li><strong>Свертка</strong> — хуниас (<em>convolution</em>)</li>
+<li><strong>Свободные переменные</strong> — Чөлөөт хувьсагч (<em>Free variables</em>)</li>
+<li><strong>Свободные члены</strong> — Сул гишүүд (<em>Constant terms</em>)</li>
+<li><strong>Связка плоскостей</strong> — хавтгайнуудын холбоос (<em>bundle of planes</em>)</li>
+<li><strong>Силовая линия</strong> — хүчний шугам (<em>line of force</em>)</li>
+<li><strong>Симметричная матрица</strong> — Тэгш хэмтэй матриц (<em>Symmetric matrix</em>)</li>
+<li><strong>Система линейных уравнений</strong> — Шугаман тэгшитгэлийн систем (<em>System of linear equations</em>)</li>
+<li><strong>Скалярное поле</strong> — скаляр орон (<em>scalar field</em>)</li>
+<li><strong>Скалярное произведение</strong> — Скаляр үржвэр (<em>Dot product</em>)</li>
+<li><strong>Скачок функции</strong> — функцийн үсрэлт (<em>jump</em>)</li>
+<li><strong>Скрещивающиеся прямые</strong> — солбисон шулуунууд (<em>skew lines</em>)</li>
+<li><strong>Сложная функция</strong> — давхар функц (<em>composite function</em>)</li>
+<li><strong>Случайная величина</strong> — санамсаргүй хэмжигдэхүүн (<em>random variable</em>)</li>
+<li><strong>Случайное событие</strong> — санамсаргүй үзэгдэл (<em>random event</em>)</li>
+<li><strong>Смешанная производная</strong> — холимог уламжлал (<em>mixed derivative</em>)</li>
+<li><strong>Смешанное произведение</strong> — Холимог үржвэр (<em>Triple product</em>)</li>
+<li><strong>Совместная (несовместная) система</strong> — Нийцтэй (нийцгүй) систем (<em>Consistent (inconsistent) system</em>)</li>
+<li><strong>Соленоидальное поле</strong> — соленоид орон (<em>solenoidal field</em>)</li>
+<li><strong>Сопряженная гипербола</strong> — хосмог гипербол (<em>conjugate hyperbola</em>)</li>
+<li><strong>Сопряжённое число</strong> — хосмог тоо (<em>conjugate number</em>)</li>
+<li><strong>Сочетание</strong> — хэсэглэл (<em>combination</em>)</li>
+<li><strong>Среднее квадратическое отклонение</strong> — дундаж квадрат хазайлт (<em>root mean square deviation</em>)</li>
+<li><strong>Статический момент</strong> — статик момент (<em>static moment</em>)</li>
+<li><strong>Стационарная точка</strong> — стационар цэг (<em>stationary point</em>)</li>
+<li><strong>Степенной ряд</strong> — зэрэгт цуваа (<em>power series</em>)</li>
+<li><strong>Степенно-показательная функция</strong> — илтгэгч-зэрэгт функц (<em>power-exponential function</em>)</li>
+<li><strong>Строго монотонная</strong> — эрс монотон (<em>strictly monotone</em>)</li>
+<li><strong>Ступенчатая матрица</strong> — Шаталсан матриц (<em>Echelon matrix</em>)</li>
+<li><strong>Существенно особая точка</strong> — жинхэнэ онцгой цэг (<em>essential singularity</em>)</li>
+<li><strong>Сфера</strong> — бөмбөрцөг (<em>sphere</em>)</li>
+<li><strong>Сферические координаты</strong> — бөмбөрцөг координат (<em>spherical coordinates</em>)</li>
+<li><strong>Схема Бернулли</strong> — Бернуллийн схем (<em>Bernoulli scheme</em>)</li>
+<li><strong>Сходящийся ряд</strong> — нийлдэг цуваа (<em>convergent series</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-17" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-17">Т</h3>
+<ul>
+<li><strong>Табличный интеграл</strong> — хүснэгтийн интеграл (<em>table integral</em>)</li>
+<li><strong>Тело вращения</strong> — эргэлтийн бие (<em>solid of revolution</em>)</li>
+<li><strong>Теорема запаздывания</strong> — хожимдлын теорем (<em>delay theorem</em>)</li>
+<li><strong>Теорема Кронеккера–Капелли</strong> — Кронеккер–Капеллийн теорем (<em>Kronecker–Capelli theorem</em>)</li>
+<li><strong>Теорема о разложении</strong> — задаргааны теорем (<em>expansion theorem</em>)</li>
+<li><strong>Теорема о среднем</strong> — дундаж утгын теорем (<em>mean value theorem</em>)</li>
+<li><strong>Теорема подобия</strong> — төсөөгийн теорем (<em>similarity theorem</em>)</li>
+<li><strong>Теорема смещения</strong> — шилжилтийн теорем (<em>shift theorem</em>)</li>
+<li><strong>Теория поля</strong> — орны онол (<em>field theory</em>)</li>
+<li><strong>Точка перегиба</strong> — нугаралтын цэг (<em>inflection point</em>)</li>
+<li><strong>Точка разрыва</strong> — тасралтын цэг (<em>discontinuity point</em>)</li>
+<li><strong>Транспонированная матрица</strong> — Хөрвүүлсэн матриц (<em>Transpose</em>)</li>
+<li><strong>Тривиальное решение</strong> — Илэрхий шийд (<em>Trivial solution</em>)</li>
+<li><strong>Тройной интеграл</strong> — гурвалсан интеграл (<em>triple integral</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-18" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-18">У</h3>
+<ul>
+<li><strong>Угловой коэффициент</strong> — өнцгийн коэффициент (<em>slope</em>)</li>
+<li><strong>Универсальная тригонометрическая подстановка</strong> — универсал тригонометр орлуулга (<em>universal trigonometric substitution</em>)</li>
+<li><strong>Уравнение Бернулли</strong> — Бернуллийн тэгшитгэл (<em>Bernoulli equation</em>)</li>
+<li><strong>Уравнение в полных дифференциалах</strong> — бүтэн дифференциалт тэгшитгэл (<em>exact differential equation</em>)</li>
+<li><strong>Уравнение Вольтерра</strong> — Вольтеррын тэгшитгэл (<em>Volterra equation</em>)</li>
+<li><strong>Уравнение Клеро</strong> — Клерогийн тэгшитгэл (<em>Clairaut equation</em>)</li>
+<li><strong>Уравнение Лагранжа</strong> — Лагранжийн тэгшитгэл (<em>Lagrange equation</em>)</li>
+<li><strong>Уравнение прямой в отрезках</strong> — шулууны хэрчимт тэгшитгэл (<em>intercept form of a line</em>)</li>
+<li><strong>Уравнение с разделяющимися переменными</strong> — хувьсагч нь ялгагдах тэгшитгэл (<em>separable equation</em>)</li>
+<li><strong>Уравнение Эйлера</strong> — Эйлерийн тэгшитгэл (<em>Euler equation</em>)</li>
+<li><strong>Условие Грина</strong> — Гриний нөхцөл (<em>Green’s condition</em>)</li>
+<li><strong>Условия Коши–Римана</strong> — Коши–Риманы нөхцөл (<em>Cauchy–Riemann equations</em>)</li>
+<li><strong>Условная вероятность</strong> — нөхцөлт магадлал (<em>conditional probability</em>)</li>
+<li><strong>Условная сходимость</strong> — нөхцөлт нийлэлт (<em>conditional convergence</em>)</li>
+<li><strong>Условный экстремум</strong> — нөхцөлт экстремум (<em>constrained extremum</em>)</li>
+<li><strong>Устранимая особая точка</strong> — зайлуулж болох онцгой цэг (<em>removable singularity</em>)</li>
+<li><strong>Устранимый разрыв</strong> — засагдах тасралт (<em>removable discontinuity</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-19" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-19">Ф</h3>
+<ul>
+<li><strong>Фокальный радиус</strong> — фокал радиус (<em>focal radius</em>)</li>
+<li><strong>Фокус</strong> — фокус (<em>focus</em>)</li>
+<li><strong>Формула Байеса</strong> — Байесын томьёо (<em>Bayes’ formula</em>)</li>
+<li><strong>Формула Гаусса–Остроградского</strong> — Гаусс–Остроградскийн томьёо (<em>divergence theorem</em>)</li>
+<li><strong>Формула Грина</strong> — Гриний томьёо (<em>Green’s formula</em>)</li>
+<li><strong>Формула Муавра</strong> — Муаврын томьёо (<em>de Moivre’s formula</em>)</li>
+<li><strong>Формула Ньютона–Лейбница</strong> — Ньютон–Лейбницийн томьёо (<em>Newton–Leibniz formula</em>)</li>
+<li><strong>Формула полной вероятности</strong> — бүтэн магадлалын томьёо (<em>law of total probability</em>)</li>
+<li><strong>Формула Стокса</strong> — Стоксын томьёо (<em>Stokes formula</em>)</li>
+<li><strong>Формула Тейлора (Маклорена)</strong> — Тейлорын (Маклорены) томьёо (<em>Taylor (Maclaurin) formula</em>)</li>
+<li><strong>Формулы Крамера</strong> — Крамерын томьёо (<em>Cramer’s rule</em>)</li>
+<li><strong>Фундаментальная система решений</strong> — Суурь шийдүүдийн систем (<em>Fundamental system of solutions</em>)</li>
+<li><strong>Функция</strong> — функц (<em>function</em>)</li>
+<li><strong>Функция, заданная параметрически</strong> — параметрт хэлбэрээр өгөгдсөн функц (<em>parametric function</em>)</li>
+<li><strong>Функция комплексного переменного</strong> — комплекс хувьсагчийн функц (<em>function of a complex variable</em>)</li>
+<li><strong>Функция нескольких переменных</strong> — олон хувьсагчийн функц (<em>function of several variables</em>)</li>
+<li><strong>Функция распределения</strong> — тархалтын функц (<em>distribution function</em>)</li>
+<li><strong>Функция Хевисайда</strong> — Хевисайдын функц (<em>Heaviside function</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-20" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-20">Х</h3>
+<ul>
+<li><strong>Характеристическое уравнение</strong> — характеристик тэгшитгэл (<em>characteristic equation</em>)</li>
+<li><strong>Хорда</strong> — хөвч (<em>chord</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-21" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-21">Ц</h3>
+<ul>
+<li><strong>Целая (дробная) часть</strong> — бүхэл (бутархай) хэсэг (<em>integer (fractional) part</em>)</li>
+<li><strong>Центр тяжести</strong> — Хүндийн төв (<em>Centroid</em>)</li>
+<li><strong>Центральная предельная теорема</strong> — төвийн хязгаарын теорем (<em>central limit theorem</em>)</li>
+<li><strong>Цепная линия</strong> — гинжин шугам (<em>catenary</em>)</li>
+<li><strong>Цилиндрическая поверхность</strong> — цилиндр гадаргуу (<em>cylindrical surface</em>)</li>
+<li><strong>Цилиндрические координаты</strong> — цилиндр координат (<em>cylindrical coordinates</em>)</li>
+<li><strong>Циркуляция</strong> — циркуляц (<em>circulation</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-22" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-22">Ч</h3>
+<ul>
+<li><strong>Частичная сумма</strong> — хэсгийн нийлбэр (<em>partial sum</em>)</li>
+<li><strong>Частная производная</strong> — тухайн уламжлал (<em>partial derivative</em>)</li>
+<li><strong>Частное решение</strong> — Тухайн шийд (<em>Particular solution</em>)</li>
+<li><strong>Чётная (нечётная) функция</strong> — тэгш (сондгой) функц (<em>even (odd) function</em>)</li>
+<li><strong>Числовой ряд</strong> — тоон цуваа (<em>number series</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-23" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-23">Э</h3>
+<ul>
+<li><strong>Эквивалентные матрицы</strong> — Эквивалент матрицууд (<em>Equivalent matrices</em>)</li>
+<li><strong>Эксцентриситет</strong> — эксцентриситет (<em>eccentricity</em>)</li>
+<li><strong>Эксцесс</strong> — эксцесс (<em>kurtosis</em>)</li>
+<li><strong>Элемент матрицы</strong> — Матрицын элемент (<em>Matrix element</em>)</li>
+<li><strong>Элементарные преобразования</strong> — Элементар хувиргалт (<em>Elementary operations</em>)</li>
+<li><strong>Эллипс</strong> — эллипс (<em>ellipse</em>)</li>
+<li><strong>Эллипсоид</strong> — эллипсоид (<em>ellipsoid</em>)</li>
+<li><strong>Эллиптический параболоид</strong> — эллиптик параболоид (<em>elliptic paraboloid</em>)</li>
+</ul>
+</section>
+<section id="gl-ru-24" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="gl-ru-24">Я</h3>
+<ul>
+<li><strong>Якобиан преобразования</strong> — хувиргалтын якобиан (<em>Jacobian of the transformation</em>)</li>
+</ul>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
+// (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
+document.addEventListener("DOMContentLoaded", function () {
+  if (!window.tippy) return;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const pages = {};
+  const here = location.href.split("#")[0];
+
+  function page(url) {
+    if (url === here) return Promise.resolve(document);
+    if (!pages[url]) {
+      pages[url] = fetch(url).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.text();
+      }).then(function (t) { return new DOMParser().parseFromString(t, "text/html"); });
+      pages[url].catch(function () { delete pages[url]; });
+    }
+    return pages[url];
+  }
+
+  function preview(doc, id) {
+    let el = doc.getElementById(id);
+    if (!el) return null;
+    if (id.startsWith("int-")) el = el.closest("p") || el;
+    const box = document.createElement("div");
+    box.className = "xref-preview";
+    box.appendChild(document.importNode(el, true));
+    box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
+    box.querySelectorAll("[id]").forEach(function (n) {
+      if (!n.closest("svg")) n.removeAttribute("id");
+    });
+    return box;
+  }
+
+  document.querySelectorAll('main a[href*="#"]').forEach(function (a) {
+    const id = decodeURIComponent(a.hash.slice(1));
+    if (!isTarget.test(id) || a.origin !== location.origin) return;
+    const url = a.href.split("#")[0];
+    let ready = false, loading = false;
+    window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+      interactive: true, interactiveBorder: 10, placement: "bottom-start",
+      appendTo: function () { return document.body; },
+      touch: false,
+      onShow: function (tip) {
+        if (ready) return;
+        if (!loading) {
+          loading = true;
+          page(url).then(function (doc) {
+            const box = preview(doc, id);
+            if (!box) return;
+            tip.setContent(box);
+            ready = true;
+            if (a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () {}).finally(function () { loading = false; });
+        }
+        return false;
+      },
+      onMount: function (tip) {
+        // Бусад хуудаснаас авсан томьёог зурна
+        const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
+          return !m.querySelector("mjx-container");
+        });
+        if (!raw || !window.MathJax || !MathJax.typeset) return;
+        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        try {
+          MathJax.typeset([tip.popper]);
+          done();
+        } catch (e) {
+          MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
+        }
+      }
+    });
+  });
+});
+
+// Мөрөнд багтахгүй урт томьёог (утасны дэлгэцэд) дотор нь гүйлгэдэг болгоно.
+window.addEventListener("load", function () {
+  const main = document.querySelector("main");
+  if (!main || !window.MathJax || !MathJax.startup) return;
+  function mark() {
+    const all = Array.from(main.querySelectorAll("span.math.inline"));
+    all.forEach(function (m) { m.classList.remove("math-wide"); });
+    const wide = all.filter(function (m) {
+      const c = m.querySelector("mjx-container"), box = m.closest("p, li, td, th, div");
+      if (!c || !box || m.closest("table")) return false;
+      const edge = box.getBoundingClientRect().right + 2;
+      return Array.from(c.querySelectorAll("mjx-math, mjx-math > *")).concat(c).some(function (e) {
+        return e.getBoundingClientRect().right > edge;
+      });
+    });
+    wide.forEach(function (m) { m.classList.add("math-wide"); });
+  }
+  MathJax.startup.promise.then(mark);
+  let width = window.innerWidth, timer;
+  window.addEventListener("resize", function () {
+    if (window.innerWidth === width) return;
+    width = window.innerWidth;
+    clearTimeout(timer);
+    timer = setTimeout(mark, 300);
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Харанхуй горим");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Харанхуй горим");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Хууллаа!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Хууллаа!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(шинэ tab-д нээгдэнэ)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Гүйлгэж үзэх код","output":"Гүйлгэж үзэх үр дүн"};
+  </script>
+<nav class="page-navigation" aria-label="Өмнөх ба дараах хуудас">
+  <div class="nav-page nav-page-previous">
+      <a href="./app.html" class="pagination-link" aria-label="Хавсралт">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Хавсралт</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
