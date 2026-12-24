@@ -59,7 +59,7 @@ $$
 
 ## Лапласын оператор {.unnumbered}
 
-::: {.book-def}
+::: {#d16-2-4 .book-def}
 *Лапласын оператор* ($\nabla^2\equiv\nabla\cdot\nabla$ эсвэл $\Delta$ гэж тэмдэглэнэ)
 
 $$
