@@ -144,3 +144,10 @@ body.quarto-dark #quarto-sidebar .sidebar-item a[href$="glossary.html"] .menu-te
 details.src-book { margin: .2em 0 .8em; }
 details.src-book > summary { cursor: pointer; font-weight: 600; color: #237a70; margin-bottom: .4em; }
 body.quarto-dark details.src-book > summary { color: #5cc4b7; }
+
+/* Дараалсан хоёр гарчгийн хоорондох зайг багасгах (## дараа шууд ###) */
+main section.level2 > h2 + section.level3 > h3 { margin-top: .6rem; }
+main h1 + section.level2 > h2 { margin-top: 1.2rem; }
+
+/* Зүүн цэс: хоёр мөр болсон урт нэрийн мөр хоорондын зай */
+#quarto-sidebar .sidebar-item .menu-text { line-height: 1.2; }

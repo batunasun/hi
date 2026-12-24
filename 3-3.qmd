@@ -171,7 +171,7 @@ $$
 
 [**3.3.30.**]{#p3-3-30} $\bar a$, $\bar b$, $\bar c$, $\bar d$ векторууд $\bar a\times\bar b=\bar c\times\bar d$, $\bar a\times\bar c=\bar b\times\bar d$ харьцаагаар холбогдоно. $(\bar a-\bar d)$ ба $(\bar b-\bar c)$ векторууд коллинеар болохыг батал.
 
-## Шалгах асуулт ба хүндэвтэр бодлого {.unnumbered}
+## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
 
 ::: {.to-ans}
 [Хариу →](ans-3.qmd#ans-3-3)

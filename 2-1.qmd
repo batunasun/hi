@@ -419,7 +419,7 @@ $$
 
 [**2.1.58.**]{#p2-1-58} $\begin{cases}\lambda x_1+x_2+x_3+x_4=4,\\ x_1+\lambda x_2+x_3+x_4=4,\\ x_1+x_2+\lambda x_3+x_4=4,\\ x_1+x_2+x_3+\lambda x_4=4\end{cases}$
 
-## Шалгах асуулт ба хүндэвтэр бодлого {.unnumbered}
+## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
 
 ::: {.to-ans}
 [Хариу →](ans-2.qmd#ans-2-1)
