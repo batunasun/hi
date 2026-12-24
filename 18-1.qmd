@@ -318,6 +318,6 @@ $$
 а) $|f(z)|=|z|$, $\operatorname{Re}f(z)=\operatorname{Re}z$ ($\operatorname{Re}z>0$ үед);
 б) $\operatorname{Arg}f(z)=\operatorname{Arg}z$, $\operatorname{Re}f(z)=\operatorname{Re}z$ ($\operatorname{Re}z>0$ үед).
 
-[^s18a]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 440-р хуудсанд дүгнэлтэд $v(x,y)=\cos y\operatorname{sh} y$ гэж хэвлэсэн.
+[^s18a]: Эх номын (2-р курс) 440-р хуудсанд дүгнэлтэд $v(x,y)=\cos y\operatorname{sh} y$ гэж хэвлэсэн.
 
-[^s18b]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 443-р хуудсанд $v=-\frac1{2xy}$ гэж хэвлэсэн; 575-р хуудсан дахь $f(z)=\frac1{z^2}$ хариунд $v=-\frac{2xy}{(x^2+y^2)^2}$ тохирно.
+[^s18b]: Эх номын (2-р курс) 443-р хуудсанд $v=-\frac1{2xy}$ гэж хэвлэсэн; 575-р хуудсан дахь $f(z)=\frac1{z^2}$ хариунд $v=-\frac{2xy}{(x^2+y^2)^2}$ тохирно.
