@@ -99,9 +99,9 @@ $$
 
 *Тэгшитгэлийг бод:*
 
-[**13.4.3.**]{#p13-4-3} $(2x-y)\,dx-x\,dy=0$.
+[**13.4.3.**]{#p13-4-3} $(2x-y)\,dx-x\,dy=0$. [Хариу](ans-13.qmd#h13-4-3){.ans-btn}
 
-[**13.4.4.**]{#p13-4-4} $e^{-y}\,dx+(2-xe^{-y})\,dy=0$.
+[**13.4.4.**]{#p13-4-4} $e^{-y}\,dx+(2-xe^{-y})\,dy=0$. [Хариу](ans-13.qmd#h13-4-4){.ans-btn}
 
 ::: {#p13-4-5 .book-example}
 **13.4.5.** Интегралчлагч үржигдэхүүнийг олж, $(e^y+\sin x)\,dx+\cos x\,dy=0$ тэгшитгэлийг бод.
@@ -135,7 +135,7 @@ $$
 
 :::
 
-[**13.4.6.**]{#p13-4-6} Интегралчлагч үржигдэхүүнийг олж, $(x^2-\sin^2y)\,dx+x\sin2y\,dy=0$ тэгшитгэлийг бод.
+[**13.4.6.**]{#p13-4-6} Интегралчлагч үржигдэхүүнийг олж, $(x^2-\sin^2y)\,dx+x\sin2y\,dy=0$ тэгшитгэлийг бод. [Хариу](ans-13.qmd#h13-4-6){.ans-btn}
 
 ## Нэмэлт бодлого {.unnumbered}
 
@@ -145,33 +145,33 @@ $$
 
 *Тэгшитгэлийг бод:*
 
-[**13.4.7.**]{#p13-4-7} $(3x-5x^2y^2)\,dx+\left(3y^2-\dfrac{10}3x^3y\right)dy=0$.
+[**13.4.7.**]{#p13-4-7} $(3x-5x^2y^2)\,dx+\left(3y^2-\dfrac{10}3x^3y\right)dy=0$. [Хариу](ans-13.qmd#h13-4-7){.ans-btn}
 
-[**13.4.8.**]{#p13-4-8} $(x\cos2y-3)\,dx-x^2\sin2y\,dy=0$.
+[**13.4.8.**]{#p13-4-8} $(x\cos2y-3)\,dx-x^2\sin2y\,dy=0$. [Хариу](ans-13.qmd#h13-4-8){.ans-btn}
 
-[**13.4.9.**]{#p13-4-9} $(2x+ye^{xy})\,dx+(1+xe^{xy})\,dy=0$, $y(0)=1$.
+[**13.4.9.**]{#p13-4-9} $(2x+ye^{xy})\,dx+(1+xe^{xy})\,dy=0$, $y(0)=1$. [Хариу](ans-13.qmd#h13-4-9){.ans-btn}
 
-[**13.4.10.**]{#p13-4-10} $\left(\dfrac x{\sqrt{x^2+y^2}}+y\right)dx+\left(x+\dfrac y{\sqrt{x^2+y^2}}\right)dy=0$, $y(\sqrt2)=\sqrt2$.
+[**13.4.10.**]{#p13-4-10} $\left(\dfrac x{\sqrt{x^2+y^2}}+y\right)dx+\left(x+\dfrac y{\sqrt{x^2+y^2}}\right)dy=0$, $y(\sqrt2)=\sqrt2$. [Хариу](ans-13.qmd#h13-4-10){.ans-btn}
 
-[**13.4.11.**]{#p13-4-11} $(x^2+2xy+1)\,dx+(x^2+y^2-1)\,dy=0$.
+[**13.4.11.**]{#p13-4-11} $(x^2+2xy+1)\,dx+(x^2+y^2-1)\,dy=0$. [Хариу](ans-13.qmd#h13-4-11){.ans-btn}
 
-[**13.4.12.**]{#p13-4-12} $\sin(x+y)\,dx+x\cos(x+y)\,(dx+dy)=0$.
+[**13.4.12.**]{#p13-4-12} $\sin(x+y)\,dx+x\cos(x+y)\,(dx+dy)=0$. [Хариу](ans-13.qmd#h13-4-12){.ans-btn}
 
-[**13.4.13.**]{#p13-4-13} $(3x^2+3x^2\ln y)\,dx-\left(2y-\dfrac{x^3}y\right)dy=0$.
+[**13.4.13.**]{#p13-4-13} $(3x^2+3x^2\ln y)\,dx-\left(2y-\dfrac{x^3}y\right)dy=0$. [Хариу](ans-13.qmd#h13-4-13){.ans-btn}
 
-[**13.4.14.**]{#p13-4-14} $3x^2y+\sin x=(\cos y-x^3)y'$.
+[**13.4.14.**]{#p13-4-14} $3x^2y+\sin x=(\cos y-x^3)y'$. [Хариу](ans-13.qmd#h13-4-14){.ans-btn}
 
-[**13.4.15.**]{#p13-4-15} $(3x^2+y^2+y)\,dx+(2xy+x+e^y)\,dy=0$, $y(0)=0$.
+[**13.4.15.**]{#p13-4-15} $(3x^2+y^2+y)\,dx+(2xy+x+e^y)\,dy=0$, $y(0)=0$. [Хариу](ans-13.qmd#h13-4-15){.ans-btn}
 
-[**13.4.16.**]{#p13-4-16} $(x^2+2xy)\,dx+(x^2-y^2)\,dy=0$, $y(1)=-1$.
+[**13.4.16.**]{#p13-4-16} $(x^2+2xy)\,dx+(x^2-y^2)\,dy=0$, $y(1)=-1$. [Хариу](ans-13.qmd#h13-4-16){.ans-btn}
 
-[**13.4.17.**]{#p13-4-17} $\dfrac{(x-y)\,dx+(x+y)\,dy}{x^2+y^2}=0$.
+[**13.4.17.**]{#p13-4-17} $\dfrac{(x-y)\,dx+(x+y)\,dy}{x^2+y^2}=0$. [Хариу](ans-13.qmd#h13-4-17){.ans-btn}
 
-[**13.4.18.**]{#p13-4-18} $\left(2x-1-\dfrac y{x^2}\right)dx-\left(2y-\dfrac1x\right)dy=0$.
+[**13.4.18.**]{#p13-4-18} $\left(2x-1-\dfrac y{x^2}\right)dx-\left(2y-\dfrac1x\right)dy=0$. [Хариу](ans-13.qmd#h13-4-18){.ans-btn}
 
-[**13.4.19.**]{#p13-4-19} $\left(2x+e^{\frac xy}\right)dx+\left(1-\dfrac xy\right)e^{\frac xy}\,dy=0$.
+[**13.4.19.**]{#p13-4-19} $\left(2x+e^{\frac xy}\right)dx+\left(1-\dfrac xy\right)e^{\frac xy}\,dy=0$. [Хариу](ans-13.qmd#h13-4-19){.ans-btn}
 
-[**13.4.20.**]{#p13-4-20} $\left(\dfrac1y\sin\dfrac xy-\dfrac y{x^2}\cos\dfrac yx+1\right)dx+\left(\dfrac1x\cos\dfrac yx-\dfrac x{y^2}\sin\dfrac xy+\dfrac1{y^2}\right)dy=0$.
+[**13.4.20.**]{#p13-4-20} $\left(\dfrac1y\sin\dfrac xy-\dfrac y{x^2}\cos\dfrac yx+1\right)dx+\left(\dfrac1x\cos\dfrac yx-\dfrac x{y^2}\sin\dfrac xy+\dfrac1{y^2}\right)dy=0$. [Хариу](ans-13.qmd#h13-4-20){.ans-btn}
 
 ## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
 
@@ -181,21 +181,21 @@ $$
 
 *Тэгшитгэлийг бод:*
 
-[**13.4.21.**]{#p13-4-21} $\left(\sin y+y\sin x+\dfrac1x\right)dx+\left(x\cos y-\cos x+\dfrac1y\right)dy=0$.
+[**13.4.21.**]{#p13-4-21} $\left(\sin y+y\sin x+\dfrac1x\right)dx+\left(x\cos y-\cos x+\dfrac1y\right)dy=0$. [Хариу](ans-13.qmd#h13-4-21){.ans-btn}
 
-[**13.4.22.**]{#p13-4-22} $xe^{y^2}\,dx+(x^2ye^{y^2}+\operatorname{tg}^2y)\,dy=0$.
+[**13.4.22.**]{#p13-4-22} $xe^{y^2}\,dx+(x^2ye^{y^2}+\operatorname{tg}^2y)\,dy=0$. [Хариу](ans-13.qmd#h13-4-22){.ans-btn}
 
-[**13.4.23.**]{#p13-4-23} $(x\operatorname{ch} y+\operatorname{sh} x)\,dy+(y\operatorname{ch} x+\operatorname{sh} y)\,dx=0$.
+[**13.4.23.**]{#p13-4-23} $(x\operatorname{ch} y+\operatorname{sh} x)\,dy+(y\operatorname{ch} x+\operatorname{sh} y)\,dx=0$. [Хариу](ans-13.qmd#h13-4-23){.ans-btn}
 
 *$t=t(x)$ эсвэл $t=t(y)$ хэлбэрийн интегралчлагч үржигдэхүүнтэй тэгшитгэлийг бод:*
 
-[**13.4.24.**]{#p13-4-24} $y^2\,dx+xy\,dy-dy=0$.
+[**13.4.24.**]{#p13-4-24} $y^2\,dx+xy\,dy-dy=0$. [Хариу](ans-13.qmd#h13-4-24){.ans-btn}
 
-[**13.4.25.**]{#p13-4-25} $(1+3x^2\sin y)\,dx-x\operatorname{ctg} y\,dy=0$.
+[**13.4.25.**]{#p13-4-25} $(1+3x^2\sin y)\,dx-x\operatorname{ctg} y\,dy=0$. [Хариу](ans-13.qmd#h13-4-25){.ans-btn}
 
-[**13.4.26.**]{#p13-4-26} $P(x,y)\,dx+Q(x,y)\,dy=0$ тэгшитгэл $t=f(x+y)$ хэлбэрийн интегралчлагч үржигдэхүүнтэй байх нөхцөлийг ол.
+[**13.4.26.**]{#p13-4-26} $P(x,y)\,dx+Q(x,y)\,dy=0$ тэгшитгэл $t=f(x+y)$ хэлбэрийн интегралчлагч үржигдэхүүнтэй байх нөхцөлийг ол. [Хариу](ans-13.qmd#h13-4-26){.ans-btn}
 
-[**13.4.27.**]{#p13-4-27} Дифференциал тэгшитгэлийн ерөнхий интегралыг ол: **а)** $x\,dx+y\,dy=0$; **б)** $x\,dy+y\,dx=0$.
+[**13.4.27.**]{#p13-4-27} Дифференциал тэгшитгэлийн ерөнхий интегралыг ол: **а)** $x\,dx+y\,dy=0$; **б)** $x\,dy+y\,dx=0$. [Хариу](ans-13.qmd#h13-4-27){.ans-btn}
 
 [**13.4.28.**]{#p13-4-28} Дифференциал тэгшитгэлийн төрлийг тодорхойл: **а)** $(1-x^2)y'+xy-3=0$; **б)** $(y+xy^2)\,dx-x\,dy=0$; **в)** $(x+y-1)\,dx+(x+e^y)\,dy=0$;[^p78] **г)** $3y'-2y=\dfrac{x^3}{y^2}$; **д)** $y=xy'+y'\ln y$; **е)** $2x^2\,dx-(x^2+y^2)\,dy=0$; **ж)** $y'(x^2-4)=3$; **з)** $2x+3x^2y+(x^3-3y^2)y'=0$; **и)** $x\,dx+(x+y)\,dy=0$; **к)** $y(x-y)\,dx=x^2\,dy$; **л)** $y^2\,dx-(2xy+3)\,dy=0$; **м)** $\sqrt{17-4x-2x^2}\,dy-dx=0$; **н)** $y'=\dfrac{2xy}{x^2-y^2}$; **о)** $(x^3+y)x'+x-y=0$; **п)** $y'-2\sqrt y\ln x=0$; **р)** $x(y'-y)=e^x$; **с)** $xy'-3y+x^4y^2=0$; **т)** $xy'=2(y-\sqrt{xy})$; **у)** $y'=7^{x-y}$; **ф)** $(y^2+2y+x^2)y'+2x=0$; **х)** $\dfrac{dy}{dx}=\dfrac yx+x$; **ц)** $y'=\dfrac yx-1$; **ч)** $y'\operatorname{tg} y=y$; **ш)** $\dfrac{2x}{y^3}\,dx+\dfrac{y^2-3x^2}{y^4}\,dy=0$; **э)** $(x+y-2)\,dx+(x-y+4)\,dy=0$; **ю)** $x\,dy-y\,dx-\sqrt{x^2+y^2}\,dx=0$; **я)** $dx=(\sin y+3\cos y+3x)\,dy$.
 

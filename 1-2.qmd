@@ -146,29 +146,29 @@ $$]{#e1-2-5}
 
 *2-р эрэмбийн тодорхойлогчдыг бод:*
 
-[**1.2.2.**]{#p1-2-2} $\begin{vmatrix}1 & 2 \\ -3 & -4\end{vmatrix}$.
+[**1.2.2.**]{#p1-2-2} $\begin{vmatrix}1 & 2 \\ -3 & -4\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-2){.ans-btn}
 
-[**1.2.3.**]{#p1-2-3} $\begin{vmatrix}-3 & 5 \\ 0 & 0\end{vmatrix}$.
+[**1.2.3.**]{#p1-2-3} $\begin{vmatrix}-3 & 5 \\ 0 & 0\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-3){.ans-btn}
 
-[**1.2.4.**]{#p1-2-4} $\begin{vmatrix}x & xy \\ 1 & y\end{vmatrix}$.
+[**1.2.4.**]{#p1-2-4} $\begin{vmatrix}x & xy \\ 1 & y\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-4){.ans-btn}
 
-[**1.2.5.**]{#p1-2-5} $\begin{vmatrix}a & b \\ c & d\end{vmatrix}$.
+[**1.2.5.**]{#p1-2-5} $\begin{vmatrix}a & b \\ c & d\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-5){.ans-btn}
 
-[**1.2.6.**]{#p1-2-6} $\begin{vmatrix}\cos\varphi & \sin\varphi \\ -\sin\varphi & \cos\varphi\end{vmatrix}$.
+[**1.2.6.**]{#p1-2-6} $\begin{vmatrix}\cos\varphi & \sin\varphi \\ -\sin\varphi & \cos\varphi\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-6){.ans-btn}
 
-[**1.2.7.**]{#p1-2-7} $\begin{vmatrix}\operatorname{tg}\varphi & 1 \\ -1 & \operatorname{tg}\varphi\end{vmatrix}$.
+[**1.2.7.**]{#p1-2-7} $\begin{vmatrix}\operatorname{tg}\varphi & 1 \\ -1 & \operatorname{tg}\varphi\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-7){.ans-btn}
 
 *Тэгшитгэлүүдийг бод:*
 
-[**1.2.8.**]{#p1-2-8} $\begin{vmatrix}2x+1 & 3 \\ x+5 & 2\end{vmatrix}=0$.
+[**1.2.8.**]{#p1-2-8} $\begin{vmatrix}2x+1 & 3 \\ x+5 & 2\end{vmatrix}=0$. [Хариу](ans-1.qmd#h1-2-8){.ans-btn}
 
-[**1.2.9.**]{#p1-2-9} $\begin{vmatrix}x+3 & x-1 \\ 7-x & x-1\end{vmatrix}=0$.
+[**1.2.9.**]{#p1-2-9} $\begin{vmatrix}x+3 & x-1 \\ 7-x & x-1\end{vmatrix}=0$. [Хариу](ans-1.qmd#h1-2-9){.ans-btn}
 
-[**1.2.10.**]{#p1-2-10} $\begin{vmatrix}2x-1 & x+1 \\ x+2 & x-1\end{vmatrix}=-6$.
+[**1.2.10.**]{#p1-2-10} $\begin{vmatrix}2x-1 & x+1 \\ x+2 & x-1\end{vmatrix}=-6$. [Хариу](ans-1.qmd#h1-2-10){.ans-btn}
 
-[**1.2.11.**]{#p1-2-11} $\begin{vmatrix}x-2 & y+3 \\ -y-3 & x-2\end{vmatrix}=0$.
+[**1.2.11.**]{#p1-2-11} $\begin{vmatrix}x-2 & y+3 \\ -y-3 & x-2\end{vmatrix}=0$. [Хариу](ans-1.qmd#h1-2-11){.ans-btn}
 
-[**1.2.12.**]{#p1-2-12} $\begin{vmatrix}\sin{2x} & \sin{x} \\ \cos{x} & \cos{2x}\end{vmatrix}=0$.
+[**1.2.12.**]{#p1-2-12} $\begin{vmatrix}\sin{2x} & \sin{x} \\ \cos{x} & \cos{2x}\end{vmatrix}=0$. [Хариу](ans-1.qmd#h1-2-12){.ans-btn}
 
 ::: {#p1-2-13 .book-example}
 **1.2.13.** 3-р эрэмбийн $\begin{vmatrix}3 & 2 & 1 \\ 2 & 5 & 3 \\ 3 & 4 & 2\end{vmatrix}$ тодорхойлогчийг бод.
@@ -186,17 +186,17 @@ $$
 
 *3-р эрэмбийн тодорхойлогчдыг бод:*
 
-[**1.2.14.**]{#p1-2-14} $\begin{vmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9\end{vmatrix}$.
+[**1.2.14.**]{#p1-2-14} $\begin{vmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-14){.ans-btn}
 
-[**1.2.15.**]{#p1-2-15} $\begin{vmatrix}2 & 1 & 3 \\ 5 & 3 & 2 \\ 1 & 4 & 3\end{vmatrix}$.
+[**1.2.15.**]{#p1-2-15} $\begin{vmatrix}2 & 1 & 3 \\ 5 & 3 & 2 \\ 1 & 4 & 3\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-15){.ans-btn}
 
-[**1.2.16.**]{#p1-2-16} $\begin{vmatrix}3 & 2 & -1 \\ -2 & 2 & 3 \\ 4 & 2 & -3\end{vmatrix}$.
+[**1.2.16.**]{#p1-2-16} $\begin{vmatrix}3 & 2 & -1 \\ -2 & 2 & 3 \\ 4 & 2 & -3\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-16){.ans-btn}
 
-[**1.2.17.**]{#p1-2-17} $\begin{vmatrix}1 & 1 & 1 \\ 1 & 2 & 3 \\ 1 & 3 & 6\end{vmatrix}$.
+[**1.2.17.**]{#p1-2-17} $\begin{vmatrix}1 & 1 & 1 \\ 1 & 2 & 3 \\ 1 & 3 & 6\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-17){.ans-btn}
 
-[**1.2.18.**]{#p1-2-18} $\begin{vmatrix}1 & 1 & 1 \\ 4 & 5 & 9 \\ 16 & 25 & 81\end{vmatrix}$.
+[**1.2.18.**]{#p1-2-18} $\begin{vmatrix}1 & 1 & 1 \\ 4 & 5 & 9 \\ 16 & 25 & 81\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-18){.ans-btn}
 
-[**1.2.19.**]{#p1-2-19} $\begin{vmatrix}1 & 1 & 1 \\ 5 & 7 & 8 \\ 25 & 49 & 64\end{vmatrix}$.
+[**1.2.19.**]{#p1-2-19} $\begin{vmatrix}1 & 1 & 1 \\ 5 & 7 & 8 \\ 25 & 49 & 64\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-19){.ans-btn}
 
 ::: {#p1-2-20 .book-example}
 **1.2.20.** $\begin{vmatrix}1 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3\end{vmatrix}$ тодорхойлогчийг «гурвалжны дүрмээр» бод.
@@ -207,11 +207,11 @@ $$
 
 *Тодорхойлогчдыг «гурвалжны дүрмээр» бод:*
 
-[**1.2.21.**]{#p1-2-21} $\begin{vmatrix}0 & 0 & 1 \\ 0 & 2 & 0 \\ 3 & 0 & 0\end{vmatrix}$.
+[**1.2.21.**]{#p1-2-21} $\begin{vmatrix}0 & 0 & 1 \\ 0 & 2 & 0 \\ 3 & 0 & 0\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-21){.ans-btn}
 
-[**1.2.22.**]{#p1-2-22} $\begin{vmatrix}0 & x & 0 \\ y & 0 & 0 \\ 0 & 0 & z\end{vmatrix}$.
+[**1.2.22.**]{#p1-2-22} $\begin{vmatrix}0 & x & 0 \\ y & 0 & 0 \\ 0 & 0 & z\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-22){.ans-btn}
 
-[**1.2.23.**]{#p1-2-23} $\begin{vmatrix}0 & 1 & 0 \\ 2 & 3 & 4 \\ 0 & 5 & 0\end{vmatrix}$.
+[**1.2.23.**]{#p1-2-23} $\begin{vmatrix}0 & 1 & 0 \\ 2 & 3 & 4 \\ 0 & 5 & 0\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-23){.ans-btn}
 
 ::: {#p1-2-24 .book-example}
 **1.2.24.** $\begin{vmatrix}5 & 6 & 3 \\ 0 & 2 & 0 \\ 7 & -4 & 5\end{vmatrix}$ тодорхойлогчийг аль нэг мөр эсвэл баганаар нь задалж бод.
@@ -240,25 +240,25 @@ $$
 
 *3-р эрэмбийн тодорхойлогчдыг аль нэг мөр эсвэл баганаар нь задалж бод:*
 
-[**1.2.26.**]{#p1-2-26} $\begin{vmatrix}2 & 0 & 3 \\ 7 & 1 & 6 \\ 6 & 0 & 5\end{vmatrix}$.
+[**1.2.26.**]{#p1-2-26} $\begin{vmatrix}2 & 0 & 3 \\ 7 & 1 & 6 \\ 6 & 0 & 5\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-26){.ans-btn}
 
-[**1.2.27.**]{#p1-2-27} $\begin{vmatrix}0 & a & 0 \\ b & c & d \\ 0 & e & 0\end{vmatrix}$.
+[**1.2.27.**]{#p1-2-27} $\begin{vmatrix}0 & a & 0 \\ b & c & d \\ 0 & e & 0\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-27){.ans-btn}
 
-[**1.2.28.**]{#p1-2-28} $\begin{vmatrix}1 & 2 & 3 \\ 0 & 0 & 1 \\ 4 & 5 & 6\end{vmatrix}$.
+[**1.2.28.**]{#p1-2-28} $\begin{vmatrix}1 & 2 & 3 \\ 0 & 0 & 1 \\ 4 & 5 & 6\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-28){.ans-btn}
 
-[**1.2.29.**]{#p1-2-29} $\begin{vmatrix}2 & 1 & -3 \\ 0 & 1 & -1 \\ 3 & -2 & 1\end{vmatrix}$.
+[**1.2.29.**]{#p1-2-29} $\begin{vmatrix}2 & 1 & -3 \\ 0 & 1 & -1 \\ 3 & -2 & 1\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-29){.ans-btn}
 
-[**1.2.30.**]{#p1-2-30} $\begin{vmatrix}\sin\alpha & \cos\alpha & 1 \\ \sin\beta & \cos\beta & 1 \\ \sin\gamma & \cos\gamma & 1\end{vmatrix}$.
+[**1.2.30.**]{#p1-2-30} $\begin{vmatrix}\sin\alpha & \cos\alpha & 1 \\ \sin\beta & \cos\beta & 1 \\ \sin\gamma & \cos\gamma & 1\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-30){.ans-btn}
 
 *Тэгшитгэл ба тэнцэтгэл бишийг бод:*
 
-[**1.2.31.**]{#p1-2-31} $\begin{vmatrix}2 & 0 & 3 \\ -1 & 7 & x-3 \\ 5 & -3 & 6\end{vmatrix}=0$.
+[**1.2.31.**]{#p1-2-31} $\begin{vmatrix}2 & 0 & 3 \\ -1 & 7 & x-3 \\ 5 & -3 & 6\end{vmatrix}=0$. [Хариу](ans-1.qmd#h1-2-31){.ans-btn}
 
-[**1.2.32.**]{#p1-2-32} $\begin{vmatrix}-1 & 3 & -2 \\ 2-3x & 0 & 5 \\ 3 & 2 & 1\end{vmatrix}\geqslant0$.
+[**1.2.32.**]{#p1-2-32} $\begin{vmatrix}-1 & 3 & -2 \\ 2-3x & 0 & 5 \\ 3 & 2 & 1\end{vmatrix}\geqslant0$. [Хариу](ans-1.qmd#h1-2-32){.ans-btn}
 
-[**1.2.33.**]{#p1-2-33} $\begin{vmatrix}-1 & 0 & 2x+3 \\ 3-x & 1 & 1 \\ 2x+1 & -1 & 2\end{vmatrix}=0$.
+[**1.2.33.**]{#p1-2-33} $\begin{vmatrix}-1 & 0 & 2x+3 \\ 3-x & 1 & 1 \\ 2x+1 & -1 & 2\end{vmatrix}=0$. [Хариу](ans-1.qmd#h1-2-33){.ans-btn}
 
-[**1.2.34.**]{#p1-2-34} $\begin{vmatrix}6 & 3 & x-1 \\ 2x & 1 & 0 \\ 4 & x+2 & 2\end{vmatrix}=0$.
+[**1.2.34.**]{#p1-2-34} $\begin{vmatrix}6 & 3 & x-1 \\ 2x & 1 & 0 \\ 4 & x+2 & 2\end{vmatrix}=0$. [Хариу](ans-1.qmd#h1-2-34){.ans-btn}
 
 ::: {#p1-2-35 .book-example}
 **1.2.35.** Тодорхойлогчийн чанаруудыг ашиглан тэнцлийг батал:
@@ -283,11 +283,11 @@ $$
 
 *Тодорхойлогчийн чанаруудыг ашиглан бод:*
 
-[**1.2.38.**]{#p1-2-38} $\begin{vmatrix}\sin^2\alpha & \cos^2\alpha & 1 \\ \sin^2\beta & \cos^2\beta & 1 \\ \sin^2\gamma & \cos^2\gamma & 1\end{vmatrix}$.
+[**1.2.38.**]{#p1-2-38} $\begin{vmatrix}\sin^2\alpha & \cos^2\alpha & 1 \\ \sin^2\beta & \cos^2\beta & 1 \\ \sin^2\gamma & \cos^2\gamma & 1\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-38){.ans-btn}
 
-[**1.2.39.**]{#p1-2-39} $\begin{vmatrix}\sin^2\alpha & \cos^2\alpha & \cos{2\alpha} \\ \sin^2\beta & \cos^2\beta & \cos{2\beta} \\ \sin^2\gamma & \cos^2\gamma & \cos{2\gamma}\end{vmatrix}$.
+[**1.2.39.**]{#p1-2-39} $\begin{vmatrix}\sin^2\alpha & \cos^2\alpha & \cos{2\alpha} \\ \sin^2\beta & \cos^2\beta & \cos{2\beta} \\ \sin^2\gamma & \cos^2\gamma & \cos{2\gamma}\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-39){.ans-btn}
 
-[**1.2.40.**]{#p1-2-40} $\begin{vmatrix}1 & a & b+c \\ 1 & b & c+a \\ 1 & c & a+b\end{vmatrix}$.
+[**1.2.40.**]{#p1-2-40} $\begin{vmatrix}1 & a & b+c \\ 1 & b & c+a \\ 1 & c & a+b\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-40){.ans-btn}
 
 ::: {#p1-2-41 .book-example}
 **1.2.41.** 4-р эрэмбийн тодорхойлогчийг мөр эсвэл баганаар нь задалж бод:
@@ -330,17 +330,17 @@ $$
 
 *Тодорхойлогчдыг мөр эсвэл баганаар задлах аргаар бод:*
 
-[**1.2.43.**]{#p1-2-43} $\begin{vmatrix}1 & 0 & 2 & a \\ 2 & 0 & b & 0 \\ 3 & c & 4 & 5 \\ d & 0 & 0 & 0\end{vmatrix}$.
+[**1.2.43.**]{#p1-2-43} $\begin{vmatrix}1 & 0 & 2 & a \\ 2 & 0 & b & 0 \\ 3 & c & 4 & 5 \\ d & 0 & 0 & 0\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-43){.ans-btn}
 
-[**1.2.44.**]{#p1-2-44} $\begin{vmatrix}0 & -a & -b & -d \\ a & 0 & -c & -e \\ b & c & 0 & 0 \\ d & e & 0 & 0\end{vmatrix}$.
+[**1.2.44.**]{#p1-2-44} $\begin{vmatrix}0 & -a & -b & -d \\ a & 0 & -c & -e \\ b & c & 0 & 0 \\ d & e & 0 & 0\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-44){.ans-btn}
 
-[**1.2.45.**]{#p1-2-45} $\begin{vmatrix}1 & 1 & 3 & 4 \\ 2 & 0 & 0 & 8 \\ 3 & 0 & 0 & 2 \\ 4 & 4 & 7 & 5\end{vmatrix}$.
+[**1.2.45.**]{#p1-2-45} $\begin{vmatrix}1 & 1 & 3 & 4 \\ 2 & 0 & 0 & 8 \\ 3 & 0 & 0 & 2 \\ 4 & 4 & 7 & 5\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-45){.ans-btn}
 
-[**1.2.46.**]{#p1-2-46} $\begin{vmatrix}2 & -3 & 4 & 1 \\ 4 & -2 & 3 & 2 \\ a & b & c & d \\ 3 & -1 & 4 & 3\end{vmatrix}$.
+[**1.2.46.**]{#p1-2-46} $\begin{vmatrix}2 & -3 & 4 & 1 \\ 4 & -2 & 3 & 2 \\ a & b & c & d \\ 3 & -1 & 4 & 3\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-46){.ans-btn}
 
-[**1.2.47.**]{#p1-2-47} $\begin{vmatrix}3 & -5 & 2 & -4 \\ -3 & 4 & -5 & 3 \\ -5 & 7 & -7 & 5 \\ 8 & -8 & 5 & -6\end{vmatrix}$.
+[**1.2.47.**]{#p1-2-47} $\begin{vmatrix}3 & -5 & 2 & -4 \\ -3 & 4 & -5 & 3 \\ -5 & 7 & -7 & 5 \\ 8 & -8 & 5 & -6\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-47){.ans-btn}
 
-[**1.2.48.**]{#p1-2-48} $\begin{vmatrix}1 & 2 & 3 & 4 & 5 \\ 2 & 3 & 7 & 10 & 13 \\ 3 & 5 & 11 & 16 & 21 \\ 2 & -7 & 7 & 7 & 2 \\ 1 & 4 & 5 & 3 & 10\end{vmatrix}$.
+[**1.2.48.**]{#p1-2-48} $\begin{vmatrix}1 & 2 & 3 & 4 & 5 \\ 2 & 3 & 7 & 10 & 13 \\ 3 & 5 & 11 & 16 & 21 \\ 2 & -7 & 7 & 7 & 2 \\ 1 & 4 & 5 & 3 & 10\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-48){.ans-btn}
 
 ::: {#p1-2-49 .book-example}
 **1.2.49.** Тодорхойлогчийг гурвалжин хэлбэрт шилжүүлж бод:
@@ -389,15 +389,15 @@ $$
 
 *$n$-р эрэмбийн тодорхойлогчдыг бод:*
 
-[**1.2.51.**]{#p1-2-51} $\begin{vmatrix}n & n & n & \dots & n & n & n \\ n & n-1 & n & \dots & n & n & n \\ n & n & n-2 & \dots & n & n & n \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots & \vdots \\ n & n & n & \dots & 3 & n & n \\ n & n & n & \dots & n & 2 & n \\ n & n & n & \dots & n & n & 1\end{vmatrix}$.
+[**1.2.51.**]{#p1-2-51} $\begin{vmatrix}n & n & n & \dots & n & n & n \\ n & n-1 & n & \dots & n & n & n \\ n & n & n-2 & \dots & n & n & n \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots & \vdots \\ n & n & n & \dots & 3 & n & n \\ n & n & n & \dots & n & 2 & n \\ n & n & n & \dots & n & n & 1\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-51){.ans-btn}
 
-[**1.2.52.**]{#p1-2-52} $\begin{vmatrix}1 & 2 & 3 & \dots & n \\ -1 & 0 & 3 & \dots & n \\ -1 & -2 & 0 & \dots & n \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ -1 & -2 & -3 & \dots & 0\end{vmatrix}$.
+[**1.2.52.**]{#p1-2-52} $\begin{vmatrix}1 & 2 & 3 & \dots & n \\ -1 & 0 & 3 & \dots & n \\ -1 & -2 & 0 & \dots & n \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ -1 & -2 & -3 & \dots & 0\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-52){.ans-btn}
 
-[**1.2.53.**]{#p1-2-53} $\begin{vmatrix}1 & 2 & 3 & \dots & n-2 & n-1 & n \\ 2 & 3 & 4 & \dots & n-1 & n & n \\ 3 & 4 & 5 & \dots & n & n & n \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots & \vdots \\ n-1 & n & n & \dots & n & n & n \\ n & n & n & \dots & n & n & n\end{vmatrix}$.
+[**1.2.53.**]{#p1-2-53} $\begin{vmatrix}1 & 2 & 3 & \dots & n-2 & n-1 & n \\ 2 & 3 & 4 & \dots & n-1 & n & n \\ 3 & 4 & 5 & \dots & n & n & n \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots & \vdots \\ n-1 & n & n & \dots & n & n & n \\ n & n & n & \dots & n & n & n\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-53){.ans-btn}
 
-[**1.2.54.**]{#p1-2-54} $\begin{vmatrix}3 & 2 & 2 & \dots & 2 \\ 2 & 3 & 2 & \dots & 2 \\ 2 & 2 & 3 & \dots & 2 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 2 & 2 & 2 & \dots & 3\end{vmatrix}$.
+[**1.2.54.**]{#p1-2-54} $\begin{vmatrix}3 & 2 & 2 & \dots & 2 \\ 2 & 3 & 2 & \dots & 2 \\ 2 & 2 & 3 & \dots & 2 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 2 & 2 & 2 & \dots & 3\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-54){.ans-btn}
 
-[**1.2.55.**]{#p1-2-55} $\begin{vmatrix}n & 1 & 1 & \dots & 1 \\ 1 & n & 1 & \dots & 1 \\ 1 & 1 & n & \dots & 1 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 1 & 1 & 1 & \dots & n\end{vmatrix}$.
+[**1.2.55.**]{#p1-2-55} $\begin{vmatrix}n & 1 & 1 & \dots & 1 \\ 1 & n & 1 & \dots & 1 \\ 1 & 1 & n & \dots & 1 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 1 & 1 & 1 & \dots & n\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-55){.ans-btn}
 
 ::: {#p1-2-56 .book-example}
 **1.2.56.** $n$-р эрэмбийн тодорхойлогчийг рекуррент харьцааны аргаар бод:
@@ -430,9 +430,9 @@ $$
 
 *Тодорхойлогчдыг рекуррент харьцааны аргаар бод:*
 
-[**1.2.57.**]{#p1-2-57} $\left.\begin{vmatrix}3 & 2 & 0 & \dots & 0 & 0 \\ 1 & 3 & 2 & \dots & 0 & 0 \\ 0 & 1 & 3 & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 0 & 0 & 0 & \dots & 1 & 3\end{vmatrix}\right\}n$.
+[**1.2.57.**]{#p1-2-57} $\left.\begin{vmatrix}3 & 2 & 0 & \dots & 0 & 0 \\ 1 & 3 & 2 & \dots & 0 & 0 \\ 0 & 1 & 3 & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 0 & 0 & 0 & \dots & 1 & 3\end{vmatrix}\right\}n$. [Хариу](ans-1.qmd#h1-2-57){.ans-btn}
 
-[**1.2.58.**]{#p1-2-58} $\begin{vmatrix}0 & 1 & 1 & \dots & 1 \\ 1 & a_1 & 0 & \dots & 0 \\ 1 & 0 & a_2 & \dots & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 1 & 0 & 0 & \dots & a_n\end{vmatrix}$.
+[**1.2.58.**]{#p1-2-58} $\begin{vmatrix}0 & 1 & 1 & \dots & 1 \\ 1 & a_1 & 0 & \dots & 0 \\ 1 & 0 & a_2 & \dots & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 1 & 0 & 0 & \dots & a_n\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-58){.ans-btn}
 
 ## Нэмэлт бодлого {.unnumbered}
 
@@ -442,81 +442,81 @@ $$
 
 *2-р эрэмбийн тодорхойлогчдыг бод:*
 
-[**1.2.59.**]{#p1-2-59} $\begin{vmatrix}2 & -3 \\ 5 & -4\end{vmatrix}$.
+[**1.2.59.**]{#p1-2-59} $\begin{vmatrix}2 & -3 \\ 5 & -4\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-59){.ans-btn}
 
-[**1.2.60.**]{#p1-2-60} $\begin{vmatrix}\alpha & \beta \\ 0 & 0\end{vmatrix}$.
+[**1.2.60.**]{#p1-2-60} $\begin{vmatrix}\alpha & \beta \\ 0 & 0\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-60){.ans-btn}
 
-[**1.2.61.**]{#p1-2-61} $\begin{vmatrix}x^2 & x \\ xy^2 & y^2\end{vmatrix}$.
+[**1.2.61.**]{#p1-2-61} $\begin{vmatrix}x^2 & x \\ xy^2 & y^2\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-61){.ans-btn}
 
-[**1.2.62.**]{#p1-2-62} $\begin{vmatrix}\alpha & 3\alpha \\ \beta & 3\beta\end{vmatrix}$.
+[**1.2.62.**]{#p1-2-62} $\begin{vmatrix}\alpha & 3\alpha \\ \beta & 3\beta\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-62){.ans-btn}
 
-[**1.2.63.**]{#p1-2-63} $\begin{vmatrix}\cos\varphi & \sin\varphi \\ \sin\varphi & \cos\varphi\end{vmatrix}$.
+[**1.2.63.**]{#p1-2-63} $\begin{vmatrix}\cos\varphi & \sin\varphi \\ \sin\varphi & \cos\varphi\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-63){.ans-btn}
 
-[**1.2.64.**]{#p1-2-64} $\begin{vmatrix}x & x-1 \\ x^2+x+1 & x^2\end{vmatrix}$.
+[**1.2.64.**]{#p1-2-64} $\begin{vmatrix}x & x-1 \\ x^2+x+1 & x^2\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-64){.ans-btn}
 
 *Тэгшитгэлүүдийг бод:*
 
-[**1.2.65.**]{#p1-2-65} $\begin{vmatrix}2x-3 & 4 \\ -x & -3\end{vmatrix}=0$.
+[**1.2.65.**]{#p1-2-65} $\begin{vmatrix}2x-3 & 4 \\ -x & -3\end{vmatrix}=0$. [Хариу](ans-1.qmd#h1-2-65){.ans-btn}
 
-[**1.2.66.**]{#p1-2-66} $\begin{vmatrix}x+3 & x+1 \\ x-1 & x-2\end{vmatrix}=0$.
+[**1.2.66.**]{#p1-2-66} $\begin{vmatrix}x+3 & x+1 \\ x-1 & x-2\end{vmatrix}=0$. [Хариу](ans-1.qmd#h1-2-66){.ans-btn}
 
-[**1.2.67.**]{#p1-2-67} $\begin{vmatrix}3-x & x+2 \\ x+1 & x-1\end{vmatrix}=-6$.[^p267]
+[**1.2.67.**]{#p1-2-67} $\begin{vmatrix}3-x & x+2 \\ x+1 & x-1\end{vmatrix}=-6$.[^p267] [Хариу](ans-1.qmd#h1-2-67){.ans-btn}
 
 [^p267]: Эх номын 31-р хуудсанд баруун талыг $6$ гэж хэвлэжээ. Тэгвэл тэгшитгэл бодит шийдгүй болно. Хариунд өгсөн $1$; $-\frac12$ нь баруун тал $-6$ үед гарах тул зассан.
 
-[**1.2.68.**]{#p1-2-68} $\begin{vmatrix}x-2 & y+3 \\ 1-y & x-2\end{vmatrix}=-4$.
+[**1.2.68.**]{#p1-2-68} $\begin{vmatrix}x-2 & y+3 \\ 1-y & x-2\end{vmatrix}=-4$. [Хариу](ans-1.qmd#h1-2-68){.ans-btn}
 
-[**1.2.69.**]{#p1-2-69} $\begin{vmatrix}x-2 & y+3 \\ 7-y & x+4\end{vmatrix}=-34$.
+[**1.2.69.**]{#p1-2-69} $\begin{vmatrix}x-2 & y+3 \\ 7-y & x+4\end{vmatrix}=-34$. [Хариу](ans-1.qmd#h1-2-69){.ans-btn}
 
-[**1.2.70.**]{#p1-2-70} $\begin{vmatrix}\sin{2x} & -\sin{3x} \\ \cos{2x} & \cos{3x}\end{vmatrix}=0$.
+[**1.2.70.**]{#p1-2-70} $\begin{vmatrix}\sin{2x} & -\sin{3x} \\ \cos{2x} & \cos{3x}\end{vmatrix}=0$. [Хариу](ans-1.qmd#h1-2-70){.ans-btn}
 
 *3-р эрэмбийн тодорхойлогчдыг нэгдүгээр мөрөөр нь задалж бод:*
 
-[**1.2.71.**]{#p1-2-71} $\begin{vmatrix}1 & 1 & 1 \\ 2 & 3 & 3 \\ 4 & 6 & 7\end{vmatrix}$.
+[**1.2.71.**]{#p1-2-71} $\begin{vmatrix}1 & 1 & 1 \\ 2 & 3 & 3 \\ 4 & 6 & 7\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-71){.ans-btn}
 
-[**1.2.72.**]{#p1-2-72} $\begin{vmatrix}1 & 1 & 0 \\ 2 & 3 & 1 \\ 0 & 2 & 3\end{vmatrix}$.
+[**1.2.72.**]{#p1-2-72} $\begin{vmatrix}1 & 1 & 0 \\ 2 & 3 & 1 \\ 0 & 2 & 3\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-72){.ans-btn}
 
-[**1.2.73.**]{#p1-2-73} $\begin{vmatrix}-2 & 3 & 5 \\ 4 & 1 & -2 \\ 1 & -3 & 2\end{vmatrix}$.
+[**1.2.73.**]{#p1-2-73} $\begin{vmatrix}-2 & 3 & 5 \\ 4 & 1 & -2 \\ 1 & -3 & 2\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-73){.ans-btn}
 
-[**1.2.74.**]{#p1-2-74} $\begin{vmatrix}a & b & c \\ b & c & a \\ c & a & b\end{vmatrix}$.
+[**1.2.74.**]{#p1-2-74} $\begin{vmatrix}a & b & c \\ b & c & a \\ c & a & b\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-74){.ans-btn}
 
 *Тодорхойлогчдыг «гурвалжны дүрмээр» бод:*
 
-[**1.2.75.**]{#p1-2-75} $\begin{vmatrix}\alpha & 0 & 0 \\ 0 & \beta & 0 \\ 0 & 0 & \gamma\end{vmatrix}$.
+[**1.2.75.**]{#p1-2-75} $\begin{vmatrix}\alpha & 0 & 0 \\ 0 & \beta & 0 \\ 0 & 0 & \gamma\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-75){.ans-btn}
 
-[**1.2.76.**]{#p1-2-76} $\begin{vmatrix}0 & 1 & 1 \\ 1 & 0 & 1 \\ 1 & 1 & 0\end{vmatrix}$.
+[**1.2.76.**]{#p1-2-76} $\begin{vmatrix}0 & 1 & 1 \\ 1 & 0 & 1 \\ 1 & 1 & 0\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-76){.ans-btn}
 
-[**1.2.77.**]{#p1-2-77} $\begin{vmatrix}\cos\alpha & \cos\beta & 0 \\ \cos\alpha & 0 & \cos\gamma \\ 0 & \cos\beta & \cos\gamma\end{vmatrix}$.
+[**1.2.77.**]{#p1-2-77} $\begin{vmatrix}\cos\alpha & \cos\beta & 0 \\ \cos\alpha & 0 & \cos\gamma \\ 0 & \cos\beta & \cos\gamma\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-77){.ans-btn}
 
-[**1.2.78.**]{#p1-2-78} $\begin{vmatrix}0 & x & 0 \\ x & 1 & x \\ 0 & x & 0\end{vmatrix}$.
+[**1.2.78.**]{#p1-2-78} $\begin{vmatrix}0 & x & 0 \\ x & 1 & x \\ 0 & x & 0\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-78){.ans-btn}
 
 *Тодорхойлогчдыг аль нэг мөр эсвэл баганаар нь задалж бод:*
 
-[**1.2.79.**]{#p1-2-79} $\begin{vmatrix}2 & 3 & 5 \\ 0 & -1 & 0 \\ 6 & 7 & 8\end{vmatrix}$.
+[**1.2.79.**]{#p1-2-79} $\begin{vmatrix}2 & 3 & 5 \\ 0 & -1 & 0 \\ 6 & 7 & 8\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-79){.ans-btn}
 
-[**1.2.80.**]{#p1-2-80} $\begin{vmatrix}1 & 2 & 0 \\ 3 & 4 & 0 \\ 5 & 6 & 7\end{vmatrix}$.
+[**1.2.80.**]{#p1-2-80} $\begin{vmatrix}1 & 2 & 0 \\ 3 & 4 & 0 \\ 5 & 6 & 7\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-80){.ans-btn}
 
-[**1.2.81.**]{#p1-2-81} $\begin{vmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 0\end{vmatrix}$.
+[**1.2.81.**]{#p1-2-81} $\begin{vmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 0\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-81){.ans-btn}
 
-[**1.2.82.**]{#p1-2-82} $\begin{vmatrix}x & y & z \\ 0 & y & z \\ x & 0 & z\end{vmatrix}$.
+[**1.2.82.**]{#p1-2-82} $\begin{vmatrix}x & y & z \\ 0 & y & z \\ x & 0 & z\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-82){.ans-btn}
 
-[**1.2.83.**]{#p1-2-83} $\begin{vmatrix}\cos\alpha & \cos\beta & \cos\gamma \\ 1 & 1 & 0 \\ 1 & 0 & 1\end{vmatrix}$.
+[**1.2.83.**]{#p1-2-83} $\begin{vmatrix}\cos\alpha & \cos\beta & \cos\gamma \\ 1 & 1 & 0 \\ 1 & 0 & 1\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-83){.ans-btn}
 
 *Тэгшитгэл ба тэнцэтгэл бишүүдийг бод:*
 
-[**1.2.84.**]{#p1-2-84} $\begin{vmatrix}-3 & 2 & 1 \\ x-1 & 0 & 7 \\ 2 & -1 & 3\end{vmatrix}=0$.
+[**1.2.84.**]{#p1-2-84} $\begin{vmatrix}-3 & 2 & 1 \\ x-1 & 0 & 7 \\ 2 & -1 & 3\end{vmatrix}=0$. [Хариу](ans-1.qmd#h1-2-84){.ans-btn}
 
-[**1.2.85.**]{#p1-2-85} $\begin{vmatrix}2 & 0 & -1 \\ 1 & x+5 & 2-x \\ 3 & -1 & 2\end{vmatrix}\leqslant4$.
+[**1.2.85.**]{#p1-2-85} $\begin{vmatrix}2 & 0 & -1 \\ 1 & x+5 & 2-x \\ 3 & -1 & 2\end{vmatrix}\leqslant4$. [Хариу](ans-1.qmd#h1-2-85){.ans-btn}
 
-[**1.2.86.**]{#p1-2-86} $\begin{vmatrix}x+2 & 4 & -1 \\ -2 & 2 & x-1 \\ 1 & 3 & 0\end{vmatrix}=0$.
+[**1.2.86.**]{#p1-2-86} $\begin{vmatrix}x+2 & 4 & -1 \\ -2 & 2 & x-1 \\ 1 & 3 & 0\end{vmatrix}=0$. [Хариу](ans-1.qmd#h1-2-86){.ans-btn}
 
-[**1.2.87.**]{#p1-2-87} $\begin{vmatrix}-3 & x-1 & 1 \\ x+2 & 2 & 3 \\ 0 & 1 & x\end{vmatrix}=6$.
+[**1.2.87.**]{#p1-2-87} $\begin{vmatrix}-3 & x-1 & 1 \\ x+2 & 2 & 3 \\ 0 & 1 & x\end{vmatrix}=6$. [Хариу](ans-1.qmd#h1-2-87){.ans-btn}
 
-[**1.2.88.**]{#p1-2-88} $\begin{vmatrix}3 & 2 & -1 \\ x+2 & 0 & 1 \\ -2 & 3-x & 1\end{vmatrix}<0$.
+[**1.2.88.**]{#p1-2-88} $\begin{vmatrix}3 & 2 & -1 \\ x+2 & 0 & 1 \\ -2 & 3-x & 1\end{vmatrix}<0$. [Хариу](ans-1.qmd#h1-2-88){.ans-btn}
 
 *Тодорхойлогчдыг бодолгүйгээр $a-b$, $b-c$, $c-a$-д хуваагддагийг шалга:*
 
-[**1.2.89.**]{#p1-2-89} $\begin{vmatrix}1 & a & a^2 \\ 1 & b & b^2 \\ 1 & c & c^2\end{vmatrix}$.
+[**1.2.89.**]{#p1-2-89} $\begin{vmatrix}1 & a & a^2 \\ 1 & b & b^2 \\ 1 & c & c^2\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-89){.ans-btn}
 
 [**1.2.90.**]{#p1-2-90} $\begin{vmatrix}1 & a & bc \\ 1 & b & ca \\ 1 & c & ab\end{vmatrix}$.
 
@@ -524,41 +524,41 @@ $$
 
 *Тодорхойлогчийн чанаруудыг ашиглан бод:*
 
-[**1.2.92.**]{#p1-2-92} $\begin{vmatrix}\sin\alpha & \cos\alpha & \sin(\alpha+\delta) \\ \sin\beta & \cos\beta & \sin(\beta+\delta) \\ \sin\gamma & \cos\gamma & \sin(\gamma+\delta)\end{vmatrix}$.
+[**1.2.92.**]{#p1-2-92} $\begin{vmatrix}\sin\alpha & \cos\alpha & \sin(\alpha+\delta) \\ \sin\beta & \cos\beta & \sin(\beta+\delta) \\ \sin\gamma & \cos\gamma & \sin(\gamma+\delta)\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-92){.ans-btn}
 
-[**1.2.93.**]{#p1-2-93} $\begin{vmatrix}a & a^2+1 & (a+1)^2 \\ b & b^2+1 & (b+1)^2 \\ c & c^2+1 & (c+1)^2\end{vmatrix}$.
+[**1.2.93.**]{#p1-2-93} $\begin{vmatrix}a & a^2+1 & (a+1)^2 \\ b & b^2+1 & (b+1)^2 \\ c & c^2+1 & (c+1)^2\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-93){.ans-btn}
 
 *Тодорхойлогчдыг мөр эсвэл баганаар нь задалж бод:*
 
-[**1.2.94.**]{#p1-2-94} $\begin{vmatrix}x & a & b & 0 & c \\ 0 & y & 0 & 0 & d \\ 0 & e & z & 0 & f \\ 0 & 0 & 0 & 0 & v \\ g & h & k & u & l\end{vmatrix}$.
+[**1.2.94.**]{#p1-2-94} $\begin{vmatrix}x & a & b & 0 & c \\ 0 & y & 0 & 0 & d \\ 0 & e & z & 0 & f \\ 0 & 0 & 0 & 0 & v \\ g & h & k & u & l\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-94){.ans-btn}
 
-[**1.2.95.**]{#p1-2-95} $\begin{vmatrix}0 & 5 & 2 & 0 \\ 8 & 3 & 5 & 4 \\ 7 & 2 & 4 & 1 \\ 0 & 4 & 1 & 0\end{vmatrix}$.
+[**1.2.95.**]{#p1-2-95} $\begin{vmatrix}0 & 5 & 2 & 0 \\ 8 & 3 & 5 & 4 \\ 7 & 2 & 4 & 1 \\ 0 & 4 & 1 & 0\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-95){.ans-btn}
 
-[**1.2.96.**]{#p1-2-96} $\begin{vmatrix}5 & a & 2 & -1 \\ 4 & b & 4 & -3 \\ 2 & c & 3 & -2 \\ 4 & d & 5 & -4\end{vmatrix}$.
+[**1.2.96.**]{#p1-2-96} $\begin{vmatrix}5 & a & 2 & -1 \\ 4 & b & 4 & -3 \\ 2 & c & 3 & -2 \\ 4 & d & 5 & -4\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-96){.ans-btn}
 
-[**1.2.97.**]{#p1-2-97} $\begin{vmatrix}3 & 2 & 2 & 2 \\ 9 & -8 & 5 & 10 \\ 5 & -8 & 5 & 8 \\ 6 & -5 & 4 & 7\end{vmatrix}$.
+[**1.2.97.**]{#p1-2-97} $\begin{vmatrix}3 & 2 & 2 & 2 \\ 9 & -8 & 5 & 10 \\ 5 & -8 & 5 & 8 \\ 6 & -5 & 4 & 7\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-97){.ans-btn}
 
-[**1.2.98.**]{#p1-2-98} $\begin{vmatrix}7 & 3 & 2 & 6 \\ 8 & -9 & 4 & 9 \\ 7 & -2 & 7 & 3 \\ 5 & -3 & 3 & 4\end{vmatrix}$.
+[**1.2.98.**]{#p1-2-98} $\begin{vmatrix}7 & 3 & 2 & 6 \\ 8 & -9 & 4 & 9 \\ 7 & -2 & 7 & 3 \\ 5 & -3 & 3 & 4\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-98){.ans-btn}
 
-[**1.2.99.**]{#p1-2-99} $\begin{vmatrix}3 & 6 & 5 & 6 & 4 \\ 5 & 9 & 7 & 8 & 6 \\ 6 & 12 & 13 & 9 & 7 \\ 4 & 6 & 6 & 5 & 4 \\ 2 & 5 & 4 & 5 & 3\end{vmatrix}$.
+[**1.2.99.**]{#p1-2-99} $\begin{vmatrix}3 & 6 & 5 & 6 & 4 \\ 5 & 9 & 7 & 8 & 6 \\ 6 & 12 & 13 & 9 & 7 \\ 4 & 6 & 6 & 5 & 4 \\ 2 & 5 & 4 & 5 & 3\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-99){.ans-btn}
 
 *Тодорхойлогчдыг гурвалжин хэлбэрт шилжүүлж бод:*
 
-[**1.2.100.**]{#p1-2-100} $\begin{vmatrix}1 & 1 & 1 & \dots & 1 & 1 \\ 1 & -1 & 2 & \dots & 2 & 2 \\ 1 & 1 & -1 & \dots & 3 & 3 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 1 & 1 & 1 & \dots & -1 & n-1 \\ 1 & 1 & 1 & \dots & 1 & -1\end{vmatrix}$.
+[**1.2.100.**]{#p1-2-100} $\begin{vmatrix}1 & 1 & 1 & \dots & 1 & 1 \\ 1 & -1 & 2 & \dots & 2 & 2 \\ 1 & 1 & -1 & \dots & 3 & 3 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 1 & 1 & 1 & \dots & -1 & n-1 \\ 1 & 1 & 1 & \dots & 1 & -1\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-100){.ans-btn}
 
-[**1.2.101.**]{#p1-2-101} $\begin{vmatrix}-n & 1-n & 2-n & \dots & -2 & -1 \\ 1-n & 2-n & 3-n & \dots & -1 & 0 \\ 2-n & 3-n & 4-n & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ -2 & -1 & 0 & \dots & 0 & 0 \\ -1 & 0 & 0 & \dots & 0 & 0\end{vmatrix}$.
+[**1.2.101.**]{#p1-2-101} $\begin{vmatrix}-n & 1-n & 2-n & \dots & -2 & -1 \\ 1-n & 2-n & 3-n & \dots & -1 & 0 \\ 2-n & 3-n & 4-n & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ -2 & -1 & 0 & \dots & 0 & 0 \\ -1 & 0 & 0 & \dots & 0 & 0\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-101){.ans-btn}
 
-[**1.2.102.**]{#p1-2-102} $\begin{vmatrix}x & a_1 & a_2 & \dots & a_{n-1} & 1 \\ a_1 & x & a_2 & \dots & a_{n-1} & 1 \\ a_1 & a_2 & x & \dots & a_{n-1} & 1 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ a_1 & a_2 & a_3 & \dots & x & 1 \\ a_1 & a_2 & a_3 & \dots & a_n & 1\end{vmatrix}$.
+[**1.2.102.**]{#p1-2-102} $\begin{vmatrix}x & a_1 & a_2 & \dots & a_{n-1} & 1 \\ a_1 & x & a_2 & \dots & a_{n-1} & 1 \\ a_1 & a_2 & x & \dots & a_{n-1} & 1 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ a_1 & a_2 & a_3 & \dots & x & 1 \\ a_1 & a_2 & a_3 & \dots & a_n & 1\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-102){.ans-btn}
 
-[**1.2.103.**]{#p1-2-103} $\left.\begin{vmatrix}1-n & 1 & 1 & \dots & 1 \\ 1 & 1-n & 1 & \dots & 1 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 1 & 1 & 1 & \dots & 1-n\end{vmatrix}\right\}n$.
+[**1.2.103.**]{#p1-2-103} $\left.\begin{vmatrix}1-n & 1 & 1 & \dots & 1 \\ 1 & 1-n & 1 & \dots & 1 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 1 & 1 & 1 & \dots & 1-n\end{vmatrix}\right\}n$. [Хариу](ans-1.qmd#h1-2-103){.ans-btn}
 
-[**1.2.104.**]{#p1-2-104} $\begin{vmatrix}a_0 & a_1 & a_2 & \dots & a_{n-1} & a_n \\ -x & x & 0 & \dots & 0 & 0 \\ 0 & -x & x & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 0 & 0 & 0 & \dots & -x & x\end{vmatrix}$.
+[**1.2.104.**]{#p1-2-104} $\begin{vmatrix}a_0 & a_1 & a_2 & \dots & a_{n-1} & a_n \\ -x & x & 0 & \dots & 0 & 0 \\ 0 & -x & x & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 0 & 0 & 0 & \dots & -x & x\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-104){.ans-btn}
 
 *Тодорхойлогчдыг рекуррент харьцааны аргаар бод:*
 
-[**1.2.105.**]{#p1-2-105} $\begin{vmatrix}1 & 0 & 0 & 0 & \dots & 0 & 1 \\ 1 & a_1 & 0 & 0 & \dots & 0 & 0 \\ 1 & 1 & a_2 & 0 & \dots & 0 & 0 \\ 1 & 0 & 1 & a_3 & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 1 & 0 & 0 & 0 & \dots & 1 & a_n\end{vmatrix}$.
+[**1.2.105.**]{#p1-2-105} $\begin{vmatrix}1 & 0 & 0 & 0 & \dots & 0 & 1 \\ 1 & a_1 & 0 & 0 & \dots & 0 & 0 \\ 1 & 1 & a_2 & 0 & \dots & 0 & 0 \\ 1 & 0 & 1 & a_3 & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 1 & 0 & 0 & 0 & \dots & 1 & a_n\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-105){.ans-btn}
 
-[**1.2.106.**]{#p1-2-106} $\begin{vmatrix}5 & 6 & 0 & 0 & 0 & \dots & 0 & 0 \\ 4 & 5 & 2 & 0 & 0 & \dots & 0 & 0 \\ 0 & 1 & 3 & 2 & 0 & \dots & 0 & 0 \\ 0 & 0 & 1 & 3 & 2 & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 0 & 0 & 0 & 0 & 0 & \dots & 3 & 2 \\ 0 & 0 & 0 & 0 & 0 & \dots & 1 & 3\end{vmatrix}$.
+[**1.2.106.**]{#p1-2-106} $\begin{vmatrix}5 & 6 & 0 & 0 & 0 & \dots & 0 & 0 \\ 4 & 5 & 2 & 0 & 0 & \dots & 0 & 0 \\ 0 & 1 & 3 & 2 & 0 & \dots & 0 & 0 \\ 0 & 0 & 1 & 3 & 2 & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 0 & 0 & 0 & 0 & 0 & \dots & 3 & 2 \\ 0 & 0 & 0 & 0 & 0 & \dots & 1 & 3\end{vmatrix}$. [Хариу](ans-1.qmd#h1-2-106){.ans-btn}
 
 ## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
 
@@ -566,54 +566,54 @@ $$
 [Хариу →](ans-1.qmd#ans-1-2)
 :::
 
-[**1.2.107.**]{#p1-2-107} Матрицуудын нийлбэрийн тодорхойлогч нь тэдгээрийн тодорхойлогчдын нийлбэртэй үргэлж тэнцүү юу?
+[**1.2.107.**]{#p1-2-107} Матрицуудын нийлбэрийн тодорхойлогч нь тэдгээрийн тодорхойлогчдын нийлбэртэй үргэлж тэнцүү юу? [Хариу](ans-1.qmd#h1-2-107){.ans-btn}
 
-[**1.2.108.**]{#p1-2-108} Нийлбэрийнх нь тодорхойлогч тодорхойлогчдынх нь нийлбэртэй тэнцүү байх хоёр матрицын жишээ гарга.
+[**1.2.108.**]{#p1-2-108} Нийлбэрийнх нь тодорхойлогч тодорхойлогчдынх нь нийлбэртэй тэнцүү байх хоёр матрицын жишээ гарга. [Хариу](ans-1.qmd#h1-2-108){.ans-btn}
 
-[**1.2.109.**]{#p1-2-109} Нийлбэрийнх нь тодорхойлогч тодорхойлогчдынх нь нийлбэртэй тэнцүү бөгөөд гурван тодорхойлогчийн аль нь ч тэгтэй тэнцүү биш байх хоёр матрицын жишээ гарга.
+[**1.2.109.**]{#p1-2-109} Нийлбэрийнх нь тодорхойлогч тодорхойлогчдынх нь нийлбэртэй тэнцүү бөгөөд гурван тодорхойлогчийн аль нь ч тэгтэй тэнцүү биш байх хоёр матрицын жишээ гарга. [Хариу](ans-1.qmd#h1-2-109){.ans-btn}
 
-[**1.2.110.**]{#p1-2-110} Ямар нэг $A=(a_{ij})$ матрицын бүх алгебрын гүйцээлт нь харгалзах миноруудтайгаа тэнцүү ($A_{ij}=M_{ij}$) байж болох уу?
+[**1.2.110.**]{#p1-2-110} Ямар нэг $A=(a_{ij})$ матрицын бүх алгебрын гүйцээлт нь харгалзах миноруудтайгаа тэнцүү ($A_{ij}=M_{ij}$) байж болох уу? [Хариу](ans-1.qmd#h1-2-110){.ans-btn}
 
-[**1.2.111.**]{#p1-2-111} Ямар нэг $A=(a_{ij})$ матрицын бүх алгебрын гүйцээлт нь харгалзах элементүүдтэйгээ тэнцүү ($A_{ij}=a_{ij}$) байж болох уу?
+[**1.2.111.**]{#p1-2-111} Ямар нэг $A=(a_{ij})$ матрицын бүх алгебрын гүйцээлт нь харгалзах элементүүдтэйгээ тэнцүү ($A_{ij}=a_{ij}$) байж болох уу? [Хариу](ans-1.qmd#h1-2-111){.ans-btn}
 
-[**1.2.112.**]{#p1-2-112} 2-р эрэмбийн тодорхойлогч 5-р эрэмбийн тодорхойлогчоос их утга авч болох уу?
+[**1.2.112.**]{#p1-2-112} 2-р эрэмбийн тодорхойлогч 5-р эрэмбийн тодорхойлогчоос их утга авч болох уу? [Хариу](ans-1.qmd#h1-2-112){.ans-btn}
 
-[**1.2.113.**]{#p1-2-113} Матрицыг хөрвүүлэхэд тодорхойлогчийн тэмдэг эсрэгээр солигдож болох уу?
+[**1.2.113.**]{#p1-2-113} Матрицыг хөрвүүлэхэд тодорхойлогчийн тэмдэг эсрэгээр солигдож болох уу? [Хариу](ans-1.qmd#h1-2-113){.ans-btn}
 
-[**1.2.114.**]{#p1-2-114} $n$-р эрэмбийн квадрат матриц $A=(a_{ij})$ өгөгдөв. $\displaystyle\sum_{i,j=1}^{n}a_{ij}\cdot A_{ij}$ нийлбэр юутай тэнцүү вэ?
+[**1.2.114.**]{#p1-2-114} $n$-р эрэмбийн квадрат матриц $A=(a_{ij})$ өгөгдөв. $\displaystyle\sum_{i,j=1}^{n}a_{ij}\cdot A_{ij}$ нийлбэр юутай тэнцүү вэ? [Хариу](ans-1.qmd#h1-2-114){.ans-btn}
 
-[**1.2.115.**]{#p1-2-115} Квадрат биш матрицын элементүүдийн гүйцээлт минорыг бодож болох уу?
+[**1.2.115.**]{#p1-2-115} Квадрат биш матрицын элементүүдийн гүйцээлт минорыг бодож болох уу? [Хариу](ans-1.qmd#h1-2-115){.ans-btn}
 
-[**1.2.116.**]{#p1-2-116} 3-р эрэмбийн тодорхойлогчийн мөрүүдийг дараах байдлаар сэлгэвэл тодорхойлогч хэрхэн өөрчлөгдөх вэ: нэгдүгээрийг хоёрдугаарын, хоёрдугаарыг гуравдугаарын, гуравдугаарыг нэгдүгээрийн оронд?
+[**1.2.116.**]{#p1-2-116} 3-р эрэмбийн тодорхойлогчийн мөрүүдийг дараах байдлаар сэлгэвэл тодорхойлогч хэрхэн өөрчлөгдөх вэ: нэгдүгээрийг хоёрдугаарын, хоёрдугаарыг гуравдугаарын, гуравдугаарыг нэгдүгээрийн оронд? [Хариу](ans-1.qmd#h1-2-116){.ans-btn}
 
-[**1.2.117.**]{#p1-2-117} $n$-р эрэмбийн тодорхойлогчийн мөрүүдийг дараах байдлаар сэлгэвэл тодорхойлогч хэрхэн өөрчлөгдөх вэ: нэгдүгээрийг хоёрдугаарын, хоёрдугаарыг гуравдугаарын, …, $(n-1)$-рийг $n$-рийн, $n$-рийг нэгдүгээрийн оронд?
+[**1.2.117.**]{#p1-2-117} $n$-р эрэмбийн тодорхойлогчийн мөрүүдийг дараах байдлаар сэлгэвэл тодорхойлогч хэрхэн өөрчлөгдөх вэ: нэгдүгээрийг хоёрдугаарын, хоёрдугаарыг гуравдугаарын, …, $(n-1)$-рийг $n$-рийн, $n$-рийг нэгдүгээрийн оронд? [Хариу](ans-1.qmd#h1-2-117){.ans-btn}
 
-[**1.2.118.**]{#p1-2-118} $n$-р эрэмбийн квадрат матриц нийт хэдэн минортой вэ?
+[**1.2.118.**]{#p1-2-118} $n$-р эрэмбийн квадрат матриц нийт хэдэн минортой вэ? [Хариу](ans-1.qmd#h1-2-118){.ans-btn}
 
-[**1.2.119.**]{#p1-2-119} $m\times n$ хэмжээст матриц нийт хэдэн минортой вэ?
+[**1.2.119.**]{#p1-2-119} $m\times n$ хэмжээст матриц нийт хэдэн минортой вэ? [Хариу](ans-1.qmd#h1-2-119){.ans-btn}
 
-[**1.2.120.**]{#p1-2-120} Ямар нэг тэг биш $A=(a_{ij})$ матрицын бүх алгебрын гүйцээлт нь харгалзах миноруудтайгаа тэнцүү ($A_{ij}=M_{ij}$) байж болох уу?
+[**1.2.120.**]{#p1-2-120} Ямар нэг тэг биш $A=(a_{ij})$ матрицын бүх алгебрын гүйцээлт нь харгалзах миноруудтайгаа тэнцүү ($A_{ij}=M_{ij}$) байж болох уу? [Хариу](ans-1.qmd#h1-2-120){.ans-btn}
 
-[**1.2.121.**]{#p1-2-121} Ямар нэг тэг биш $A=(a_{ij})$ матрицын бүх алгебрын гүйцээлт нь харгалзах элементүүдтэйгээ тэнцүү ($A_{ij}=a_{ij}$) байж болох уу?
+[**1.2.121.**]{#p1-2-121} Ямар нэг тэг биш $A=(a_{ij})$ матрицын бүх алгебрын гүйцээлт нь харгалзах элементүүдтэйгээ тэнцүү ($A_{ij}=a_{ij}$) байж болох уу? [Хариу](ans-1.qmd#h1-2-121){.ans-btn}
 
 [**1.2.122.**]{#p1-2-122} Тодорхойлогчийг гурвалжин хэлбэрт шилжүүлж бод:
 $$
 \begin{vmatrix}1 & x & x^2 & x^3 & \dots & x^n \\ a_{11} & 1 & x & x^2 & \dots & x^{n-1} \\ a_{21} & a_{22} & 1 & x & \dots & x^{n-2} \\ \vdots & \vdots & \vdots & \vdots & \ddots & \vdots \\ a_{n1} & a_{n2} & a_{n3} & a_{n4} & \dots & 1\end{vmatrix}.
-$$
+$$ [Хариу](ans-1.qmd#h1-2-122){.ans-btn}
 
-[**1.2.123\*.**]{#p1-2-123} $n$-р эрэмбийн квадрат матриц $A=(a_{ij})$ өгөгдөв. $a_{11}\cdot A_{21}+a_{12}\cdot A_{22}+\dots+a_{1\,n-1}\cdot A_{2\,n-1}+a_{1n}\cdot A_{2n}$ нийлбэр юутай тэнцүү вэ?
+[**1.2.123\*.**]{#p1-2-123} $n$-р эрэмбийн квадрат матриц $A=(a_{ij})$ өгөгдөв. $a_{11}\cdot A_{21}+a_{12}\cdot A_{22}+\dots+a_{1\,n-1}\cdot A_{2\,n-1}+a_{1n}\cdot A_{2n}$ нийлбэр юутай тэнцүү вэ? [Хариу](ans-1.qmd#h1-2-123){.ans-btn}
 
-[**1.2.124\*.**]{#p1-2-124} 3-р эрэмбийн тодорхойлогчийн бүх элемент $\pm1$-тэй тэнцүү бол тодорхойлогчийн утга тэгш тоо болохыг батал.[^p124]
+[**1.2.124\*.**]{#p1-2-124} 3-р эрэмбийн тодорхойлогчийн бүх элемент $\pm1$-тэй тэнцүү бол тодорхойлогчийн утга тэгш тоо болохыг батал.[^p124] [Хариу](ans-1.qmd#h1-2-124){.ans-btn}
 
-[**1.2.125\*.**]{#p1-2-125} $a,b,c$ нь бодит тоо бол $\begin{vmatrix}a-x & b \\ b & c-x\end{vmatrix}=0$ тэгшитгэл бодит язгууртай болохыг батал.
+[**1.2.125\*.**]{#p1-2-125} $a,b,c$ нь бодит тоо бол $\begin{vmatrix}a-x & b \\ b & c-x\end{vmatrix}=0$ тэгшитгэл бодит язгууртай болохыг батал. [Хариу](ans-1.qmd#h1-2-125){.ans-btn}
 
-[**1.2.126\*.**]{#p1-2-126} 255, 391, 578 тоонууд 17-д хуваагдана. $\begin{vmatrix}2 & 5 & 5 \\ 3 & 9 & 1 \\ 5 & 7 & 8\end{vmatrix}$ тодорхойлогчийн утгыг бодолгүйгээр мөн 17-д хуваагддагийг батал.
+[**1.2.126\*.**]{#p1-2-126} 255, 391, 578 тоонууд 17-д хуваагдана. $\begin{vmatrix}2 & 5 & 5 \\ 3 & 9 & 1 \\ 5 & 7 & 8\end{vmatrix}$ тодорхойлогчийн утгыг бодолгүйгээр мөн 17-д хуваагддагийг батал. [Хариу](ans-1.qmd#h1-2-126){.ans-btn}
 
-[**1.2.127\*.**]{#p1-2-127} Матрицын бүх элемент дээр нэг ижил тоо нэмэхэд матрицын элементүүдийн бүх алгебрын гүйцээлтийн нийлбэр хэрхэн өөрчлөгдөх вэ?
+[**1.2.127\*.**]{#p1-2-127} Матрицын бүх элемент дээр нэг ижил тоо нэмэхэд матрицын элементүүдийн бүх алгебрын гүйцээлтийн нийлбэр хэрхэн өөрчлөгдөх вэ? [Хариу](ans-1.qmd#h1-2-127){.ans-btn}
 
 [**1.2.128\*.**]{#p1-2-128} $n$-р эрэмбийн тодорхойлогчийг рекуррент харьцааны аргаар бод:
 $$
 \begin{vmatrix}1 & 2 & 0 & 0 & 0 & \dots & 0 & 0 \\ 3 & 4 & 3 & 0 & 0 & \dots & 0 & 0 \\ 0 & 2 & 5 & 3 & 0 & \dots & 0 & 0 \\ 0 & 0 & 2 & 5 & 3 & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 0 & 0 & 0 & 0 & 0 & \dots & 5 & 3 \\ 0 & 0 & 0 & 0 & 0 & \dots & 2 & 5\end{vmatrix}.
-$$
+$$ [Хариу](ans-1.qmd#h1-2-128){.ans-btn}
 
 [^p124]: Эх номын 35-р хуудсанд «бүх элемент 1-тэй тэнцүү» гэжээ. Тэгвэл тодорхойлогч шууд 0 болно. Хариу дахь «2-р эрэмбийн минор $-2$, $0$, $2$ утгын аль нэгийг авна» гэсэн заавраас үзвэл $\pm1$ байх ёстой тул зассан.

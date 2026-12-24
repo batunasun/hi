@@ -99,17 +99,17 @@ $$
 
 *$\bar F$ вектор орны дивергенц ба роторыг бод:*
 
-[**16.2.2.**]{#p16-2-2} $\bar F=\bar c$, энд $\bar c$ нь тогтмол вектор.
+[**16.2.2.**]{#p16-2-2} $\bar F=\bar c$, энд $\bar c$ нь тогтмол вектор. [Хариу](ans-16.qmd#h16-2-2){.ans-btn}
 
-[**16.2.3.**]{#p16-2-3} $\bar F=\bar r$, энд $\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k$.
+[**16.2.3.**]{#p16-2-3} $\bar F=\bar r$, энд $\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k$. [Хариу](ans-16.qmd#h16-2-3){.ans-btn}
 
-[**16.2.4.**]{#p16-2-4} $\bar F(yz,xz,xy)$.
+[**16.2.4.**]{#p16-2-4} $\bar F(yz,xz,xy)$. [Хариу](ans-16.qmd#h16-2-4){.ans-btn}
 
-[**16.2.5.**]{#p16-2-5} $\bar F\left(\dfrac12(y^2+z^2),\dfrac12(z^2+x^2),\dfrac12(x^2+y^2)\right)$.
+[**16.2.5.**]{#p16-2-5} $\bar F\left(\dfrac12(y^2+z^2),\dfrac12(z^2+x^2),\dfrac12(x^2+y^2)\right)$. [Хариу](ans-16.qmd#h16-2-5){.ans-btn}
 
-[**16.2.6.**]{#p16-2-6} $\bar F=x^2y\cdot\bar i+y^2z\cdot\bar j+z^2x\cdot\bar k$.
+[**16.2.6.**]{#p16-2-6} $\bar F=x^2y\cdot\bar i+y^2z\cdot\bar j+z^2x\cdot\bar k$. [Хариу](ans-16.qmd#h16-2-6){.ans-btn}
 
-[**16.2.7.**]{#p16-2-7} $U=U(x,y,z)$ скаляр орны градиентын дивергенц ба роторыг бод.
+[**16.2.7.**]{#p16-2-7} $U=U(x,y,z)$ скаляр орны градиентын дивергенц ба роторыг бод. [Хариу](ans-16.qmd#h16-2-7){.ans-btn}
 
 ::: {#p16-2-8 .book-example}
 **16.2.8.** $\operatorname{div}\dfrac{\bar r}r$-ийг бод, энд $\bar r(x,y,z)$, $r=|\bar r|$.
@@ -132,9 +132,9 @@ $$
 
 :::
 
-[**16.2.9.**]{#p16-2-9} $\operatorname{div}(r\cdot\bar r)$-ийг бод.
+[**16.2.9.**]{#p16-2-9} $\operatorname{div}(r\cdot\bar r)$-ийг бод. [Хариу](ans-16.qmd#h16-2-9){.ans-btn}
 
-[**16.2.10.**]{#p16-2-10} $\operatorname{div}(f(r)\cdot\bar r)$-ийг бод.
+[**16.2.10.**]{#p16-2-10} $\operatorname{div}(f(r)\cdot\bar r)$-ийг бод. [Хариу](ans-16.qmd#h16-2-10){.ans-btn}
 
 ::: {#p16-2-11 .book-example}
 **16.2.11.** $\operatorname{div}(f\cdot\bar F)=\overrightarrow{\operatorname{grad}}\, f\cdot\bar F+f\cdot\operatorname{div}\bar F$ тэнцэтгэлийг батал.
@@ -157,7 +157,7 @@ $$
 
 [**16.2.13.**]{#p16-2-13} $\operatorname{div}(U\cdot\bar c)=\overrightarrow{\operatorname{grad}}\, U\cdot\bar c$ тэнцэтгэлийг батал, энд $\bar c$ нь тогтмол вектор.
 
-[**16.2.14.**]{#p16-2-14} $\operatorname{div}(U\cdot\overrightarrow{\operatorname{grad}}\, V)$-г бод.
+[**16.2.14.**]{#p16-2-14} $\operatorname{div}(U\cdot\overrightarrow{\operatorname{grad}}\, V)$-г бод. [Хариу](ans-16.qmd#h16-2-14){.ans-btn}
 
 [**16.2.15.**]{#p16-2-15} $\operatorname{div}(\bar F_1\times\bar F_2)=\bar F_2\cdot\operatorname{rot}\bar F_1-\bar F_1\cdot\operatorname{rot}\bar F_2$ тэнцэтгэлийг батал.
 
@@ -185,11 +185,11 @@ $$
 
 [**16.2.18.**]{#p16-2-18} $\operatorname{div}(\operatorname{rot}\bar F)=0$ болохыг батал.
 
-[**16.2.19.**]{#p16-2-19} $\bar F=r\cdot\bar c$ вектор орны роторыг бод, энд $\bar c$ нь тогтмол вектор, $r$ нь $\bar r$ радиус-векторын модуль.
+[**16.2.19.**]{#p16-2-19} $\bar F=r\cdot\bar c$ вектор орны роторыг бод, энд $\bar c$ нь тогтмол вектор, $r$ нь $\bar r$ радиус-векторын модуль. [Хариу](ans-16.qmd#h16-2-19){.ans-btn}
 
-[**16.2.20.**]{#p16-2-20} $\bar F(xy,yz,zx)$ вектор орны хувьд $\operatorname{rot}(\operatorname{rot}\bar F)$-ийг бод.
+[**16.2.20.**]{#p16-2-20} $\bar F(xy,yz,zx)$ вектор орны хувьд $\operatorname{rot}(\operatorname{rot}\bar F)$-ийг бод. [Хариу](ans-16.qmd#h16-2-20){.ans-btn}
 
-[**16.2.21.**]{#p16-2-21} $\bar F(xyz^2,xy-z,zx^2)$ бол $\overrightarrow{\operatorname{grad}}\,(\operatorname{div}\bar F)$-ийг ол.
+[**16.2.21.**]{#p16-2-21} $\bar F(xyz^2,xy-z,zx^2)$ бол $\overrightarrow{\operatorname{grad}}\,(\operatorname{div}\bar F)$-ийг ол. [Хариу](ans-16.qmd#h16-2-21){.ans-btn}
 
 ::: {#p16-2-22 .book-example}
 **16.2.22.** $\nabla$ (набла) операторын тусламжтайгаар дараах вектор орнуудыг бич:
@@ -212,23 +212,23 @@ $$
 а) $\operatorname{div}(\overrightarrow{\operatorname{grad}}\, U)$;
 б) $\operatorname{div}(\operatorname{rot}\bar F)$;
 в) $\operatorname{rot}(\operatorname{rot}\bar F)$;
-г) $\operatorname{rot}(\overrightarrow{\operatorname{grad}}\,(\operatorname{div}\bar F))$.
+г) $\operatorname{rot}(\overrightarrow{\operatorname{grad}}\,(\operatorname{div}\bar F))$. [Хариу](ans-16.qmd#h16-2-23){.ans-btn}
 
 [**16.2.24.**]{#p16-2-24} Дараах тэнцэтгэлүүдийг батал:
 а) $\nabla\times(\nabla U)=0$;
 б) $\nabla\cdot(\nabla\times\bar F)=0$;
-в) $\nabla\cdot(\nabla U)=\nabla^2U\equiv\Delta U$.
+в) $\nabla\cdot(\nabla U)=\nabla^2U\equiv\Delta U$. [Хариу](ans-16.qmd#h16-2-24){.ans-btn}
 
 [**16.2.25.**]{#p16-2-25} Гамильтоны операторын шугаман чанаруудыг батал:
 а) $\nabla(C_1U_1+C_2U_2)=C_1\cdot\nabla U_1+C_2\cdot\nabla U_2$;
 б) $\nabla\cdot(C_1\bar F_1+C_2\bar F_2)=C_1(\nabla\cdot\bar F_1)+C_2(\nabla\cdot\bar F_2)$;
-в) $\nabla\times(C_1\bar F_1+C_2\bar F_2)=C_1(\nabla\times\bar F_1)+C_2(\nabla\times\bar F_2)$, энд $C_1$, $C_2$ нь дурын тогтмол, $U_1$, $U_2$ нь скаляр орон, $\bar F_1$, $\bar F_2$ нь вектор орон.
+в) $\nabla\times(C_1\bar F_1+C_2\bar F_2)=C_1(\nabla\times\bar F_1)+C_2(\nabla\times\bar F_2)$, энд $C_1$, $C_2$ нь дурын тогтмол, $U_1$, $U_2$ нь скаляр орон, $\bar F_1$, $\bar F_2$ нь вектор орон. [Хариу](ans-16.qmd#h16-2-25){.ans-btn}
 
 [**16.2.26.**]{#p16-2-26} Тэнцэтгэлүүдийг батал ($U$, $V$ нь скаляр орон, $\bar F$, $\bar F_1$, $\bar F_2$ нь вектор орон):
 а) $\nabla(U\cdot V)=U\nabla V+V\nabla U$;
 б) $\nabla\cdot(U\cdot\bar F)=U(\nabla\cdot\bar F)+(\nabla U)\cdot\bar F$;
 в) $\nabla\cdot(\bar F_1\times\bar F_2)=\bar F_2\cdot(\nabla\times\bar F_1)-\bar F_1\cdot(\nabla\times\bar F_2)$;[^s16b]
-г) $\nabla\times(U\bar F)=U(\nabla\times\bar F)+(\nabla U)\times\bar F$.
+г) $\nabla\times(U\bar F)=U(\nabla\times\bar F)+(\nabla U)\times\bar F$. [Хариу](ans-16.qmd#h16-2-26){.ans-btn}
 
 ## Нэмэлт бодлого {.unnumbered}
 
@@ -238,37 +238,37 @@ $$
 
 *$\bar F$ вектор орны дивергенц ба роторыг бод:*
 
-[**16.2.27.**]{#p16-2-27} $\bar F=y\cdot\bar i+z\cdot\bar j+x\cdot\bar k$.
+[**16.2.27.**]{#p16-2-27} $\bar F=y\cdot\bar i+z\cdot\bar j+x\cdot\bar k$. [Хариу](ans-16.qmd#h16-2-27){.ans-btn}
 
-[**16.2.28.**]{#p16-2-28} $\bar F=xy\cdot\bar i+yz\cdot\bar j+zx\cdot\bar k$.
+[**16.2.28.**]{#p16-2-28} $\bar F=xy\cdot\bar i+yz\cdot\bar j+zx\cdot\bar k$. [Хариу](ans-16.qmd#h16-2-28){.ans-btn}
 
-[**16.2.29.**]{#p16-2-29} $\bar F=(x^3+y^2+z)\cdot\bar i+(y^3+z^2+x)\cdot\bar j+(z^3+x^2+y)\cdot\bar k$.
+[**16.2.29.**]{#p16-2-29} $\bar F=(x^3+y^2+z)\cdot\bar i+(y^3+z^2+x)\cdot\bar j+(z^3+x^2+y)\cdot\bar k$. [Хариу](ans-16.qmd#h16-2-29){.ans-btn}
 
-[**16.2.30.**]{#p16-2-30} $\bar F=\dfrac{zy}x\cdot\bar i+\dfrac{xz}y\cdot\bar j+\dfrac{xy}z\cdot\bar k$.
+[**16.2.30.**]{#p16-2-30} $\bar F=\dfrac{zy}x\cdot\bar i+\dfrac{xz}y\cdot\bar j+\dfrac{xy}z\cdot\bar k$. [Хариу](ans-16.qmd#h16-2-30){.ans-btn}
 
-[**16.2.31.**]{#p16-2-31} $\bar F_1(x^2y,y^2z,z^2x)$ ба $\bar F_2(z,x,y)$ вектор орнуудын роторуудын $M_0(1,1,1)$ цэг дээрх хоорондох өнцгийг ол.
+[**16.2.31.**]{#p16-2-31} $\bar F_1(x^2y,y^2z,z^2x)$ ба $\bar F_2(z,x,y)$ вектор орнуудын роторуудын $M_0(1,1,1)$ цэг дээрх хоорондох өнцгийг ол. [Хариу](ans-16.qmd#h16-2-31){.ans-btn}
 
-[**16.2.32.**]{#p16-2-32} $\bar F(x-z^2,yz,x^2+y^2)$ вектор орны роторын $M(1,2,-1)$ цэг дээрх уртыг ол.
+[**16.2.32.**]{#p16-2-32} $\bar F(x-z^2,yz,x^2+y^2)$ вектор орны роторын $M(1,2,-1)$ цэг дээрх уртыг ол. [Хариу](ans-16.qmd#h16-2-32){.ans-btn}
 
-[**16.2.33.**]{#p16-2-33} Огторгуйн ямар цэгүүдэд $\bar F(y^2+z^2,z^2+x^2,x^2+y^2)$ вектор орны ротор $Ox$ тэнхлэгт перпендикуляр байх вэ?
+[**16.2.33.**]{#p16-2-33} Огторгуйн ямар цэгүүдэд $\bar F(y^2+z^2,z^2+x^2,x^2+y^2)$ вектор орны ротор $Ox$ тэнхлэгт перпендикуляр байх вэ? [Хариу](ans-16.qmd#h16-2-33){.ans-btn}
 
-[**16.2.34.**]{#p16-2-34} Огторгуйн ямар цэгүүдэд $\bar F(x^2y,y^2z,z^2x)$ вектор орны ротор $x+y+z=2$ хавтгайд перпендикуляр байх вэ?
+[**16.2.34.**]{#p16-2-34} Огторгуйн ямар цэгүүдэд $\bar F(x^2y,y^2z,z^2x)$ вектор орны ротор $x+y+z=2$ хавтгайд перпендикуляр байх вэ? [Хариу](ans-16.qmd#h16-2-34){.ans-btn}
 
-[**16.2.35.**]{#p16-2-35} Огторгуйн ямар цэгүүдэд $\bar F_1(xy,yz,zx)$ ба $\bar F_2(z,x,y)$ вектор орнуудын роторууд коллинеар байх вэ?
+[**16.2.35.**]{#p16-2-35} Огторгуйн ямар цэгүүдэд $\bar F_1(xy,yz,zx)$ ба $\bar F_2(z,x,y)$ вектор орнуудын роторууд коллинеар байх вэ? [Хариу](ans-16.qmd#h16-2-35){.ans-btn}
 
 *Дараах бодлогуудад $\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k$, $r=|\bar r|$:*
 
-[**16.2.36.**]{#p16-2-36} $\operatorname{div}(\bar c\times\bar r)$-ийг бод, энд $\bar c$ нь тогтмол вектор.
+[**16.2.36.**]{#p16-2-36} $\operatorname{div}(\bar c\times\bar r)$-ийг бод, энд $\bar c$ нь тогтмол вектор. [Хариу](ans-16.qmd#h16-2-36){.ans-btn}
 
-[**16.2.37.**]{#p16-2-37} $\operatorname{div}\bar b(\bar r\cdot\bar a)$-г бод, энд $\bar a$, $\bar b$ нь тогтмол векторууд.
+[**16.2.37.**]{#p16-2-37} $\operatorname{div}\bar b(\bar r\cdot\bar a)$-г бод, энд $\bar a$, $\bar b$ нь тогтмол векторууд. [Хариу](ans-16.qmd#h16-2-37){.ans-btn}
 
-[**16.2.38.**]{#p16-2-38} $\operatorname{div}\bar r(\bar r\cdot\bar a)$-г бод, энд $\bar a$ нь тогтмол вектор.
+[**16.2.38.**]{#p16-2-38} $\operatorname{div}\bar r(\bar r\cdot\bar a)$-г бод, энд $\bar a$ нь тогтмол вектор. [Хариу](ans-16.qmd#h16-2-38){.ans-btn}
 
-[**16.2.39.**]{#p16-2-39} $\operatorname{rot}(\bar c\times\bar r)$-ийг бод, энд $\bar c$ нь тогтмол вектор.
+[**16.2.39.**]{#p16-2-39} $\operatorname{rot}(\bar c\times\bar r)$-ийг бод, энд $\bar c$ нь тогтмол вектор. [Хариу](ans-16.qmd#h16-2-39){.ans-btn}
 
-[**16.2.40.**]{#p16-2-40} $\operatorname{rot}\bar r(\bar r\cdot\bar a)$-г бод, энд $\bar a$ нь тогтмол вектор.
+[**16.2.40.**]{#p16-2-40} $\operatorname{rot}\bar r(\bar r\cdot\bar a)$-г бод, энд $\bar a$ нь тогтмол вектор. [Хариу](ans-16.qmd#h16-2-40){.ans-btn}
 
-[**16.2.41.**]{#p16-2-41} $\operatorname{rot}\bar b(\bar r\cdot\bar a)$-г бод, энд $\bar a$, $\bar b$ нь тогтмол векторууд.
+[**16.2.41.**]{#p16-2-41} $\operatorname{rot}\bar b(\bar r\cdot\bar a)$-г бод, энд $\bar a$, $\bar b$ нь тогтмол векторууд. [Хариу](ans-16.qmd#h16-2-41){.ans-btn}
 
 [**16.2.42.**]{#p16-2-42} Лапласын операторын чанаруудыг батал:
 а) $\Delta(C_1U_1+C_2U_2)=C_1\Delta U_1+C_2\Delta U_2$;
@@ -282,18 +282,18 @@ $$
 
 *Дараах бодлогуудад $\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k$, $r=|\bar r|$:*
 
-[**16.2.43.**]{#p16-2-43} $\bar F=f(r)\cdot\bar c$ вектор орны дивергенц ба роторыг бод, энд $\bar c$ нь тогтмол вектор.
+[**16.2.43.**]{#p16-2-43} $\bar F=f(r)\cdot\bar c$ вектор орны дивергенц ба роторыг бод, энд $\bar c$ нь тогтмол вектор. [Хариу](ans-16.qmd#h16-2-43){.ans-btn}
 
-[**16.2.44.**]{#p16-2-44} $\operatorname{div}(f(r)\cdot\bar r)=0$ бол $f(r)=\dfrac k{r^3}$ болохыг батал.
+[**16.2.44.**]{#p16-2-44} $\operatorname{div}(f(r)\cdot\bar r)=0$ бол $f(r)=\dfrac k{r^3}$ болохыг батал. [Хариу](ans-16.qmd#h16-2-44){.ans-btn}
 
-[**16.2.45.**]{#p16-2-45} $\operatorname{div}(\overrightarrow{\operatorname{grad}}\, f(r))$-ийг бод. $\operatorname{div}(\overrightarrow{\operatorname{grad}}\, f(r))=0$ байхын тулд $f(r)$ функц ямар байх ёстой вэ?
+[**16.2.45.**]{#p16-2-45} $\operatorname{div}(\overrightarrow{\operatorname{grad}}\, f(r))$-ийг бод. $\operatorname{div}(\overrightarrow{\operatorname{grad}}\, f(r))=0$ байхын тулд $f(r)$ функц ямар байх ёстой вэ? [Хариу](ans-16.qmd#h16-2-45){.ans-btn}
 
-[**16.2.46.**]{#p16-2-46} $\operatorname{rot}[\bar c\times f(r)\cdot\bar r]$-ийг бод, энд $\bar c$ нь тогтмол вектор.
+[**16.2.46.**]{#p16-2-46} $\operatorname{rot}[\bar c\times f(r)\cdot\bar r]$-ийг бод, энд $\bar c$ нь тогтмол вектор. [Хариу](ans-16.qmd#h16-2-46){.ans-btn}
 
 [**16.2.47.**]{#p16-2-47} $\overrightarrow{\operatorname{grad}}\,(\operatorname{div}\bar F)=\nabla^2\bar F+\nabla\times(\nabla\times\bar F)$ тэнцэтгэлийг батал.
 
 [**16.2.48.**]{#p16-2-48} $\operatorname{rot}(\operatorname{rot}\bar F)=\nabla(\nabla\cdot\bar F)-\nabla^2\bar F$ тэнцэтгэлийг батал.
 
-[**16.2.49.**]{#p16-2-49} $\bar F$ вектор орон $\bar F=\bar c\cdot\ln r$ тэнцэтгэлээр өгөгджээ, энд $r$ нь цэгийн радиус-векторын модуль. $\nabla\cdot\bar F$, $\nabla\times\bar F$, $\nabla^2\bar F$-ийг ол.
+[**16.2.49.**]{#p16-2-49} $\bar F$ вектор орон $\bar F=\bar c\cdot\ln r$ тэнцэтгэлээр өгөгджээ, энд $r$ нь цэгийн радиус-векторын модуль. $\nabla\cdot\bar F$, $\nabla\times\bar F$, $\nabla^2\bar F$-ийг ол. [Хариу](ans-16.qmd#h16-2-49){.ans-btn}
 
 [^s16b]: Эх номын (2-р курс) 246-р хуудсанд энэ бодлогын б), в)-ийн зүүн талд $\nabla$-ийн ард скаляр үржвэрийн цэг дутуу, в)-ийн баруун талын хоёр дахь нэмэгдэхүүн «$+$» тэмдэгтэй хэвлэгджээ (16.2.15 бодлоготой харьцуул). 16.2.49 бодлогод ч (247-р хуудас) $\nabla\cdot\bar F$-ийн цэг дутуу.

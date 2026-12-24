@@ -241,5 +241,10 @@ format:
     include-in-header:
       text: |
         <meta name="robots" content="noindex, nofollow">
+        <script>
+        // Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+        window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+          menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+        </script>
     # Холбоос дээр хулгана аваачихад агуулгыг харуулах цонх
     include-after-body: xref-hover.html

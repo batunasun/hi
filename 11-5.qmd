@@ -177,39 +177,39 @@ $$
 
 *Дараах функцийн шаардсан тухайн уламжлал эсвэл дифференциалыг ол:*
 
-[**11.5.7.**]{#p11-5-7} $z=\sin x\sin y$, $d^2z$.
+[**11.5.7.**]{#p11-5-7} $z=\sin x\sin y$, $d^2z$. [Хариу](ans-11.qmd#h11-5-7){.ans-btn}
 
-[**11.5.8.**]{#p11-5-8} $z=4x^3+3x^2y+3xy^2-y^3$, $\dfrac{\partial ^2z}{\partial x^2}$.
+[**11.5.8.**]{#p11-5-8} $z=4x^3+3x^2y+3xy^2-y^3$, $\dfrac{\partial ^2z}{\partial x^2}$. [Хариу](ans-11.qmd#h11-5-8){.ans-btn}
 
-[**11.5.9.**]{#p11-5-9} $z=xy+\sin(x+y)$, $\dfrac{\partial ^2z}{\partial x^2}$.
+[**11.5.9.**]{#p11-5-9} $z=xy+\sin(x+y)$, $\dfrac{\partial ^2z}{\partial x^2}$. [Хариу](ans-11.qmd#h11-5-9){.ans-btn}
 
-[**11.5.10.**]{#p11-5-10} $z=\ln\operatorname{tg}(x+y)$, $\dfrac{\partial ^2z}{\partial x\partial y}$.
+[**11.5.10.**]{#p11-5-10} $z=\ln\operatorname{tg}(x+y)$, $\dfrac{\partial ^2z}{\partial x\partial y}$. [Хариу](ans-11.qmd#h11-5-10){.ans-btn}
 
-[**11.5.11.**]{#p11-5-11} $z=\operatorname{arctg}\dfrac{x+y}{1-xy}$, $\dfrac{\partial ^2z}{\partial x\partial y}$.
+[**11.5.11.**]{#p11-5-11} $z=\operatorname{arctg}\dfrac{x+y}{1-xy}$, $\dfrac{\partial ^2z}{\partial x\partial y}$. [Хариу](ans-11.qmd#h11-5-11){.ans-btn}
 
-[**11.5.12.**]{#p11-5-12} $z=x^2\ln(x+y)$, $\dfrac{\partial ^2z}{\partial x\partial y}$.
+[**11.5.12.**]{#p11-5-12} $z=x^2\ln(x+y)$, $\dfrac{\partial ^2z}{\partial x\partial y}$. [Хариу](ans-11.qmd#h11-5-12){.ans-btn}
 
-[**11.5.13.**]{#p11-5-13} $z=x\sin xy+y\cos xy$, $\dfrac{\partial ^2z}{\partial x^2}$.
+[**11.5.13.**]{#p11-5-13} $z=x\sin xy+y\cos xy$, $\dfrac{\partial ^2z}{\partial x^2}$. [Хариу](ans-11.qmd#h11-5-13){.ans-btn}
 
-[**11.5.14.**]{#p11-5-14} $z=\sin(x+\cos y)$, $\dfrac{\partial ^3z}{\partial x^2\partial y}$.
+[**11.5.14.**]{#p11-5-14} $z=\sin(x+\cos y)$, $\dfrac{\partial ^3z}{\partial x^2\partial y}$. [Хариу](ans-11.qmd#h11-5-14){.ans-btn}
 
-[**11.5.15.**]{#p11-5-15} $z=\ln\sqrt{x^2+y^2}$, $d^2z$.
+[**11.5.15.**]{#p11-5-15} $z=\ln\sqrt{x^2+y^2}$, $d^2z$. [Хариу](ans-11.qmd#h11-5-15){.ans-btn}
 
-[**11.5.16.**]{#p11-5-16} $z=\cos(x+y)$, $d^2z$.
+[**11.5.16.**]{#p11-5-16} $z=\cos(x+y)$, $d^2z$. [Хариу](ans-11.qmd#h11-5-16){.ans-btn}
 
 *Дараах функцийн $dz$ ба $d^2z$-ийг ол:*
 
-[**11.5.17.**]{#p11-5-17} $z=x^2y-xy^2+7$.
+[**11.5.17.**]{#p11-5-17} $z=x^2y-xy^2+7$. [Хариу](ans-11.qmd#h11-5-17){.ans-btn}
 
-[**11.5.18.**]{#p11-5-18} $z=xy-\dfrac yx$.
+[**11.5.18.**]{#p11-5-18} $z=xy-\dfrac yx$. [Хариу](ans-11.qmd#h11-5-18){.ans-btn}
 
-[**11.5.19.**]{#p11-5-19} $z=(x^2+y^2)^3$.
+[**11.5.19.**]{#p11-5-19} $z=(x^2+y^2)^3$. [Хариу](ans-11.qmd#h11-5-19){.ans-btn}
 
-[**11.5.20.**]{#p11-5-20} $z=(\sin x)^{\cos y}$.
+[**11.5.20.**]{#p11-5-20} $z=(\sin x)^{\cos y}$. [Хариу](ans-11.qmd#h11-5-20){.ans-btn}
 
-[**11.5.21.**]{#p11-5-21} $z=x-3\sin y$.
+[**11.5.21.**]{#p11-5-21} $z=x-3\sin y$. [Хариу](ans-11.qmd#h11-5-21){.ans-btn}
 
-[**11.5.22.**]{#p11-5-22} $z=\ln\sqrt{x^2+y}$.
+[**11.5.22.**]{#p11-5-22} $z=\ln\sqrt{x^2+y}$. [Хариу](ans-11.qmd#h11-5-22){.ans-btn}
 
 ::: {#p11-5-23 .book-example}
 **11.5.23.** $x^3y^2-xy^5+5x-y=0$ тэгшитгэлээр далд тодорхойлогдсон $y(x)$ функцийн $y'''(0)$-ийг ол.
@@ -263,17 +263,17 @@ $$
 
 :::
 
-[**11.5.25.**]{#p11-5-25} $x^2-xy+2y^2+x-y=1$ тэгшитгэлээр далд өгөгдсөн $y=y(x)$ функцийн хувьд $y(0)=1$ бол $x=0$ үеийн $y'$, $y''$, $y'''$-ийг ол.
+[**11.5.25.**]{#p11-5-25} $x^2-xy+2y^2+x-y=1$ тэгшитгэлээр далд өгөгдсөн $y=y(x)$ функцийн хувьд $y(0)=1$ бол $x=0$ үеийн $y'$, $y''$, $y'''$-ийг ол. [Хариу](ans-11.qmd#h11-5-25){.ans-btn}
 
-[**11.5.26.**]{#p11-5-26} $xz^5+y^3z-x^3=0$ тэгшитгэлээр тодорхойлогдсон $z(x;y)$ далд функцийн хувьд $z(1;0)=1$ бол $(1;0)$ цэг дээрх $d^2z$-ийг ол.
+[**11.5.26.**]{#p11-5-26} $xz^5+y^3z-x^3=0$ тэгшитгэлээр тодорхойлогдсон $z(x;y)$ далд функцийн хувьд $z(1;0)=1$ бол $(1;0)$ цэг дээрх $d^2z$-ийг ол. [Хариу](ans-11.qmd#h11-5-26){.ans-btn}
 
-[**11.5.27.**]{#p11-5-27} $x-yz+e^z=2$ тэгшитгэлээр тодорхойлогдсон $z(x;y)$ далд функцийн хувьд $z(1;2)=0$ бол $(1;2)$ цэг дээрх $d^2z$-ийг ол.
+[**11.5.27.**]{#p11-5-27} $x-yz+e^z=2$ тэгшитгэлээр тодорхойлогдсон $z(x;y)$ далд функцийн хувьд $z(1;2)=0$ бол $(1;2)$ цэг дээрх $d^2z$-ийг ол. [Хариу](ans-11.qmd#h11-5-27){.ans-btn}
 
-[**11.5.28.**]{#p11-5-28} $y(2)=1$ ба $x^2+y^2+\ln(x^2+y^2)=5+\ln5$ бол $y'(2)$, $y''(2)$-ыг ол.
+[**11.5.28.**]{#p11-5-28} $y(2)=1$ ба $x^2+y^2+\ln(x^2+y^2)=5+\ln5$ бол $y'(2)$, $y''(2)$-ыг ол. [Хариу](ans-11.qmd#h11-5-28){.ans-btn}
 
-[**11.5.29.**]{#p11-5-29} $x^2+yx+y^2=3$ бол $y'$, $y''$, $y'''$-ийг ол.
+[**11.5.29.**]{#p11-5-29} $x^2+yx+y^2=3$ бол $y'$, $y''$, $y'''$-ийг ол. [Хариу](ans-11.qmd#h11-5-29){.ans-btn}
 
-[**11.5.30.**]{#p11-5-30} $y^x=x^y$ бол $y'$ ба $y''$-ийг ол.
+[**11.5.30.**]{#p11-5-30} $y^x=x^y$ бол $y'$ ба $y''$-ийг ол. [Хариу](ans-11.qmd#h11-5-30){.ans-btn}
 
 ::: {#p11-5-31 .book-example}
 **11.5.31.** $y^2-3x^2+2x+3y-9=0$ бол $y'$ ба $y''$-ийг ол.
@@ -312,11 +312,11 @@ $$]{#e11-5-9}
 
 :::
 
-[**11.5.32.**]{#p11-5-32} $(xy-a)^2+(xy-b)^2=R^2$ өгөгдөв. $y(x)$ далд функцийн $y'$, $y''$-ийг ол.
+[**11.5.32.**]{#p11-5-32} $(xy-a)^2+(xy-b)^2=R^2$ өгөгдөв. $y(x)$ далд функцийн $y'$, $y''$-ийг ол. [Хариу](ans-11.qmd#h11-5-32){.ans-btn}
 
-[**11.5.33.**]{#p11-5-33} $x+y-e^{x+y}=0$ өгөгдөв. $y'(x)$, $y''(x)$-ийг ол.[^p492]
+[**11.5.33.**]{#p11-5-33} $x+y-e^{x+y}=0$ өгөгдөв. $y'(x)$, $y''(x)$-ийг ол.[^p492] [Хариу](ans-11.qmd#h11-5-33){.ans-btn}
 
-[**11.5.34.**]{#p11-5-34} $1+xy-\ln(e^{xy}+e^{-xy})=0$ өгөгдөв. $y'(x)$, $y''(x)$-ийг ол.
+[**11.5.34.**]{#p11-5-34} $1+xy-\ln(e^{xy}+e^{-xy})=0$ өгөгдөв. $y'(x)$, $y''(x)$-ийг ол. [Хариу](ans-11.qmd#h11-5-34){.ans-btn}
 
 [^p492]: Дурын бодит $t$-ийн хувьд $e^t>t$ тул энэ тэгшитгэл (эх номын 492-р хуудас) бодит шийдгүй. Хариу нь зөвхөн дифференциалчлах дүрмийг хэлбэрийн төдий хэрэглэсэн үр дүн.
 
@@ -401,13 +401,13 @@ $$
 
 *$z=z(x;y)$ нь дараах тэгшитгэлээр тодорхойлогдох далд функц бол $dz$ ба $d^2z$-ийг ол:*
 
-[**11.5.37.**]{#p11-5-37} $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1$.
+[**11.5.37.**]{#p11-5-37} $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1$. [Хариу](ans-11.qmd#h11-5-37){.ans-btn}
 
-[**11.5.38.**]{#p11-5-38} $xyz=x+y+z$.
+[**11.5.38.**]{#p11-5-38} $xyz=x+y+z$. [Хариу](ans-11.qmd#h11-5-38){.ans-btn}
 
-[**11.5.39.**]{#p11-5-39} $\dfrac xz=\ln\dfrac zy+1$.
+[**11.5.39.**]{#p11-5-39} $\dfrac xz=\ln\dfrac zy+1$. [Хариу](ans-11.qmd#h11-5-39){.ans-btn}
 
-[**11.5.40.**]{#p11-5-40} $x+\operatorname{arctg}\dfrac y{z-x}=z$.
+[**11.5.40.**]{#p11-5-40} $x+\operatorname{arctg}\dfrac y{z-x}=z$. [Хариу](ans-11.qmd#h11-5-40){.ans-btn}
 
 ## Нэмэлт бодлого {.unnumbered}
 
@@ -415,64 +415,64 @@ $$
 [Хариу →](ans-11.qmd#ans-11-5)
 :::
 
-[**11.5.41.**]{#p11-5-41} $z=\cos(ax+e^y)$ өгөгдөв. $\dfrac{\partial ^3z}{\partial x\partial y^2}$-ийг ол.
+[**11.5.41.**]{#p11-5-41} $z=\cos(ax+e^y)$ өгөгдөв. $\dfrac{\partial ^3z}{\partial x\partial y^2}$-ийг ол. [Хариу](ans-11.qmd#h11-5-41){.ans-btn}
 
-[**11.5.42.**]{#p11-5-42} $z=\dfrac{x^4-8xy^3}{x-2y}$ өгөгдөв. $\dfrac{\partial ^3z}{\partial x^2\partial y}$-ийг ол.
+[**11.5.42.**]{#p11-5-42} $z=\dfrac{x^4-8xy^3}{x-2y}$ өгөгдөв. $\dfrac{\partial ^3z}{\partial x^2\partial y}$-ийг ол. [Хариу](ans-11.qmd#h11-5-42){.ans-btn}
 
-[**11.5.43.**]{#p11-5-43} $u=x\ln(xy)$ өгөгдөв. $\dfrac{\partial ^3u}{\partial x^2\partial y}$-ийг ол.
+[**11.5.43.**]{#p11-5-43} $u=x\ln(xy)$ өгөгдөв. $\dfrac{\partial ^3u}{\partial x^2\partial y}$-ийг ол. [Хариу](ans-11.qmd#h11-5-43){.ans-btn}
 
-[**11.5.44.**]{#p11-5-44} $u=x^3\sin y+y^3\sin x$ өгөгдөв. $\dfrac{\partial ^6u}{\partial x^3\partial y^3}$-ийг ол.[^p493]
+[**11.5.44.**]{#p11-5-44} $u=x^3\sin y+y^3\sin x$ өгөгдөв. $\dfrac{\partial ^6u}{\partial x^3\partial y^3}$-ийг ол.[^p493] [Хариу](ans-11.qmd#h11-5-44){.ans-btn}
 
-[**11.5.45.**]{#p11-5-45} $u=e^{xyz}$ өгөгдөв. $\dfrac{\partial ^3u}{\partial x\partial y\partial z}$-ийг ол.
+[**11.5.45.**]{#p11-5-45} $u=e^{xyz}$ өгөгдөв. $\dfrac{\partial ^3u}{\partial x\partial y\partial z}$-ийг ол. [Хариу](ans-11.qmd#h11-5-45){.ans-btn}
 
-[**11.5.46.**]{#p11-5-46} $z=\ln\dfrac1{\sqrt{(x-u)^2+(y-v)^2}}$ өгөгдөв. $\dfrac{\partial ^4z}{\partial x\partial y\partial u\partial v}$-ийг ол.
+[**11.5.46.**]{#p11-5-46} $z=\ln\dfrac1{\sqrt{(x-u)^2+(y-v)^2}}$ өгөгдөв. $\dfrac{\partial ^4z}{\partial x\partial y\partial u\partial v}$-ийг ол. [Хариу](ans-11.qmd#h11-5-46){.ans-btn}
 
-[**11.5.47.**]{#p11-5-47} $u=(x-x_0)^p(y-y_0)^q$ өгөгдөв. $\dfrac{\partial ^{p+q}u}{\partial x^p\partial y^q}$-ийг ол.
+[**11.5.47.**]{#p11-5-47} $u=(x-x_0)^p(y-y_0)^q$ өгөгдөв. $\dfrac{\partial ^{p+q}u}{\partial x^p\partial y^q}$-ийг ол. [Хариу](ans-11.qmd#h11-5-47){.ans-btn}
 
-[**11.5.48.**]{#p11-5-48} $u=\dfrac{x+y}{x-y}$ өгөгдөв. $\dfrac{\partial ^{m+n}u}{\partial x^m\partial y^n}$-ийг ол.
+[**11.5.48.**]{#p11-5-48} $u=\dfrac{x+y}{x-y}$ өгөгдөв. $\dfrac{\partial ^{m+n}u}{\partial x^m\partial y^n}$-ийг ол. [Хариу](ans-11.qmd#h11-5-48){.ans-btn}
 
-[**11.5.49.**]{#p11-5-49} $u=(x^2+y^2)e^{x+y}$ өгөгдөв. $\dfrac{\partial ^{m+n}u}{\partial x^m\partial y^n}$-ийг ол.
+[**11.5.49.**]{#p11-5-49} $u=(x^2+y^2)e^{x+y}$ өгөгдөв. $\dfrac{\partial ^{m+n}u}{\partial x^m\partial y^n}$-ийг ол. [Хариу](ans-11.qmd#h11-5-49){.ans-btn}
 
-[**11.5.50.**]{#p11-5-50} $u=\operatorname{arctg}\dfrac{x+y+z-xyz}{1-xy-xz-yz}$ өгөгдөв. $\dfrac{\partial ^3u}{\partial x\partial y\partial z}$-ийг ол.
+[**11.5.50.**]{#p11-5-50} $u=\operatorname{arctg}\dfrac{x+y+z-xyz}{1-xy-xz-yz}$ өгөгдөв. $\dfrac{\partial ^3u}{\partial x\partial y\partial z}$-ийг ол. [Хариу](ans-11.qmd#h11-5-50){.ans-btn}
 
 [^p493]: Эх номын 493-р хуудсанд $\frac{\partial^3u}{\partial x\partial y\partial z}$ гэж хэвлэсэн боловч $u$ нь $z$-ээс хамаарахгүй. Номын хариу $-6(\cos x+\cos y)$ нь $\frac{\partial^6u}{\partial x^3\partial y^3}$-д харгалзана.
 
 *Дараах дифференциалыг ол:*
 
-[**11.5.51.**]{#p11-5-51} $u=\ln(x+y)$ бол $d^{10}u$.
+[**11.5.51.**]{#p11-5-51} $u=\ln(x+y)$ бол $d^{10}u$. [Хариу](ans-11.qmd#h11-5-51){.ans-btn}
 
-[**11.5.52.**]{#p11-5-52} $u=\ln(x^xy^yz^z)$ бол $d^4u$.
+[**11.5.52.**]{#p11-5-52} $u=\ln(x^xy^yz^z)$ бол $d^4u$. [Хариу](ans-11.qmd#h11-5-52){.ans-btn}
 
-[**11.5.53.**]{#p11-5-53} $u=e^{ax+by}$ бол $d^nu$.
+[**11.5.53.**]{#p11-5-53} $u=e^{ax+by}$ бол $d^nu$. [Хариу](ans-11.qmd#h11-5-53){.ans-btn}
 
-[**11.5.54.**]{#p11-5-54} $u=e^{ax+by+cz}$ бол $d^nu$.
+[**11.5.54.**]{#p11-5-54} $u=e^{ax+by+cz}$ бол $d^nu$. [Хариу](ans-11.qmd#h11-5-54){.ans-btn}
 
 [**11.5.55.**]{#p11-5-55} $x^2y^2+x^2+y^2-1=0$ тэнцэтгэлээс $\dfrac{dx}{\sqrt{1-x^4}}+\dfrac{dy}{\sqrt{1-y^4}}=0$ гэж мөрдөхийг батал.
 
 *Дараах $z(x;y)$ функцийн $d^2z$-ийг ол:*
 
-[**11.5.56.**]{#p11-5-56} $z=\left(\dfrac yx\right)^x$.
+[**11.5.56.**]{#p11-5-56} $z=\left(\dfrac yx\right)^x$. [Хариу](ans-11.qmd#h11-5-56){.ans-btn}
 
-[**11.5.57.**]{#p11-5-57} $z=\ln\operatorname{tg}\dfrac yx$.
+[**11.5.57.**]{#p11-5-57} $z=\ln\operatorname{tg}\dfrac yx$. [Хариу](ans-11.qmd#h11-5-57){.ans-btn}
 
-[**11.5.58.**]{#p11-5-58} $z=\dfrac xye^{xy}$.
+[**11.5.58.**]{#p11-5-58} $z=\dfrac xye^{xy}$. [Хариу](ans-11.qmd#h11-5-58){.ans-btn}
 
-[**11.5.59.**]{#p11-5-59} $z=x^4+3x^3y-4x^2y^2+5xy^3-y^4$ функцийн нэгдүгээр, хоёрдугаар, гуравдугаар тухайн уламжлалуудыг бод.
+[**11.5.59.**]{#p11-5-59} $z=x^4+3x^3y-4x^2y^2+5xy^3-y^4$ функцийн нэгдүгээр, хоёрдугаар, гуравдугаар тухайн уламжлалуудыг бод. [Хариу](ans-11.qmd#h11-5-59){.ans-btn}
 
-[**11.5.60.**]{#p11-5-60} $z=e^{xy}$ функцийн хоёрдугаар эрэмбийн тухайн уламжлалуудыг ол.
+[**11.5.60.**]{#p11-5-60} $z=e^{xy}$ функцийн хоёрдугаар эрэмбийн тухайн уламжлалуудыг ол. [Хариу](ans-11.qmd#h11-5-60){.ans-btn}
 
-[**11.5.61.**]{#p11-5-61} $u=\sin xyz$ бол $u'''_{xyz}$-ийг ол.
+[**11.5.61.**]{#p11-5-61} $u=\sin xyz$ бол $u'''_{xyz}$-ийг ол. [Хариу](ans-11.qmd#h11-5-61){.ans-btn}
 
 [**11.5.62.**]{#p11-5-62} $z=\ln\sqrt{(x-x_0)^2+(y-y_0)^2}$ ба $z=\operatorname{arctg}\dfrac yx$ функц Лапласын $\dfrac{\partial ^2z}{\partial x^2}+\dfrac{\partial ^2z}{\partial y^2}=0$ тэгшитгэлийг хангахыг харуул.
 
 [**11.5.63.**]{#p11-5-63} $u=\dfrac1{\sqrt{(x-x_0)^2+(y-y_0)^2+(z-z_0)^2}}$ функц Лапласын $\dfrac{\partial ^2u}{\partial x^2}+\dfrac{\partial ^2u}{\partial y^2}+\dfrac{\partial ^2u}{\partial z^2}=0$ тэгшитгэлийг хангахыг харуул.
 
-[**11.5.64.**]{#p11-5-64} $z=f(u;v)$ бөгөөд $u$ ба $v$ хувьсагч нь үл хамаарах $x$, $y$ хувьсагчийн функц: $u=u(x;y)$, $v=v(x;y)$. $\dfrac{\partial ^2z}{\partial x^2}$, $\dfrac{\partial ^2z}{\partial y^2}$, $\dfrac{\partial ^2z}{\partial x\partial y}$-ийг тодорхойл.
+[**11.5.64.**]{#p11-5-64} $z=f(u;v)$ бөгөөд $u$ ба $v$ хувьсагч нь үл хамаарах $x$, $y$ хувьсагчийн функц: $u=u(x;y)$, $v=v(x;y)$. $\dfrac{\partial ^2z}{\partial x^2}$, $\dfrac{\partial ^2z}{\partial y^2}$, $\dfrac{\partial ^2z}{\partial x\partial y}$-ийг тодорхойл. [Хариу](ans-11.qmd#h11-5-64){.ans-btn}
 
-[**11.5.65.**]{#p11-5-65} $z=z(u;v)$, $u=x^2+y^2$, $v=xy$ бол $\dfrac{\partial ^2z}{\partial x^2}$, $\dfrac{\partial ^2z}{\partial x\partial y}$ ба $\dfrac{\partial ^2z}{\partial y^2}$-ийг ол.
+[**11.5.65.**]{#p11-5-65} $z=z(u;v)$, $u=x^2+y^2$, $v=xy$ бол $\dfrac{\partial ^2z}{\partial x^2}$, $\dfrac{\partial ^2z}{\partial x\partial y}$ ба $\dfrac{\partial ^2z}{\partial y^2}$-ийг ол. [Хариу](ans-11.qmd#h11-5-65){.ans-btn}
 
-[**11.5.66.**]{#p11-5-66} $z=z(u;v)$, $u=x+y$, $v=x-y$ бол $\dfrac{\partial ^2z}{\partial x^2}$, $\dfrac{\partial ^2z}{\partial x\partial y}$ ба $\dfrac{\partial ^2z}{\partial y^2}$-ийг ол.
+[**11.5.66.**]{#p11-5-66} $z=z(u;v)$, $u=x+y$, $v=x-y$ бол $\dfrac{\partial ^2z}{\partial x^2}$, $\dfrac{\partial ^2z}{\partial x\partial y}$ ба $\dfrac{\partial ^2z}{\partial y^2}$-ийг ол. [Хариу](ans-11.qmd#h11-5-66){.ans-btn}
 
 [**11.5.67.**]{#p11-5-67} $z=xf(x+y)+y\varphi(x+y)$ функц $\dfrac{\partial ^2z}{\partial x^2}-2\dfrac{\partial ^2z}{\partial x\partial y}+\dfrac{\partial ^2z}{\partial y^2}=0$ тэгшитгэлийг хангахыг батал.
 
-[**11.5.68.**]{#p11-5-68} $z=\cos(x+2y^2)$ бол $d^3z$-ийг ол.
+[**11.5.68.**]{#p11-5-68} $z=\cos(x+2y^2)$ бол $d^3z$-ийг ол. [Хариу](ans-11.qmd#h11-5-68){.ans-btn}

@@ -177,13 +177,13 @@ $$
 
 *Функцийн хязгаарын нэгдүгээр тодорхойлолтыг ашиглан хязгаарыг ол:*
 
-[**6.4.2.**]{#p6-4-2} $\lim\limits_{x\to-1}(4x+3)$.
+[**6.4.2.**]{#p6-4-2} $\lim\limits_{x\to-1}(4x+3)$. [Хариу](ans-6.qmd#h6-4-2){.ans-btn}
 
-[**6.4.3.**]{#p6-4-3} $\lim\limits_{x\to2}(x^2-4x+8)$.
+[**6.4.3.**]{#p6-4-3} $\lim\limits_{x\to2}(x^2-4x+8)$. [Хариу](ans-6.qmd#h6-4-3){.ans-btn}
 
-[**6.4.4.**]{#p6-4-4} $\lim\limits_{x\to\frac12}\sqrt{1-x^2}$.
+[**6.4.4.**]{#p6-4-4} $\lim\limits_{x\to\frac12}\sqrt{1-x^2}$. [Хариу](ans-6.qmd#h6-4-4){.ans-btn}
 
-[**6.4.5.**]{#p6-4-5} $\lim\limits_{x\to\sqrt3}\dfrac{x^2+5}{x^2-1}$.
+[**6.4.5.**]{#p6-4-5} $\lim\limits_{x\to\sqrt3}\dfrac{x^2+5}{x^2-1}$. [Хариу](ans-6.qmd#h6-4-5){.ans-btn}
 
 *Функцийн хязгаарын хоёрдугаар тодорхойлолтыг ашиглан батал:*
 
@@ -191,7 +191,7 @@ $$
 
 [**6.4.7.**]{#p6-4-7} $\lim\limits_{x\to1}(-x+4)=3$.
 
-[**6.4.8.**]{#p6-4-8} $\lim\limits_{x\to3}x^2=9$.
+[**6.4.8.**]{#p6-4-8} $\lim\limits_{x\to3}x^2=9$. [Хариу](ans-6.qmd#h6-4-8){.ans-btn}
 
 [**6.4.9.**]{#p6-4-9} $\lim\limits_{x\to5}\dfrac1x=\dfrac15$.
 
@@ -221,7 +221,7 @@ $$
 
 [**6.4.12.**]{#p6-4-12} $f(x)=\begin{cases}x^2,&x\ge2\text{ үед},\\ x,&x<2\text{ үед},\end{cases}$ $x_0=2$.
 
-[**6.4.13.**]{#p6-4-13} $f(x)=\dfrac{2(x-1)^2}{x-1}+1$, $x_0=1$ бол $\lim\limits_{x\to x_0}f(x)=1$ болохыг хязгаарын хоёрдугаар тодорхойлолтоор батал. Өгөгдсөн $\varepsilon$-д харгалзах $\delta$-г ол: **1)** $\varepsilon=\dfrac12$; **2)** $\varepsilon=0{,}01$.
+[**6.4.13.**]{#p6-4-13} $f(x)=\dfrac{2(x-1)^2}{x-1}+1$, $x_0=1$ бол $\lim\limits_{x\to x_0}f(x)=1$ болохыг хязгаарын хоёрдугаар тодорхойлолтоор батал. Өгөгдсөн $\varepsilon$-д харгалзах $\delta$-г ол: **1)** $\varepsilon=\dfrac12$; **2)** $\varepsilon=0{,}01$. [Хариу](ans-6.qmd#h6-4-13){.ans-btn}
 
 ::: {#p6-4-14 .book-example}
 **6.4.14.** Функцийн хязгаарын чанарыг ашиглан дараах хязгаарыг ол: **1)** $\lim\limits_{x\to-1}\dfrac{3x^2-1}{4x^2+5x+2}$; **2)** $\lim\limits_{x\to2}\dfrac{x^2-4}{x^2-5x+6}$; **3)** $\lim\limits_{x\to1}\dfrac{\sqrt{x+8}-3}{x-1}$; **4)** $\lim\limits_{x\to\infty}\dfrac{1+x-x^2}{2x^2+3x}$.
@@ -262,49 +262,49 @@ $$
 
 *Хязгаарыг ол:*
 
-[**6.4.15.**]{#p6-4-15} $\lim\limits_{x\to-2}(5x^2+2x-1)$.
+[**6.4.15.**]{#p6-4-15} $\lim\limits_{x\to-2}(5x^2+2x-1)$. [Хариу](ans-6.qmd#h6-4-15){.ans-btn}
 
-[**6.4.16.**]{#p6-4-16} $\lim\limits_{x\to1}\dfrac{5x+1}{x^3-2x+3}$.
+[**6.4.16.**]{#p6-4-16} $\lim\limits_{x\to1}\dfrac{5x+1}{x^3-2x+3}$. [Хариу](ans-6.qmd#h6-4-16){.ans-btn}
 
-[**6.4.17.**]{#p6-4-17} $\lim\limits_{x\to0}\dfrac x{x^2-x}$.
+[**6.4.17.**]{#p6-4-17} $\lim\limits_{x\to0}\dfrac x{x^2-x}$. [Хариу](ans-6.qmd#h6-4-17){.ans-btn}
 
-[**6.4.18.**]{#p6-4-18} $\lim\limits_{x\to3}\dfrac{2^x-8}{2^x+8}$.
+[**6.4.18.**]{#p6-4-18} $\lim\limits_{x\to3}\dfrac{2^x-8}{2^x+8}$. [Хариу](ans-6.qmd#h6-4-18){.ans-btn}
 
-[**6.4.19.**]{#p6-4-19} $\lim\limits_{x\to5}\dfrac{x^2-6x+5}{x^2-25}$.
+[**6.4.19.**]{#p6-4-19} $\lim\limits_{x\to5}\dfrac{x^2-6x+5}{x^2-25}$. [Хариу](ans-6.qmd#h6-4-19){.ans-btn}
 
-[**6.4.20.**]{#p6-4-20} $\lim\limits_{x\to0}\dfrac{4x^3-3x^2+x}{2x}$.
+[**6.4.20.**]{#p6-4-20} $\lim\limits_{x\to0}\dfrac{4x^3-3x^2+x}{2x}$. [Хариу](ans-6.qmd#h6-4-20){.ans-btn}
 
-[**6.4.21.**]{#p6-4-21} $\lim\limits_{x\to-1}\dfrac{x^3+x+2}{x^3+1}$.
+[**6.4.21.**]{#p6-4-21} $\lim\limits_{x\to-1}\dfrac{x^3+x+2}{x^3+1}$. [Хариу](ans-6.qmd#h6-4-21){.ans-btn}
 
-[**6.4.22.**]{#p6-4-22} $\lim\limits_{x\to-\frac12}\dfrac{2x^2-x-1}{-6x^2+5x+4}$.
+[**6.4.22.**]{#p6-4-22} $\lim\limits_{x\to-\frac12}\dfrac{2x^2-x-1}{-6x^2+5x+4}$. [Хариу](ans-6.qmd#h6-4-22){.ans-btn}
 
-[**6.4.23.**]{#p6-4-23} $\lim\limits_{x\to1}\dfrac{x^3-x^2+3x-3}{2x^3-2x^2+x-1}$.
+[**6.4.23.**]{#p6-4-23} $\lim\limits_{x\to1}\dfrac{x^3-x^2+3x-3}{2x^3-2x^2+x-1}$. [Хариу](ans-6.qmd#h6-4-23){.ans-btn}
 
-[**6.4.24.**]{#p6-4-24} $\lim\limits_{x\to-6}\dfrac{x^2+7x+6}{x^3+6x^2+3x+18}$.
+[**6.4.24.**]{#p6-4-24} $\lim\limits_{x\to-6}\dfrac{x^2+7x+6}{x^3+6x^2+3x+18}$. [Хариу](ans-6.qmd#h6-4-24){.ans-btn}
 
-[**6.4.25.**]{#p6-4-25} $\lim\limits_{x\to0}\dfrac{\sqrt{x+25}-5}{x^2+2x}$.
+[**6.4.25.**]{#p6-4-25} $\lim\limits_{x\to0}\dfrac{\sqrt{x+25}-5}{x^2+2x}$. [Хариу](ans-6.qmd#h6-4-25){.ans-btn}
 
-[**6.4.26.**]{#p6-4-26} $\lim\limits_{x\to2}\dfrac{x^2-2x}{\sqrt{x^2+6x}-4}$.
+[**6.4.26.**]{#p6-4-26} $\lim\limits_{x\to2}\dfrac{x^2-2x}{\sqrt{x^2+6x}-4}$. [Хариу](ans-6.qmd#h6-4-26){.ans-btn}
 
-[**6.4.27.**]{#p6-4-27} $\lim\limits_{x\to3}\dfrac{\sqrt{2x+3}-3}{\sqrt{x-2}-1}$.
+[**6.4.27.**]{#p6-4-27} $\lim\limits_{x\to3}\dfrac{\sqrt{2x+3}-3}{\sqrt{x-2}-1}$. [Хариу](ans-6.qmd#h6-4-27){.ans-btn}
 
-[**6.4.28.**]{#p6-4-28} $\lim\limits_{x\to1}\dfrac{\sqrt{2-x}-1}{\sqrt{5-x}-2}$.
+[**6.4.28.**]{#p6-4-28} $\lim\limits_{x\to1}\dfrac{\sqrt{2-x}-1}{\sqrt{5-x}-2}$. [Хариу](ans-6.qmd#h6-4-28){.ans-btn}
 
-[**6.4.29.**]{#p6-4-29} $\lim\limits_{x\to0}\dfrac{\sqrt[3]{8-x}-2}x$.
+[**6.4.29.**]{#p6-4-29} $\lim\limits_{x\to0}\dfrac{\sqrt[3]{8-x}-2}x$. [Хариу](ans-6.qmd#h6-4-29){.ans-btn}
 
-[**6.4.30.**]{#p6-4-30} $\lim\limits_{x\to4}\dfrac{x^2-16}{\sqrt[3]{5-x}-\sqrt[3]{x-3}}$.
+[**6.4.30.**]{#p6-4-30} $\lim\limits_{x\to4}\dfrac{x^2-16}{\sqrt[3]{5-x}-\sqrt[3]{x-3}}$. [Хариу](ans-6.qmd#h6-4-30){.ans-btn}
 
-[**6.4.31.**]{#p6-4-31} $\lim\limits_{x\to\infty}\dfrac{x+5x^2-x^3}{2x^3-x^2+7x}$.
+[**6.4.31.**]{#p6-4-31} $\lim\limits_{x\to\infty}\dfrac{x+5x^2-x^3}{2x^3-x^2+7x}$. [Хариу](ans-6.qmd#h6-4-31){.ans-btn}
 
-[**6.4.32.**]{#p6-4-32} $\lim\limits_{x\to\infty}\dfrac{1-3x^2}{x^2+7x-2}$.
+[**6.4.32.**]{#p6-4-32} $\lim\limits_{x\to\infty}\dfrac{1-3x^2}{x^2+7x-2}$. [Хариу](ans-6.qmd#h6-4-32){.ans-btn}
 
-[**6.4.33.**]{#p6-4-33} $\lim\limits_{x\to\infty}\dfrac{x^3+x}{x^4-3x^2+1}$.
+[**6.4.33.**]{#p6-4-33} $\lim\limits_{x\to\infty}\dfrac{x^3+x}{x^4-3x^2+1}$. [Хариу](ans-6.qmd#h6-4-33){.ans-btn}
 
-[**6.4.34.**]{#p6-4-34} $\lim\limits_{x\to\infty}\dfrac{x^5-2x}{2x^3+x^2+1}$.
+[**6.4.34.**]{#p6-4-34} $\lim\limits_{x\to\infty}\dfrac{x^5-2x}{2x^3+x^2+1}$. [Хариу](ans-6.qmd#h6-4-34){.ans-btn}
 
-[**6.4.35.**]{#p6-4-35} $\lim\limits_{x\to+\infty}(\sqrt{x^2+4}-x)$.
+[**6.4.35.**]{#p6-4-35} $\lim\limits_{x\to+\infty}(\sqrt{x^2+4}-x)$. [Хариу](ans-6.qmd#h6-4-35){.ans-btn}
 
-[**6.4.36.**]{#p6-4-36} $\lim\limits_{x\to\infty}\left(\dfrac{x^3}{x^2-3}-x\right)$.
+[**6.4.36.**]{#p6-4-36} $\lim\limits_{x\to\infty}\left(\dfrac{x^3}{x^2-3}-x\right)$. [Хариу](ans-6.qmd#h6-4-36){.ans-btn}
 
 ::: {#p6-4-37 .book-example}
 **6.4.37.** Хязгаарыг ол: **1)** $\lim\limits_{x\to0}\dfrac{\sin\alpha x}x$, $\alpha\in\mathbb R$; **2)** $\lim\limits_{x\to0}\dfrac{\sin5x}{\sin3x}$; **3)** $\lim\limits_{x\to\frac\pi2}\dfrac{\cos x}{2x-\pi}$; **4)** $\lim\limits_{x\to0}\dfrac{\arcsin x}x$.
@@ -337,21 +337,21 @@ $$
 
 *Хязгаарыг ол:*
 
-[**6.4.38.**]{#p6-4-38} $\lim\limits_{x\to0}\dfrac{\sin^23x}{\sin^22x}$.
+[**6.4.38.**]{#p6-4-38} $\lim\limits_{x\to0}\dfrac{\sin^23x}{\sin^22x}$. [Хариу](ans-6.qmd#h6-4-38){.ans-btn}
 
-[**6.4.39.**]{#p6-4-39} $\lim\limits_{x\to0}\dfrac{\operatorname{tg}2x}{\sin5x}$.
+[**6.4.39.**]{#p6-4-39} $\lim\limits_{x\to0}\dfrac{\operatorname{tg}2x}{\sin5x}$. [Хариу](ans-6.qmd#h6-4-39){.ans-btn}
 
-[**6.4.40.**]{#p6-4-40} $\lim\limits_{x\to0}\dfrac{1-\cos x}{x^2}$.
+[**6.4.40.**]{#p6-4-40} $\lim\limits_{x\to0}\dfrac{1-\cos x}{x^2}$. [Хариу](ans-6.qmd#h6-4-40){.ans-btn}
 
-[**6.4.41.**]{#p6-4-41} $\lim\limits_{x\to0}x\cdot\operatorname{ctg} x$.
+[**6.4.41.**]{#p6-4-41} $\lim\limits_{x\to0}x\cdot\operatorname{ctg} x$. [Хариу](ans-6.qmd#h6-4-41){.ans-btn}
 
-[**6.4.42.**]{#p6-4-42} $\lim\limits_{x\to0}\dfrac{\operatorname{arctg}2x}x$.
+[**6.4.42.**]{#p6-4-42} $\lim\limits_{x\to0}\dfrac{\operatorname{arctg}2x}x$. [Хариу](ans-6.qmd#h6-4-42){.ans-btn}
 
-[**6.4.43.**]{#p6-4-43} $\lim\limits_{x\to0}\dfrac{\cos5x-\cos3x}{x^2}$.
+[**6.4.43.**]{#p6-4-43} $\lim\limits_{x\to0}\dfrac{\cos5x-\cos3x}{x^2}$. [Хариу](ans-6.qmd#h6-4-43){.ans-btn}
 
-[**6.4.44.**]{#p6-4-44} $\lim\limits_{x\to1}\dfrac{\sin6\pi x}{\sin\pi x}$.
+[**6.4.44.**]{#p6-4-44} $\lim\limits_{x\to1}\dfrac{\sin6\pi x}{\sin\pi x}$. [Хариу](ans-6.qmd#h6-4-44){.ans-btn}
 
-[**6.4.45.**]{#p6-4-45} $\lim\limits_{x\to\frac\pi2}\dfrac{\sin2x}{\operatorname{tg}4x}$.
+[**6.4.45.**]{#p6-4-45} $\lim\limits_{x\to\frac\pi2}\dfrac{\sin2x}{\operatorname{tg}4x}$. [Хариу](ans-6.qmd#h6-4-45){.ans-btn}
 
 ::: {#p6-4-46 .book-example}
 **6.4.46.** Хязгаарыг ол: **1)** $\lim\limits_{x\to\infty}\left(1+\dfrac kx\right)^x$, $k\in\mathbb R$; **2)** $\lim\limits_{x\to0}\sqrt[x]{1+5x}$; **3)** $\lim\limits_{x\to\infty}\left(\dfrac{x+3}{x-2}\right)^x$; **4)** $\lim\limits_{x\to0}\dfrac{e^{2x}-1}{7x}$.
@@ -384,21 +384,21 @@ $$
 
 *Хязгаарыг ол:*
 
-[**6.4.48.**]{#p6-4-48} $\lim\limits_{x\to0}\sqrt[2x]{1+3x}$.
+[**6.4.48.**]{#p6-4-48} $\lim\limits_{x\to0}\sqrt[2x]{1+3x}$. [Хариу](ans-6.qmd#h6-4-48){.ans-btn}
 
-[**6.4.49.**]{#p6-4-49} $\lim\limits_{x\to\infty}\left(\dfrac{x-5}{x+4}\right)^x$.
+[**6.4.49.**]{#p6-4-49} $\lim\limits_{x\to\infty}\left(\dfrac{x-5}{x+4}\right)^x$. [Хариу](ans-6.qmd#h6-4-49){.ans-btn}
 
-[**6.4.50.**]{#p6-4-50} $\lim\limits_{x\to0}\left(\dfrac{3+5x}{3+2x}\right)^{\frac1x}$.
+[**6.4.50.**]{#p6-4-50} $\lim\limits_{x\to0}\left(\dfrac{3+5x}{3+2x}\right)^{\frac1x}$. [Хариу](ans-6.qmd#h6-4-50){.ans-btn}
 
-[**6.4.51.**]{#p6-4-51} $\lim\limits_{x\to2}\dfrac{e^x-e^2}{x-2}$.
+[**6.4.51.**]{#p6-4-51} $\lim\limits_{x\to2}\dfrac{e^x-e^2}{x-2}$. [Хариу](ans-6.qmd#h6-4-51){.ans-btn}
 
-[**6.4.52.**]{#p6-4-52} $\lim\limits_{x\to\infty}\left(\dfrac{5-x}{6-x}\right)^{x+2}$.
+[**6.4.52.**]{#p6-4-52} $\lim\limits_{x\to\infty}\left(\dfrac{5-x}{6-x}\right)^{x+2}$. [Хариу](ans-6.qmd#h6-4-52){.ans-btn}
 
-[**6.4.53.**]{#p6-4-53} $\lim\limits_{x\to e}\dfrac{\ln x-1}{x-e}$.
+[**6.4.53.**]{#p6-4-53} $\lim\limits_{x\to e}\dfrac{\ln x-1}{x-e}$. [Хариу](ans-6.qmd#h6-4-53){.ans-btn}
 
-[**6.4.54.**]{#p6-4-54} $\lim\limits_{x\to0}(1-\sin x)^{\frac1{\sin x}}$.
+[**6.4.54.**]{#p6-4-54} $\lim\limits_{x\to0}(1-\sin x)^{\frac1{\sin x}}$. [Хариу](ans-6.qmd#h6-4-54){.ans-btn}
 
-[**6.4.55.**]{#p6-4-55} $\lim\limits_{x\to\infty}x[\ln(x+3)-\ln x]$.
+[**6.4.55.**]{#p6-4-55} $\lim\limits_{x\to\infty}x[\ln(x+3)-\ln x]$. [Хариу](ans-6.qmd#h6-4-55){.ans-btn}
 
 ::: {#p6-4-56 .book-example}
 **6.4.56.** $f(x)=\operatorname{sign} x$ функцийн $x_0=0$ цэг дэх баруун ба зүүн талын хязгаарыг ол.
@@ -417,9 +417,9 @@ $$
 
 *$f(x)$ функцийн $x_0$ цэг дэх нэг талын хязгаарыг ол:*
 
-[**6.4.57.**]{#p6-4-57} $f(x)=[x]$, $x_0=2$.
+[**6.4.57.**]{#p6-4-57} $f(x)=[x]$, $x_0=2$. [Хариу](ans-6.qmd#h6-4-57){.ans-btn}
 
-[**6.4.58.**]{#p6-4-58} $f(x)=\begin{cases}-2,&x\le1\text{ үед},\\ \dfrac x3,&x>1\text{ үед};\end{cases}$ **а)** $x_0=1$; **б)** $x_0=11$.
+[**6.4.58.**]{#p6-4-58} $f(x)=\begin{cases}-2,&x\le1\text{ үед},\\ \dfrac x3,&x>1\text{ үед};\end{cases}$ **а)** $x_0=1$; **б)** $x_0=11$. [Хариу](ans-6.qmd#h6-4-58){.ans-btn}
 
 ::: {#p6-4-59 .book-example}
 **6.4.59.** Төгсгөлгүй багыг эквивалентаар нь сольж хязгаарыг ол: **1)** $\lim\limits_{x\to0}\dfrac{\sin4x}{\sin3x}$; **2)** $\lim\limits_{x\to0}\dfrac{x(e^x-1)}{1-\cos x}$.
@@ -438,17 +438,17 @@ $$
 
 *Эквивалент төгсгөлгүй багыг ашиглан хязгаарыг ол:*
 
-[**6.4.60.**]{#p6-4-60} $\lim\limits_{x\to0}\dfrac{\operatorname{tg}5x}{2x}$.
+[**6.4.60.**]{#p6-4-60} $\lim\limits_{x\to0}\dfrac{\operatorname{tg}5x}{2x}$. [Хариу](ans-6.qmd#h6-4-60){.ans-btn}
 
-[**6.4.61.**]{#p6-4-61} $\lim\limits_{x\to0}\dfrac{\ln(1+2x)}{\arcsin3x}$.
+[**6.4.61.**]{#p6-4-61} $\lim\limits_{x\to0}\dfrac{\ln(1+2x)}{\arcsin3x}$. [Хариу](ans-6.qmd#h6-4-61){.ans-btn}
 
-[**6.4.62.**]{#p6-4-62} $\lim\limits_{x\to0}\dfrac{e^{2x}-1}{\ln(1-6x)}$.
+[**6.4.62.**]{#p6-4-62} $\lim\limits_{x\to0}\dfrac{e^{2x}-1}{\ln(1-6x)}$. [Хариу](ans-6.qmd#h6-4-62){.ans-btn}
 
-[**6.4.63.**]{#p6-4-63} $\lim\limits_{x\to0}\dfrac{7^x-1}{3^x-1}$.
+[**6.4.63.**]{#p6-4-63} $\lim\limits_{x\to0}\dfrac{7^x-1}{3^x-1}$. [Хариу](ans-6.qmd#h6-4-63){.ans-btn}
 
-[**6.4.64.**]{#p6-4-64} $\lim\limits_{x\to0}\dfrac{\sqrt{1+7x}-1}x$.
+[**6.4.64.**]{#p6-4-64} $\lim\limits_{x\to0}\dfrac{\sqrt{1+7x}-1}x$. [Хариу](ans-6.qmd#h6-4-64){.ans-btn}
 
-[**6.4.65.**]{#p6-4-65} $\lim\limits_{x\to2}\dfrac{\operatorname{arctg}(x-2)}{x^2-2x}$.
+[**6.4.65.**]{#p6-4-65} $\lim\limits_{x\to2}\dfrac{\operatorname{arctg}(x-2)}{x^2-2x}$. [Хариу](ans-6.qmd#h6-4-65){.ans-btn}
 
 ## Нэмэлт бодлого {.unnumbered}
 
@@ -458,17 +458,17 @@ $$
 
 *Функцийн хязгаарын нэгдүгээр тодорхойлолтыг ашиглан хязгаарыг ол:*
 
-[**6.4.66.**]{#p6-4-66} $\lim\limits_{x\to-2}(x^2-x)$.
+[**6.4.66.**]{#p6-4-66} $\lim\limits_{x\to-2}(x^2-x)$. [Хариу](ans-6.qmd#h6-4-66){.ans-btn}
 
-[**6.4.67.**]{#p6-4-67} $\lim\limits_{x\to-1}\dfrac{5x}{x+3}$.
+[**6.4.67.**]{#p6-4-67} $\lim\limits_{x\to-1}\dfrac{5x}{x+3}$. [Хариу](ans-6.qmd#h6-4-67){.ans-btn}
 
-[**6.4.68.**]{#p6-4-68} $\lim\limits_{x\to0}\sqrt[3]{x^2+27}$.
+[**6.4.68.**]{#p6-4-68} $\lim\limits_{x\to0}\sqrt[3]{x^2+27}$. [Хариу](ans-6.qmd#h6-4-68){.ans-btn}
 
-[**6.4.69.**]{#p6-4-69} $\lim\limits_{x\to a}(x+2a)^5$.
+[**6.4.69.**]{#p6-4-69} $\lim\limits_{x\to a}(x+2a)^5$. [Хариу](ans-6.qmd#h6-4-69){.ans-btn}
 
 *Функцийн хязгаарын хоёрдугаар тодорхойлолтыг ашиглан батал:*
 
-[**6.4.70.**]{#p6-4-70} $\lim\limits_{x\to0}\sin x=0$.
+[**6.4.70.**]{#p6-4-70} $\lim\limits_{x\to0}\sin x=0$. [Хариу](ans-6.qmd#h6-4-70){.ans-btn}
 
 [**6.4.71.**]{#p6-4-71} $\lim\limits_{x\to0}|x|=0$.
 
@@ -478,111 +478,111 @@ $$
 
 *$f(x)$ функц $x_0$ цэгт хязгааргүй болохыг батал:*
 
-[**6.4.74.**]{#p6-4-74} $f(x)=\sin\dfrac1x$, $x_0=0$.
+[**6.4.74.**]{#p6-4-74} $f(x)=\sin\dfrac1x$, $x_0=0$. [Хариу](ans-6.qmd#h6-4-74){.ans-btn}
 
-[**6.4.75.**]{#p6-4-75} $f(x)=\begin{cases}1,&x\text{ рационал бол},\\ 0,&x\text{ иррационал бол}\end{cases}$ (Дирихлегийн функц), $x_0=\dfrac12$.
+[**6.4.75.**]{#p6-4-75} $f(x)=\begin{cases}1,&x\text{ рационал бол},\\ 0,&x\text{ иррационал бол}\end{cases}$ (Дирихлегийн функц), $x_0=\dfrac12$. [Хариу](ans-6.qmd#h6-4-75){.ans-btn}
 
 *Хязгаарыг ол:*
 
-[**6.4.76.**]{#p6-4-76} $\lim\limits_{x\to2}\dfrac{3x-1}{2x+5}$.
+[**6.4.76.**]{#p6-4-76} $\lim\limits_{x\to2}\dfrac{3x-1}{2x+5}$. [Хариу](ans-6.qmd#h6-4-76){.ans-btn}
 
-[**6.4.77.**]{#p6-4-77} $\lim\limits_{x\to2{,}5}\sqrt{4x-1}$.
+[**6.4.77.**]{#p6-4-77} $\lim\limits_{x\to2{,}5}\sqrt{4x-1}$. [Хариу](ans-6.qmd#h6-4-77){.ans-btn}
 
-[**6.4.78.**]{#p6-4-78} $\lim\limits_{x\to-1}\dfrac{\sqrt[3]{x+2}+1}{\sqrt{x+5}}$.
+[**6.4.78.**]{#p6-4-78} $\lim\limits_{x\to-1}\dfrac{\sqrt[3]{x+2}+1}{\sqrt{x+5}}$. [Хариу](ans-6.qmd#h6-4-78){.ans-btn}
 
-[**6.4.79.**]{#p6-4-79} $\lim\limits_{x\to\sqrt2}\left(x^2+\dfrac1{x^4}-3\right)$.
+[**6.4.79.**]{#p6-4-79} $\lim\limits_{x\to\sqrt2}\left(x^2+\dfrac1{x^4}-3\right)$. [Хариу](ans-6.qmd#h6-4-79){.ans-btn}
 
-[**6.4.80.**]{#p6-4-80} $\lim\limits_{x\to\frac13}\dfrac{3x^2+5x-2}{3x-1}$.
+[**6.4.80.**]{#p6-4-80} $\lim\limits_{x\to\frac13}\dfrac{3x^2+5x-2}{3x-1}$. [Хариу](ans-6.qmd#h6-4-80){.ans-btn}
 
-[**6.4.81.**]{#p6-4-81} $\lim\limits_{x\to1}\dfrac{x^2-2x+1}{x^3-1}$.
+[**6.4.81.**]{#p6-4-81} $\lim\limits_{x\to1}\dfrac{x^2-2x+1}{x^3-1}$. [Хариу](ans-6.qmd#h6-4-81){.ans-btn}
 
-[**6.4.82.**]{#p6-4-82} $\lim\limits_{x\to2}\left(\dfrac1{x-2}-\dfrac4{x^2-4}\right)$.
+[**6.4.82.**]{#p6-4-82} $\lim\limits_{x\to2}\left(\dfrac1{x-2}-\dfrac4{x^2-4}\right)$. [Хариу](ans-6.qmd#h6-4-82){.ans-btn}
 
-[**6.4.83.**]{#p6-4-83} $\lim\limits_{x\to0}\dfrac{x^5-3x^3+x^2}{x^4+2x^2}$.
+[**6.4.83.**]{#p6-4-83} $\lim\limits_{x\to0}\dfrac{x^5-3x^3+x^2}{x^4+2x^2}$. [Хариу](ans-6.qmd#h6-4-83){.ans-btn}
 
-[**6.4.84.**]{#p6-4-84} $\lim\limits_{y\to1}\dfrac{y^3+4y-5}{y^3+2y^2-y-2}$.
+[**6.4.84.**]{#p6-4-84} $\lim\limits_{y\to1}\dfrac{y^3+4y-5}{y^3+2y^2-y-2}$. [Хариу](ans-6.qmd#h6-4-84){.ans-btn}
 
-[**6.4.85.**]{#p6-4-85} $\lim\limits_{a\to0}\dfrac{(x+a)^3-x^3}a$.
+[**6.4.85.**]{#p6-4-85} $\lim\limits_{a\to0}\dfrac{(x+a)^3-x^3}a$. [Хариу](ans-6.qmd#h6-4-85){.ans-btn}
 
-[**6.4.86.**]{#p6-4-86} $\lim\limits_{x\to8}\dfrac{x^2-8x}{\sqrt{x+1}-3}$.
+[**6.4.86.**]{#p6-4-86} $\lim\limits_{x\to8}\dfrac{x^2-8x}{\sqrt{x+1}-3}$. [Хариу](ans-6.qmd#h6-4-86){.ans-btn}
 
-[**6.4.87.**]{#p6-4-87} $\lim\limits_{x\to5}\dfrac{\sqrt{9-x}-2}{3-\sqrt{x+4}}$.
+[**6.4.87.**]{#p6-4-87} $\lim\limits_{x\to5}\dfrac{\sqrt{9-x}-2}{3-\sqrt{x+4}}$. [Хариу](ans-6.qmd#h6-4-87){.ans-btn}
 
-[**6.4.88.**]{#p6-4-88} $\lim\limits_{h\to0}\dfrac{\sqrt{x+h}-\sqrt x}h$.
+[**6.4.88.**]{#p6-4-88} $\lim\limits_{h\to0}\dfrac{\sqrt{x+h}-\sqrt x}h$. [Хариу](ans-6.qmd#h6-4-88){.ans-btn}
 
-[**6.4.89.**]{#p6-4-89} $\lim\limits_{x\to\sqrt3}\dfrac{\sqrt{x^2+1}-2}{\sqrt{x^2+6}-3}$.
+[**6.4.89.**]{#p6-4-89} $\lim\limits_{x\to\sqrt3}\dfrac{\sqrt{x^2+1}-2}{\sqrt{x^2+6}-3}$. [Хариу](ans-6.qmd#h6-4-89){.ans-btn}
 
-[**6.4.90.**]{#p6-4-90} $\lim\limits_{t\to0}\dfrac{\sqrt[3]{1+t}-1}t$.
+[**6.4.90.**]{#p6-4-90} $\lim\limits_{t\to0}\dfrac{\sqrt[3]{1+t}-1}t$. [Хариу](ans-6.qmd#h6-4-90){.ans-btn}
 
-[**6.4.91.**]{#p6-4-91} $\lim\limits_{y\to1}\dfrac{y-1}{\sqrt[4]y-1}$.
+[**6.4.91.**]{#p6-4-91} $\lim\limits_{y\to1}\dfrac{y-1}{\sqrt[4]y-1}$. [Хариу](ans-6.qmd#h6-4-91){.ans-btn}
 
-[**6.4.92.**]{#p6-4-92} $\lim\limits_{x\to\infty}\dfrac{5x^4-2x+3}{x^2-3x^4}$.
+[**6.4.92.**]{#p6-4-92} $\lim\limits_{x\to\infty}\dfrac{5x^4-2x+3}{x^2-3x^4}$. [Хариу](ans-6.qmd#h6-4-92){.ans-btn}
 
-[**6.4.93.**]{#p6-4-93} $\lim\limits_{x\to\infty}\dfrac{7x^3-x^2+3x-1}{10x^2+x}$.
+[**6.4.93.**]{#p6-4-93} $\lim\limits_{x\to\infty}\dfrac{7x^3-x^2+3x-1}{10x^2+x}$. [Хариу](ans-6.qmd#h6-4-93){.ans-btn}
 
-[**6.4.94.**]{#p6-4-94} $\lim\limits_{x\to\infty}\dfrac{(x^2-3)(2x+9)}{(x^2+x+1)(3x^2-4)}$.
+[**6.4.94.**]{#p6-4-94} $\lim\limits_{x\to\infty}\dfrac{(x^2-3)(2x+9)}{(x^2+x+1)(3x^2-4)}$. [Хариу](ans-6.qmd#h6-4-94){.ans-btn}
 
-[**6.4.95.**]{#p6-4-95} $\lim\limits_{x\to-\infty}(\sqrt{x^2+4}-10x)$.
+[**6.4.95.**]{#p6-4-95} $\lim\limits_{x\to-\infty}(\sqrt{x^2+4}-10x)$. [Хариу](ans-6.qmd#h6-4-95){.ans-btn}
 
-[**6.4.96.**]{#p6-4-96} $\lim\limits_{x\to\infty}(\sqrt{x^2+1}-\sqrt{x^2-1})$.
+[**6.4.96.**]{#p6-4-96} $\lim\limits_{x\to\infty}(\sqrt{x^2+1}-\sqrt{x^2-1})$. [Хариу](ans-6.qmd#h6-4-96){.ans-btn}
 
-[**6.4.97.**]{#p6-4-97} $\lim\limits_{x\to\infty}\left(\dfrac{x^3}{5x^2+1}-\dfrac{x^2}{5x-3}\right)$.
+[**6.4.97.**]{#p6-4-97} $\lim\limits_{x\to\infty}\left(\dfrac{x^3}{5x^2+1}-\dfrac{x^2}{5x-3}\right)$. [Хариу](ans-6.qmd#h6-4-97){.ans-btn}
 
-[**6.4.98.**]{#p6-4-98} $\lim\limits_{x\to0}\dfrac{\operatorname{tg}3x}x$.
+[**6.4.98.**]{#p6-4-98} $\lim\limits_{x\to0}\dfrac{\operatorname{tg}3x}x$. [Хариу](ans-6.qmd#h6-4-98){.ans-btn}
 
-[**6.4.99.**]{#p6-4-99} $\lim\limits_{x\to\pi}\dfrac{\sin3x}{\sin2x}$.
+[**6.4.99.**]{#p6-4-99} $\lim\limits_{x\to\pi}\dfrac{\sin3x}{\sin2x}$. [Хариу](ans-6.qmd#h6-4-99){.ans-btn}
 
-[**6.4.100.**]{#p6-4-100} $\lim\limits_{x\to0}\dfrac{\operatorname{tg} x-\sin x}{x^3}$.
+[**6.4.100.**]{#p6-4-100} $\lim\limits_{x\to0}\dfrac{\operatorname{tg} x-\sin x}{x^3}$. [Хариу](ans-6.qmd#h6-4-100){.ans-btn}
 
-[**6.4.101.**]{#p6-4-101} $\lim\limits_{h\to0}\dfrac{h-\sin h}{h+\sin h}$.
+[**6.4.101.**]{#p6-4-101} $\lim\limits_{h\to0}\dfrac{h-\sin h}{h+\sin h}$. [Хариу](ans-6.qmd#h6-4-101){.ans-btn}
 
-[**6.4.102.**]{#p6-4-102} $\lim\limits_{x\to2}(x-2)\operatorname{ctg}\pi x$.
+[**6.4.102.**]{#p6-4-102} $\lim\limits_{x\to2}(x-2)\operatorname{ctg}\pi x$. [Хариу](ans-6.qmd#h6-4-102){.ans-btn}
 
-[**6.4.103.**]{#p6-4-103} $\lim\limits_{x\to0}\dfrac{1-\cos4x}{2x\cdot\operatorname{tg}2x}$.
+[**6.4.103.**]{#p6-4-103} $\lim\limits_{x\to0}\dfrac{1-\cos4x}{2x\cdot\operatorname{tg}2x}$. [Хариу](ans-6.qmd#h6-4-103){.ans-btn}
 
-[**6.4.104.**]{#p6-4-104} $\lim\limits_{x\to0}\dfrac{\arcsin7x}{\sin4x}$.
+[**6.4.104.**]{#p6-4-104} $\lim\limits_{x\to0}\dfrac{\arcsin7x}{\sin4x}$. [Хариу](ans-6.qmd#h6-4-104){.ans-btn}
 
-[**6.4.105.**]{#p6-4-105} $\lim\limits_{x\to\infty}x\sin\left(\dfrac2x\right)$.
+[**6.4.105.**]{#p6-4-105} $\lim\limits_{x\to\infty}x\sin\left(\dfrac2x\right)$. [Хариу](ans-6.qmd#h6-4-105){.ans-btn}
 
-[**6.4.106.**]{#p6-4-106} $\lim\limits_{x\to0}\dfrac{7^x-1}{4^x-1}$.
+[**6.4.106.**]{#p6-4-106} $\lim\limits_{x\to0}\dfrac{7^x-1}{4^x-1}$. [Хариу](ans-6.qmd#h6-4-106){.ans-btn}
 
-[**6.4.107.**]{#p6-4-107} $\lim\limits_{x\to0}(1+\operatorname{tg} x)^{\operatorname{ctg} x}$.
+[**6.4.107.**]{#p6-4-107} $\lim\limits_{x\to0}(1+\operatorname{tg} x)^{\operatorname{ctg} x}$. [Хариу](ans-6.qmd#h6-4-107){.ans-btn}
 
-[**6.4.108.**]{#p6-4-108} $\lim\limits_{x\to\infty}\left(\dfrac{x^2+2}{x^2-2}\right)^{x^2}$.
+[**6.4.108.**]{#p6-4-108} $\lim\limits_{x\to\infty}\left(\dfrac{x^2+2}{x^2-2}\right)^{x^2}$. [Хариу](ans-6.qmd#h6-4-108){.ans-btn}
 
-[**6.4.109.**]{#p6-4-109} $\lim\limits_{x\to0}\dfrac{e^{3x}-1}{\sin x}$.
+[**6.4.109.**]{#p6-4-109} $\lim\limits_{x\to0}\dfrac{e^{3x}-1}{\sin x}$. [Хариу](ans-6.qmd#h6-4-109){.ans-btn}
 
-[**6.4.110.**]{#p6-4-110} $\lim\limits_{x\to\infty}\left(\dfrac{8+x}{10+x}\right)^{2x+3}$.
+[**6.4.110.**]{#p6-4-110} $\lim\limits_{x\to\infty}\left(\dfrac{8+x}{10+x}\right)^{2x+3}$. [Хариу](ans-6.qmd#h6-4-110){.ans-btn}
 
-[**6.4.111.**]{#p6-4-111} $\lim\limits_{x\to0}\dfrac{\ln(1+x)}{\sin2x}$.
+[**6.4.111.**]{#p6-4-111} $\lim\limits_{x\to0}\dfrac{\ln(1+x)}{\sin2x}$. [Хариу](ans-6.qmd#h6-4-111){.ans-btn}
 
-[**6.4.112.**]{#p6-4-112} $\lim\limits_{t\to+\infty}\left(1+\dfrac1{t^2}\right)^t$.
+[**6.4.112.**]{#p6-4-112} $\lim\limits_{t\to+\infty}\left(1+\dfrac1{t^2}\right)^t$. [Хариу](ans-6.qmd#h6-4-112){.ans-btn}
 
-[**6.4.113.**]{#p6-4-113} $\lim\limits_{x\to0}(\cos2x)^{\frac1{\sin^2x}}$.
+[**6.4.113.**]{#p6-4-113} $\lim\limits_{x\to0}(\cos2x)^{\frac1{\sin^2x}}$. [Хариу](ans-6.qmd#h6-4-113){.ans-btn}
 
-[**6.4.114.**]{#p6-4-114} $\lim\limits_{x\to+\infty}(\sqrt{x^2+2x+2}-\sqrt{x^2-2x-3})$.
+[**6.4.114.**]{#p6-4-114} $\lim\limits_{x\to+\infty}(\sqrt{x^2+2x+2}-\sqrt{x^2-2x-3})$. [Хариу](ans-6.qmd#h6-4-114){.ans-btn}
 
 *$f(x)$ функцийн $x_0$ цэг дэх нэг талын хязгаарыг ол:*
 
-[**6.4.115.**]{#p6-4-115} $f(x)=e^{\frac1x}$, $x_0=0$.
+[**6.4.115.**]{#p6-4-115} $f(x)=e^{\frac1x}$, $x_0=0$. [Хариу](ans-6.qmd#h6-4-115){.ans-btn}
 
-[**6.4.116.**]{#p6-4-116} $f(x)=\dfrac1{\{x\}}$, энд $\{x\}=x-[x]$ нь $x$-ийн бутархай хэсэг; $x_0=1$.
+[**6.4.116.**]{#p6-4-116} $f(x)=\dfrac1{\{x\}}$, энд $\{x\}=x-[x]$ нь $x$-ийн бутархай хэсэг; $x_0=1$. [Хариу](ans-6.qmd#h6-4-116){.ans-btn}
 
-[**6.4.117.**]{#p6-4-117} Дараах функцүүд $x\to0$ үед эквивалент болохыг батал: **1)** $e^{kx}-1\sim kx$; **2)** $\arcsin\alpha x\sim\alpha x$; **3)** $\operatorname{tg} x-\sin x\sim\dfrac12x^3$; **4)** $\ln\cos x\sim-\dfrac{x^2}2$.
+[**6.4.117.**]{#p6-4-117} Дараах функцүүд $x\to0$ үед эквивалент болохыг батал: **1)** $e^{kx}-1\sim kx$; **2)** $\arcsin\alpha x\sim\alpha x$; **3)** $\operatorname{tg} x-\sin x\sim\dfrac12x^3$; **4)** $\ln\cos x\sim-\dfrac{x^2}2$. [Хариу](ans-6.qmd#h6-4-117){.ans-btn}
 
 *Төгсгөлгүй багыг эквивалентаар нь сольж хязгаарыг ол:*
 
-[**6.4.118.**]{#p6-4-118} $\lim\limits_{x\to0}\dfrac{\ln(1+x^2)}{\operatorname{tg}^28x}$.
+[**6.4.118.**]{#p6-4-118} $\lim\limits_{x\to0}\dfrac{\ln(1+x^2)}{\operatorname{tg}^28x}$. [Хариу](ans-6.qmd#h6-4-118){.ans-btn}
 
-[**6.4.119.**]{#p6-4-119} $\lim\limits_{x\to0}\dfrac{2^{\sin x}-1}x$.
+[**6.4.119.**]{#p6-4-119} $\lim\limits_{x\to0}\dfrac{2^{\sin x}-1}x$. [Хариу](ans-6.qmd#h6-4-119){.ans-btn}
 
-[**6.4.120.**]{#p6-4-120} $\lim\limits_{x\to0}\dfrac{x\cdot\arcsin\sqrt x}{\operatorname{arctg}^{3/2}2x}$.
+[**6.4.120.**]{#p6-4-120} $\lim\limits_{x\to0}\dfrac{x\cdot\arcsin\sqrt x}{\operatorname{arctg}^{3/2}2x}$. [Хариу](ans-6.qmd#h6-4-120){.ans-btn}
 
-[**6.4.121.**]{#p6-4-121} $\lim\limits_{x\to1}\dfrac{e^{x-1}-1}{\sqrt x-1}$.
+[**6.4.121.**]{#p6-4-121} $\lim\limits_{x\to1}\dfrac{e^{x-1}-1}{\sqrt x-1}$. [Хариу](ans-6.qmd#h6-4-121){.ans-btn}
 
-[**6.4.122.**]{#p6-4-122} $\lim\limits_{x\to0}\dfrac{\sqrt[3]{1+x^2}-1}{1-\cos x}$.
+[**6.4.122.**]{#p6-4-122} $\lim\limits_{x\to0}\dfrac{\sqrt[3]{1+x^2}-1}{1-\cos x}$. [Хариу](ans-6.qmd#h6-4-122){.ans-btn}
 
-[**6.4.123.**]{#p6-4-123} $\lim\limits_{x\to0}\dfrac{\sqrt{1+x\sin x}-1}{x^2}$.
+[**6.4.123.**]{#p6-4-123} $\lim\limits_{x\to0}\dfrac{\sqrt{1+x\sin x}-1}{x^2}$. [Хариу](ans-6.qmd#h6-4-123){.ans-btn}
 
 ## Хүндэвтэр бодлого {.unnumbered}
 
@@ -590,30 +590,30 @@ $$
 [Хариу →](ans-6.qmd#ans-6-4)
 :::
 
-[**6.4.124.**]{#p6-4-124} Дараах нь үнэн үү: **1)** $f(x)$ функц $x_0$ цэгт хязгаартай, харин $g(x)$ функц энэ цэгт хязгааргүй бол $f(x)+g(x)$ функц $x_0$ цэгт хязгаартай; **2)** $f(x)$ ба $g(x)$ функц $x_0$ цэгт хязгааргүй бол $f(x)+g(x)$ функц мөн энэ цэгт хязгааргүй?
+[**6.4.124.**]{#p6-4-124} Дараах нь үнэн үү: **1)** $f(x)$ функц $x_0$ цэгт хязгаартай, харин $g(x)$ функц энэ цэгт хязгааргүй бол $f(x)+g(x)$ функц $x_0$ цэгт хязгаартай; **2)** $f(x)$ ба $g(x)$ функц $x_0$ цэгт хязгааргүй бол $f(x)+g(x)$ функц мөн энэ цэгт хязгааргүй? [Хариу](ans-6.qmd#h6-4-124){.ans-btn}
 
-[**6.4.125.**]{#p6-4-125} $\lim\limits_{x\to+\infty}\sin x$ оршин байхгүй болохыг батал.
+[**6.4.125.**]{#p6-4-125} $\lim\limits_{x\to+\infty}\sin x$ оршин байхгүй болохыг батал. [Хариу](ans-6.qmd#h6-4-125){.ans-btn}
 
-[**6.4.126.**]{#p6-4-126} Бүх бүхэл цэгт ($x\in\mathbb Z$) тодорхойлогдсон боловч хязгааргүй, бусад бүх цэгт хязгаартай функцийн жишээ гарга.
+[**6.4.126.**]{#p6-4-126} Бүх бүхэл цэгт ($x\in\mathbb Z$) тодорхойлогдсон боловч хязгааргүй, бусад бүх цэгт хязгаартай функцийн жишээ гарга. [Хариу](ans-6.qmd#h6-4-126){.ans-btn}
 
-[**6.4.127.**]{#p6-4-127} Батал: **1)** $x\to x_0$ үед төгсгөлгүй бага функцүүдийн нийлбэр (ялгавар) мөн $x\to x_0$ үед төгсгөлгүй бага функц байна; **2)** төгсгөлгүй бага функцийг зааглагдсан функцээр үржүүлсэн үржвэр (тухайлбал, төгсгөлгүй бага хоёр функцийн үржвэр) төгсгөлгүй бага функц байна.
+[**6.4.127.**]{#p6-4-127} Батал: **1)** $x\to x_0$ үед төгсгөлгүй бага функцүүдийн нийлбэр (ялгавар) мөн $x\to x_0$ үед төгсгөлгүй бага функц байна; **2)** төгсгөлгүй бага функцийг зааглагдсан функцээр үржүүлсэн үржвэр (тухайлбал, төгсгөлгүй бага хоёр функцийн үржвэр) төгсгөлгүй бага функц байна. [Хариу](ans-6.qmd#h6-4-127){.ans-btn}
 
-[**6.4.128.**]{#p6-4-128} Жишээгээр харуул: **1)** $x\to x_0$ үед төгсгөлгүй бага хоёр функцийн ноогдвор төгсгөлгүй бага функц биш байж болно; **2)** $\alpha(x)$ нь $x\to x_0$ үед, $\beta(x)$ нь $x\to x_1$ үед төгсгөлгүй бага бол $\alpha(x)+\beta(x)$ нийлбэр хаана ч төгсгөлгүй бага функц биш байж болно; **3)** $x\to x_0$ үед төгсгөлгүй их функцүүдийн нийлбэр $x\to x_0$ үед төгсгөлгүй бага ч байж болно.
+[**6.4.128.**]{#p6-4-128} Жишээгээр харуул: **1)** $x\to x_0$ үед төгсгөлгүй бага хоёр функцийн ноогдвор төгсгөлгүй бага функц биш байж болно; **2)** $\alpha(x)$ нь $x\to x_0$ үед, $\beta(x)$ нь $x\to x_1$ үед төгсгөлгүй бага бол $\alpha(x)+\beta(x)$ нийлбэр хаана ч төгсгөлгүй бага функц биш байж болно; **3)** $x\to x_0$ үед төгсгөлгүй их функцүүдийн нийлбэр $x\to x_0$ үед төгсгөлгүй бага ч байж болно. [Хариу](ans-6.qmd#h6-4-128){.ans-btn}
 
-[**6.4.129.**]{#p6-4-129} $x\to1$, $x\to2$, $x\to3$ үед төгсгөлгүй бага боловч бусад цэгийн орчинд төгсгөлгүй бага биш функцийн жишээ гарга.
+[**6.4.129.**]{#p6-4-129} $x\to1$, $x\to2$, $x\to3$ үед төгсгөлгүй бага боловч бусад цэгийн орчинд төгсгөлгүй бага биш функцийн жишээ гарга. [Хариу](ans-6.qmd#h6-4-129){.ans-btn}
 
 *Хязгаарыг ол:*
 
-[**6.4.130.**]{#p6-4-130} $\lim\limits_{x\to\infty}\dfrac{\sin x}x$.
+[**6.4.130.**]{#p6-4-130} $\lim\limits_{x\to\infty}\dfrac{\sin x}x$. [Хариу](ans-6.qmd#h6-4-130){.ans-btn}
 
-[**6.4.131.**]{#p6-4-131} $\lim\limits_{x\to1}\dfrac{x^5-1}{x^4-1}$.
+[**6.4.131.**]{#p6-4-131} $\lim\limits_{x\to1}\dfrac{x^5-1}{x^4-1}$. [Хариу](ans-6.qmd#h6-4-131){.ans-btn}
 
-[**6.4.132.**]{#p6-4-132} $\lim\limits_{x\to0}(\cos x)^{-\frac2{x^2}}$.
+[**6.4.132.**]{#p6-4-132} $\lim\limits_{x\to0}(\cos x)^{-\frac2{x^2}}$. [Хариу](ans-6.qmd#h6-4-132){.ans-btn}
 
-[**6.4.133.**]{#p6-4-133} $\lim\limits_{x\to0}\dfrac{e^{x^2}-\cos2x}{x^2}$.
+[**6.4.133.**]{#p6-4-133} $\lim\limits_{x\to0}\dfrac{e^{x^2}-\cos2x}{x^2}$. [Хариу](ans-6.qmd#h6-4-133){.ans-btn}
 
-[**6.4.134.**]{#p6-4-134} $\lim\limits_{x\to1}\dfrac{1-\sqrt[5]x}{1-\sqrt[3]x}$.
+[**6.4.134.**]{#p6-4-134} $\lim\limits_{x\to1}\dfrac{1-\sqrt[5]x}{1-\sqrt[3]x}$. [Хариу](ans-6.qmd#h6-4-134){.ans-btn}
 
-[**6.4.135.**]{#p6-4-135} $\lim\limits_{x\to0}\dfrac{\sqrt[5]{1+x}-1}x$.
+[**6.4.135.**]{#p6-4-135} $\lim\limits_{x\to0}\dfrac{\sqrt[5]{1+x}-1}x$. [Хариу](ans-6.qmd#h6-4-135){.ans-btn}
 
-[**6.4.136.**]{#p6-4-136} $\lim\limits_{x\to0}\dfrac{\sqrt[3]{1+x}-\sqrt{1+x}}x$.
+[**6.4.136.**]{#p6-4-136} $\lim\limits_{x\to0}\dfrac{\sqrt[3]{1+x}-\sqrt{1+x}}x$. [Хариу](ans-6.qmd#h6-4-136){.ans-btn}

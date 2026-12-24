@@ -80,23 +80,23 @@ $$
 
 *Ньютон–Лейбницийн томьёог ашиглан интегралыг ол:*
 
-[**9.1.3.**]{#p9-1-3} $\displaystyle \int_0^\pi(2x+\sin2x)\,dx$.
+[**9.1.3.**]{#p9-1-3} $\displaystyle \int_0^\pi(2x+\sin2x)\,dx$. [Хариу](ans-9.qmd#h9-1-3){.ans-btn}
 
-[**9.1.4.**]{#p9-1-4} $\displaystyle \int_0^{\lg2}2^x\cdot5^x\,dx$.
+[**9.1.4.**]{#p9-1-4} $\displaystyle \int_0^{\lg2}2^x\cdot5^x\,dx$. [Хариу](ans-9.qmd#h9-1-4){.ans-btn}
 
-[**9.1.5.**]{#p9-1-5} $\displaystyle \int_2^5\dfrac{dx}{2x-3}$.
+[**9.1.5.**]{#p9-1-5} $\displaystyle \int_2^5\dfrac{dx}{2x-3}$. [Хариу](ans-9.qmd#h9-1-5){.ans-btn}
 
-[**9.1.6.**]{#p9-1-6} $\displaystyle \int_1^2\dfrac{x+2}{3-x}\,dx$.
+[**9.1.6.**]{#p9-1-6} $\displaystyle \int_1^2\dfrac{x+2}{3-x}\,dx$. [Хариу](ans-9.qmd#h9-1-6){.ans-btn}
 
-[**9.1.7.**]{#p9-1-7} $\displaystyle \int_1^e\dfrac{x+\sqrt x}{x\sqrt x}\,dx$.
+[**9.1.7.**]{#p9-1-7} $\displaystyle \int_1^e\dfrac{x+\sqrt x}{x\sqrt x}\,dx$. [Хариу](ans-9.qmd#h9-1-7){.ans-btn}
 
-[**9.1.8.**]{#p9-1-8} $\displaystyle \int_0^1\dfrac{x-4}{\sqrt x-2}\,dx$.
+[**9.1.8.**]{#p9-1-8} $\displaystyle \int_0^1\dfrac{x-4}{\sqrt x-2}\,dx$. [Хариу](ans-9.qmd#h9-1-8){.ans-btn}
 
-[**9.1.9.**]{#p9-1-9} $\displaystyle \int_1^5\dfrac x{1+x^2}\,dx$.
+[**9.1.9.**]{#p9-1-9} $\displaystyle \int_1^5\dfrac x{1+x^2}\,dx$. [Хариу](ans-9.qmd#h9-1-9){.ans-btn}
 
-[**9.1.10.**]{#p9-1-10} $\displaystyle \int_{\frac12}^1\sqrt{4x-2}\,dx$.
+[**9.1.10.**]{#p9-1-10} $\displaystyle \int_{\frac12}^1\sqrt{4x-2}\,dx$. [Хариу](ans-9.qmd#h9-1-10){.ans-btn}
 
-[**9.1.11.**]{#p9-1-11} $\displaystyle \int_0^2x\sqrt{9-\dfrac94x^2}\,dx$.
+[**9.1.11.**]{#p9-1-11} $\displaystyle \int_0^2x\sqrt{9-\dfrac94x^2}\,dx$. [Хариу](ans-9.qmd#h9-1-11){.ans-btn}
 
 ::: {#p9-1-12 .book-example}
 **9.1.12.** $\displaystyle \int_0^{\frac\pi2}\cos^2\left(\dfrac\pi6-x\right)dx$ интегралын утгыг ол.
@@ -112,19 +112,19 @@ $$
 
 *Тригонометр функцийн интегралыг ол:*
 
-[**9.1.13.**]{#p9-1-13} $\displaystyle \int_0^\pi\left(\cos^3x-\dfrac34\cos x\right)dx$.
+[**9.1.13.**]{#p9-1-13} $\displaystyle \int_0^\pi\left(\cos^3x-\dfrac34\cos x\right)dx$. [Хариу](ans-9.qmd#h9-1-13){.ans-btn}
 
-[**9.1.14.**]{#p9-1-14} $\displaystyle \int_{\frac\pi6}^{\frac\pi3}\dfrac{dx}{\sin^2x-\sin^4x}$.
+[**9.1.14.**]{#p9-1-14} $\displaystyle \int_{\frac\pi6}^{\frac\pi3}\dfrac{dx}{\sin^2x-\sin^4x}$. [Хариу](ans-9.qmd#h9-1-14){.ans-btn}
 
-[**9.1.15.**]{#p9-1-15} $\displaystyle \int_{\frac\pi4}^{\frac\pi3}\operatorname{tg}^2x\,dx$.
+[**9.1.15.**]{#p9-1-15} $\displaystyle \int_{\frac\pi4}^{\frac\pi3}\operatorname{tg}^2x\,dx$. [Хариу](ans-9.qmd#h9-1-15){.ans-btn}
 
-[**9.1.16.**]{#p9-1-16} $\displaystyle \int_0^{\frac\pi6}\sin2x\cdot\cos8x\,dx$.
+[**9.1.16.**]{#p9-1-16} $\displaystyle \int_0^{\frac\pi6}\sin2x\cdot\cos8x\,dx$. [Хариу](ans-9.qmd#h9-1-16){.ans-btn}
 
-[**9.1.17.**]{#p9-1-17} $\displaystyle \int_{\frac\pi6}^{\frac\pi4}\dfrac{dx}{1-\cos6x}$.
+[**9.1.17.**]{#p9-1-17} $\displaystyle \int_{\frac\pi6}^{\frac\pi4}\dfrac{dx}{1-\cos6x}$. [Хариу](ans-9.qmd#h9-1-17){.ans-btn}
 
-[**9.1.18.**]{#p9-1-18} $\displaystyle \int_{\frac1\pi}^{\frac2\pi}\dfrac{\sin\frac1x}{x^2}\,dx$.
+[**9.1.18.**]{#p9-1-18} $\displaystyle \int_{\frac1\pi}^{\frac2\pi}\dfrac{\sin\frac1x}{x^2}\,dx$. [Хариу](ans-9.qmd#h9-1-18){.ans-btn}
 
-[**9.1.19.**]{#p9-1-19} $\displaystyle \int_0^{\frac\pi2}\cos^3\varphi\,d\varphi$.
+[**9.1.19.**]{#p9-1-19} $\displaystyle \int_0^{\frac\pi2}\cos^3\varphi\,d\varphi$. [Хариу](ans-9.qmd#h9-1-19){.ans-btn}
 
 ::: {#p9-1-20 .book-example}
 **9.1.20.** $\displaystyle \int_1^2\dfrac{x^4+1}{x^3(x^2+1)}\,dx$-ийг бод.
@@ -157,15 +157,15 @@ $$
 
 *Рационал бутархайн интегралыг ол:*
 
-[**9.1.21.**]{#p9-1-21} $\displaystyle \int_1^3\dfrac{dx}{x^2+x}$.
+[**9.1.21.**]{#p9-1-21} $\displaystyle \int_1^3\dfrac{dx}{x^2+x}$. [Хариу](ans-9.qmd#h9-1-21){.ans-btn}
 
-[**9.1.22.**]{#p9-1-22} $\displaystyle \int_1^3\dfrac{dx}{x^3+x}$.
+[**9.1.22.**]{#p9-1-22} $\displaystyle \int_1^3\dfrac{dx}{x^3+x}$. [Хариу](ans-9.qmd#h9-1-22){.ans-btn}
 
-[**9.1.23.**]{#p9-1-23} $\displaystyle \int_3^5\dfrac{x^2+5}{x-2}\,dx$.
+[**9.1.23.**]{#p9-1-23} $\displaystyle \int_3^5\dfrac{x^2+5}{x-2}\,dx$. [Хариу](ans-9.qmd#h9-1-23){.ans-btn}
 
-[**9.1.24.**]{#p9-1-24} $\displaystyle \int_1^3\dfrac{dx}{x^2+6x+10}$.
+[**9.1.24.**]{#p9-1-24} $\displaystyle \int_1^3\dfrac{dx}{x^2+6x+10}$. [Хариу](ans-9.qmd#h9-1-24){.ans-btn}
 
-[**9.1.25.**]{#p9-1-25} $\displaystyle \int_2^3\dfrac{x^2+1}{x^3-x}\,dx$.
+[**9.1.25.**]{#p9-1-25} $\displaystyle \int_2^3\dfrac{x^2+1}{x^3-x}\,dx$. [Хариу](ans-9.qmd#h9-1-25){.ans-btn}
 
 ::: {#p9-1-26 .book-example}
 **9.1.26.** $f(x)=\begin{cases}e^x,&0\le x<1;\\ 2,&1\le x\le2\end{cases}$ бол $\displaystyle \int_0^2f(x)\,dx$ интегралын утгыг ол.
@@ -187,23 +187,23 @@ $$
 
 *Дараах интегралуудыг бод:*
 
-[**9.1.27.**]{#p9-1-27} $\displaystyle \int_1^{e^2}\dfrac{\ln^3x}{3x}\,dx$.
+[**9.1.27.**]{#p9-1-27} $\displaystyle \int_1^{e^2}\dfrac{\ln^3x}{3x}\,dx$. [Хариу](ans-9.qmd#h9-1-27){.ans-btn}
 
-[**9.1.28.**]{#p9-1-28} $\displaystyle \int_\pi^{2\pi}\dfrac{x+\cos x}{x^2+2\sin x}\,dx$.
+[**9.1.28.**]{#p9-1-28} $\displaystyle \int_\pi^{2\pi}\dfrac{x+\cos x}{x^2+2\sin x}\,dx$. [Хариу](ans-9.qmd#h9-1-28){.ans-btn}
 
-[**9.1.29.**]{#p9-1-29} $\displaystyle \int_0^1\dfrac{4\operatorname{arctg} x-x}{1+x^2}\,dx$.
+[**9.1.29.**]{#p9-1-29} $\displaystyle \int_0^1\dfrac{4\operatorname{arctg} x-x}{1+x^2}\,dx$. [Хариу](ans-9.qmd#h9-1-29){.ans-btn}
 
-[**9.1.30.**]{#p9-1-30} $\displaystyle \int_1^e\dfrac{\sin\ln x}x\,dx$.
+[**9.1.30.**]{#p9-1-30} $\displaystyle \int_1^e\dfrac{\sin\ln x}x\,dx$. [Хариу](ans-9.qmd#h9-1-30){.ans-btn}
 
-[**9.1.31.**]{#p9-1-31} $\displaystyle \int_{-1}^0\dfrac{3^x-2^x}{6^x}\,dx$.
+[**9.1.31.**]{#p9-1-31} $\displaystyle \int_{-1}^0\dfrac{3^x-2^x}{6^x}\,dx$. [Хариу](ans-9.qmd#h9-1-31){.ans-btn}
 
-[**9.1.32.**]{#p9-1-32} $\displaystyle \int_0^1\dfrac{x\,dx}{\sqrt{x^4+x^2+1}}$.
+[**9.1.32.**]{#p9-1-32} $\displaystyle \int_0^1\dfrac{x\,dx}{\sqrt{x^4+x^2+1}}$. [Хариу](ans-9.qmd#h9-1-32){.ans-btn}
 
-[**9.1.33.**]{#p9-1-33} $\displaystyle \int_0^{\frac\pi4}\operatorname{tg}^3x\,dx$.
+[**9.1.33.**]{#p9-1-33} $\displaystyle \int_0^{\frac\pi4}\operatorname{tg}^3x\,dx$. [Хариу](ans-9.qmd#h9-1-33){.ans-btn}
 
-[**9.1.34.**]{#p9-1-34} $\displaystyle \int_0^{\frac\pi3}\operatorname{tg} x\cdot\ln\cos x\,dx$.
+[**9.1.34.**]{#p9-1-34} $\displaystyle \int_0^{\frac\pi3}\operatorname{tg} x\cdot\ln\cos x\,dx$. [Хариу](ans-9.qmd#h9-1-34){.ans-btn}
 
-[**9.1.35.**]{#p9-1-35} $\displaystyle \int_0^2\dfrac{x\,dx}{\sqrt{x+2}+\sqrt{3x+2}}$.
+[**9.1.35.**]{#p9-1-35} $\displaystyle \int_0^2\dfrac{x\,dx}{\sqrt{x+2}+\sqrt{3x+2}}$. [Хариу](ans-9.qmd#h9-1-35){.ans-btn}
 
 ## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
 
@@ -213,25 +213,25 @@ $$
 
 *Интегралыг бод:*
 
-[**9.1.36\*.**]{#p9-1-36} $\displaystyle \int_0^\pi\sqrt{\dfrac{1-\cos2\varphi}2}\,d\varphi$.
+[**9.1.36\*.**]{#p9-1-36} $\displaystyle \int_0^\pi\sqrt{\dfrac{1-\cos2\varphi}2}\,d\varphi$. [Хариу](ans-9.qmd#h9-1-36){.ans-btn}
 
-[**9.1.37\*.**]{#p9-1-37} $\displaystyle \int_1^{\sqrt3}\dfrac{x^3+x+1}{x(x^2+1)}\,dx$.
+[**9.1.37\*.**]{#p9-1-37} $\displaystyle \int_1^{\sqrt3}\dfrac{x^3+x+1}{x(x^2+1)}\,dx$. [Хариу](ans-9.qmd#h9-1-37){.ans-btn}
 
-[**9.1.38\*.**]{#p9-1-38} $\displaystyle \int_{\frac\pi4}^{\frac\pi3}\operatorname{tg}^4x\,dx$.
+[**9.1.38\*.**]{#p9-1-38} $\displaystyle \int_{\frac\pi4}^{\frac\pi3}\operatorname{tg}^4x\,dx$. [Хариу](ans-9.qmd#h9-1-38){.ans-btn}
 
-[**9.1.39\*.**]{#p9-1-39} $\displaystyle \int_2^4|3-x|\,dx$.
+[**9.1.39\*.**]{#p9-1-39} $\displaystyle \int_2^4|3-x|\,dx$. [Хариу](ans-9.qmd#h9-1-39){.ans-btn}
 
-[**9.1.40\*.**]{#p9-1-40} $f(x)=\begin{cases}\sin^2x,&x\in\left[-\dfrac\pi4;0\right]\text{ үед},\\ \operatorname{tg} x,&x\in\left(0;\dfrac\pi4\right]\text{ үед}\end{cases}$ бол $\displaystyle \int_{-\frac\pi4}^{\frac\pi4}f(x)\,dx$.
+[**9.1.40\*.**]{#p9-1-40} $f(x)=\begin{cases}\sin^2x,&x\in\left[-\dfrac\pi4;0\right]\text{ үед},\\ \operatorname{tg} x,&x\in\left(0;\dfrac\pi4\right]\text{ үед}\end{cases}$ бол $\displaystyle \int_{-\frac\pi4}^{\frac\pi4}f(x)\,dx$. [Хариу](ans-9.qmd#h9-1-40){.ans-btn}
 
-[**9.1.41.**]{#p9-1-41} $\displaystyle \int_{-1}^1\dfrac{dx}{x^2}=\int_{-1}^1x^{-2}\,dx=-\dfrac1x\Big|_{-1}^1=-1-1=-2$. Хариу буруу. Яагаад?
+[**9.1.41.**]{#p9-1-41} $\displaystyle \int_{-1}^1\dfrac{dx}{x^2}=\int_{-1}^1x^{-2}\,dx=-\dfrac1x\Big|_{-1}^1=-1-1=-2$. Хариу буруу. Яагаад? [Хариу](ans-9.qmd#h9-1-41){.ans-btn}
 
-[**9.1.42.**]{#p9-1-42} $\displaystyle \int_{-2}^2\dfrac{3x}{(x^2+1)^3}\,dx$ интегралыг цээжээр бод.
+[**9.1.42.**]{#p9-1-42} $\displaystyle \int_{-2}^2\dfrac{3x}{(x^2+1)^3}\,dx$ интегралыг цээжээр бод. [Хариу](ans-9.qmd#h9-1-42){.ans-btn}
 
-[**9.1.43.**]{#p9-1-43} Интегралуудыг бодохгүйгээр аль нь бага болохыг тогтоо: **а)** $\displaystyle \int_{\frac\pi6}^{\frac\pi4}\cos x\,dx$ эсвэл $\displaystyle \int_{\frac\pi6}^{\frac\pi4}\cos^2x\,dx$; **б)** $\displaystyle \int_1^{15}x^5\,dx$ эсвэл $\displaystyle \int_1^{15}x^6\,dx$; **в)** $\displaystyle \int_0^14^{-x}\,dx$ эсвэл $\displaystyle \int_0^15^{-x}\,dx$; **г)** $\displaystyle \int_{-1}^04^{-x}\,dx$ эсвэл $\displaystyle \int_{-1}^05^{-x}\,dx$.
+[**9.1.43.**]{#p9-1-43} Интегралуудыг бодохгүйгээр аль нь бага болохыг тогтоо: **а)** $\displaystyle \int_{\frac\pi6}^{\frac\pi4}\cos x\,dx$ эсвэл $\displaystyle \int_{\frac\pi6}^{\frac\pi4}\cos^2x\,dx$; **б)** $\displaystyle \int_1^{15}x^5\,dx$ эсвэл $\displaystyle \int_1^{15}x^6\,dx$; **в)** $\displaystyle \int_0^14^{-x}\,dx$ эсвэл $\displaystyle \int_0^15^{-x}\,dx$; **г)** $\displaystyle \int_{-1}^04^{-x}\,dx$ эсвэл $\displaystyle \int_{-1}^05^{-x}\,dx$. [Хариу](ans-9.qmd#h9-1-43){.ans-btn}
 
-[**9.1.44.**]{#p9-1-44} Бодохгүйгээр интегралын тэмдгийг тогтоо: **а)** $\displaystyle \int_1^2(x^2-4x+3)\,dx$; **б)** $\displaystyle \int_{\frac\pi2}^\pi x\sin x\,dx$.
+[**9.1.44.**]{#p9-1-44} Бодохгүйгээр интегралын тэмдгийг тогтоо: **а)** $\displaystyle \int_1^2(x^2-4x+3)\,dx$; **б)** $\displaystyle \int_{\frac\pi2}^\pi x\sin x\,dx$. [Хариу](ans-9.qmd#h9-1-44){.ans-btn}
 
-[**9.1.45.**]{#p9-1-45} $\displaystyle \int_a^bf(x)\,dx=0$ гэж мэдэгдэж байна. Эндээс $[a;b]$ дээр $f(x)\equiv0$ гэж мөрдөх үү?
+[**9.1.45.**]{#p9-1-45} $\displaystyle \int_a^bf(x)\,dx=0$ гэж мэдэгдэж байна. Эндээс $[a;b]$ дээр $f(x)\equiv0$ гэж мөрдөх үү? [Хариу](ans-9.qmd#h9-1-45){.ans-btn}
 
 ## Орлуулж интегралчлах {.unnumbered}
 
@@ -282,13 +282,13 @@ $$
 
 *Интегралыг бод:*
 
-[**9.1.47.**]{#p9-1-47} $\displaystyle \int_0^{\ln2}\dfrac{dz}{e^z+1}$.
+[**9.1.47.**]{#p9-1-47} $\displaystyle \int_0^{\ln2}\dfrac{dz}{e^z+1}$. [Хариу](ans-9.qmd#h9-1-47){.ans-btn}
 
-[**9.1.48.**]{#p9-1-48} $\displaystyle \int_{-1}^1\dfrac{x\,dx}{\sqrt{5-4x}}$.
+[**9.1.48.**]{#p9-1-48} $\displaystyle \int_{-1}^1\dfrac{x\,dx}{\sqrt{5-4x}}$. [Хариу](ans-9.qmd#h9-1-48){.ans-btn}
 
-[**9.1.49.**]{#p9-1-49} $\displaystyle \int_1^{16}\dfrac{dx}{x+\sqrt[4]x}$.
+[**9.1.49.**]{#p9-1-49} $\displaystyle \int_1^{16}\dfrac{dx}{x+\sqrt[4]x}$. [Хариу](ans-9.qmd#h9-1-49){.ans-btn}
 
-[**9.1.50.**]{#p9-1-50} $\displaystyle \int_{-1}^7\dfrac{dx}{1+\sqrt[3]{x+1}}$.
+[**9.1.50.**]{#p9-1-50} $\displaystyle \int_{-1}^7\dfrac{dx}{1+\sqrt[3]{x+1}}$. [Хариу](ans-9.qmd#h9-1-50){.ans-btn}
 
 ::: {#p9-1-51 .book-example}
 **9.1.51.** $\displaystyle \int_0^{\frac\pi2}\dfrac{dx}{3+2\cos x}$ интегралыг орлуулгаар бод.
@@ -321,17 +321,17 @@ $$
 
 *Хувьсагч солих аргаар интегралыг бод:*
 
-[**9.1.53.**]{#p9-1-53} $\displaystyle \int_{\frac12}^1x\sqrt[4]{2x-1}\,dx$.
+[**9.1.53.**]{#p9-1-53} $\displaystyle \int_{\frac12}^1x\sqrt[4]{2x-1}\,dx$. [Хариу](ans-9.qmd#h9-1-53){.ans-btn}
 
-[**9.1.54.**]{#p9-1-54} $\displaystyle \int_1^9\dfrac{x\,dx}{\sqrt{2x+7}}$.
+[**9.1.54.**]{#p9-1-54} $\displaystyle \int_1^9\dfrac{x\,dx}{\sqrt{2x+7}}$. [Хариу](ans-9.qmd#h9-1-54){.ans-btn}
 
-[**9.1.55.**]{#p9-1-55} $\displaystyle \int_{-0{,}4}^0(2+5x)^4\,dx$.
+[**9.1.55.**]{#p9-1-55} $\displaystyle \int_{-0{,}4}^0(2+5x)^4\,dx$. [Хариу](ans-9.qmd#h9-1-55){.ans-btn}
 
-[**9.1.56.**]{#p9-1-56} $\displaystyle \int_0^\pi\sin\left(\dfrac54x-\dfrac\pi4\right)dx$.
+[**9.1.56.**]{#p9-1-56} $\displaystyle \int_0^\pi\sin\left(\dfrac54x-\dfrac\pi4\right)dx$. [Хариу](ans-9.qmd#h9-1-56){.ans-btn}
 
-[**9.1.57.**]{#p9-1-57} $\displaystyle \int_0^1\dfrac{x^2}{(x+1)^3}\,dx$.
+[**9.1.57.**]{#p9-1-57} $\displaystyle \int_0^1\dfrac{x^2}{(x+1)^3}\,dx$. [Хариу](ans-9.qmd#h9-1-57){.ans-btn}
 
-[**9.1.58.**]{#p9-1-58} $\displaystyle \int_0^3x^2\sqrt{9-x^2}\,dx$.
+[**9.1.58.**]{#p9-1-58} $\displaystyle \int_0^3x^2\sqrt{9-x^2}\,dx$. [Хариу](ans-9.qmd#h9-1-58){.ans-btn}
 
 ::: {#p9-1-59 .book-example}
 **9.1.59.** Орлуулгаар $\displaystyle \int_1^2\dfrac{dx}{x\sqrt{x^2+x+1}}$ интегралыг бод.
@@ -348,7 +348,7 @@ $$
 
 :::
 
-[**9.1.60.**]{#p9-1-60} $\displaystyle \int_{\frac34}^1\dfrac{2\,dx}{x\sqrt{x^2+1}}$ интегралыг бод.
+[**9.1.60.**]{#p9-1-60} $\displaystyle \int_{\frac34}^1\dfrac{2\,dx}{x\sqrt{x^2+1}}$ интегралыг бод. [Хариу](ans-9.qmd#h9-1-60){.ans-btn}
 
 ::: {#p9-1-61 .book-example}
 **9.1.61.** $\displaystyle \int_0^2\dfrac{dx}{(4+x^2)^2}$ интегралыг хувьсагч солих аргаар бод.
@@ -366,13 +366,13 @@ $$
 
 *Интегралыг бод:*
 
-[**9.1.62.**]{#p9-1-62} $\displaystyle \int_0^{\sqrt3}\dfrac{dx}{(1+x^2)^3}$.
+[**9.1.62.**]{#p9-1-62} $\displaystyle \int_0^{\sqrt3}\dfrac{dx}{(1+x^2)^3}$. [Хариу](ans-9.qmd#h9-1-62){.ans-btn}
 
-[**9.1.63.**]{#p9-1-63} $\displaystyle \int_0^1\sqrt{\dfrac{1-x}{1+x}}\,dx$ ($x=\cos t$).
+[**9.1.63.**]{#p9-1-63} $\displaystyle \int_0^1\sqrt{\dfrac{1-x}{1+x}}\,dx$ ($x=\cos t$). [Хариу](ans-9.qmd#h9-1-63){.ans-btn}
 
-[**9.1.64.**]{#p9-1-64} $\displaystyle \int_1^{\sqrt2}\sqrt{2-x^2}\,dx$.
+[**9.1.64.**]{#p9-1-64} $\displaystyle \int_1^{\sqrt2}\sqrt{2-x^2}\,dx$. [Хариу](ans-9.qmd#h9-1-64){.ans-btn}
 
-[**9.1.65.**]{#p9-1-65} $\displaystyle \int_0^{\frac\pi4}\operatorname{tg}^3x\,dx$.
+[**9.1.65.**]{#p9-1-65} $\displaystyle \int_0^{\frac\pi4}\operatorname{tg}^3x\,dx$. [Хариу](ans-9.qmd#h9-1-65){.ans-btn}
 
 ## Нэмэлт бодлого (үргэлжлэл) {.unnumbered}
 
@@ -382,15 +382,15 @@ $$
 
 *Интегралыг бод:*
 
-[**9.1.66.**]{#p9-1-66} $\displaystyle \int_0^{\frac\pi2}\dfrac{5\,dx}{1+\cos x}$.
+[**9.1.66.**]{#p9-1-66} $\displaystyle \int_0^{\frac\pi2}\dfrac{5\,dx}{1+\cos x}$. [Хариу](ans-9.qmd#h9-1-66){.ans-btn}
 
-[**9.1.67.**]{#p9-1-67} $\displaystyle \int_0^{\ln4}\sqrt{e^x-1}\,dx$.
+[**9.1.67.**]{#p9-1-67} $\displaystyle \int_0^{\ln4}\sqrt{e^x-1}\,dx$. [Хариу](ans-9.qmd#h9-1-67){.ans-btn}
 
-[**9.1.68.**]{#p9-1-68} $\displaystyle \int_0^{\frac\pi2}\dfrac{dx}{1+\cos x+\sin x}$.
+[**9.1.68.**]{#p9-1-68} $\displaystyle \int_0^{\frac\pi2}\dfrac{dx}{1+\cos x+\sin x}$. [Хариу](ans-9.qmd#h9-1-68){.ans-btn}
 
-[**9.1.69.**]{#p9-1-69} $\displaystyle \int_0^{\frac\pi2}\dfrac{\cos x\,dx}{6-5\sin x+\sin^2x}$.
+[**9.1.69.**]{#p9-1-69} $\displaystyle \int_0^{\frac\pi2}\dfrac{\cos x\,dx}{6-5\sin x+\sin^2x}$. [Хариу](ans-9.qmd#h9-1-69){.ans-btn}
 
-[**9.1.70.**]{#p9-1-70} $\displaystyle \int_1^23x(1-x)^{17}\,dx$.
+[**9.1.70.**]{#p9-1-70} $\displaystyle \int_1^23x(1-x)^{17}\,dx$. [Хариу](ans-9.qmd#h9-1-70){.ans-btn}
 
 ## Хяналтын асуулт ба хүндэвтэр бодлого (үргэлжлэл) {.unnumbered}
 
@@ -400,33 +400,33 @@ $$
 
 *Интегралыг бод:*
 
-[**9.1.71.**]{#p9-1-71} $\displaystyle \int_0^1\sqrt{\dfrac x{4-x}}\,dx$.
+[**9.1.71.**]{#p9-1-71} $\displaystyle \int_0^1\sqrt{\dfrac x{4-x}}\,dx$. [Хариу](ans-9.qmd#h9-1-71){.ans-btn}
 
-[**9.1.72.**]{#p9-1-72} $\displaystyle \int_0^2\dfrac{dx}{(4+x^2)\sqrt{4+x^2}}$.
+[**9.1.72.**]{#p9-1-72} $\displaystyle \int_0^2\dfrac{dx}{(4+x^2)\sqrt{4+x^2}}$. [Хариу](ans-9.qmd#h9-1-72){.ans-btn}
 
-[**9.1.73.**]{#p9-1-73} $\displaystyle \int_{\frac18}^1\dfrac{15\sqrt{x+3}}{(x+3)^2\sqrt x}\,dx$.
+[**9.1.73.**]{#p9-1-73} $\displaystyle \int_{\frac18}^1\dfrac{15\sqrt{x+3}}{(x+3)^2\sqrt x}\,dx$. [Хариу](ans-9.qmd#h9-1-73){.ans-btn}
 
-[**9.1.74.**]{#p9-1-74} $\displaystyle \int_0^{\arcsin\sqrt{\frac78}}\dfrac{6\sin^2x}{4+3\cos2x}\,dx$.
+[**9.1.74.**]{#p9-1-74} $\displaystyle \int_0^{\arcsin\sqrt{\frac78}}\dfrac{6\sin^2x}{4+3\cos2x}\,dx$. [Хариу](ans-9.qmd#h9-1-74){.ans-btn}
 
-[**9.1.75.**]{#p9-1-75} $\displaystyle \int_3^6\dfrac{\sqrt{x^2-9}}{x^4}\,dx$.
+[**9.1.75.**]{#p9-1-75} $\displaystyle \int_3^6\dfrac{\sqrt{x^2-9}}{x^4}\,dx$. [Хариу](ans-9.qmd#h9-1-75){.ans-btn}
 
-[**9.1.76.**]{#p9-1-76} $\displaystyle \int_0^{\frac\pi2}\cos^9x\,dx$.
+[**9.1.76.**]{#p9-1-76} $\displaystyle \int_0^{\frac\pi2}\cos^9x\,dx$. [Хариу](ans-9.qmd#h9-1-76){.ans-btn}
 
-[**9.1.77.**]{#p9-1-77} $\displaystyle \int_0^{\frac\pi2}\dfrac{dx}{6+\sin^2x}$.
+[**9.1.77.**]{#p9-1-77} $\displaystyle \int_0^{\frac\pi2}\dfrac{dx}{6+\sin^2x}$. [Хариу](ans-9.qmd#h9-1-77){.ans-btn}
 
-[**9.1.78.**]{#p9-1-78} $\displaystyle \int_1^{64}\dfrac{2+\sqrt[3]x}{(\sqrt[6]x+2\sqrt[3]x+\sqrt x)\sqrt x}\,dx$.
+[**9.1.78.**]{#p9-1-78} $\displaystyle \int_1^{64}\dfrac{2+\sqrt[3]x}{(\sqrt[6]x+2\sqrt[3]x+\sqrt x)\sqrt x}\,dx$. [Хариу](ans-9.qmd#h9-1-78){.ans-btn}
 
-[**9.1.79.**]{#p9-1-79} $\displaystyle \int_1^4\dfrac{(x-1)\,dx}{\sqrt[3]{(3x-4)^2}-\sqrt[3]{3x-4}+1}$.
+[**9.1.79.**]{#p9-1-79} $\displaystyle \int_1^4\dfrac{(x-1)\,dx}{\sqrt[3]{(3x-4)^2}-\sqrt[3]{3x-4}+1}$. [Хариу](ans-9.qmd#h9-1-79){.ans-btn}
 
-[**9.1.80.**]{#p9-1-80} $\displaystyle \int_{\sqrt2}^x\dfrac{dt}{t\sqrt{t^2-1}}=\dfrac\pi{12}$ тэгшитгэлийг бод.
+[**9.1.80.**]{#p9-1-80} $\displaystyle \int_{\sqrt2}^x\dfrac{dt}{t\sqrt{t^2-1}}=\dfrac\pi{12}$ тэгшитгэлийг бод. [Хариу](ans-9.qmd#h9-1-80){.ans-btn}
 
-[**9.1.81.**]{#p9-1-81} $x=\pi-t$ орлуулга хийж $\displaystyle J=\int_0^\pi\dfrac{x\sin x}{1+\cos^2x}\,dx$-ийг бод.
+[**9.1.81.**]{#p9-1-81} $x=\pi-t$ орлуулга хийж $\displaystyle J=\int_0^\pi\dfrac{x\sin x}{1+\cos^2x}\,dx$-ийг бод. [Хариу](ans-9.qmd#h9-1-81){.ans-btn}
 
-[**9.1.82.**]{#p9-1-82} **а)** $\displaystyle \int_0^32x\sqrt[3]{4-x^2}\,dx$ интегралыг $x=2\cos t$ орлуулгаар бодож болох уу? **б)** $\displaystyle \int_{\frac13}^{\frac12}\sqrt{x^2+1}\,dx$ интегралыг $x=\dfrac1{\sin t}$ орлуулгаар бодож болох уу?
+[**9.1.82.**]{#p9-1-82} **а)** $\displaystyle \int_0^32x\sqrt[3]{4-x^2}\,dx$ интегралыг $x=2\cos t$ орлуулгаар бодож болох уу? **б)** $\displaystyle \int_{\frac13}^{\frac12}\sqrt{x^2+1}\,dx$ интегралыг $x=\dfrac1{\sin t}$ орлуулгаар бодож болох уу? [Хариу](ans-9.qmd#h9-1-82){.ans-btn}
 
-[**9.1.83.**]{#p9-1-83} $\displaystyle \int_0^{50}f(z)\,dz:\int_0^1f(50z)\,dz$-ийг бод.
+[**9.1.83.**]{#p9-1-83} $\displaystyle \int_0^{50}f(z)\,dz:\int_0^1f(50z)\,dz$-ийг бод. [Хариу](ans-9.qmd#h9-1-83){.ans-btn}
 
-[**9.1.84.**]{#p9-1-84} $\displaystyle J=\int_{-1}^1\dfrac{dx}{1+x^2}$ интегралыг $x=\dfrac1t$ орлуулгаар бодвол $\displaystyle J=-\int_{-1}^1\dfrac{dt}{1+t^2}=-\int_{-1}^1\dfrac{dx}{1+x^2}=-J$. Эндээс $J+J=0$, өөрөөр хэлбэл $J=0$. Хариу буруу. Алдаа юунд байна вэ?
+[**9.1.84.**]{#p9-1-84} $\displaystyle J=\int_{-1}^1\dfrac{dx}{1+x^2}$ интегралыг $x=\dfrac1t$ орлуулгаар бодвол $\displaystyle J=-\int_{-1}^1\dfrac{dt}{1+t^2}=-\int_{-1}^1\dfrac{dx}{1+x^2}=-J$. Эндээс $J+J=0$, өөрөөр хэлбэл $J=0$. Хариу буруу. Алдаа юунд байна вэ? [Хариу](ans-9.qmd#h9-1-84){.ans-btn}
 
 [**9.1.85.**]{#p9-1-85} $\displaystyle \int_0^1\sqrt{1-x^2}\,dx$ интегралыг бодоход $x=\sin t$ орлуулга хэрэглэе. Интегралчлалын шинэ хилүүдийг $0=\sin t$ ба $1=\sin t$ тэнцэтгэлээс олбол $t_1=0$, $t_2=\dfrac\pi2$. $t$-ийн хил болгон $t_1=\pi$ ба $t_2=\dfrac\pi2$ тоог авч болох уу?
 
@@ -458,13 +458,13 @@ $$
 
 *Хэсэгчлэн интегралчлах томьёогоор интегралыг бод:*
 
-[**9.1.87.**]{#p9-1-87} $\displaystyle \int_{-1}^0xe^{-x}\,dx$.
+[**9.1.87.**]{#p9-1-87} $\displaystyle \int_{-1}^0xe^{-x}\,dx$. [Хариу](ans-9.qmd#h9-1-87){.ans-btn}
 
-[**9.1.88.**]{#p9-1-88} $\displaystyle \int_0^2\ln(x^2+4)\,dx$.
+[**9.1.88.**]{#p9-1-88} $\displaystyle \int_0^2\ln(x^2+4)\,dx$. [Хариу](ans-9.qmd#h9-1-88){.ans-btn}
 
-[**9.1.89.**]{#p9-1-89} $\displaystyle \int_1^e\dfrac{\ln^3x}{x^2}\,dx$.
+[**9.1.89.**]{#p9-1-89} $\displaystyle \int_1^e\dfrac{\ln^3x}{x^2}\,dx$. [Хариу](ans-9.qmd#h9-1-89){.ans-btn}
 
-[**9.1.90.**]{#p9-1-90} $\displaystyle \int_{-1}^09x^2\ln(x+2)\,dx$.
+[**9.1.90.**]{#p9-1-90} $\displaystyle \int_{-1}^09x^2\ln(x+2)\,dx$. [Хариу](ans-9.qmd#h9-1-90){.ans-btn}
 
 ::: {#p9-1-91 .book-example}
 **9.1.91.** $\displaystyle \int_0^1\operatorname{arctg} x\,dx$-ийг бод.
@@ -478,11 +478,11 @@ $$
 
 *Интегралыг бод:*
 
-[**9.1.92.**]{#p9-1-92} $\displaystyle \int_0^14x\arcsin x\,dx$.
+[**9.1.92.**]{#p9-1-92} $\displaystyle \int_0^14x\arcsin x\,dx$. [Хариу](ans-9.qmd#h9-1-92){.ans-btn}
 
-[**9.1.93.**]{#p9-1-93} $\displaystyle \int_0^1(\arcsin x)^2\,dx$.
+[**9.1.93.**]{#p9-1-93} $\displaystyle \int_0^1(\arcsin x)^2\,dx$. [Хариу](ans-9.qmd#h9-1-93){.ans-btn}
 
-[**9.1.94.**]{#p9-1-94} $\displaystyle \int_0^1\dfrac{x\operatorname{arctg} x}{\sqrt{1+x^2}}\,dx$.
+[**9.1.94.**]{#p9-1-94} $\displaystyle \int_0^1\dfrac{x\operatorname{arctg} x}{\sqrt{1+x^2}}\,dx$. [Хариу](ans-9.qmd#h9-1-94){.ans-btn}
 
 ::: {#p9-1-95 .book-example}
 **9.1.95.** $\displaystyle J=\int_0^{\frac\pi4}x^2\sin2x\,dx$-ийн утгыг ол.
@@ -501,13 +501,13 @@ $$
 
 *Интегралыг бод:*
 
-[**9.1.96.**]{#p9-1-96} $\displaystyle \int_0^{\frac\pi4}x\cos^2x\,dx$.
+[**9.1.96.**]{#p9-1-96} $\displaystyle \int_0^{\frac\pi4}x\cos^2x\,dx$. [Хариу](ans-9.qmd#h9-1-96){.ans-btn}
 
-[**9.1.97.**]{#p9-1-97} $\displaystyle \int_0^{\frac\pi2}x^3\sin x\,dx$.
+[**9.1.97.**]{#p9-1-97} $\displaystyle \int_0^{\frac\pi2}x^3\sin x\,dx$. [Хариу](ans-9.qmd#h9-1-97){.ans-btn}
 
-[**9.1.98.**]{#p9-1-98} $\displaystyle \int_0^1x^23^x\,dx$.
+[**9.1.98.**]{#p9-1-98} $\displaystyle \int_0^1x^23^x\,dx$. [Хариу](ans-9.qmd#h9-1-98){.ans-btn}
 
-[**9.1.99.**]{#p9-1-99} $\displaystyle \int_0^\pi x\cos\dfrac x2\,dx$.
+[**9.1.99.**]{#p9-1-99} $\displaystyle \int_0^\pi x\cos\dfrac x2\,dx$. [Хариу](ans-9.qmd#h9-1-99){.ans-btn}
 
 ## Нэмэлт бодлого (төгсгөл) {.unnumbered}
 
@@ -517,23 +517,23 @@ $$
 
 *Хэсэгчлэн интегралчлах аргаар интегралыг бод:*
 
-[**9.1.100.**]{#p9-1-100} $\displaystyle \int_{\frac\pi6}^{\frac\pi2}\dfrac{x\,dx}{\sin^2x}$.
+[**9.1.100.**]{#p9-1-100} $\displaystyle \int_{\frac\pi6}^{\frac\pi2}\dfrac{x\,dx}{\sin^2x}$. [Хариу](ans-9.qmd#h9-1-100){.ans-btn}
 
-[**9.1.101.**]{#p9-1-101} $\displaystyle \int_0^{0{,}2}xe^{5x}\,dx$.
+[**9.1.101.**]{#p9-1-101} $\displaystyle \int_0^{0{,}2}xe^{5x}\,dx$. [Хариу](ans-9.qmd#h9-1-101){.ans-btn}
 
-[**9.1.102.**]{#p9-1-102} $\displaystyle \int_{\frac\pi4}^{\frac\pi3}4x\operatorname{tg}^2x\,dx$.
+[**9.1.102.**]{#p9-1-102} $\displaystyle \int_{\frac\pi4}^{\frac\pi3}4x\operatorname{tg}^2x\,dx$. [Хариу](ans-9.qmd#h9-1-102){.ans-btn}
 
-[**9.1.103.**]{#p9-1-103} $\displaystyle \int_1^{e^2}\ln^2x\,dx$.
+[**9.1.103.**]{#p9-1-103} $\displaystyle \int_1^{e^2}\ln^2x\,dx$. [Хариу](ans-9.qmd#h9-1-103){.ans-btn}
 
-[**9.1.104.**]{#p9-1-104} $\displaystyle \int_{\frac\pi3}^{\frac\pi2}\dfrac{x\cos x}{\sin^2x}\,dx$.
+[**9.1.104.**]{#p9-1-104} $\displaystyle \int_{\frac\pi3}^{\frac\pi2}\dfrac{x\cos x}{\sin^2x}\,dx$. [Хариу](ans-9.qmd#h9-1-104){.ans-btn}
 
-[**9.1.105.**]{#p9-1-105} $\displaystyle \int_0^2\dfrac{x^3}{\sqrt{1+x^2}}\,dx$.
+[**9.1.105.**]{#p9-1-105} $\displaystyle \int_0^2\dfrac{x^3}{\sqrt{1+x^2}}\,dx$. [Хариу](ans-9.qmd#h9-1-105){.ans-btn}
 
-[**9.1.106.**]{#p9-1-106} $\displaystyle \int_0^{\sqrt3}\dfrac{x^2}{(1+x^2)^2}\,dx$.
+[**9.1.106.**]{#p9-1-106} $\displaystyle \int_0^{\sqrt3}\dfrac{x^2}{(1+x^2)^2}\,dx$. [Хариу](ans-9.qmd#h9-1-106){.ans-btn}
 
-[**9.1.107.**]{#p9-1-107} $\displaystyle \int_0^{\frac{\pi^2}4}\sin\sqrt x\,dx$.
+[**9.1.107.**]{#p9-1-107} $\displaystyle \int_0^{\frac{\pi^2}4}\sin\sqrt x\,dx$. [Хариу](ans-9.qmd#h9-1-107){.ans-btn}
 
-[**9.1.108.**]{#p9-1-108} $\displaystyle \int_0^9e^{\sqrt x}\,dx$.
+[**9.1.108.**]{#p9-1-108} $\displaystyle \int_0^9e^{\sqrt x}\,dx$. [Хариу](ans-9.qmd#h9-1-108){.ans-btn}
 
 ## Хяналтын асуулт ба хүндэвтэр бодлого (төгсгөл) {.unnumbered}
 
@@ -543,18 +543,18 @@ $$
 
 *Интегралыг бод:*
 
-[**9.1.109.**]{#p9-1-109} $\displaystyle \int_0^{\frac\pi2}e^x\cos x\,dx$.
+[**9.1.109.**]{#p9-1-109} $\displaystyle \int_0^{\frac\pi2}e^x\cos x\,dx$. [Хариу](ans-9.qmd#h9-1-109){.ans-btn}
 
-[**9.1.110.**]{#p9-1-110} $\displaystyle \int_0^a\sqrt{a^2+x^2}\,dx$, $a>0$.
+[**9.1.110.**]{#p9-1-110} $\displaystyle \int_0^a\sqrt{a^2+x^2}\,dx$, $a>0$. [Хариу](ans-9.qmd#h9-1-110){.ans-btn}
 
-[**9.1.111.**]{#p9-1-111} $\displaystyle \int_0^3\dfrac{x^2e^x}{(x+2)^2}\,dx$.
+[**9.1.111.**]{#p9-1-111} $\displaystyle \int_0^3\dfrac{x^2e^x}{(x+2)^2}\,dx$. [Хариу](ans-9.qmd#h9-1-111){.ans-btn}
 
-[**9.1.112.**]{#p9-1-112} $\displaystyle \int_0^1\dfrac{\arcsin x}{\sqrt{x+1}}\,dx$.
+[**9.1.112.**]{#p9-1-112} $\displaystyle \int_0^1\dfrac{\arcsin x}{\sqrt{x+1}}\,dx$. [Хариу](ans-9.qmd#h9-1-112){.ans-btn}
 
-[**9.1.113.**]{#p9-1-113} $\displaystyle \int_{-2{,}7}^{2{,}7}\dfrac{x^2\sin2{,}7x}{x^2+3}\,dx$ интегралыг хамгийн хялбар яаж бодох вэ?
+[**9.1.113.**]{#p9-1-113} $\displaystyle \int_{-2{,}7}^{2{,}7}\dfrac{x^2\sin2{,}7x}{x^2+3}\,dx$ интегралыг хамгийн хялбар яаж бодох вэ? [Хариу](ans-9.qmd#h9-1-113){.ans-btn}
 
 [**9.1.114.**]{#p9-1-114} $\displaystyle \int_{-1}^12^{\cos x}\,dx=2\int_0^12^{\cos x}\,dx$ болохыг батал.
 
-[**9.1.115.**]{#p9-1-115} $\displaystyle \int_{-\frac\pi2}^{\frac\pi2}\sin^2x\ln\dfrac{2+x}{2-x}\,dx$ интеграл юутай тэнцүү вэ?
+[**9.1.115.**]{#p9-1-115} $\displaystyle \int_{-\frac\pi2}^{\frac\pi2}\sin^2x\ln\dfrac{2+x}{2-x}\,dx$ интеграл юутай тэнцүү вэ? [Хариу](ans-9.qmd#h9-1-115){.ans-btn}
 
 [**9.1.116.**]{#p9-1-116} $\displaystyle \int_{\frac1{\sqrt2}}^1\dfrac{dx}{\arcsin x}=\int_{\frac\pi4}^{\frac\pi2}\dfrac{\cos x}x\,dx$ болохыг харуул.

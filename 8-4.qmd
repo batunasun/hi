@@ -42,9 +42,9 @@ $$
 
 *Интегралыг ол:*
 
-[**8.4.2.**]{#p8-4-2} $\displaystyle \int\dfrac{\sqrt[3]x\,dx}{\sqrt[3]{x^2}-\sqrt x}$.
+[**8.4.2.**]{#p8-4-2} $\displaystyle \int\dfrac{\sqrt[3]x\,dx}{\sqrt[3]{x^2}-\sqrt x}$. [Хариу](ans-8.qmd#h8-4-2){.ans-btn}
 
-[**8.4.3.**]{#p8-4-3} $\displaystyle \int\dfrac{dx}{\sqrt x+\sqrt[4]x}$.
+[**8.4.3.**]{#p8-4-3} $\displaystyle \int\dfrac{dx}{\sqrt x+\sqrt[4]x}$. [Хариу](ans-8.qmd#h8-4-3){.ans-btn}
 
 ::: {#p8-4-4 .book-example}
 **8.4.4.** $\displaystyle\int\frac{x+\sqrt{1+x}}{\sqrt[3]{1+x}}\,dx$ интегралыг ол.
@@ -58,9 +58,9 @@ $$
 
 *Интегралыг ол:*
 
-[**8.4.5.**]{#p8-4-5} $\displaystyle \int\dfrac{dx}{\sqrt[3]{(2x+1)^2}-\sqrt{2x+1}}$.
+[**8.4.5.**]{#p8-4-5} $\displaystyle \int\dfrac{dx}{\sqrt[3]{(2x+1)^2}-\sqrt{2x+1}}$. [Хариу](ans-8.qmd#h8-4-5){.ans-btn}
 
-[**8.4.6.**]{#p8-4-6} $\displaystyle \int\dfrac{dx}{1+\sqrt[3]{x+1}}$.
+[**8.4.6.**]{#p8-4-6} $\displaystyle \int\dfrac{dx}{1+\sqrt[3]{x+1}}$. [Хариу](ans-8.qmd#h8-4-6){.ans-btn}
 
 ::: {#p8-4-7 .book-example}
 **8.4.7.** $\displaystyle\int\sqrt{\frac{1-x}{1+x}}\cdot\frac{dx}x$ интегралыг ол.
@@ -79,7 +79,7 @@ $$
 
 *Интегралыг ол:*
 
-[**8.4.8.**]{#p8-4-8} $\displaystyle \int\dfrac{\sqrt x}{x^2\cdot\sqrt{x-1}}\,dx$.
+[**8.4.8.**]{#p8-4-8} $\displaystyle \int\dfrac{\sqrt x}{x^2\cdot\sqrt{x-1}}\,dx$. [Хариу](ans-8.qmd#h8-4-8){.ans-btn}
 
 ::: {#p8-4-9 .book-example}
 **8.4.9.** $\displaystyle\int\sqrt[3]x\cdot\sqrt[3]{1+3\cdot\sqrt[3]{x^2}}\,dx$ интегралыг ол.
@@ -98,9 +98,9 @@ $$
 
 *Интегралыг ол:*
 
-[**8.4.10.**]{#p8-4-10} $\displaystyle \int\sqrt x(1+\sqrt[3]x)^4\,dx$.
+[**8.4.10.**]{#p8-4-10} $\displaystyle \int\sqrt x(1+\sqrt[3]x)^4\,dx$. [Хариу](ans-8.qmd#h8-4-10){.ans-btn}
 
-[**8.4.11.**]{#p8-4-11} $\displaystyle \int\dfrac{dx}{x^4\sqrt{x^2+1}}$.
+[**8.4.11.**]{#p8-4-11} $\displaystyle \int\dfrac{dx}{x^4\sqrt{x^2+1}}$. [Хариу](ans-8.qmd#h8-4-11){.ans-btn}
 
 ## Нэмэлт бодлого {.unnumbered}
 
@@ -110,69 +110,69 @@ $$
 
 *Интегралыг ол:*
 
-[**8.4.12.**]{#p8-4-12} $\displaystyle \int\dfrac{dx}{x+\sqrt[3]{x^2}}$.
+[**8.4.12.**]{#p8-4-12} $\displaystyle \int\dfrac{dx}{x+\sqrt[3]{x^2}}$. [Хариу](ans-8.qmd#h8-4-12){.ans-btn}
 
-[**8.4.13.**]{#p8-4-13} $\displaystyle \int\dfrac{\sqrt x}{1+\sqrt[4]{x^3}}\,dx$.
+[**8.4.13.**]{#p8-4-13} $\displaystyle \int\dfrac{\sqrt x}{1+\sqrt[4]{x^3}}\,dx$. [Хариу](ans-8.qmd#h8-4-13){.ans-btn}
 
-[**8.4.14.**]{#p8-4-14} $\displaystyle \int\dfrac{x+\sqrt[3]{x^2}+\sqrt[6]x}{x(1-\sqrt[3]x)}\,dx$.
+[**8.4.14.**]{#p8-4-14} $\displaystyle \int\dfrac{x+\sqrt[3]{x^2}+\sqrt[6]x}{x(1-\sqrt[3]x)}\,dx$. [Хариу](ans-8.qmd#h8-4-14){.ans-btn}
 
-[**8.4.15.**]{#p8-4-15} $\displaystyle \int\dfrac{\sqrt x\,dx}{x-\sqrt[3]{x^2}}$.
+[**8.4.15.**]{#p8-4-15} $\displaystyle \int\dfrac{\sqrt x\,dx}{x-\sqrt[3]{x^2}}$. [Хариу](ans-8.qmd#h8-4-15){.ans-btn}
 
-[**8.4.16.**]{#p8-4-16} $\displaystyle \int\dfrac{\sqrt x\,dx}{1+\sqrt x}$.
+[**8.4.16.**]{#p8-4-16} $\displaystyle \int\dfrac{\sqrt x\,dx}{1+\sqrt x}$. [Хариу](ans-8.qmd#h8-4-16){.ans-btn}
 
-[**8.4.17.**]{#p8-4-17} $\displaystyle \int\dfrac{\sqrt x\,dx}{1-\sqrt[3]x}$.
+[**8.4.17.**]{#p8-4-17} $\displaystyle \int\dfrac{\sqrt x\,dx}{1-\sqrt[3]x}$. [Хариу](ans-8.qmd#h8-4-17){.ans-btn}
 
-[**8.4.18.**]{#p8-4-18} $\displaystyle \int\dfrac{\sqrt{x+2}}x\,dx$.
+[**8.4.18.**]{#p8-4-18} $\displaystyle \int\dfrac{\sqrt{x+2}}x\,dx$. [Хариу](ans-8.qmd#h8-4-18){.ans-btn}
 
-[**8.4.19.**]{#p8-4-19} $\displaystyle \int\dfrac{x\,dx}{\sqrt{x+1}+\sqrt[3]{x+1}}$.
+[**8.4.19.**]{#p8-4-19} $\displaystyle \int\dfrac{x\,dx}{\sqrt{x+1}+\sqrt[3]{x+1}}$. [Хариу](ans-8.qmd#h8-4-19){.ans-btn}
 
-[**8.4.20.**]{#p8-4-20} $\displaystyle \int\dfrac{dx}{(x+1)^{3/2}+(x+1)^{\frac12}}$.
+[**8.4.20.**]{#p8-4-20} $\displaystyle \int\dfrac{dx}{(x+1)^{3/2}+(x+1)^{\frac12}}$. [Хариу](ans-8.qmd#h8-4-20){.ans-btn}
 
-[**8.4.21.**]{#p8-4-21} $\displaystyle \int\dfrac{\sqrt{1+x}+1}{\sqrt{1+x}-1}\,dx$.
+[**8.4.21.**]{#p8-4-21} $\displaystyle \int\dfrac{\sqrt{1+x}+1}{\sqrt{1+x}-1}\,dx$. [Хариу](ans-8.qmd#h8-4-21){.ans-btn}
 
-[**8.4.22.**]{#p8-4-22} $\displaystyle \int\dfrac{x-1}{\sqrt{2x-1}}\,dx$.
+[**8.4.22.**]{#p8-4-22} $\displaystyle \int\dfrac{x-1}{\sqrt{2x-1}}\,dx$. [Хариу](ans-8.qmd#h8-4-22){.ans-btn}
 
-[**8.4.23.**]{#p8-4-23} $\displaystyle \int\dfrac{dx}{\sqrt{1-2x}-\sqrt[4]{1-2x}}$.
+[**8.4.23.**]{#p8-4-23} $\displaystyle \int\dfrac{dx}{\sqrt{1-2x}-\sqrt[4]{1-2x}}$. [Хариу](ans-8.qmd#h8-4-23){.ans-btn}
 
-[**8.4.24.**]{#p8-4-24} $\displaystyle \int\dfrac1{(2-x)^2}\cdot\sqrt{\dfrac{2-x}{2+x}}\,dx$.
+[**8.4.24.**]{#p8-4-24} $\displaystyle \int\dfrac1{(2-x)^2}\cdot\sqrt{\dfrac{2-x}{2+x}}\,dx$. [Хариу](ans-8.qmd#h8-4-24){.ans-btn}
 
-[**8.4.25.**]{#p8-4-25} $\displaystyle \int\dfrac{dx}{\sqrt{(x-1)^3(x-2)}}$.
+[**8.4.25.**]{#p8-4-25} $\displaystyle \int\dfrac{dx}{\sqrt{(x-1)^3(x-2)}}$. [Хариу](ans-8.qmd#h8-4-25){.ans-btn}
 
-[**8.4.26.**]{#p8-4-26} $\displaystyle \int\dfrac{dx}{\sqrt[3]{(x-1)^2(x+1)}}$.
+[**8.4.26.**]{#p8-4-26} $\displaystyle \int\dfrac{dx}{\sqrt[3]{(x-1)^2(x+1)}}$. [Хариу](ans-8.qmd#h8-4-26){.ans-btn}
 
-[**8.4.27.**]{#p8-4-27} $\displaystyle \int\dfrac{dx}{(1-x)\sqrt{1-x^2}}$.
+[**8.4.27.**]{#p8-4-27} $\displaystyle \int\dfrac{dx}{(1-x)\sqrt{1-x^2}}$. [Хариу](ans-8.qmd#h8-4-27){.ans-btn}
 
-[**8.4.28.**]{#p8-4-28} $\displaystyle \int\dfrac{dx}{x\cdot(1+\sqrt[3]x)^3}$.
+[**8.4.28.**]{#p8-4-28} $\displaystyle \int\dfrac{dx}{x\cdot(1+\sqrt[3]x)^3}$. [Хариу](ans-8.qmd#h8-4-28){.ans-btn}
 
-[**8.4.29.**]{#p8-4-29} $\displaystyle \int x^3\cdot\sqrt{1+x^2}\,dx$.
+[**8.4.29.**]{#p8-4-29} $\displaystyle \int x^3\cdot\sqrt{1+x^2}\,dx$. [Хариу](ans-8.qmd#h8-4-29){.ans-btn}
 
-[**8.4.30.**]{#p8-4-30} $\displaystyle \int\dfrac{dx}{x^{11}\cdot\sqrt{x^4+1}}$.
+[**8.4.30.**]{#p8-4-30} $\displaystyle \int\dfrac{dx}{x^{11}\cdot\sqrt{x^4+1}}$. [Хариу](ans-8.qmd#h8-4-30){.ans-btn}
 
-[**8.4.31.**]{#p8-4-31} $\displaystyle \int\dfrac{dx}{\sqrt x(1-\sqrt x)^2}$.
+[**8.4.31.**]{#p8-4-31} $\displaystyle \int\dfrac{dx}{\sqrt x(1-\sqrt x)^2}$. [Хариу](ans-8.qmd#h8-4-31){.ans-btn}
 
-[**8.4.32.**]{#p8-4-32} $\displaystyle \int x^5\cdot\sqrt[3]{(1+x^3)^2}\,dx$.
+[**8.4.32.**]{#p8-4-32} $\displaystyle \int x^5\cdot\sqrt[3]{(1+x^3)^2}\,dx$. [Хариу](ans-8.qmd#h8-4-32){.ans-btn}
 
-[**8.4.33.**]{#p8-4-33} $\displaystyle \int\dfrac{dx}{x^3\cdot\sqrt[3]{2-x^3}}$.
+[**8.4.33.**]{#p8-4-33} $\displaystyle \int\dfrac{dx}{x^3\cdot\sqrt[3]{2-x^3}}$. [Хариу](ans-8.qmd#h8-4-33){.ans-btn}
 
-[**8.4.34.**]{#p8-4-34} $\displaystyle \int\sqrt x(1+\sqrt x)^3\,dx$.
+[**8.4.34.**]{#p8-4-34} $\displaystyle \int\sqrt x(1+\sqrt x)^3\,dx$. [Хариу](ans-8.qmd#h8-4-34){.ans-btn}
 
-[**8.4.35.**]{#p8-4-35} $\displaystyle \int\sqrt[3]{x^3-4}\cdot x^2\,dx$.
+[**8.4.35.**]{#p8-4-35} $\displaystyle \int\sqrt[3]{x^3-4}\cdot x^2\,dx$. [Хариу](ans-8.qmd#h8-4-35){.ans-btn}
 
-[**8.4.36.**]{#p8-4-36} $\displaystyle \int\dfrac{dx}{\sqrt{1-2x-x^2}}$.
+[**8.4.36.**]{#p8-4-36} $\displaystyle \int\dfrac{dx}{\sqrt{1-2x-x^2}}$. [Хариу](ans-8.qmd#h8-4-36){.ans-btn}
 
-[**8.4.37.**]{#p8-4-37} $\displaystyle \int\dfrac{(x-2)\,dx}{\sqrt{x^2-10x+29}}$.
+[**8.4.37.**]{#p8-4-37} $\displaystyle \int\dfrac{(x-2)\,dx}{\sqrt{x^2-10x+29}}$. [Хариу](ans-8.qmd#h8-4-37){.ans-btn}
 
-[**8.4.38.**]{#p8-4-38} $\displaystyle \int\dfrac{3x-5}{\sqrt{x^2-4x+5}}\,dx$.
+[**8.4.38.**]{#p8-4-38} $\displaystyle \int\dfrac{3x-5}{\sqrt{x^2-4x+5}}\,dx$. [Хариу](ans-8.qmd#h8-4-38){.ans-btn}
 
-[**8.4.39.**]{#p8-4-39} $\displaystyle \int\dfrac{x+1}{\sqrt{2x-x^2}}\,dx$.
+[**8.4.39.**]{#p8-4-39} $\displaystyle \int\dfrac{x+1}{\sqrt{2x-x^2}}\,dx$. [Хариу](ans-8.qmd#h8-4-39){.ans-btn}
 
-[**8.4.40.**]{#p8-4-40} $\displaystyle \int\dfrac{\sqrt{1-x^2}}x\,dx$.
+[**8.4.40.**]{#p8-4-40} $\displaystyle \int\dfrac{\sqrt{1-x^2}}x\,dx$. [Хариу](ans-8.qmd#h8-4-40){.ans-btn}
 
-[**8.4.41.**]{#p8-4-41} $\displaystyle \int\sqrt{4-x^2}\,dx$.
+[**8.4.41.**]{#p8-4-41} $\displaystyle \int\sqrt{4-x^2}\,dx$. [Хариу](ans-8.qmd#h8-4-41){.ans-btn}
 
-[**8.4.42.**]{#p8-4-42} $\displaystyle \int x\cdot\sqrt[5]{x-2}\,dx$.
+[**8.4.42.**]{#p8-4-42} $\displaystyle \int x\cdot\sqrt[5]{x-2}\,dx$. [Хариу](ans-8.qmd#h8-4-42){.ans-btn}
 
-[**8.4.43.**]{#p8-4-43} $\displaystyle \int\dfrac{dx}{x^2\sqrt{x^2+1}}$.
+[**8.4.43.**]{#p8-4-43} $\displaystyle \int\dfrac{dx}{x^2\sqrt{x^2+1}}$. [Хариу](ans-8.qmd#h8-4-43){.ans-btn}
 
 ## Хүндэвтэр бодлого {.unnumbered}
 
@@ -182,10 +182,10 @@ $$
 
 *Интегралыг ол:*
 
-[**8.4.44.**]{#p8-4-44} $\displaystyle \int\dfrac{dx}{\sqrt{x-1}-\sqrt{x-2}}$.
+[**8.4.44.**]{#p8-4-44} $\displaystyle \int\dfrac{dx}{\sqrt{x-1}-\sqrt{x-2}}$. [Хариу](ans-8.qmd#h8-4-44){.ans-btn}
 
-[**8.4.45.**]{#p8-4-45} $\displaystyle \int\dfrac{dx}{x\sqrt{x^2-1}}$.
+[**8.4.45.**]{#p8-4-45} $\displaystyle \int\dfrac{dx}{x\sqrt{x^2-1}}$. [Хариу](ans-8.qmd#h8-4-45){.ans-btn}
 
-[**8.4.46\*.**]{#p8-4-46} $\displaystyle \int\dfrac{x^2-1}{x^2+1}\cdot\dfrac{dx}{\sqrt{x^4+1}}$.
+[**8.4.46\*.**]{#p8-4-46} $\displaystyle \int\dfrac{x^2-1}{x^2+1}\cdot\dfrac{dx}{\sqrt{x^4+1}}$. [Хариу](ans-8.qmd#h8-4-46){.ans-btn}
 
-[**8.4.47.**]{#p8-4-47} $\displaystyle \int\dfrac{\sqrt{x(x+1)}}{\sqrt x+\sqrt{x+1}}\,dx$.
+[**8.4.47.**]{#p8-4-47} $\displaystyle \int\dfrac{\sqrt{x(x+1)}}{\sqrt x+\sqrt{x+1}}\,dx$. [Хариу](ans-8.qmd#h8-4-47){.ans-btn}

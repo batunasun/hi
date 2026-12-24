@@ -112,17 +112,17 @@ $$
 
 *Хүснэгт ашиглан интегралыг ол:*
 
-[**8.1.2.**]{#p8-1-2} $\displaystyle \int x^{10}\,dx$.
+[**8.1.2.**]{#p8-1-2} $\displaystyle \int x^{10}\,dx$. [Хариу](ans-8.qmd#h8-1-2){.ans-btn}
 
-[**8.1.3.**]{#p8-1-3} $\displaystyle \int\dfrac{dx}{x^7}$.
+[**8.1.3.**]{#p8-1-3} $\displaystyle \int\dfrac{dx}{x^7}$. [Хариу](ans-8.qmd#h8-1-3){.ans-btn}
 
-[**8.1.4.**]{#p8-1-4} $\displaystyle \int\sqrt[4]x\,dx$.
+[**8.1.4.**]{#p8-1-4} $\displaystyle \int\sqrt[4]x\,dx$. [Хариу](ans-8.qmd#h8-1-4){.ans-btn}
 
-[**8.1.5.**]{#p8-1-5} $\displaystyle \int\dfrac{dx}{x^2+9}$.
+[**8.1.5.**]{#p8-1-5} $\displaystyle \int\dfrac{dx}{x^2+9}$. [Хариу](ans-8.qmd#h8-1-5){.ans-btn}
 
-[**8.1.6.**]{#p8-1-6} $\displaystyle \int\dfrac{dx}{x^2-\frac12}$.
+[**8.1.6.**]{#p8-1-6} $\displaystyle \int\dfrac{dx}{x^2-\frac12}$. [Хариу](ans-8.qmd#h8-1-6){.ans-btn}
 
-[**8.1.7.**]{#p8-1-7} $\displaystyle \int\dfrac{dx}{\sqrt{x^2+3}}$.
+[**8.1.7.**]{#p8-1-7} $\displaystyle \int\dfrac{dx}{\sqrt{x^2+3}}$. [Хариу](ans-8.qmd#h8-1-7){.ans-btn}
 
 ::: {#p8-1-8 .book-example}
 **8.1.8.** Хүснэгт ба тодорхой бус интегралын үндсэн чанаруудыг ашиглан интегралыг ол: **1)** $\displaystyle\int\left(3\cdot5^x-\frac2{\sqrt[3]x}+7\right)dx$; **2)** $\displaystyle\int\frac{x^2-3x+5}{\sqrt x}\,dx$.
@@ -143,17 +143,17 @@ $$
 
 *Хүснэгт ба тодорхой бус интегралын үндсэн чанаруудыг ашиглан интегралыг ол:*
 
-[**8.1.9.**]{#p8-1-9} $\displaystyle \int\dfrac{x^4+x^2-6x}{x^3}\,dx$.
+[**8.1.9.**]{#p8-1-9} $\displaystyle \int\dfrac{x^4+x^2-6x}{x^3}\,dx$. [Хариу](ans-8.qmd#h8-1-9){.ans-btn}
 
-[**8.1.10.**]{#p8-1-10} $\displaystyle \int\left(\dfrac5x-\dfrac{10}{\sqrt[4]{x^3}}-\dfrac3{x^2+7}\right)dx$.
+[**8.1.10.**]{#p8-1-10} $\displaystyle \int\left(\dfrac5x-\dfrac{10}{\sqrt[4]{x^3}}-\dfrac3{x^2+7}\right)dx$. [Хариу](ans-8.qmd#h8-1-10){.ans-btn}
 
-[**8.1.11.**]{#p8-1-11} $\displaystyle \int\sqrt x(x^2+1)\,dx$.
+[**8.1.11.**]{#p8-1-11} $\displaystyle \int\sqrt x(x^2+1)\,dx$. [Хариу](ans-8.qmd#h8-1-11){.ans-btn}
 
-[**8.1.12.**]{#p8-1-12} $\displaystyle \int\dfrac{3+\sqrt{4-x^2}}{\sqrt{4-x^2}}\,dx$.
+[**8.1.12.**]{#p8-1-12} $\displaystyle \int\dfrac{3+\sqrt{4-x^2}}{\sqrt{4-x^2}}\,dx$. [Хариу](ans-8.qmd#h8-1-12){.ans-btn}
 
-[**8.1.13.**]{#p8-1-13} $\displaystyle \int\dfrac{(x^3+2)^2}{\sqrt x}\,dx$.
+[**8.1.13.**]{#p8-1-13} $\displaystyle \int\dfrac{(x^3+2)^2}{\sqrt x}\,dx$. [Хариу](ans-8.qmd#h8-1-13){.ans-btn}
 
-[**8.1.14.**]{#p8-1-14} $\displaystyle \int\left(4\sin x+8x^3-\dfrac{11}{\cos^2x}\right)dx$.
+[**8.1.14.**]{#p8-1-14} $\displaystyle \int\left(4\sin x+8x^3-\dfrac{11}{\cos^2x}\right)dx$. [Хариу](ans-8.qmd#h8-1-14){.ans-btn}
 
 ::: {#p8-1-15 .book-example}
 **8.1.15.** «Бараг хүснэгтийн» $\displaystyle\int\frac{dx}{\sqrt{16-9x^2}}$ интегралыг ол.
@@ -167,17 +167,17 @@ $$
 
 *«Бараг хүснэгтийн» интегралуудыг ол:*
 
-[**8.1.16.**]{#p8-1-16} $\displaystyle \int\cos2x\,dx$.
+[**8.1.16.**]{#p8-1-16} $\displaystyle \int\cos2x\,dx$. [Хариу](ans-8.qmd#h8-1-16){.ans-btn}
 
-[**8.1.17.**]{#p8-1-17} $\displaystyle \int(9x+2)^{17}dx$.
+[**8.1.17.**]{#p8-1-17} $\displaystyle \int(9x+2)^{17}dx$. [Хариу](ans-8.qmd#h8-1-17){.ans-btn}
 
-[**8.1.18.**]{#p8-1-18} $\displaystyle \int\dfrac{dx}{8x-1}$.
+[**8.1.18.**]{#p8-1-18} $\displaystyle \int\dfrac{dx}{8x-1}$. [Хариу](ans-8.qmd#h8-1-18){.ans-btn}
 
-[**8.1.19.**]{#p8-1-19} $\displaystyle \int4^{3-5x}\,dx$.
+[**8.1.19.**]{#p8-1-19} $\displaystyle \int4^{3-5x}\,dx$. [Хариу](ans-8.qmd#h8-1-19){.ans-btn}
 
-[**8.1.20.**]{#p8-1-20} $\displaystyle \int\sqrt{3x+4}\,dx$.
+[**8.1.20.**]{#p8-1-20} $\displaystyle \int\sqrt{3x+4}\,dx$. [Хариу](ans-8.qmd#h8-1-20){.ans-btn}
 
-[**8.1.21.**]{#p8-1-21} $\displaystyle \int\dfrac{dx}{3x^2-25}$.
+[**8.1.21.**]{#p8-1-21} $\displaystyle \int\dfrac{dx}{3x^2-25}$. [Хариу](ans-8.qmd#h8-1-21){.ans-btn}
 
 ::: {#p8-1-22 .book-example}
 **8.1.22.** Интегралыг ол: **1)** $\displaystyle\int\sin^2x\,dx$; **2)** $\displaystyle\int\frac{x^2}{x^2+1}\,dx$.
@@ -201,13 +201,13 @@ $$
 
 *Интегралыг ол:*
 
-[**8.1.23.**]{#p8-1-23} $\displaystyle \int\cos^2x\,dx$.
+[**8.1.23.**]{#p8-1-23} $\displaystyle \int\cos^2x\,dx$. [Хариу](ans-8.qmd#h8-1-23){.ans-btn}
 
-[**8.1.24.**]{#p8-1-24} $\displaystyle \int\dfrac{x-2}{x+3}\,dx$.
+[**8.1.24.**]{#p8-1-24} $\displaystyle \int\dfrac{x-2}{x+3}\,dx$. [Хариу](ans-8.qmd#h8-1-24){.ans-btn}
 
-[**8.1.25.**]{#p8-1-25} $\displaystyle \int\dfrac{x^2\,dx}{x^2-9}$.
+[**8.1.25.**]{#p8-1-25} $\displaystyle \int\dfrac{x^2\,dx}{x^2-9}$. [Хариу](ans-8.qmd#h8-1-25){.ans-btn}
 
-[**8.1.26.**]{#p8-1-26} $\displaystyle \int\dfrac{5+\sin^3x}{\sin^2x}\,dx$.
+[**8.1.26.**]{#p8-1-26} $\displaystyle \int\dfrac{5+\sin^3x}{\sin^2x}\,dx$. [Хариу](ans-8.qmd#h8-1-26){.ans-btn}
 
 ## Нэмэлт бодлого {.unnumbered}
 
@@ -217,81 +217,81 @@ $$
 
 *$f(x)$ функцийн $F(x_0)=y_0$ нөхцөлийг хангах $F(x)$ эх функцийг ол:*
 
-[**8.1.27.**]{#p8-1-27} $f(x)=\cos x$, $x_0=\dfrac\pi2$, $y_0=-2$.
+[**8.1.27.**]{#p8-1-27} $f(x)=\cos x$, $x_0=\dfrac\pi2$, $y_0=-2$. [Хариу](ans-8.qmd#h8-1-27){.ans-btn}
 
-[**8.1.28.**]{#p8-1-28} $f(x)=\dfrac1{x^3}$, $x_0=\sqrt2$, $y_0=1$.
+[**8.1.28.**]{#p8-1-28} $f(x)=\dfrac1{x^3}$, $x_0=\sqrt2$, $y_0=1$. [Хариу](ans-8.qmd#h8-1-28){.ans-btn}
 
 *Тодорхой бус интегралын хүснэгтийг ашиглан интегралыг олж, хариуг дифференциалчлан шалга:*
 
-[**8.1.29.**]{#p8-1-29} $\displaystyle \int\dfrac{dx}{x^2\sqrt x}$.
+[**8.1.29.**]{#p8-1-29} $\displaystyle \int\dfrac{dx}{x^2\sqrt x}$. [Хариу](ans-8.qmd#h8-1-29){.ans-btn}
 
-[**8.1.30.**]{#p8-1-30} $\displaystyle \int\dfrac{dx}{x^2+3}$.
+[**8.1.30.**]{#p8-1-30} $\displaystyle \int\dfrac{dx}{x^2+3}$. [Хариу](ans-8.qmd#h8-1-30){.ans-btn}
 
-[**8.1.31.**]{#p8-1-31} $\displaystyle \int\dfrac1{5^x}\,dx$.
+[**8.1.31.**]{#p8-1-31} $\displaystyle \int\dfrac1{5^x}\,dx$. [Хариу](ans-8.qmd#h8-1-31){.ans-btn}
 
-[**8.1.32.**]{#p8-1-32} $\displaystyle \int\dfrac{dx}{\sqrt{4-x^2}}$.
+[**8.1.32.**]{#p8-1-32} $\displaystyle \int\dfrac{dx}{\sqrt{4-x^2}}$. [Хариу](ans-8.qmd#h8-1-32){.ans-btn}
 
-[**8.1.33.**]{#p8-1-33} $\displaystyle \int\dfrac{dx}{\sqrt{x^2-1}}$.
+[**8.1.33.**]{#p8-1-33} $\displaystyle \int\dfrac{dx}{\sqrt{x^2-1}}$. [Хариу](ans-8.qmd#h8-1-33){.ans-btn}
 
-[**8.1.34.**]{#p8-1-34} $\displaystyle \int\dfrac{dx}{x^2-25}$.
+[**8.1.34.**]{#p8-1-34} $\displaystyle \int\dfrac{dx}{x^2-25}$. [Хариу](ans-8.qmd#h8-1-34){.ans-btn}
 
 *Тодорхой бус интегралын үндсэн чанаруудыг ашиглан интегралыг ол:*
 
-[**8.1.35.**]{#p8-1-35} $\displaystyle \int\left(x+\dfrac2x\right)^2dx$.
+[**8.1.35.**]{#p8-1-35} $\displaystyle \int\left(x+\dfrac2x\right)^2dx$. [Хариу](ans-8.qmd#h8-1-35){.ans-btn}
 
-[**8.1.36.**]{#p8-1-36} $\displaystyle \int\dfrac{dx}{4x^2+1}$.
+[**8.1.36.**]{#p8-1-36} $\displaystyle \int\dfrac{dx}{4x^2+1}$. [Хариу](ans-8.qmd#h8-1-36){.ans-btn}
 
-[**8.1.37.**]{#p8-1-37} $\displaystyle \int\left(7^x-\dfrac8x+4\cos x\right)dx$.
+[**8.1.37.**]{#p8-1-37} $\displaystyle \int\left(7^x-\dfrac8x+4\cos x\right)dx$. [Хариу](ans-8.qmd#h8-1-37){.ans-btn}
 
-[**8.1.38.**]{#p8-1-38} $\displaystyle \int\left(\dfrac{\sqrt3}{\cos^2x}-\sqrt[3]x-\dfrac2{x^4}\right)dx$.
+[**8.1.38.**]{#p8-1-38} $\displaystyle \int\left(\dfrac{\sqrt3}{\cos^2x}-\sqrt[3]x-\dfrac2{x^4}\right)dx$. [Хариу](ans-8.qmd#h8-1-38){.ans-btn}
 
-[**8.1.39.**]{#p8-1-39} $\displaystyle \int\dfrac{\sqrt x-3\sqrt[5]{x^2}+1}{\sqrt[4]x}\,dx$.
+[**8.1.39.**]{#p8-1-39} $\displaystyle \int\dfrac{\sqrt x-3\sqrt[5]{x^2}+1}{\sqrt[4]x}\,dx$. [Хариу](ans-8.qmd#h8-1-39){.ans-btn}
 
-[**8.1.40.**]{#p8-1-40} $\displaystyle \int(0{,}7\cdot x^{-0{,}1}+0{,}2\cdot(0{,}5)^x)\,dx$.
+[**8.1.40.**]{#p8-1-40} $\displaystyle \int(0{,}7\cdot x^{-0{,}1}+0{,}2\cdot(0{,}5)^x)\,dx$. [Хариу](ans-8.qmd#h8-1-40){.ans-btn}
 
-[**8.1.41.**]{#p8-1-41} $\displaystyle \int(5\operatorname{sh} x-7\operatorname{ch} x+1)\,dx$.
+[**8.1.41.**]{#p8-1-41} $\displaystyle \int(5\operatorname{sh} x-7\operatorname{ch} x+1)\,dx$. [Хариу](ans-8.qmd#h8-1-41){.ans-btn}
 
-[**8.1.42.**]{#p8-1-42} $\displaystyle \int(x^2-1)(\sqrt x+4)\,dx$.
+[**8.1.42.**]{#p8-1-42} $\displaystyle \int(x^2-1)(\sqrt x+4)\,dx$. [Хариу](ans-8.qmd#h8-1-42){.ans-btn}
 
-[**8.1.43.**]{#p8-1-43} $\displaystyle \int\dfrac{7-\sqrt{x^2+\pi}}{\sqrt{x^2+\pi}}\,dx$.
+[**8.1.43.**]{#p8-1-43} $\displaystyle \int\dfrac{7-\sqrt{x^2+\pi}}{\sqrt{x^2+\pi}}\,dx$. [Хариу](ans-8.qmd#h8-1-43){.ans-btn}
 
-[**8.1.44.**]{#p8-1-44} $\displaystyle \int\left(\dfrac{\sqrt x-5}x\right)^3dx$.
+[**8.1.44.**]{#p8-1-44} $\displaystyle \int\left(\dfrac{\sqrt x-5}x\right)^3dx$. [Хариу](ans-8.qmd#h8-1-44){.ans-btn}
 
 *«Бараг хүснэгтийн» интегралуудыг ол:*
 
-[**8.1.45.**]{#p8-1-45} $\displaystyle \int\sin7x\,dx$.
+[**8.1.45.**]{#p8-1-45} $\displaystyle \int\sin7x\,dx$. [Хариу](ans-8.qmd#h8-1-45){.ans-btn}
 
-[**8.1.46.**]{#p8-1-46} $\displaystyle \int\sqrt[5]{2x-8}\,dx$.
+[**8.1.46.**]{#p8-1-46} $\displaystyle \int\sqrt[5]{2x-8}\,dx$. [Хариу](ans-8.qmd#h8-1-46){.ans-btn}
 
-[**8.1.47.**]{#p8-1-47} $\displaystyle \int(1-4x)^{2001}dx$.
+[**8.1.47.**]{#p8-1-47} $\displaystyle \int(1-4x)^{2001}dx$. [Хариу](ans-8.qmd#h8-1-47){.ans-btn}
 
-[**8.1.48.**]{#p8-1-48} $\displaystyle \int\dfrac{dx}{9x+7}$.
+[**8.1.48.**]{#p8-1-48} $\displaystyle \int\dfrac{dx}{9x+7}$. [Хариу](ans-8.qmd#h8-1-48){.ans-btn}
 
-[**8.1.49.**]{#p8-1-49} $\displaystyle \int\dfrac{dx}{(6x+11)^4}$.
+[**8.1.49.**]{#p8-1-49} $\displaystyle \int\dfrac{dx}{(6x+11)^4}$. [Хариу](ans-8.qmd#h8-1-49){.ans-btn}
 
-[**8.1.50.**]{#p8-1-50} $\displaystyle \int\dfrac{dx}{25x^2+1}$.
+[**8.1.50.**]{#p8-1-50} $\displaystyle \int\dfrac{dx}{25x^2+1}$. [Хариу](ans-8.qmd#h8-1-50){.ans-btn}
 
-[**8.1.51.**]{#p8-1-51} $\displaystyle \int3^{2-11x}\,dx$.
+[**8.1.51.**]{#p8-1-51} $\displaystyle \int3^{2-11x}\,dx$. [Хариу](ans-8.qmd#h8-1-51){.ans-btn}
 
-[**8.1.52.**]{#p8-1-52} $\displaystyle \int\dfrac{dx}{\sqrt{4x^2-1}}$.
+[**8.1.52.**]{#p8-1-52} $\displaystyle \int\dfrac{dx}{\sqrt{4x^2-1}}$. [Хариу](ans-8.qmd#h8-1-52){.ans-btn}
 
 *Интегралыг ол:*
 
-[**8.1.53.**]{#p8-1-53} $\displaystyle \int\sin^23x\,dx$.
+[**8.1.53.**]{#p8-1-53} $\displaystyle \int\sin^23x\,dx$. [Хариу](ans-8.qmd#h8-1-53){.ans-btn}
 
-[**8.1.54.**]{#p8-1-54} $\displaystyle \int\cos^28x\,dx$.
+[**8.1.54.**]{#p8-1-54} $\displaystyle \int\cos^28x\,dx$. [Хариу](ans-8.qmd#h8-1-54){.ans-btn}
 
-[**8.1.55.**]{#p8-1-55} $\displaystyle \int\operatorname{tg}^2x\,dx$.
+[**8.1.55.**]{#p8-1-55} $\displaystyle \int\operatorname{tg}^2x\,dx$. [Хариу](ans-8.qmd#h8-1-55){.ans-btn}
 
-[**8.1.56.**]{#p8-1-56} $\displaystyle \int\dfrac{4x+1}{x-5}\,dx$.
+[**8.1.56.**]{#p8-1-56} $\displaystyle \int\dfrac{4x+1}{x-5}\,dx$. [Хариу](ans-8.qmd#h8-1-56){.ans-btn}
 
-[**8.1.57.**]{#p8-1-57} $\displaystyle \int(3\operatorname{tg} x-2\operatorname{ctg} x)^2dx$.
+[**8.1.57.**]{#p8-1-57} $\displaystyle \int(3\operatorname{tg} x-2\operatorname{ctg} x)^2dx$. [Хариу](ans-8.qmd#h8-1-57){.ans-btn}
 
-[**8.1.58.**]{#p8-1-58} $\displaystyle \int\dfrac{4\sqrt{1-x^2}+3x^2}{x^2-1}\,dx$.
+[**8.1.58.**]{#p8-1-58} $\displaystyle \int\dfrac{4\sqrt{1-x^2}+3x^2}{x^2-1}\,dx$. [Хариу](ans-8.qmd#h8-1-58){.ans-btn}
 
-[**8.1.59.**]{#p8-1-59} $\displaystyle \int\dfrac{\cos2x\,dx}{\sin^2x\cos^2x}$.
+[**8.1.59.**]{#p8-1-59} $\displaystyle \int\dfrac{\cos2x\,dx}{\sin^2x\cos^2x}$. [Хариу](ans-8.qmd#h8-1-59){.ans-btn}
 
-[**8.1.60.**]{#p8-1-60} $\displaystyle \int\dfrac{\sin2x}{\cos x}\,dx$.
+[**8.1.60.**]{#p8-1-60} $\displaystyle \int\dfrac{\sin2x}{\cos x}\,dx$. [Хариу](ans-8.qmd#h8-1-60){.ans-btn}
 
 ## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
 
@@ -299,38 +299,38 @@ $$
 [Хариу →](ans-8.qmd#ans-8-1)
 :::
 
-[**8.1.61.**]{#p8-1-61} $f(x)$ ба $g(x)$ тасралтгүй функц бөгөөд $\displaystyle\int f(x)\,dx=\int g(x)\,dx$ байг. $f(x)=g(x)$ гэдэг үнэн үү?
+[**8.1.61.**]{#p8-1-61} $f(x)$ ба $g(x)$ тасралтгүй функц бөгөөд $\displaystyle\int f(x)\,dx=\int g(x)\,dx$ байг. $f(x)=g(x)$ гэдэг үнэн үү? [Хариу](ans-8.qmd#h8-1-61){.ans-btn}
 
-[**8.1.62.**]{#p8-1-62} $y=\begin{cases}0,&x\le0\text{ бол},\\ 1,&x>0\text{ бол}\end{cases}$ функц эх функцгүй болохыг батал.
+[**8.1.62.**]{#p8-1-62} $y=\begin{cases}0,&x\le0\text{ бол},\\ 1,&x>0\text{ бол}\end{cases}$ функц эх функцгүй болохыг батал. [Хариу](ans-8.qmd#h8-1-62){.ans-btn}
 
-[**8.1.63.**]{#p8-1-63} $y=|x|$ функцийн эх функцийг ол.
+[**8.1.63.**]{#p8-1-63} $y=|x|$ функцийн эх функцийг ол. [Хариу](ans-8.qmd#h8-1-63){.ans-btn}
 
 *Интегралыг ол:*
 
-[**8.1.64.**]{#p8-1-64} $\displaystyle \int\dfrac{x^4\,dx}{x^2-1}$.
+[**8.1.64.**]{#p8-1-64} $\displaystyle \int\dfrac{x^4\,dx}{x^2-1}$. [Хариу](ans-8.qmd#h8-1-64){.ans-btn}
 
-[**8.1.65.**]{#p8-1-65} $\displaystyle \int\dfrac{dx}{\sin^2x\cos^2x}$.
+[**8.1.65.**]{#p8-1-65} $\displaystyle \int\dfrac{dx}{\sin^2x\cos^2x}$. [Хариу](ans-8.qmd#h8-1-65){.ans-btn}
 
-[**8.1.66.**]{#p8-1-66} $\displaystyle \int\sin3x\cdot\cos5x\,dx$.
+[**8.1.66.**]{#p8-1-66} $\displaystyle \int\sin3x\cdot\cos5x\,dx$. [Хариу](ans-8.qmd#h8-1-66){.ans-btn}
 
-[**8.1.67.**]{#p8-1-67} $\displaystyle \int\dfrac{dx}{1+\cos x}$.
+[**8.1.67.**]{#p8-1-67} $\displaystyle \int\dfrac{dx}{1+\cos x}$. [Хариу](ans-8.qmd#h8-1-67){.ans-btn}
 
-[**8.1.68.**]{#p8-1-68} $\displaystyle \int\dfrac{9-x}{3+\sqrt x}\,dx$.
+[**8.1.68.**]{#p8-1-68} $\displaystyle \int\dfrac{9-x}{3+\sqrt x}\,dx$. [Хариу](ans-8.qmd#h8-1-68){.ans-btn}
 
-[**8.1.69.**]{#p8-1-69} $\displaystyle \int\dfrac{1+x}{1+\sqrt[3]x}\,dx$.
+[**8.1.69.**]{#p8-1-69} $\displaystyle \int\dfrac{1+x}{1+\sqrt[3]x}\,dx$. [Хариу](ans-8.qmd#h8-1-69){.ans-btn}
 
-[**8.1.70.**]{#p8-1-70} $\displaystyle \int\dfrac{dx}{x^2(x^2+1)}$.
+[**8.1.70.**]{#p8-1-70} $\displaystyle \int\dfrac{dx}{x^2(x^2+1)}$. [Хариу](ans-8.qmd#h8-1-70){.ans-btn}
 
-[**8.1.71.**]{#p8-1-71} $\displaystyle \int\dfrac{dx}{(x-3)(x+2)}$.
+[**8.1.71.**]{#p8-1-71} $\displaystyle \int\dfrac{dx}{(x-3)(x+2)}$. [Хариу](ans-8.qmd#h8-1-71){.ans-btn}
 
-[**8.1.72.**]{#p8-1-72} $\displaystyle \int\dfrac{dx}{x^2+4x+5}$.
+[**8.1.72.**]{#p8-1-72} $\displaystyle \int\dfrac{dx}{x^2+4x+5}$. [Хариу](ans-8.qmd#h8-1-72){.ans-btn}
 
-[**8.1.73.**]{#p8-1-73} $\displaystyle \int\sin^4x\,dx$.
+[**8.1.73.**]{#p8-1-73} $\displaystyle \int\sin^4x\,dx$. [Хариу](ans-8.qmd#h8-1-73){.ans-btn}
 
-[**8.1.74.**]{#p8-1-74} $\displaystyle \int\dfrac{\sin^3x+\cos^3x}{\sin^2x-\sin x\cos x+\cos^2x}\,dx$.
+[**8.1.74.**]{#p8-1-74} $\displaystyle \int\dfrac{\sin^3x+\cos^3x}{\sin^2x-\sin x\cos x+\cos^2x}\,dx$. [Хариу](ans-8.qmd#h8-1-74){.ans-btn}
 
 [**8.1.75.**]{#p8-1-75} $f(x)$ ба $g(x)$ функц тасралтгүй байг.
 $$
 \int f(x)\cdot g(x)\,dx=\int f(x)\,dx\cdot\int g(x)\,dx,
 $$
-өөрөөр хэлбэл хоёр функцийн үржвэрийн интеграл нь тэдгээрийн интегралуудын үржвэртэй тэнцүү гэдэг үнэн үү?
+өөрөөр хэлбэл хоёр функцийн үржвэрийн интеграл нь тэдгээрийн интегралуудын үржвэртэй тэнцүү гэдэг үнэн үү? [Хариу](ans-8.qmd#h8-1-75){.ans-btn}

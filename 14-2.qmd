@@ -115,13 +115,13 @@ $$
 
 *Тохирох хувьсагчийн солилт сонгон, тэгш өнцөгт координатад өгсөн хоёрлосон интегралуудыг бод:*
 
-[**14.2.3.**]{#p14-2-3} $\displaystyle \iint\limits_D (y-x)\,dx\,dy$, энд $D$ нь $y=-\dfrac13x+5$, $y=x+1$, $y=x-3$, $y=-\dfrac13x+\dfrac73$ шугамаар хязгаарлагдсан.
+[**14.2.3.**]{#p14-2-3} $\displaystyle \iint\limits_D (y-x)\,dx\,dy$, энд $D$ нь $y=-\dfrac13x+5$, $y=x+1$, $y=x-3$, $y=-\dfrac13x+\dfrac73$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-3){.ans-btn}
 
-[**14.2.4.**]{#p14-2-4} $\displaystyle \iint\limits_D  dx\,dy$, энд $D$ нь талууд нь $y=x$, $y=x+3$, $y=-2x+1$, $y=-2x+5$ шулуунууд дээр орших параллелограмм.
+[**14.2.4.**]{#p14-2-4} $\displaystyle \iint\limits_D  dx\,dy$, энд $D$ нь талууд нь $y=x$, $y=x+3$, $y=-2x+1$, $y=-2x+5$ шулуунууд дээр орших параллелограмм. [Хариу](ans-14.qmd#h14-2-4){.ans-btn}
 
-[**14.2.5.**]{#p14-2-5} $\displaystyle \iint\limits_D \sqrt{xy}\,dx\,dy$, энд $D$ нь $y^2=ax$, $y^2=bx$, $xy=p$, $xy=q$ ($0<a<b$, $0<p<q$) муруйгаар хязгаарлагдсан.
+[**14.2.5.**]{#p14-2-5} $\displaystyle \iint\limits_D \sqrt{xy}\,dx\,dy$, энд $D$ нь $y^2=ax$, $y^2=bx$, $xy=p$, $xy=q$ ($0<a<b$, $0<p<q$) муруйгаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-5){.ans-btn}
 
-[**14.2.6.**]{#p14-2-6} $\displaystyle \iint\limits_D (x+y)\,dx\,dy$, энд $D$ нь $x+y=4$, $x+y=12$ шулуун ба $y^2=2x$ параболоор хязгаарлагдсан.
+[**14.2.6.**]{#p14-2-6} $\displaystyle \iint\limits_D (x+y)\,dx\,dy$, энд $D$ нь $x+y=4$, $x+y=12$ шулуун ба $y^2=2x$ параболоор хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-6){.ans-btn}
 
 ::: {#p14-2-7 .book-example}
 **14.2.7.** Дараах интегралыг бод:
@@ -158,11 +158,11 @@ $$
 
 *Туйлын координатад шилжиж интегралуудыг бод:*
 
-[**14.2.8.**]{#p14-2-8} $\displaystyle \iint\limits_{x^2+y^2\le a^2}\sqrt{x^2+y^2}\,dx\,dy$.
+[**14.2.8.**]{#p14-2-8} $\displaystyle \iint\limits_{x^2+y^2\le a^2}\sqrt{x^2+y^2}\,dx\,dy$. [Хариу](ans-14.qmd#h14-2-8){.ans-btn}
 
-[**14.2.9.**]{#p14-2-9} $\displaystyle \iint\limits_{x^2+y^2\le1}\sqrt{1-x^2-y^2}\,dx\,dy$.
+[**14.2.9.**]{#p14-2-9} $\displaystyle \iint\limits_{x^2+y^2\le1}\sqrt{1-x^2-y^2}\,dx\,dy$. [Хариу](ans-14.qmd#h14-2-9){.ans-btn}
 
-[**14.2.10.**]{#p14-2-10} $\displaystyle \iint\limits_{\pi^2\le x^2+y^2\le4\pi^2}\sin\sqrt{x^2+y^2}\,dx\,dy$.
+[**14.2.10.**]{#p14-2-10} $\displaystyle \iint\limits_{\pi^2\le x^2+y^2\le4\pi^2}\sin\sqrt{x^2+y^2}\,dx\,dy$. [Хариу](ans-14.qmd#h14-2-10){.ans-btn}
 
 ::: {#p14-2-11 .book-example}
 **14.2.11.** $\displaystyle I=\int\limits_{0}^{a}dx\int\limits_{0}^{\sqrt{a^2-x^2}}e^{x^2+y^2}\,dy$ дараалсан интегралыг бод.
@@ -192,13 +192,13 @@ $$
 
 *Туйлын координатад шилжиж интегралуудыг бод:*
 
-[**14.2.12.**]{#p14-2-12} $\displaystyle \int\limits_{0}^{a}dy\int\limits_{\sqrt{ay-y^2}}^{\sqrt{a^2-y^2}}\sqrt{a^2-y^2-x^2}\,dx$.
+[**14.2.12.**]{#p14-2-12} $\displaystyle \int\limits_{0}^{a}dy\int\limits_{\sqrt{ay-y^2}}^{\sqrt{a^2-y^2}}\sqrt{a^2-y^2-x^2}\,dx$. [Хариу](ans-14.qmd#h14-2-12){.ans-btn}
 
-[**14.2.13.**]{#p14-2-13} $\displaystyle \iint\limits_D \sqrt{x^2+y^2-9}\,dx\,dy$, $D$ нь $x^2+y^2=9$ ба $x^2+y^2=25$ тойргоор хязгаарлагдсан цагираг.
+[**14.2.13.**]{#p14-2-13} $\displaystyle \iint\limits_D \sqrt{x^2+y^2-9}\,dx\,dy$, $D$ нь $x^2+y^2=9$ ба $x^2+y^2=25$ тойргоор хязгаарлагдсан цагираг. [Хариу](ans-14.qmd#h14-2-13){.ans-btn}
 
-[**14.2.14.**]{#p14-2-14} $\displaystyle \int\limits_{0}^{a}dy\int\limits_{0}^{\sqrt{a^2-y^2}}\sqrt{a^2-x^2-y^2}\,dx$.
+[**14.2.14.**]{#p14-2-14} $\displaystyle \int\limits_{0}^{a}dy\int\limits_{0}^{\sqrt{a^2-y^2}}\sqrt{a^2-x^2-y^2}\,dx$. [Хариу](ans-14.qmd#h14-2-14){.ans-btn}
 
-[**14.2.15.**]{#p14-2-15} $\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy$, энд $D$ муж $x^2+y^2=ax$, $x^2+y^2=2ax$ тойрог ба $Ox$ тэнхлэгээр хязгаарлагдсан ($y\ge0$).
+[**14.2.15.**]{#p14-2-15} $\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy$, энд $D$ муж $x^2+y^2=ax$, $x^2+y^2=2ax$ тойрог ба $Ox$ тэнхлэгээр хязгаарлагдсан ($y\ge0$). [Хариу](ans-14.qmd#h14-2-15){.ans-btn}
 
 ::: {#p14-2-16 .book-example}
 **14.2.16.** Дараах интегралыг бод:
@@ -229,19 +229,19 @@ $$
 
 *Туйлын координатад шилжиж интегралуудыг бод:*
 
-[**14.2.17.**]{#p14-2-17} $\displaystyle \iint\limits_D \sqrt{a^2-x^2-y^2}\,dx\,dy$, энд $D$ нь $x^2+y^2\le a^2$, $y\ge0$ хагас дугуй.
+[**14.2.17.**]{#p14-2-17} $\displaystyle \iint\limits_D \sqrt{a^2-x^2-y^2}\,dx\,dy$, энд $D$ нь $x^2+y^2\le a^2$, $y\ge0$ хагас дугуй. [Хариу](ans-14.qmd#h14-2-17){.ans-btn}
 
-[**14.2.18.**]{#p14-2-18} $\displaystyle \int\limits_{0}^{a}dx\int\limits_{0}^{\sqrt{a^2-x^2}}\sqrt{x^2+y^2}\,dy$.
+[**14.2.18.**]{#p14-2-18} $\displaystyle \int\limits_{0}^{a}dx\int\limits_{0}^{\sqrt{a^2-x^2}}\sqrt{x^2+y^2}\,dy$. [Хариу](ans-14.qmd#h14-2-18){.ans-btn}
 
-[**14.2.19.**]{#p14-2-19} $\displaystyle \iint\limits_D \sqrt{a^2-x^2-y^2}\,dx\,dy$, энд $D$ нь $(x^2+y^2)^2=a^2(x^2-y^2)$, $x\ge0$ лемнискатаар хязгаарлагдсан.
+[**14.2.19.**]{#p14-2-19} $\displaystyle \iint\limits_D \sqrt{a^2-x^2-y^2}\,dx\,dy$, энд $D$ нь $(x^2+y^2)^2=a^2(x^2-y^2)$, $x\ge0$ лемнискатаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-19){.ans-btn}
 
-[**14.2.20.**]{#p14-2-20} $\displaystyle \iint\limits_D \sqrt{1-\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}}\,dx\,dy$, энд $D$ нь $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}\le1$ эллипсийн дотоод хэсэг.
+[**14.2.20.**]{#p14-2-20} $\displaystyle \iint\limits_D \sqrt{1-\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}}\,dx\,dy$, энд $D$ нь $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}\le1$ эллипсийн дотоод хэсэг. [Хариу](ans-14.qmd#h14-2-20){.ans-btn}
 
 *Дараах хоёрлосон интегралуудад тэгш өнцөгт ба туйлын координатын системийг хэрэглэн интегралчлалын хязгаарыг тавь:*
 
-[**14.2.21.**]{#p14-2-21} $\displaystyle \iint\limits_D  f(x,y)\,dx\,dy$, энд $D$ нь $x^2+y^2=4x$, $x^2+y^2=8x$ тойрог ба $y=x$, $y=2x$ шулуунаар хязгаарлагдсан.
+[**14.2.21.**]{#p14-2-21} $\displaystyle \iint\limits_D  f(x,y)\,dx\,dy$, энд $D$ нь $x^2+y^2=4x$, $x^2+y^2=8x$ тойрог ба $y=x$, $y=2x$ шулуунаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-21){.ans-btn}
 
-[**14.2.22.**]{#p14-2-22} $\displaystyle \iint\limits_D  f(x,y)\,dx\,dy$, энд $D$ нь $y=0$, $x=1$, $y=x$ шулуунаар хязгаарлагдсан.
+[**14.2.22.**]{#p14-2-22} $\displaystyle \iint\limits_D  f(x,y)\,dx\,dy$, энд $D$ нь $y=0$, $x=1$, $y=x$ шулуунаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-22){.ans-btn}
 
 ## Нэмэлт бодлого {.unnumbered}
 
@@ -251,31 +251,31 @@ $$
 
 *Хоёрлосон интегралуудыг бод:*
 
-[**14.2.23.**]{#p14-2-23} $\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy$, энд $D$ нь $y=x$, $x+y=2a$, $x=0$ шугамаар хязгаарлагдсан.
+[**14.2.23.**]{#p14-2-23} $\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy$, энд $D$ нь $y=x$, $x+y=2a$, $x=0$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-23){.ans-btn}
 
-[**14.2.24.**]{#p14-2-24} $\displaystyle \iint\limits_D \sqrt{xy-y^2}\,dx\,dy$, энд $D$ нь $A(1,1)$, $B(5,1)$, $C(10,2)$, $K(2,2)$ оройтой трапец.
+[**14.2.24.**]{#p14-2-24} $\displaystyle \iint\limits_D \sqrt{xy-y^2}\,dx\,dy$, энд $D$ нь $A(1,1)$, $B(5,1)$, $C(10,2)$, $K(2,2)$ оройтой трапец. [Хариу](ans-14.qmd#h14-2-24){.ans-btn}
 
-[**14.2.25.**]{#p14-2-25} $\displaystyle \iint\limits_D  xy\,dx\,dy$, энд $D$ нь $x+y=2$, $x^2+y^2=2y$ ($x>0$) муруйгаар хязгаарлагдсан.
+[**14.2.25.**]{#p14-2-25} $\displaystyle \iint\limits_D  xy\,dx\,dy$, энд $D$ нь $x+y=2$, $x^2+y^2=2y$ ($x>0$) муруйгаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-25){.ans-btn}
 
-[**14.2.26.**]{#p14-2-26} $\displaystyle \iint\limits_D (x+2y)\,dx\,dy$, энд $D$ нь $y=x^2$, $y=\sqrt x$ муруйгаар хязгаарлагдсан.
+[**14.2.26.**]{#p14-2-26} $\displaystyle \iint\limits_D (x+2y)\,dx\,dy$, энд $D$ нь $y=x^2$, $y=\sqrt x$ муруйгаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-26){.ans-btn}
 
 *Дараах интегралуудыг туйлын координатад шилжиж бод:*
 
-[**14.2.27.**]{#p14-2-27} $\displaystyle \iint\limits_D \sqrt{9-x^2-y^2}\,dx\,dy$, энд $D$ нь $y=x$, $y=\sqrt3x$, $x^2+y^2=9$ муруйгаар хязгаарлагдсан.
+[**14.2.27.**]{#p14-2-27} $\displaystyle \iint\limits_D \sqrt{9-x^2-y^2}\,dx\,dy$, энд $D$ нь $y=x$, $y=\sqrt3x$, $x^2+y^2=9$ муруйгаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-27){.ans-btn}
 
-[**14.2.28.**]{#p14-2-28} $\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy$, энд $D$ нь $x^2+y^2=2Rx$ тойргоор хязгаарлагдсан.
+[**14.2.28.**]{#p14-2-28} $\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy$, энд $D$ нь $x^2+y^2=2Rx$ тойргоор хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-28){.ans-btn}
 
-[**14.2.29.**]{#p14-2-29} $\displaystyle \iint\limits_D  dx\,dy$, энд $D$ нь $(x^2+y^2)^2=2ax^3$ шугамаар хязгаарлагдсан.
+[**14.2.29.**]{#p14-2-29} $\displaystyle \iint\limits_D  dx\,dy$, энд $D$ нь $(x^2+y^2)^2=2ax^3$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-29){.ans-btn}
 
-[**14.2.30.**]{#p14-2-30} $\displaystyle \iint\limits_D \sqrt{R^2-x^2-y^2}\,dx\,dy$, энд $D$ нь $x^2+y^2\le Rx$ дугуй.
+[**14.2.30.**]{#p14-2-30} $\displaystyle \iint\limits_D \sqrt{R^2-x^2-y^2}\,dx\,dy$, энд $D$ нь $x^2+y^2\le Rx$ дугуй. [Хариу](ans-14.qmd#h14-2-30){.ans-btn}
 
-[**14.2.31.**]{#p14-2-31} $\displaystyle \iint\limits_D  y\,dx\,dy$, энд $D$ нь $(x-a)^2+y^2\le a^2$, $y\ge0$ хагас дугуй.
+[**14.2.31.**]{#p14-2-31} $\displaystyle \iint\limits_D  y\,dx\,dy$, энд $D$ нь $(x-a)^2+y^2\le a^2$, $y\ge0$ хагас дугуй. [Хариу](ans-14.qmd#h14-2-31){.ans-btn}
 
-[**14.2.32.**]{#p14-2-32} $\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy$, энд $D$ нь $x^2+(y+2)^2\le4$ дугуй.
+[**14.2.32.**]{#p14-2-32} $\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy$, энд $D$ нь $x^2+(y+2)^2\le4$ дугуй. [Хариу](ans-14.qmd#h14-2-32){.ans-btn}
 
-[**14.2.33.**]{#p14-2-33} $\displaystyle \iint\limits_D \operatorname{arctg}\dfrac yx\,dx\,dy$, энд $D$ нь $x^2+y^2\le1$, $x\ge0$, $y\ge0$ дугуйн дөрөвний нэг.
+[**14.2.33.**]{#p14-2-33} $\displaystyle \iint\limits_D \operatorname{arctg}\dfrac yx\,dx\,dy$, энд $D$ нь $x^2+y^2\le1$, $x\ge0$, $y\ge0$ дугуйн дөрөвний нэг. [Хариу](ans-14.qmd#h14-2-33){.ans-btn}
 
-[**14.2.34.**]{#p14-2-34} $\displaystyle \iint\limits_D  dx\,dy$, энд $D$ нь $(x^2+y^2)^2=2a^2xy$ лемнискатаар хязгаарлагдсан.
+[**14.2.34.**]{#p14-2-34} $\displaystyle \iint\limits_D  dx\,dy$, энд $D$ нь $(x^2+y^2)^2=2a^2xy$ лемнискатаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-34){.ans-btn}
 
 ## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
 
@@ -299,56 +299,56 @@ $$
 
 *Дараах хоёрлосон интегралуудад туйлын координатад шилжиж, интегралчлалын хязгаарыг тавь:*
 
-[**14.2.40.**]{#p14-2-40} $\displaystyle \iint\limits_D  f(x,y)\,dx\,dy$, $D$ нь $x^2+y^2\le ax$ дугуй.
+[**14.2.40.**]{#p14-2-40} $\displaystyle \iint\limits_D  f(x,y)\,dx\,dy$, $D$ нь $x^2+y^2\le ax$ дугуй. [Хариу](ans-14.qmd#h14-2-40){.ans-btn}
 
-[**14.2.41.**]{#p14-2-41} $\displaystyle \iint\limits_D  f(x,y)\,dx\,dy$, $D$ муж нь $x^2+y^2\le ax$, $x^2+y^2\le by$ дугуйн ерөнхий хэсэг.[^s14i]
+[**14.2.41.**]{#p14-2-41} $\displaystyle \iint\limits_D  f(x,y)\,dx\,dy$, $D$ муж нь $x^2+y^2\le ax$, $x^2+y^2\le by$ дугуйн ерөнхий хэсэг.[^s14i] [Хариу](ans-14.qmd#h14-2-41){.ans-btn}
 
-[**14.2.42.**]{#p14-2-42} $\displaystyle \iint\limits_D  f(x,y)\,dx\,dy$, $D$ муж $y=-x$, $y=x$, $y=1$ шулуунаар хязгаарлагдсан.
+[**14.2.42.**]{#p14-2-42} $\displaystyle \iint\limits_D  f(x,y)\,dx\,dy$, $D$ муж $y=-x$, $y=x$, $y=1$ шулуунаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-42){.ans-btn}
 
 [^s14i]: Эх номын (2-р курс) 152-р хуудсанд хоёр дахь дугуйг $x^2+y^2\le bx$ гэж хэвлэгджээ. Тийм бол нэг дугуй нь нөгөөдөө агуулагдана; номын хариу ($b\sin\varphi$ хязгаар) $x^2+y^2\le by$ дугуйд таарна.
 
 *Дараах интегралуудад заасан хувьсагчийн солилтыг хийж, интегралчлалын хязгаарыг тавь:*
 
-[**14.2.43.**]{#p14-2-43} $\displaystyle \int\limits_{a}^{b}dx\int\limits_{\alpha x}^{\beta x}f(x,y)\,dy$ ($a>0$, $\alpha>0$), $u=x$, $v=\dfrac yx$.
+[**14.2.43.**]{#p14-2-43} $\displaystyle \int\limits_{a}^{b}dx\int\limits_{\alpha x}^{\beta x}f(x,y)\,dy$ ($a>0$, $\alpha>0$), $u=x$, $v=\dfrac yx$. [Хариу](ans-14.qmd#h14-2-43){.ans-btn}
 
-[**14.2.44.**]{#p14-2-44} $\displaystyle \int\limits_{0}^{1}dx\int\limits_{0}^{1}f(x,y)\,dy$, $u=x+y$, $v=x-y$.
+[**14.2.44.**]{#p14-2-44} $\displaystyle \int\limits_{0}^{1}dx\int\limits_{0}^{1}f(x,y)\,dy$, $u=x+y$, $v=x-y$. [Хариу](ans-14.qmd#h14-2-44){.ans-btn}
 
 [**14.2.45.**]{#p14-2-45} $\displaystyle \iint\limits_D  f(x,y)\,dx\,dy$, энд $D$ нь
 $$
 \left(x^2+\frac13y^2\right)^2=x^2y
 $$
-муруйгаар хязгаарлагдсан муж; $x=r\cos\varphi$, $y=\sqrt3r\sin\varphi$.
+муруйгаар хязгаарлагдсан муж; $x=r\cos\varphi$, $y=\sqrt3r\sin\varphi$. [Хариу](ans-14.qmd#h14-2-45){.ans-btn}
 
-[**14.2.46.**]{#p14-2-46} $\displaystyle \iint\limits_D  f(x,y)\,dx\,dy$, энд $D$ нь $y=ax^2$, $y=bx^2$ парабол ба $xy=p$, $xy=q$ гиперболоор хязгаарлагдсан; $y=ux^2$, $xy=v$ ($0<a<b$, $0<p<q$).[^s14j]
+[**14.2.46.**]{#p14-2-46} $\displaystyle \iint\limits_D  f(x,y)\,dx\,dy$, энд $D$ нь $y=ax^2$, $y=bx^2$ парабол ба $xy=p$, $xy=q$ гиперболоор хязгаарлагдсан; $y=ux^2$, $xy=v$ ($0<a<b$, $0<p<q$).[^s14j] [Хариу](ans-14.qmd#h14-2-46){.ans-btn}
 
 [**14.2.47.**]{#p14-2-47} $x=ar\cos\varphi$, $y=br\sin\varphi$ орлуулгын тусламжтайгаар
 $$
 \iint\limits_D  f\left(R^2-\frac{x^2}{a^2}-\frac{y^2}{b^2}\right)dx\,dy
 $$
-интегралыг хувирга, энд $D$ нь $1\le\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}\le4$ эллипсэн цагирагийн нэгдүгээр мөчид орших хэсэг.
+интегралыг хувирга, энд $D$ нь $1\le\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}\le4$ эллипсэн цагирагийн нэгдүгээр мөчид орших хэсэг. [Хариу](ans-14.qmd#h14-2-47){.ans-btn}
 
 [^s14j]: Эх номын (2-р курс) 152-р хуудсанд хоёр дахь параболыг $y=by^2$ гэж хэвлэгджээ.
 
 *$(r,\varphi)$ туйлын координатад шилжиж, дараах интегралуудад интегралчлалын хязгаарыг хоёр дарааллаар нь тавь:*
 
-[**14.2.48.**]{#p14-2-48} $\displaystyle \int\limits_{0}^{1}dx\int\limits_{0}^{1}f(x,y)\,dy$.
+[**14.2.48.**]{#p14-2-48} $\displaystyle \int\limits_{0}^{1}dx\int\limits_{0}^{1}f(x,y)\,dy$. [Хариу](ans-14.qmd#h14-2-48){.ans-btn}
 
-[**14.2.49.**]{#p14-2-49} $\displaystyle \int\limits_{0}^{1}dx\int\limits_{1-x}^{\sqrt{1-x^2}}f(x,y)\,dy$.
+[**14.2.49.**]{#p14-2-49} $\displaystyle \int\limits_{0}^{1}dx\int\limits_{1-x}^{\sqrt{1-x^2}}f(x,y)\,dy$. [Хариу](ans-14.qmd#h14-2-49){.ans-btn}
 
-[**14.2.50.**]{#p14-2-50} $\displaystyle \int\limits_{0}^{2}dx\int\limits_{x}^{x\sqrt3}f\left(\sqrt{x^2+y^2}\right)dy$.
+[**14.2.50.**]{#p14-2-50} $\displaystyle \int\limits_{0}^{2}dx\int\limits_{x}^{x\sqrt3}f\left(\sqrt{x^2+y^2}\right)dy$. [Хариу](ans-14.qmd#h14-2-50){.ans-btn}
 
 [**14.2.51.**]{#p14-2-51} $D$ муж $\sqrt x+\sqrt y=\sqrt a$, $x=0$, $y=0$ муруйгаар хязгаарлагдсан бол
 $$
 \iint\limits_D  f(x,y)\,dx\,dy
 $$
-хоёрлосон интегралд $x=u\cos^4v$, $y=u\sin^4v$ хувьсагчийн солилт хий. Интегралыг дараалсан интегралд шилжүүл.
+хоёрлосон интегралд $x=u\cos^4v$, $y=u\sin^4v$ хувьсагчийн солилт хий. Интегралыг дараалсан интегралд шилжүүл. [Хариу](ans-14.qmd#h14-2-51){.ans-btn}
 
-[**14.2.52.**]{#p14-2-52} $\displaystyle \iint\limits_D  dx\,dy$ интегралыг бод, энд $D$ нь $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=\dfrac xh+\dfrac yk$ муруйгаар хязгаарлагдсан.
+[**14.2.52.**]{#p14-2-52} $\displaystyle \iint\limits_D  dx\,dy$ интегралыг бод, энд $D$ нь $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=\dfrac xh+\dfrac yk$ муруйгаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-52){.ans-btn}
 
-[**14.2.53.**]{#p14-2-53} $\displaystyle \iint\limits_D  dx\,dy$ интегралыг бод, энд $D$ нь $\sqrt[4]{\dfrac xa}+\sqrt[4]{\dfrac yb}=1$, $x=0$, $y=0$ муруйгаар хязгаарлагдсан.
+[**14.2.53.**]{#p14-2-53} $\displaystyle \iint\limits_D  dx\,dy$ интегралыг бод, энд $D$ нь $\sqrt[4]{\dfrac xa}+\sqrt[4]{\dfrac yb}=1$, $x=0$, $y=0$ муруйгаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-2-53){.ans-btn}
 
 [**14.2.54.**]{#p14-2-54} Дараах интегралыг бод:
 $$
 \iint\limits_D  r^2\left|\sin\left(\varphi+\frac\pi4\right)-r\right|dr\,d\varphi,
 $$
-энд $D$ нь $0\le r\le1$, $0\le\varphi\le2\pi$ тэгш өнцөгт.
+энд $D$ нь $0\le r\le1$, $0\le\varphi\le2\pi$ тэгш өнцөгт. [Хариу](ans-14.qmd#h14-2-54){.ans-btn}

@@ -247,21 +247,21 @@ $$
 
 *Дифференциал тэгшитгэлийн системийг бод:*
 
-[**13.8.3.**]{#p13-8-3} $\begin{cases}x'=y+z,\\ y'=3x+z,\\ z'=3x+y.\end{cases}$
+[**13.8.3.**]{#p13-8-3} $\begin{cases}x'=y+z,\\ y'=3x+z,\\ z'=3x+y.\end{cases}$ [Хариу](ans-13.qmd#h13-8-3){.ans-btn}
 
-[**13.8.4.**]{#p13-8-4} $\begin{cases}x'=3x-2y,\\ y'=2x-y,\end{cases}$ $x(0)=1$, $y(0)=2$.
+[**13.8.4.**]{#p13-8-4} $\begin{cases}x'=3x-2y,\\ y'=2x-y,\end{cases}$ $x(0)=1$, $y(0)=2$. [Хариу](ans-13.qmd#h13-8-4){.ans-btn}
 
-[**13.8.5.**]{#p13-8-5} $\begin{cases}x'+5x+y=e^t,\\ y'-x-3y=e^{2t}.\end{cases}$
+[**13.8.5.**]{#p13-8-5} $\begin{cases}x'+5x+y=e^t,\\ y'-x-3y=e^{2t}.\end{cases}$ [Хариу](ans-13.qmd#h13-8-5){.ans-btn}
 
-[**13.8.6.**]{#p13-8-6} $\begin{cases}x'=-x+y+z,\\ y'=x-y+z,\\ z'=x+y-z.\end{cases}$
+[**13.8.6.**]{#p13-8-6} $\begin{cases}x'=-x+y+z,\\ y'=x-y+z,\\ z'=x+y-z.\end{cases}$ [Хариу](ans-13.qmd#h13-8-6){.ans-btn}
 
-[**13.8.7.**]{#p13-8-7} $\begin{cases}4x'-y'=\sin t-3x,\\ x'=\cos t-y.\end{cases}$
+[**13.8.7.**]{#p13-8-7} $\begin{cases}4x'-y'=\sin t-3x,\\ x'=\cos t-y.\end{cases}$ [Хариу](ans-13.qmd#h13-8-7){.ans-btn}
 
-[**13.8.8.**]{#p13-8-8} $\begin{cases}x'=2x+y,\\ y'=3x+4y.\end{cases}$
+[**13.8.8.**]{#p13-8-8} $\begin{cases}x'=2x+y,\\ y'=3x+4y.\end{cases}$ [Хариу](ans-13.qmd#h13-8-8){.ans-btn}
 
-[**13.8.9.**]{#p13-8-9} $\begin{cases}x'=x-2y-z,\\ y'=-x+y+z,\\ z'=x-z.\end{cases}$
+[**13.8.9.**]{#p13-8-9} $\begin{cases}x'=x-2y-z,\\ y'=-x+y+z,\\ z'=x-z.\end{cases}$ [Хариу](ans-13.qmd#h13-8-9){.ans-btn}
 
-[**13.8.10.**]{#p13-8-10} $\begin{cases}x'=y,\\ y'=x+e^t+e^{-t}.\end{cases}$
+[**13.8.10.**]{#p13-8-10} $\begin{cases}x'=y,\\ y'=x+e^t+e^{-t}.\end{cases}$ [Хариу](ans-13.qmd#h13-8-10){.ans-btn}
 
 ::: {#p13-8-11 .book-example}
 **13.8.11.** $\begin{cases}x'=y,\\ y'=x\end{cases}$ тэгшитгэлийн системийг бод.
@@ -321,13 +321,13 @@ $$
 
 *Тэгшитгэлийн системийг бод:*
 
-[**13.8.13.**]{#p13-8-13} $\begin{cases}\frac{dx}{dt}=\frac1y,\\ \frac{dy}{dt}=\frac1x.\end{cases}$
+[**13.8.13.**]{#p13-8-13} $\begin{cases}\frac{dx}{dt}=\frac1y,\\ \frac{dy}{dt}=\frac1x.\end{cases}$ [Хариу](ans-13.qmd#h13-8-13){.ans-btn}
 
-[**13.8.14.**]{#p13-8-14} $\begin{cases}\frac{dy}{dx}=\frac z{(z-y)^2},\\ \frac{dz}{dx}=\frac y{(z-y)^2}.\end{cases}$
+[**13.8.14.**]{#p13-8-14} $\begin{cases}\frac{dy}{dx}=\frac z{(z-y)^2},\\ \frac{dz}{dx}=\frac y{(z-y)^2}.\end{cases}$ [Хариу](ans-13.qmd#h13-8-14){.ans-btn}
 
-[**13.8.15.**]{#p13-8-15} $\begin{cases}\frac{dx}{dt}=\frac{y^2}x,\\ \frac{dy}{dt}=\frac{x^2}y.\end{cases}$
+[**13.8.15.**]{#p13-8-15} $\begin{cases}\frac{dx}{dt}=\frac{y^2}x,\\ \frac{dy}{dt}=\frac{x^2}y.\end{cases}$ [Хариу](ans-13.qmd#h13-8-15){.ans-btn}
 
-[**13.8.16.**]{#p13-8-16} $\begin{cases}\frac{dy}{dx}=\frac{z-1}z,\\ \frac{dz}{dx}=\frac1{y-x},\end{cases}$ $y(0)=-1$, $z(0)=1$.
+[**13.8.16.**]{#p13-8-16} $\begin{cases}\frac{dy}{dx}=\frac{z-1}z,\\ \frac{dz}{dx}=\frac1{y-x},\end{cases}$ $y(0)=-1$, $z(0)=1$. [Хариу](ans-13.qmd#h13-8-16){.ans-btn}
 
 ::: {#p13-8-17 .book-example}
 **13.8.17.** $\begin{cases}y'=-z,\\ z'=\frac{z^2}y\end{cases}$ системийг бод, энд $y=y(t)$, $z=z(t)$.
@@ -426,11 +426,11 @@ $$
 
 *Тэгшитгэлийн системийг бод (13.8.21-ээс бусад системд бүх функц $t$ аргументтай):*
 
-[**13.8.20.**]{#p13-8-20} $\begin{cases}x''=y,\\ y''=x.\end{cases}$
+[**13.8.20.**]{#p13-8-20} $\begin{cases}x''=y,\\ y''=x.\end{cases}$ [Хариу](ans-13.qmd#h13-8-20){.ans-btn}
 
-[**13.8.21.**]{#p13-8-21} $\begin{cases}\frac{dy}{dx}=xy,\\ \frac{dz}{dx}+\frac{dy}{dx}=z+xy.\end{cases}$[^p122b]
+[**13.8.21.**]{#p13-8-21} $\begin{cases}\frac{dy}{dx}=xy,\\ \frac{dz}{dx}+\frac{dy}{dx}=z+xy.\end{cases}$[^p122b] [Хариу](ans-13.qmd#h13-8-21){.ans-btn}
 
-[**13.8.22.**]{#p13-8-22} $\begin{cases}x'=x-y+z,\\ y'=x+y-z,\\ z'=-y+2z.\end{cases}$
+[**13.8.22.**]{#p13-8-22} $\begin{cases}x'=x-y+z,\\ y'=x+y-z,\\ z'=-y+2z.\end{cases}$ [Хариу](ans-13.qmd#h13-8-22){.ans-btn}
 
 ## Нэмэлт бодлого {.unnumbered}
 
@@ -440,15 +440,15 @@ $$
 
 *Тэгшитгэлийн системийг бод:*
 
-[**13.8.23.**]{#p13-8-23} $\begin{cases}\frac{dy}{dx}=1-\frac1z,\\ \frac{dz}{dx}=\frac1{y-x}.\end{cases}$
+[**13.8.23.**]{#p13-8-23} $\begin{cases}\frac{dy}{dx}=1-\frac1z,\\ \frac{dz}{dx}=\frac1{y-x}.\end{cases}$ [Хариу](ans-13.qmd#h13-8-23){.ans-btn}
 
-[**13.8.24.**]{#p13-8-24} $\begin{cases}\frac{dy}{dx}=\frac x{yz},\\ \frac{dz}{dx}=\frac x{y^2}.\end{cases}$[^p123]
+[**13.8.24.**]{#p13-8-24} $\begin{cases}\frac{dy}{dx}=\frac x{yz},\\ \frac{dz}{dx}=\frac x{y^2}.\end{cases}$[^p123] [Хариу](ans-13.qmd#h13-8-24){.ans-btn}
 
-[**13.8.25.**]{#p13-8-25} $\begin{cases}\frac{dy}{dx}=\sin x-2y-z,\\ \frac{dz}{dx}=\cos x+4y+2z.\end{cases}$
+[**13.8.25.**]{#p13-8-25} $\begin{cases}\frac{dy}{dx}=\sin x-2y-z,\\ \frac{dz}{dx}=\cos x+4y+2z.\end{cases}$ [Хариу](ans-13.qmd#h13-8-25){.ans-btn}
 
-[**13.8.26.**]{#p13-8-26} $\begin{cases}\frac{dx}{dt}=\frac{x-y}{z-t},\\ \frac{dy}{dt}=\frac{x-y}{z-t},\\ \frac{dz}{dt}=x-y+1.\end{cases}$
+[**13.8.26.**]{#p13-8-26} $\begin{cases}\frac{dx}{dt}=\frac{x-y}{z-t},\\ \frac{dy}{dt}=\frac{x-y}{z-t},\\ \frac{dz}{dt}=x-y+1.\end{cases}$ [Хариу](ans-13.qmd#h13-8-26){.ans-btn}
 
-[**13.8.27.**]{#p13-8-27} $\dfrac{dx}{1+\sqrt{z-x-y}}=\dfrac{dy}1=\dfrac{dz}2$.[^p123b]
+[**13.8.27.**]{#p13-8-27} $\dfrac{dx}{1+\sqrt{z-x-y}}=\dfrac{dy}1=\dfrac{dz}2$.[^p123b] [Хариу](ans-13.qmd#h13-8-27){.ans-btn}
 
 ## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
 
@@ -460,21 +460,21 @@ $$
 
 *Тэгшитгэлийн системийг бод:*
 
-[**13.8.29.**]{#p13-8-29} $\begin{cases}\frac{dx}{dt}=3x-y+z,\\ \frac{dy}{dt}=-x+5y-z,\\ \frac{dz}{dt}=x-y+3z.\end{cases}$
+[**13.8.29.**]{#p13-8-29} $\begin{cases}\frac{dx}{dt}=3x-y+z,\\ \frac{dy}{dt}=-x+5y-z,\\ \frac{dz}{dt}=x-y+3z.\end{cases}$ [Хариу](ans-13.qmd#h13-8-29){.ans-btn}
 
-[**13.8.30.**]{#p13-8-30} $\begin{cases}\frac{dx}{dt}=\frac{y^3}{x^2},\\ \frac{dy}{dt}=\frac{x^3}{y^2}.\end{cases}$
+[**13.8.30.**]{#p13-8-30} $\begin{cases}\frac{dx}{dt}=\frac{y^3}{x^2},\\ \frac{dy}{dt}=\frac{x^3}{y^2}.\end{cases}$ [Хариу](ans-13.qmd#h13-8-30){.ans-btn}
 
-[**13.8.31.**]{#p13-8-31} $x(0)=2$, $y(0)=5$ нөхцөлтэй $\begin{cases}\frac{dx}{dt}=3x+5y,\\ \frac{dy}{dt}=-2x-8y.\end{cases}$
+[**13.8.31.**]{#p13-8-31} $x(0)=2$, $y(0)=5$ нөхцөлтэй $\begin{cases}\frac{dx}{dt}=3x+5y,\\ \frac{dy}{dt}=-2x-8y.\end{cases}$ [Хариу](ans-13.qmd#h13-8-31){.ans-btn}
 
-[**13.8.32.**]{#p13-8-32} $\begin{cases}\frac{dx}{dt}=-2x-4y+1+4t,\\ \frac{dy}{dt}=-x+y+\frac32t^2.\end{cases}$
+[**13.8.32.**]{#p13-8-32} $\begin{cases}\frac{dx}{dt}=-2x-4y+1+4t,\\ \frac{dy}{dt}=-x+y+\frac32t^2.\end{cases}$ [Хариу](ans-13.qmd#h13-8-32){.ans-btn}
 
-[**13.8.33.**]{#p13-8-33} $\begin{cases}x'=3x+4y+2z,\\ y'=x+4y+z,\\ z'=4x+6y+5z.\end{cases}$
+[**13.8.33.**]{#p13-8-33} $\begin{cases}x'=3x+4y+2z,\\ y'=x+4y+z,\\ z'=4x+6y+5z.\end{cases}$ [Хариу](ans-13.qmd#h13-8-33){.ans-btn}
 
-[**13.8.34.**]{#p13-8-34} $\begin{cases}\frac{dx}{dt}=2x+y-2z-t+2,\\ \frac{dy}{dt}=1-x,\\ \frac{dz}{dt}=x+y-z-t+1.\end{cases}$
+[**13.8.34.**]{#p13-8-34} $\begin{cases}\frac{dx}{dt}=2x+y-2z-t+2,\\ \frac{dy}{dt}=1-x,\\ \frac{dz}{dt}=x+y-z-t+1.\end{cases}$ [Хариу](ans-13.qmd#h13-8-34){.ans-btn}
 
-[**13.8.35.**]{#p13-8-35} $\dfrac{dt}{t^2-x^2-y^2}=\dfrac{dx}{2tx}=\dfrac{dy}{2ty}$.
+[**13.8.35.**]{#p13-8-35} $\dfrac{dt}{t^2-x^2-y^2}=\dfrac{dx}{2tx}=\dfrac{dy}{2ty}$. [Хариу](ans-13.qmd#h13-8-35){.ans-btn}
 
-[**13.8.36.**]{#p13-8-36} $\begin{cases}t\cdot dy=(tx+ty+2x-t)\,dt,\\ t\cdot dx=(t-2x)\,dt.\end{cases}$
+[**13.8.36.**]{#p13-8-36} $\begin{cases}t\cdot dy=(tx+ty+2x-t)\,dt,\\ t\cdot dx=(t-2x)\,dt.\end{cases}$ [Хариу](ans-13.qmd#h13-8-36){.ans-btn}
 
 [^p113]: Эх номын (2-р курс) 113-р хуудсанд «олох функцүүд ба тэдгээрийн хувьсагчдыг» гэж хэвлэжээ; «уламжлалыг» байх ёстой.
 

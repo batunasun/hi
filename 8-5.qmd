@@ -63,9 +63,9 @@ $$
 
 *Интегралыг ол:*
 
-[**8.5.2.**]{#p8-5-2} $\displaystyle \int\dfrac{dx}{\sin x}$.
+[**8.5.2.**]{#p8-5-2} $\displaystyle \int\dfrac{dx}{\sin x}$. [Хариу](ans-8.qmd#h8-5-2){.ans-btn}
 
-[**8.5.3.**]{#p8-5-3} $\displaystyle \int\dfrac{dx}{5\cos x+3}$.
+[**8.5.3.**]{#p8-5-3} $\displaystyle \int\dfrac{dx}{5\cos x+3}$. [Хариу](ans-8.qmd#h8-5-3){.ans-btn}
 
 ::: {#p8-5-4 .book-example}
 **8.5.4.** $\displaystyle\int\frac{dx}{1+\sin^2x}$ интегралыг ол.
@@ -79,9 +79,9 @@ $$
 
 *Интегралыг ол:*
 
-[**8.5.5.**]{#p8-5-5} $\displaystyle \int\dfrac{dx}{3\sin^2x+5\cos^2x}$.
+[**8.5.5.**]{#p8-5-5} $\displaystyle \int\dfrac{dx}{3\sin^2x+5\cos^2x}$. [Хариу](ans-8.qmd#h8-5-5){.ans-btn}
 
-[**8.5.6.**]{#p8-5-6} $\displaystyle \int\dfrac{dx}{\sin^5x\cdot\cos x}$.
+[**8.5.6.**]{#p8-5-6} $\displaystyle \int\dfrac{dx}{\sin^5x\cdot\cos x}$. [Хариу](ans-8.qmd#h8-5-6){.ans-btn}
 
 ::: {#p8-5-7 .book-example}
 **8.5.7.** Интегралыг ол: **1)** $\displaystyle\int\sin^3x\sqrt{\cos x}\,dx$; **2)** $\displaystyle\int\frac{dx}{\sin x\cdot\sin2x}$.
@@ -105,9 +105,9 @@ $$
 
 *Интегралыг ол:*
 
-[**8.5.8.**]{#p8-5-8} $\displaystyle \int\sin^3x\,dx$.
+[**8.5.8.**]{#p8-5-8} $\displaystyle \int\sin^3x\,dx$. [Хариу](ans-8.qmd#h8-5-8){.ans-btn}
 
-[**8.5.9.**]{#p8-5-9} $\displaystyle \int\dfrac{\cos^3x\,dx}{\sin^4x}$.
+[**8.5.9.**]{#p8-5-9} $\displaystyle \int\dfrac{\cos^3x\,dx}{\sin^4x}$. [Хариу](ans-8.qmd#h8-5-9){.ans-btn}
 
 ::: {#p8-5-10 .book-example}
 **8.5.10.** $\displaystyle\int\sin^4x\cdot\cos^2x\,dx$ интегралыг ол.
@@ -121,9 +121,9 @@ $$
 
 *Интегралыг ол:*
 
-[**8.5.11.**]{#p8-5-11} $\displaystyle \int\cos^4x\,dx$.
+[**8.5.11.**]{#p8-5-11} $\displaystyle \int\cos^4x\,dx$. [Хариу](ans-8.qmd#h8-5-11){.ans-btn}
 
-[**8.5.12.**]{#p8-5-12} $\displaystyle \int\sin^2x\cdot\cos^2x\,dx$.
+[**8.5.12.**]{#p8-5-12} $\displaystyle \int\sin^2x\cdot\cos^2x\,dx$. [Хариу](ans-8.qmd#h8-5-12){.ans-btn}
 
 ::: {#p8-5-13 .book-example}
 **8.5.13.** $\displaystyle\int\cos5x\cdot\cos3x\,dx$ интегралыг ол.
@@ -137,9 +137,9 @@ $$
 
 *Интегралыг ол:*
 
-[**8.5.14.**]{#p8-5-14} $\displaystyle \int\cos2x\cdot\sin4x\,dx$.
+[**8.5.14.**]{#p8-5-14} $\displaystyle \int\cos2x\cdot\sin4x\,dx$. [Хариу](ans-8.qmd#h8-5-14){.ans-btn}
 
-[**8.5.15.**]{#p8-5-15} $\displaystyle \int\sin\dfrac x2\sin\dfrac{3x}2\,dx$.
+[**8.5.15.**]{#p8-5-15} $\displaystyle \int\sin\dfrac x2\sin\dfrac{3x}2\,dx$. [Хариу](ans-8.qmd#h8-5-15){.ans-btn}
 
 ::: {#p8-5-16 .book-example}
 **8.5.16.** $\displaystyle\int\operatorname{tg}^5x\,dx$ интегралыг ол.
@@ -155,9 +155,9 @@ $$
 
 *Интегралыг ол:*
 
-[**8.5.17.**]{#p8-5-17} $\displaystyle \int\operatorname{ctg}^3x\,dx$.
+[**8.5.17.**]{#p8-5-17} $\displaystyle \int\operatorname{ctg}^3x\,dx$. [Хариу](ans-8.qmd#h8-5-17){.ans-btn}
 
-[**8.5.18.**]{#p8-5-18} $\displaystyle \int\operatorname{tg}^2x\,dx$.
+[**8.5.18.**]{#p8-5-18} $\displaystyle \int\operatorname{tg}^2x\,dx$. [Хариу](ans-8.qmd#h8-5-18){.ans-btn}
 
 ## Нэмэлт бодлого {.unnumbered}
 
@@ -167,50 +167,50 @@ $$
 
 *Интегралыг ол:*
 
-[**8.5.19.**]{#p8-5-19} $\displaystyle \int\dfrac{dx}{\cos x}$.
+[**8.5.19.**]{#p8-5-19} $\displaystyle \int\dfrac{dx}{\cos x}$. [Хариу](ans-8.qmd#h8-5-19){.ans-btn}
 
-[**8.5.20.**]{#p8-5-20} $\displaystyle \int\dfrac{dx}{1-\sin x}$.
+[**8.5.20.**]{#p8-5-20} $\displaystyle \int\dfrac{dx}{1-\sin x}$. [Хариу](ans-8.qmd#h8-5-20){.ans-btn}
 
-[**8.5.21.**]{#p8-5-21} $\displaystyle \int\dfrac{dx}{5+4\sin x}$.
+[**8.5.21.**]{#p8-5-21} $\displaystyle \int\dfrac{dx}{5+4\sin x}$. [Хариу](ans-8.qmd#h8-5-21){.ans-btn}
 
-[**8.5.22.**]{#p8-5-22} $\displaystyle \int\dfrac{2-\sin x}{2+\cos x}\,dx$.
+[**8.5.22.**]{#p8-5-22} $\displaystyle \int\dfrac{2-\sin x}{2+\cos x}\,dx$. [Хариу](ans-8.qmd#h8-5-22){.ans-btn}
 
-[**8.5.23.**]{#p8-5-23} $\displaystyle \int\dfrac{dx}{2\sin x-\cos x+5}$.
+[**8.5.23.**]{#p8-5-23} $\displaystyle \int\dfrac{dx}{2\sin x-\cos x+5}$. [Хариу](ans-8.qmd#h8-5-23){.ans-btn}
 
-[**8.5.24.**]{#p8-5-24} $\displaystyle \int\dfrac{1+\sin x}{(1+\cos x)\sin x}\,dx$.
+[**8.5.24.**]{#p8-5-24} $\displaystyle \int\dfrac{1+\sin x}{(1+\cos x)\sin x}\,dx$. [Хариу](ans-8.qmd#h8-5-24){.ans-btn}
 
-[**8.5.25.**]{#p8-5-25} $\displaystyle \int\dfrac{dx}{5\sin^2x-3\cos^2x+4}$.
+[**8.5.25.**]{#p8-5-25} $\displaystyle \int\dfrac{dx}{5\sin^2x-3\cos^2x+4}$. [Хариу](ans-8.qmd#h8-5-25){.ans-btn}
 
-[**8.5.26.**]{#p8-5-26} $\displaystyle \int\dfrac{dx}{4\sin^2x+9\cos^2x}$.
+[**8.5.26.**]{#p8-5-26} $\displaystyle \int\dfrac{dx}{4\sin^2x+9\cos^2x}$. [Хариу](ans-8.qmd#h8-5-26){.ans-btn}
 
-[**8.5.27.**]{#p8-5-27} $\displaystyle \int\dfrac{dx}{1+3\cos^2x}$.
+[**8.5.27.**]{#p8-5-27} $\displaystyle \int\dfrac{dx}{1+3\cos^2x}$. [Хариу](ans-8.qmd#h8-5-27){.ans-btn}
 
-[**8.5.28.**]{#p8-5-28} $\displaystyle \int\dfrac{dx}{\sin^4x}$.
+[**8.5.28.**]{#p8-5-28} $\displaystyle \int\dfrac{dx}{\sin^4x}$. [Хариу](ans-8.qmd#h8-5-28){.ans-btn}
 
-[**8.5.29.**]{#p8-5-29} $\displaystyle \int\sin^5x\,dx$.
+[**8.5.29.**]{#p8-5-29} $\displaystyle \int\sin^5x\,dx$. [Хариу](ans-8.qmd#h8-5-29){.ans-btn}
 
-[**8.5.30.**]{#p8-5-30} $\displaystyle \int\sin^4x\cdot\cos^5x\,dx$.
+[**8.5.30.**]{#p8-5-30} $\displaystyle \int\sin^4x\cdot\cos^5x\,dx$. [Хариу](ans-8.qmd#h8-5-30){.ans-btn}
 
-[**8.5.31.**]{#p8-5-31} $\displaystyle \int\dfrac{\sin2x\,dx}{\cos^7x}$.
+[**8.5.31.**]{#p8-5-31} $\displaystyle \int\dfrac{\sin2x\,dx}{\cos^7x}$. [Хариу](ans-8.qmd#h8-5-31){.ans-btn}
 
-[**8.5.32.**]{#p8-5-32} $\displaystyle \int\dfrac{\sin^4x\,dx}{\cos x}$.
+[**8.5.32.**]{#p8-5-32} $\displaystyle \int\dfrac{\sin^4x\,dx}{\cos x}$. [Хариу](ans-8.qmd#h8-5-32){.ans-btn}
 
-[**8.5.33.**]{#p8-5-33} $\displaystyle \int\sin^6x\,dx$.
+[**8.5.33.**]{#p8-5-33} $\displaystyle \int\sin^6x\,dx$. [Хариу](ans-8.qmd#h8-5-33){.ans-btn}
 
-[**8.5.34.**]{#p8-5-34} $\displaystyle \int\sin^2x\cdot\cos^4x\,dx$.
+[**8.5.34.**]{#p8-5-34} $\displaystyle \int\sin^2x\cdot\cos^4x\,dx$. [Хариу](ans-8.qmd#h8-5-34){.ans-btn}
 
-[**8.5.35.**]{#p8-5-35} $\displaystyle \int\sin^4x\cdot\cos^4x\,dx$.
+[**8.5.35.**]{#p8-5-35} $\displaystyle \int\sin^4x\cdot\cos^4x\,dx$. [Хариу](ans-8.qmd#h8-5-35){.ans-btn}
 
-[**8.5.36.**]{#p8-5-36} $\displaystyle \int\sin x\cdot\sin3x\,dx$.
+[**8.5.36.**]{#p8-5-36} $\displaystyle \int\sin x\cdot\sin3x\,dx$. [Хариу](ans-8.qmd#h8-5-36){.ans-btn}
 
-[**8.5.37.**]{#p8-5-37} $\displaystyle \int\sin\dfrac x{12}\cdot\cos\dfrac x3\,dx$.
+[**8.5.37.**]{#p8-5-37} $\displaystyle \int\sin\dfrac x{12}\cdot\cos\dfrac x3\,dx$. [Хариу](ans-8.qmd#h8-5-37){.ans-btn}
 
-[**8.5.38.**]{#p8-5-38} $\displaystyle \int\cos x\cdot\cos3x\,dx$.
+[**8.5.38.**]{#p8-5-38} $\displaystyle \int\cos x\cdot\cos3x\,dx$. [Хариу](ans-8.qmd#h8-5-38){.ans-btn}
 
-[**8.5.39.**]{#p8-5-39} $\displaystyle \int\cos x\cdot\cos3x\cdot\cos5x\,dx$.
+[**8.5.39.**]{#p8-5-39} $\displaystyle \int\cos x\cdot\cos3x\cdot\cos5x\,dx$. [Хариу](ans-8.qmd#h8-5-39){.ans-btn}
 
-[**8.5.40.**]{#p8-5-40} $\displaystyle \int\operatorname{ctg}^6x\,dx$.
+[**8.5.40.**]{#p8-5-40} $\displaystyle \int\operatorname{ctg}^6x\,dx$. [Хариу](ans-8.qmd#h8-5-40){.ans-btn}
 
-[**8.5.41.**]{#p8-5-41} $\displaystyle \int\operatorname{tg}^4\dfrac x2\,dx$.
+[**8.5.41.**]{#p8-5-41} $\displaystyle \int\operatorname{tg}^4\dfrac x2\,dx$. [Хариу](ans-8.qmd#h8-5-41){.ans-btn}
 
-[**8.5.42.**]{#p8-5-42} $\displaystyle \int\operatorname{tg}^7x\,dx$.
+[**8.5.42.**]{#p8-5-42} $\displaystyle \int\operatorname{tg}^7x\,dx$. [Хариу](ans-8.qmd#h8-5-42){.ans-btn}

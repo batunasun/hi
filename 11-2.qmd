@@ -175,15 +175,15 @@ $$
 
 *Хязгаарыг бод:*
 
-[**11.2.6.**]{#p11-2-6} $\lim\limits_{\substack{x\to0\\ y\to0}}(x+y)\sin\dfrac1x\cdot\cos\dfrac1y$.
+[**11.2.6.**]{#p11-2-6} $\lim\limits_{\substack{x\to0\\ y\to0}}(x+y)\sin\dfrac1x\cdot\cos\dfrac1y$. [Хариу](ans-11.qmd#h11-2-6){.ans-btn}
 
-[**11.2.7.**]{#p11-2-7} $\lim\limits_{\substack{x\to1\\ y\to2}}\dfrac{2(x-1)(y-2)}{(x-1)^2+(y-2)^2}$.
+[**11.2.7.**]{#p11-2-7} $\lim\limits_{\substack{x\to1\\ y\to2}}\dfrac{2(x-1)(y-2)}{(x-1)^2+(y-2)^2}$. [Хариу](ans-11.qmd#h11-2-7){.ans-btn}
 
-[**11.2.8.**]{#p11-2-8} $\lim\limits_{\substack{x\to1\\ y\to-1}}\dfrac{\operatorname{tg}(x+y)\cdot e^{x-y}}{x^2-y^2}$.
+[**11.2.8.**]{#p11-2-8} $\lim\limits_{\substack{x\to1\\ y\to-1}}\dfrac{\operatorname{tg}(x+y)\cdot e^{x-y}}{x^2-y^2}$. [Хариу](ans-11.qmd#h11-2-8){.ans-btn}
 
-[**11.2.9.**]{#p11-2-9} $\lim\limits_{\substack{x\to0\\ y\to1}}\dfrac{\sin x(y^2+2y-4)}{x(y^2+2)}$.
+[**11.2.9.**]{#p11-2-9} $\lim\limits_{\substack{x\to0\\ y\to1}}\dfrac{\sin x(y^2+2y-4)}{x(y^2+2)}$. [Хариу](ans-11.qmd#h11-2-9){.ans-btn}
 
-[**11.2.10.**]{#p11-2-10} $\lim\limits_{\substack{x\to\infty\\ y\to\infty}}\dfrac{x^2+y^2}{x^4+y^4}$.
+[**11.2.10.**]{#p11-2-10} $\lim\limits_{\substack{x\to\infty\\ y\to\infty}}\dfrac{x^2+y^2}{x^4+y^4}$. [Хариу](ans-11.qmd#h11-2-10){.ans-btn}
 
 ::: {#p11-2-11 .book-example}
 **11.2.11.** $\lim\limits_{\substack{x\to\infty\\ y\to\infty}}\dfrac{x+y}{x^2-xy+y^2}$ хязгаарыг ол.
@@ -194,11 +194,11 @@ $$
 
 *Хязгаарыг ол:*
 
-[**11.2.12.**]{#p11-2-12} $\lim\limits_{\substack{x\to\infty\\ y\to\infty}}\left(\dfrac{xy}{x^2+y^2}\right)^{x^2}$.
+[**11.2.12.**]{#p11-2-12} $\lim\limits_{\substack{x\to\infty\\ y\to\infty}}\left(\dfrac{xy}{x^2+y^2}\right)^{x^2}$. [Хариу](ans-11.qmd#h11-2-12){.ans-btn}
 
-[**11.2.13.**]{#p11-2-13} $\lim\limits_{\substack{x\to\infty\\ y\to\infty}}(x^2+y^2)e^{-3(x+y)}$.
+[**11.2.13.**]{#p11-2-13} $\lim\limits_{\substack{x\to\infty\\ y\to\infty}}(x^2+y^2)e^{-3(x+y)}$. [Хариу](ans-11.qmd#h11-2-13){.ans-btn}
 
-[**11.2.14.**]{#p11-2-14} $\lim\limits_{\substack{x\to1\\ y\to0}}\dfrac{\ln(1+e^y)}{\sqrt{x^2+y^2}}$.
+[**11.2.14.**]{#p11-2-14} $\lim\limits_{\substack{x\to1\\ y\to0}}\dfrac{\ln(1+e^y)}{\sqrt{x^2+y^2}}$. [Хариу](ans-11.qmd#h11-2-14){.ans-btn}
 
 ::: {#p11-2-15 .book-example}
 **11.2.15.** $\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{\operatorname{tg}^23y-\sin x}{\sqrt{9+\sin x-\operatorname{tg}^23y}-3}$ хязгаарыг бод.
@@ -224,13 +224,13 @@ $$
 
 *Хязгаарыг ол:*
 
-[**11.2.17.**]{#p11-2-17} $\lim\limits_{\substack{x\to0\\ y\to0}}(x^2+y^2)\sin^3\dfrac1{xy}$.
+[**11.2.17.**]{#p11-2-17} $\lim\limits_{\substack{x\to0\\ y\to0}}(x^2+y^2)\sin^3\dfrac1{xy}$. [Хариу](ans-11.qmd#h11-2-17){.ans-btn}
 
-[**11.2.18.**]{#p11-2-18} $\lim\limits_{\substack{x\to1\\ y\to-2}}\dfrac{(x-1)^5(y+2)}{(x-1)^2+(y+2)^2}$.
+[**11.2.18.**]{#p11-2-18} $\lim\limits_{\substack{x\to1\\ y\to-2}}\dfrac{(x-1)^5(y+2)}{(x-1)^2+(y+2)^2}$. [Хариу](ans-11.qmd#h11-2-18){.ans-btn}
 
-[**11.2.19.**]{#p11-2-19} $\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{x^2y^3}{x^2+y^2}$.
+[**11.2.19.**]{#p11-2-19} $\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{x^2y^3}{x^2+y^2}$. [Хариу](ans-11.qmd#h11-2-19){.ans-btn}
 
-[**11.2.20.**]{#p11-2-20} $\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{x-y^2}{\sqrt{4-x+y^2}-2}$.
+[**11.2.20.**]{#p11-2-20} $\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{x-y^2}{\sqrt{4-x+y^2}-2}$. [Хариу](ans-11.qmd#h11-2-20){.ans-btn}
 
 ::: {#p11-2-21 .book-example}
 **11.2.21.** $x\ne0$, $y\ne0$ үед $f(x;y)=(x+y)\sin\dfrac1{x^2+y^2}$ ба $f(0;0)=0$ функц тасралтгүй юу?
@@ -251,11 +251,11 @@ $$
 
 *Дараах функцийн заасан цэг дээрх тасралтгүй чанарыг судал:*
 
-[**11.2.22.**]{#p11-2-22} $O(0;0)$ цэгт $f(x;y)=\begin{cases}(x+y)\arccos\dfrac{2xy}{x^2+y^2},&x\ne0,\ y\ne0\text{ үед},\\ 0,&x=0,\ y=0\text{ үед}.\end{cases}$
+[**11.2.22.**]{#p11-2-22} $O(0;0)$ цэгт $f(x;y)=\begin{cases}(x+y)\arccos\dfrac{2xy}{x^2+y^2},&x\ne0,\ y\ne0\text{ үед},\\ 0,&x=0,\ y=0\text{ үед}.\end{cases}$ [Хариу](ans-11.qmd#h11-2-22){.ans-btn}
 
-[**11.2.23.**]{#p11-2-23} $M_0(4;1)$ цэгт $f(x;y)=\begin{cases}(x-y-3)\cos\dfrac{x+y-1}{x-y+3},&x\ne4,\ y\ne1\text{ үед},\\ 0,&x=4,\ y=1\text{ үед}.\end{cases}$
+[**11.2.23.**]{#p11-2-23} $M_0(4;1)$ цэгт $f(x;y)=\begin{cases}(x-y-3)\cos\dfrac{x+y-1}{x-y+3},&x\ne4,\ y\ne1\text{ үед},\\ 0,&x=4,\ y=1\text{ үед}.\end{cases}$ [Хариу](ans-11.qmd#h11-2-23){.ans-btn}
 
-[**11.2.24.**]{#p11-2-24} $O(0;0)$ цэгт $f(x;y)=\begin{cases}\dfrac{\ln(1+xy^2)}{3xy^2},&x\ne0,\ y\ne0\text{ үед},\\ \dfrac13,&x=0,\ y=0\text{ үед}.\end{cases}$
+[**11.2.24.**]{#p11-2-24} $O(0;0)$ цэгт $f(x;y)=\begin{cases}\dfrac{\ln(1+xy^2)}{3xy^2},&x\ne0,\ y\ne0\text{ үед},\\ \dfrac13,&x=0,\ y=0\text{ үед}.\end{cases}$ [Хариу](ans-11.qmd#h11-2-24){.ans-btn}
 
 ::: {#p11-2-25 .book-example}
 **11.2.25.** $f(x;y)=(x^2+y)^{\frac1{x^2+y-1}}$, $x\ne0$, $y\ne1$ функц $M_0(0;1)$ цэгт тодорхойлогдоогүй. Түүнийг энэ цэгт тасралтгүй болохоор нэмж тодорхойлж болох уу?
@@ -271,15 +271,15 @@ $$
 
 *Дараах функцийг заасан цэгт тасралтгүй болгон нэмж тодорхойл ([11.2.21](#p11-2-21) бодлогын тэмдэглэлийг үз):*
 
-[**11.2.26.**]{#p11-2-26} $f(x;y)=\dfrac{(x-1)^3(y-2)}{(x-1)^2+(y-2)^2}$, $M_0(1;2)$.
+[**11.2.26.**]{#p11-2-26} $f(x;y)=\dfrac{(x-1)^3(y-2)}{(x-1)^2+(y-2)^2}$, $M_0(1;2)$. [Хариу](ans-11.qmd#h11-2-26){.ans-btn}
 
-[**11.2.27.**]{#p11-2-27} $f(x;y)=\dfrac{(x-1)(y-1)^2}{(x-1)(y-1)+(x-1)^2+(y-1)^2}$, $M_0(1;1)$.
+[**11.2.27.**]{#p11-2-27} $f(x;y)=\dfrac{(x-1)(y-1)^2}{(x-1)(y-1)+(x-1)^2+(y-1)^2}$, $M_0(1;1)$. [Хариу](ans-11.qmd#h11-2-27){.ans-btn}
 
-[**11.2.28.**]{#p11-2-28} $f(x;y)=\dfrac{x(y-1)^2}{6-\sqrt{x(y-1)^2+36}}$, $M_0(0;1)$.
+[**11.2.28.**]{#p11-2-28} $f(x;y)=\dfrac{x(y-1)^2}{6-\sqrt{x(y-1)^2+36}}$, $M_0(0;1)$. [Хариу](ans-11.qmd#h11-2-28){.ans-btn}
 
-[**11.2.29.**]{#p11-2-29} $f(x;y)=\dfrac{\ln(1+xy^2)}{3xy^2}$, $M_0(0;4)$.
+[**11.2.29.**]{#p11-2-29} $f(x;y)=\dfrac{\ln(1+xy^2)}{3xy^2}$, $M_0(0;4)$. [Хариу](ans-11.qmd#h11-2-29){.ans-btn}
 
-[**11.2.30.**]{#p11-2-30} $f(x;y)=(x-y)\arcsin\dfrac{2\sqrt{|xy|}}{|x|+|y|}$, $M_0(0;0)$.
+[**11.2.30.**]{#p11-2-30} $f(x;y)=(x-y)\arcsin\dfrac{2\sqrt{|xy|}}{|x|+|y|}$, $M_0(0;0)$. [Хариу](ans-11.qmd#h11-2-30){.ans-btn}
 
 ::: {#p11-2-31 .book-example}
 **11.2.31.** $f(x;y)=\dfrac{x^2+3x-y^2+2}{x^2+y^2}$ функцийн тасралтын цэгүүдийг судал.
@@ -304,13 +304,13 @@ $$
 
 *Дараах функцийн тасралтын цэгүүдийг олж судал:*
 
-[**11.2.34.**]{#p11-2-34} $f(x;y)=e^{-\frac3{x^2+y^2}}$.
+[**11.2.34.**]{#p11-2-34} $f(x;y)=e^{-\frac3{x^2+y^2}}$. [Хариу](ans-11.qmd#h11-2-34){.ans-btn}
 
-[**11.2.35.**]{#p11-2-35} $f(x;y)=e^{\frac2{x^2+y^2}}$.
+[**11.2.35.**]{#p11-2-35} $f(x;y)=e^{\frac2{x^2+y^2}}$. [Хариу](ans-11.qmd#h11-2-35){.ans-btn}
 
-[**11.2.36.**]{#p11-2-36} $f(x;y)=\dfrac{x^2+y^2+1}{(x-y)^4}$.
+[**11.2.36.**]{#p11-2-36} $f(x;y)=\dfrac{x^2+y^2+1}{(x-y)^4}$. [Хариу](ans-11.qmd#h11-2-36){.ans-btn}
 
-[**11.2.37.**]{#p11-2-37} $f(x;y)=\dfrac1{y-x^2}$.
+[**11.2.37.**]{#p11-2-37} $f(x;y)=\dfrac1{y-x^2}$. [Хариу](ans-11.qmd#h11-2-37){.ans-btn}
 
 ## Нэмэлт бодлого {.unnumbered}
 
@@ -320,22 +320,22 @@ $$
 
 *Хязгаарыг бод:*
 
-[**11.2.38.**]{#p11-2-38} $\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{5\sin^3x-\sin y^2}{\sqrt{25+\sin y^2-5\sin^3x}-5}$.
+[**11.2.38.**]{#p11-2-38} $\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{5\sin^3x-\sin y^2}{\sqrt{25+\sin y^2-5\sin^3x}-5}$. [Хариу](ans-11.qmd#h11-2-38){.ans-btn}
 
-[**11.2.39.**]{#p11-2-39} $\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{(x^2+y^2)x^2y^2}{1-\cos\sqrt{x^2+y^2}}$.
+[**11.2.39.**]{#p11-2-39} $\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{(x^2+y^2)x^2y^2}{1-\cos\sqrt{x^2+y^2}}$. [Хариу](ans-11.qmd#h11-2-39){.ans-btn}
 
-[**11.2.40.**]{#p11-2-40} $\lim\limits_{\substack{x\to0\\ y\to2}}\dfrac{\sqrt{x^2+(y-2)^2+1}-1}{x^2+y^2-4y+4}$.
+[**11.2.40.**]{#p11-2-40} $\lim\limits_{\substack{x\to0\\ y\to2}}\dfrac{\sqrt{x^2+(y-2)^2+1}-1}{x^2+y^2-4y+4}$. [Хариу](ans-11.qmd#h11-2-40){.ans-btn}
 
-[**11.2.41.**]{#p11-2-41} $\lim\limits_{\substack{x\to+\infty\\ y\to5}}\left(1+\dfrac3x\right)^{\frac{x^2}{x+y}}$.
+[**11.2.41.**]{#p11-2-41} $\lim\limits_{\substack{x\to+\infty\\ y\to5}}\left(1+\dfrac3x\right)^{\frac{x^2}{x+y}}$. [Хариу](ans-11.qmd#h11-2-41){.ans-btn}
 
-[**11.2.42.**]{#p11-2-42} $\lim\limits_{\substack{x\to0\\ y\to0}}(x+y^2)\left(\sin\dfrac1x+\cos\dfrac1y\right)$.
+[**11.2.42.**]{#p11-2-42} $\lim\limits_{\substack{x\to0\\ y\to0}}(x+y^2)\left(\sin\dfrac1x+\cos\dfrac1y\right)$. [Хариу](ans-11.qmd#h11-2-42){.ans-btn}
 
-[**11.2.43.**]{#p11-2-43} $\lim\limits_{\substack{x\to0\\ y\to2}}\dfrac{\arcsin x^2y}{xy^2}$.
+[**11.2.43.**]{#p11-2-43} $\lim\limits_{\substack{x\to0\\ y\to2}}\dfrac{\arcsin x^2y}{xy^2}$. [Хариу](ans-11.qmd#h11-2-43){.ans-btn}
 
-[**11.2.44.**]{#p11-2-44} $\lim\limits_{\substack{x\to\infty\\ y\to\infty}}\dfrac{x^2+y^2+3(x^4+y^4)}{7(x^4+y^4)}$.
+[**11.2.44.**]{#p11-2-44} $\lim\limits_{\substack{x\to\infty\\ y\to\infty}}\dfrac{x^2+y^2+3(x^4+y^4)}{7(x^4+y^4)}$. [Хариу](ans-11.qmd#h11-2-44){.ans-btn}
 
-[**11.2.45.**]{#p11-2-45} $\lim\limits_{\substack{x\to0\\ y\to-1}}\dfrac{e^{\sin xy}-1}{2x(x^2+y^2)}$.
+[**11.2.45.**]{#p11-2-45} $\lim\limits_{\substack{x\to0\\ y\to-1}}\dfrac{e^{\sin xy}-1}{2x(x^2+y^2)}$. [Хариу](ans-11.qmd#h11-2-45){.ans-btn}
 
-[**11.2.46.**]{#p11-2-46} $\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{e^{x^2+y^2}-1}{x^2+y^2}$.
+[**11.2.46.**]{#p11-2-46} $\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{e^{x^2+y^2}-1}{x^2+y^2}$. [Хариу](ans-11.qmd#h11-2-46){.ans-btn}
 
-[**11.2.47.**]{#p11-2-47} $\lim\limits_{\substack{x\to0\\ y\to0}}(1+3x^2+2y^2)^{\frac{2+x^2-y^2}{3x^2+2y^2}}$.
+[**11.2.47.**]{#p11-2-47} $\lim\limits_{\substack{x\to0\\ y\to0}}(1+3x^2+2y^2)^{\frac{2+x^2-y^2}{3x^2+2y^2}}$. [Хариу](ans-11.qmd#h11-2-47){.ans-btn}

@@ -204,13 +204,13 @@ $$
 
 *Интегралуудыг үнэл:*
 
-[**14.1.3.**]{#p14-1-3} $\displaystyle \iint\limits_D (x+y+1)\,dx\,dy$, энд $D$ нь $x^2+y^2\le4$ дугуй.
+[**14.1.3.**]{#p14-1-3} $\displaystyle \iint\limits_D (x+y+1)\,dx\,dy$, энд $D$ нь $x^2+y^2\le4$ дугуй. [Хариу](ans-14.qmd#h14-1-3){.ans-btn}
 
-[**14.1.4.**]{#p14-1-4} $\displaystyle \iint\limits_D \cos\dfrac{x+2y-1}{x^2+3y^2+2}\,dx\,dy$, энд $D$ нь $\dfrac{x^2}3+y^2\le1$ эллипс.
+[**14.1.4.**]{#p14-1-4} $\displaystyle \iint\limits_D \cos\dfrac{x+2y-1}{x^2+3y^2+2}\,dx\,dy$, энд $D$ нь $\dfrac{x^2}3+y^2\le1$ эллипс. [Хариу](ans-14.qmd#h14-1-4){.ans-btn}
 
-[**14.1.5.**]{#p14-1-5} $\displaystyle \iint\limits_D (x+xy-x^2-y^2)\,dx\,dy$, энд $D$ нь $0\le x\le1$, $0\le y\le2$ тэгш өнцөгт.
+[**14.1.5.**]{#p14-1-5} $\displaystyle \iint\limits_D (x+xy-x^2-y^2)\,dx\,dy$, энд $D$ нь $0\le x\le1$, $0\le y\le2$ тэгш өнцөгт. [Хариу](ans-14.qmd#h14-1-5){.ans-btn}
 
-[**14.1.6.**]{#p14-1-6} $\displaystyle \iint\limits_D (x^2-y^2)\,dx\,dy$, энд $D$ нь $x^2+y^2\le2x$ дугуй.
+[**14.1.6.**]{#p14-1-6} $\displaystyle \iint\limits_D (x^2-y^2)\,dx\,dy$, энд $D$ нь $x^2+y^2\le2x$ дугуй. [Хариу](ans-14.qmd#h14-1-6){.ans-btn}
 
 ::: {#p14-1-7 .book-example}
 **14.1.7.** $\displaystyle I=\int\limits_{0}^{7}dx\int\limits_{0}^{x^2}dy$ дараалсан интегралыг бод.
@@ -239,15 +239,15 @@ $$
 
 *Дараалсан интегралуудыг бод:*
 
-[**14.1.9.**]{#p14-1-9} $\displaystyle \int\limits_{0}^{a}dx\int\limits_{0}^{\sqrt x}dy$.
+[**14.1.9.**]{#p14-1-9} $\displaystyle \int\limits_{0}^{a}dx\int\limits_{0}^{\sqrt x}dy$. [Хариу](ans-14.qmd#h14-1-9){.ans-btn}
 
-[**14.1.10.**]{#p14-1-10} $\displaystyle \int\limits_{1}^{2}dy\int\limits_{0}^{\ln y}e^x\,dx$.
+[**14.1.10.**]{#p14-1-10} $\displaystyle \int\limits_{1}^{2}dy\int\limits_{0}^{\ln y}e^x\,dx$. [Хариу](ans-14.qmd#h14-1-10){.ans-btn}
 
-[**14.1.11.**]{#p14-1-11} $\displaystyle \int\limits_{0}^{2}dy\int\limits_{0}^{1}(x^2+2y)\,dx$.
+[**14.1.11.**]{#p14-1-11} $\displaystyle \int\limits_{0}^{2}dy\int\limits_{0}^{1}(x^2+2y)\,dx$. [Хариу](ans-14.qmd#h14-1-11){.ans-btn}
 
-[**14.1.12.**]{#p14-1-12} $\displaystyle \int\limits_{3}^{4}dx\int\limits_{1}^{2}(x+y)^{-2}\,dy$.
+[**14.1.12.**]{#p14-1-12} $\displaystyle \int\limits_{3}^{4}dx\int\limits_{1}^{2}(x+y)^{-2}\,dy$. [Хариу](ans-14.qmd#h14-1-12){.ans-btn}
 
-[**14.1.13.**]{#p14-1-13} $\displaystyle \int\limits_{-3}^{3}dy\int\limits_{y^2-4}^{5}(x+2y)\,dx$.
+[**14.1.13.**]{#p14-1-13} $\displaystyle \int\limits_{-3}^{3}dy\int\limits_{y^2-4}^{5}(x+2y)\,dx$. [Хариу](ans-14.qmd#h14-1-13){.ans-btn}
 
 ::: {#p14-1-14 .book-example}
 **14.1.14.** $\displaystyle I=\iint\limits_D \dfrac{x^2}{1+y^2}\,dx\,dy$ хоёрлосон интегралыг бод, энд $D$ нь $0\le x\le2$, $0\le y\le1$ тэгш өнцөгт.
@@ -285,13 +285,13 @@ $$
 
 *Өгсөн $D$ мужаар хоёрлосон интегралыг бод:*
 
-[**14.1.16.**]{#p14-1-16} $\displaystyle \iint\limits_D  xy\,dx\,dy$, энд $D$: $0\le x\le1$, $0\le y\le2$.
+[**14.1.16.**]{#p14-1-16} $\displaystyle \iint\limits_D  xy\,dx\,dy$, энд $D$: $0\le x\le1$, $0\le y\le2$. [Хариу](ans-14.qmd#h14-1-16){.ans-btn}
 
-[**14.1.17.**]{#p14-1-17} $\displaystyle \iint\limits_D \dfrac{dx\,dy}{(x+y+1)^2}$, энд $D$: $0\le x\le1$, $0\le y\le1$.
+[**14.1.17.**]{#p14-1-17} $\displaystyle \iint\limits_D \dfrac{dx\,dy}{(x+y+1)^2}$, энд $D$: $0\le x\le1$, $0\le y\le1$. [Хариу](ans-14.qmd#h14-1-17){.ans-btn}
 
-[**14.1.18.**]{#p14-1-18} $\displaystyle \iint\limits_D \dfrac{x\,dx\,dy}{x^2+y^2}$, энд $D$: $0\le x\le2$, $x\le y\le x\sqrt3$.
+[**14.1.18.**]{#p14-1-18} $\displaystyle \iint\limits_D \dfrac{x\,dx\,dy}{x^2+y^2}$, энд $D$: $0\le x\le2$, $x\le y\le x\sqrt3$. [Хариу](ans-14.qmd#h14-1-18){.ans-btn}
 
-[**14.1.19.**]{#p14-1-19} $\displaystyle \iint\limits_D \dfrac{dx\,dy}{(x+2y)^2}$, энд $D$: $1\le x\le3$, $2\le y\le5$.
+[**14.1.19.**]{#p14-1-19} $\displaystyle \iint\limits_D \dfrac{dx\,dy}{(x+2y)^2}$, энд $D$: $1\le x\le3$, $2\le y\le5$. [Хариу](ans-14.qmd#h14-1-19){.ans-btn}
 
 ::: {#p14-1-20 .book-example}
 **14.1.20.** $\displaystyle I=\iint\limits_D \dfrac{x\,dx\,dy}{x^2+y^2}$ интегралыг бод, энд $D$ муж нь $y=\dfrac12x^2$ парабол ба $y=x$ шулуунаар хязгаарлагдсан параболын сегмент.
@@ -322,13 +322,13 @@ $$
 
 *Интегралуудыг бод:*
 
-[**14.1.21.**]{#p14-1-21} $\displaystyle \iint\limits_D (4-x^2-y^2)\,dx\,dy$, энд $D$ муж $x=0$, $y=0$, $x=1$, $y=1{,}5$ шугамаар хязгаарлагдсан.
+[**14.1.21.**]{#p14-1-21} $\displaystyle \iint\limits_D (4-x^2-y^2)\,dx\,dy$, энд $D$ муж $x=0$, $y=0$, $x=1$, $y=1{,}5$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-1-21){.ans-btn}
 
-[**14.1.22.**]{#p14-1-22} $\displaystyle \iint\limits_D (3-x-y)\,dx\,dy$, энд $D$ нь $x^2+y^2\le1$ дугуй.
+[**14.1.22.**]{#p14-1-22} $\displaystyle \iint\limits_D (3-x-y)\,dx\,dy$, энд $D$ нь $x^2+y^2\le1$ дугуй. [Хариу](ans-14.qmd#h14-1-22){.ans-btn}
 
-[**14.1.23.**]{#p14-1-23} $\displaystyle \iint\limits_D  xy\,dx\,dy$, энд $D$ нь $(x-1)^2+(y-1)^2\le1$ дугуй.
+[**14.1.23.**]{#p14-1-23} $\displaystyle \iint\limits_D  xy\,dx\,dy$, энд $D$ нь $(x-1)^2+(y-1)^2\le1$ дугуй. [Хариу](ans-14.qmd#h14-1-23){.ans-btn}
 
-[**14.1.24.**]{#p14-1-24} $\displaystyle \iint\limits_D \sqrt{x^2+y^2}\,dx\,dy$, энд $D$ нь $x^2+y^2-2ax\le0$ дугуй.
+[**14.1.24.**]{#p14-1-24} $\displaystyle \iint\limits_D \sqrt{x^2+y^2}\,dx\,dy$, энд $D$ нь $x^2+y^2-2ax\le0$ дугуй. [Хариу](ans-14.qmd#h14-1-24){.ans-btn}
 
 ::: {#p14-1-25 .book-example}
 **14.1.25.** Дараалсан интегралын интегралчлах дарааллыг соль:
@@ -402,13 +402,13 @@ $$
 
 *Интегралчлах дарааллыг соль:*
 
-[**14.1.27.**]{#p14-1-27} $\displaystyle \int\limits_{0}^{3}dy\int\limits_{0}^{3-y}f(x,y)\,dx$.
+[**14.1.27.**]{#p14-1-27} $\displaystyle \int\limits_{0}^{3}dy\int\limits_{0}^{3-y}f(x,y)\,dx$. [Хариу](ans-14.qmd#h14-1-27){.ans-btn}
 
-[**14.1.28.**]{#p14-1-28} $\displaystyle \int\limits_{0}^{1}dy\int\limits_{y}^{2-y}f(x,y)\,dx$.
+[**14.1.28.**]{#p14-1-28} $\displaystyle \int\limits_{0}^{1}dy\int\limits_{y}^{2-y}f(x,y)\,dx$. [Хариу](ans-14.qmd#h14-1-28){.ans-btn}
 
-[**14.1.29.**]{#p14-1-29} $\displaystyle \int\limits_{-3}^{0}dx\int\limits_{-x}^{3}f(x,y)\,dy+\int\limits_{0}^{3}dx\int\limits_{x}^{3}f(x,y)\,dy$.
+[**14.1.29.**]{#p14-1-29} $\displaystyle \int\limits_{-3}^{0}dx\int\limits_{-x}^{3}f(x,y)\,dy+\int\limits_{0}^{3}dx\int\limits_{x}^{3}f(x,y)\,dy$. [Хариу](ans-14.qmd#h14-1-29){.ans-btn}
 
-[**14.1.30.**]{#p14-1-30} $\displaystyle \int\limits_{-\sqrt2/2}^{0}dy\int\limits_{-y}^{\sqrt{1-y^2}}f(x,y)\,dx+\int\limits_{0}^{\sqrt2/2}dy\int\limits_{y}^{\sqrt{1-y^2}}f(x,y)\,dx$.[^s14f]
+[**14.1.30.**]{#p14-1-30} $\displaystyle \int\limits_{-\sqrt2/2}^{0}dy\int\limits_{-y}^{\sqrt{1-y^2}}f(x,y)\,dx+\int\limits_{0}^{\sqrt2/2}dy\int\limits_{y}^{\sqrt{1-y^2}}f(x,y)\,dx$.[^s14f] [Хариу](ans-14.qmd#h14-1-30){.ans-btn}
 
 [^s14f]: Эх номын (2-р курс) 137-р хуудсанд эхний интегралын доод хязгаар $\sqrt2/2$ гэж хэвлэгджээ (хасах тэмдэг орхигдсон).
 
@@ -441,13 +441,13 @@ $$
 
 *Өгсөн функцүүдийн заасан муж дээрх интеграл дундаж утгыг бод:*
 
-[**14.1.32.**]{#p14-1-32} $f(x,y)=2x+y$, $D$ нь $O(0,0)$, $A(0,3)$, $B(3,0)$ оройтой $OAB$ гурвалжин.
+[**14.1.32.**]{#p14-1-32} $f(x,y)=2x+y$, $D$ нь $O(0,0)$, $A(0,3)$, $B(3,0)$ оройтой $OAB$ гурвалжин. [Хариу](ans-14.qmd#h14-1-32){.ans-btn}
 
-[**14.1.33.**]{#p14-1-33} $f(x,y)=x+6y$, $D$ нь $y=x$, $y=5x$, $x=1$ шулуунаар хязгаарлагдсан гурвалжин.
+[**14.1.33.**]{#p14-1-33} $f(x,y)=x+6y$, $D$ нь $y=x$, $y=5x$, $x=1$ шулуунаар хязгаарлагдсан гурвалжин. [Хариу](ans-14.qmd#h14-1-33){.ans-btn}
 
-[**14.1.34.**]{#p14-1-34} $f(x,y)=\sqrt{R^2-x^2-y^2}$, $D$ нь $x^2+y^2\le R^2$ дугуй.
+[**14.1.34.**]{#p14-1-34} $f(x,y)=\sqrt{R^2-x^2-y^2}$, $D$ нь $x^2+y^2\le R^2$ дугуй. [Хариу](ans-14.qmd#h14-1-34){.ans-btn}
 
-[**14.1.35.**]{#p14-1-35} $f(x,y)=x^3y^2$, $D$ нь $x^2+y^2\le R^2$ дугуй.
+[**14.1.35.**]{#p14-1-35} $f(x,y)=x^3y^2$, $D$ нь $x^2+y^2\le R^2$ дугуй. [Хариу](ans-14.qmd#h14-1-35){.ans-btn}
 
 ## Нэмэлт бодлого {.unnumbered}
 
@@ -457,97 +457,97 @@ $$
 
 *Интегралуудыг үнэл:*
 
-[**14.1.36.**]{#p14-1-36} $\displaystyle \iint\limits_{x^2+y^2\le4}\sin\dfrac{x+y+10}{x^2+y^2+5}\,dx\,dy$.
+[**14.1.36.**]{#p14-1-36} $\displaystyle \iint\limits_{x^2+y^2\le4}\sin\dfrac{x+y+10}{x^2+y^2+5}\,dx\,dy$. [Хариу](ans-14.qmd#h14-1-36){.ans-btn}
 
-[**14.1.37.**]{#p14-1-37} $\displaystyle \iint\limits_{\substack{0\le x\le3\\0\le y\le3}}xy(x+y)\,dx\,dy$.
+[**14.1.37.**]{#p14-1-37} $\displaystyle \iint\limits_{\substack{0\le x\le3\\0\le y\le3}}xy(x+y)\,dx\,dy$. [Хариу](ans-14.qmd#h14-1-37){.ans-btn}
 
-[**14.1.38.**]{#p14-1-38} $\displaystyle \iint\limits_{\substack{0\le x\le2\\0\le y\le2}}\left(x^2+y^2-2\sqrt{x^2+y^2}\right)dx\,dy$.
+[**14.1.38.**]{#p14-1-38} $\displaystyle \iint\limits_{\substack{0\le x\le2\\0\le y\le2}}\left(x^2+y^2-2\sqrt{x^2+y^2}\right)dx\,dy$. [Хариу](ans-14.qmd#h14-1-38){.ans-btn}
 
-[**14.1.39.**]{#p14-1-39} $\displaystyle \iint\limits_{(x-1)^2+4(y-2)^2\le4}(x^2+y^2-4x-4y+10)\,dx\,dy$.
+[**14.1.39.**]{#p14-1-39} $\displaystyle \iint\limits_{(x-1)^2+4(y-2)^2\le4}(x^2+y^2-4x-4y+10)\,dx\,dy$. [Хариу](ans-14.qmd#h14-1-39){.ans-btn}
 
 *Дараах интегралуудын тэмдгийг тодорхойл:*
 
-[**14.1.40.**]{#p14-1-40} $\displaystyle \iint\limits_{|x|+|y|\le1}\ln(x^2+y^2)\,dx\,dy$.
+[**14.1.40.**]{#p14-1-40} $\displaystyle \iint\limits_{|x|+|y|\le1}\ln(x^2+y^2)\,dx\,dy$. [Хариу](ans-14.qmd#h14-1-40){.ans-btn}
 
-[**14.1.41.**]{#p14-1-41} $\displaystyle \iint\limits_{x^2+y^2\le4}\sqrt[3]{1-x^2-y^2}\,dx\,dy$.
+[**14.1.41.**]{#p14-1-41} $\displaystyle \iint\limits_{x^2+y^2\le4}\sqrt[3]{1-x^2-y^2}\,dx\,dy$. [Хариу](ans-14.qmd#h14-1-41){.ans-btn}
 
-[**14.1.42.**]{#p14-1-42} $\displaystyle \iint\limits_{\substack{0\le x\le1\\-1\le y\le1-x}}\arcsin(x+y)\,dx\,dy$.
+[**14.1.42.**]{#p14-1-42} $\displaystyle \iint\limits_{\substack{0\le x\le1\\-1\le y\le1-x}}\arcsin(x+y)\,dx\,dy$. [Хариу](ans-14.qmd#h14-1-42){.ans-btn}
 
 *Өгсөн мужаар авсан $\displaystyle \iint\limits_D  f(x,y)\,dx\,dy$ хоёрлосон интегралыг дараалсан интеграл хэлбэрээр хоёр янзаар бич. Интегралчлах мужийг зур:*
 
-[**14.1.43.**]{#p14-1-43} $D$ нь $y=0$, $x=5$, $y=x$ шугамаар хязгаарлагдсан.
+[**14.1.43.**]{#p14-1-43} $D$ нь $y=0$, $x=5$, $y=x$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-1-43){.ans-btn}
 
-[**14.1.44.**]{#p14-1-44} $D$ нь $A(-1,-1)$, $B(1,3)$, $C(2,-4)$ оройтой гурвалжин.
+[**14.1.44.**]{#p14-1-44} $D$ нь $A(-1,-1)$, $B(1,3)$, $C(2,-4)$ оройтой гурвалжин. [Хариу](ans-14.qmd#h14-1-44){.ans-btn}
 
-[**14.1.45.**]{#p14-1-45} $D$ нь $A(-3,1)$, $B(2,1)$, $C(6,4)$, $D(1,4)$ оройтой $ABCD$ параллелограмм.
+[**14.1.45.**]{#p14-1-45} $D$ нь $A(-3,1)$, $B(2,1)$, $C(6,4)$, $D(1,4)$ оройтой $ABCD$ параллелограмм. [Хариу](ans-14.qmd#h14-1-45){.ans-btn}
 
-[**14.1.46.**]{#p14-1-46} $D$ нь $(x-2)^2+(y-3)^2\le4$ дугуй.
+[**14.1.46.**]{#p14-1-46} $D$ нь $(x-2)^2+(y-3)^2\le4$ дугуй. [Хариу](ans-14.qmd#h14-1-46){.ans-btn}
 
-[**14.1.47.**]{#p14-1-47} $D$ нь $y=x^2$, $x=y^2$ шугамаар хязгаарлагдсан.
+[**14.1.47.**]{#p14-1-47} $D$ нь $y=x^2$, $x=y^2$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-1-47){.ans-btn}
 
-[**14.1.48.**]{#p14-1-48} $D$ нь $y=x^3$, $x+y=10$, $x-y=4$, $y=0$ шугамаар хязгаарлагдсан.
+[**14.1.48.**]{#p14-1-48} $D$ нь $y=x^3$, $x+y=10$, $x-y=4$, $y=0$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-1-48){.ans-btn}
 
 *Интегралчлах дарааллыг соль:*
 
-[**14.1.49.**]{#p14-1-49} $\displaystyle \int\limits_{0}^{2}dx\int\limits_{x}^{2x}f\,dy$.
+[**14.1.49.**]{#p14-1-49} $\displaystyle \int\limits_{0}^{2}dx\int\limits_{x}^{2x}f\,dy$. [Хариу](ans-14.qmd#h14-1-49){.ans-btn}
 
-[**14.1.50.**]{#p14-1-50} $\displaystyle \int\limits_{1}^{2}dx\int\limits_{2-x}^{\sqrt{2x-x^2}}f\,dy$.
+[**14.1.50.**]{#p14-1-50} $\displaystyle \int\limits_{1}^{2}dx\int\limits_{2-x}^{\sqrt{2x-x^2}}f\,dy$. [Хариу](ans-14.qmd#h14-1-50){.ans-btn}
 
-[**14.1.51.**]{#p14-1-51} $\displaystyle \int\limits_{0}^{1}dx\int\limits_{x^3}^{x^2}f\,dy$.
+[**14.1.51.**]{#p14-1-51} $\displaystyle \int\limits_{0}^{1}dx\int\limits_{x^3}^{x^2}f\,dy$. [Хариу](ans-14.qmd#h14-1-51){.ans-btn}
 
-[**14.1.52.**]{#p14-1-52} $\displaystyle \int\limits_{1}^{e}dx\int\limits_{0}^{\ln x}f\,dy$.
+[**14.1.52.**]{#p14-1-52} $\displaystyle \int\limits_{1}^{e}dx\int\limits_{0}^{\ln x}f\,dy$. [Хариу](ans-14.qmd#h14-1-52){.ans-btn}
 
-[**14.1.53.**]{#p14-1-53} $\displaystyle \int\limits_{-1}^{1}dx\int\limits_{-\sqrt{1-x^2}}^{1-x^2}f\,dy$.
+[**14.1.53.**]{#p14-1-53} $\displaystyle \int\limits_{-1}^{1}dx\int\limits_{-\sqrt{1-x^2}}^{1-x^2}f\,dy$. [Хариу](ans-14.qmd#h14-1-53){.ans-btn}
 
-[**14.1.54.**]{#p14-1-54} $\displaystyle \int\limits_{0}^{2\pi}dx\int\limits_{0}^{\sin x}f\,dy$.
+[**14.1.54.**]{#p14-1-54} $\displaystyle \int\limits_{0}^{2\pi}dx\int\limits_{0}^{\sin x}f\,dy$. [Хариу](ans-14.qmd#h14-1-54){.ans-btn}
 
-[**14.1.55.**]{#p14-1-55} $\displaystyle \int\limits_{0}^{4}dx\int\limits_{3x^2}^{12x}f\,dy$.
+[**14.1.55.**]{#p14-1-55} $\displaystyle \int\limits_{0}^{4}dx\int\limits_{3x^2}^{12x}f\,dy$. [Хариу](ans-14.qmd#h14-1-55){.ans-btn}
 
-[**14.1.56.**]{#p14-1-56} $\displaystyle \int\limits_{0}^{2a}dx\int\limits_{\sqrt{2ax-x^2}}^{\sqrt{4ax}}f\,dy$.
+[**14.1.56.**]{#p14-1-56} $\displaystyle \int\limits_{0}^{2a}dx\int\limits_{\sqrt{2ax-x^2}}^{\sqrt{4ax}}f\,dy$. [Хариу](ans-14.qmd#h14-1-56){.ans-btn}
 
-[**14.1.57.**]{#p14-1-57} $\displaystyle \int\limits_{0}^{1}dx\int\limits_{2x}^{3x}f\,dy$.
+[**14.1.57.**]{#p14-1-57} $\displaystyle \int\limits_{0}^{1}dx\int\limits_{2x}^{3x}f\,dy$. [Хариу](ans-14.qmd#h14-1-57){.ans-btn}
 
-[**14.1.58.**]{#p14-1-58} $\displaystyle \int\limits_{0}^{1}dy\int\limits_{-\sqrt{1-y^2}}^{1-y}f\,dx$.
+[**14.1.58.**]{#p14-1-58} $\displaystyle \int\limits_{0}^{1}dy\int\limits_{-\sqrt{1-y^2}}^{1-y}f\,dx$. [Хариу](ans-14.qmd#h14-1-58){.ans-btn}
 
-[**14.1.59.**]{#p14-1-59} $\displaystyle \int\limits_{0}^{a}dx\int\limits_{\frac{a^2-x^2}{2a}}^{\sqrt{a^2-x^2}}f\,dy$.
+[**14.1.59.**]{#p14-1-59} $\displaystyle \int\limits_{0}^{a}dx\int\limits_{\frac{a^2-x^2}{2a}}^{\sqrt{a^2-x^2}}f\,dy$. [Хариу](ans-14.qmd#h14-1-59){.ans-btn}
 
-[**14.1.60.**]{#p14-1-60} $\displaystyle \int\limits_{0}^{1}dy\int\limits_{y^2/2}^{\sqrt{3-y^2}}f\,dx$.[^s14g]
+[**14.1.60.**]{#p14-1-60} $\displaystyle \int\limits_{0}^{1}dy\int\limits_{y^2/2}^{\sqrt{3-y^2}}f\,dx$.[^s14g] [Хариу](ans-14.qmd#h14-1-60){.ans-btn}
 
-[**14.1.61.**]{#p14-1-61} $\displaystyle \int\limits_{a/2}^{a}dx\int\limits_{0}^{\sqrt{2ax-x^2}}f\,dy$.
+[**14.1.61.**]{#p14-1-61} $\displaystyle \int\limits_{a/2}^{a}dx\int\limits_{0}^{\sqrt{2ax-x^2}}f\,dy$. [Хариу](ans-14.qmd#h14-1-61){.ans-btn}
 
 [^s14g]: Эх номын (2-р курс) 140-р хуудсанд дотоод интегралын доод ба дээд хязгаарын байр солигдож хэвлэгджээ; $0\le y\le1$ үед $\dfrac{y^2}2<\sqrt{3-y^2}$ бөгөөд номын хариу ч энд засаж бичсэн хязгаарт таарна.
 
 *Хоёрлосон интегралуудыг бод:*
 
-[**14.1.62.**]{#p14-1-62} $\displaystyle \iint\limits_D  x\sin(x+y)\,dx\,dy$, энд $D$: $0\le x\le\pi$, $0\le y\le\dfrac\pi2$.
+[**14.1.62.**]{#p14-1-62} $\displaystyle \iint\limits_D  x\sin(x+y)\,dx\,dy$, энд $D$: $0\le x\le\pi$, $0\le y\le\dfrac\pi2$. [Хариу](ans-14.qmd#h14-1-62){.ans-btn}
 
-[**14.1.63.**]{#p14-1-63} $\displaystyle \iint\limits_D  x^2y\cos(xy^2)\,dx\,dy$, энд $D$: $0\le x\le\dfrac\pi2$, $0\le y\le2$.
+[**14.1.63.**]{#p14-1-63} $\displaystyle \iint\limits_D  x^2y\cos(xy^2)\,dx\,dy$, энд $D$: $0\le x\le\dfrac\pi2$, $0\le y\le2$. [Хариу](ans-14.qmd#h14-1-63){.ans-btn}
 
-[**14.1.64.**]{#p14-1-64} $\displaystyle \iint\limits_D (x^3+y^3)\,dx\,dy$, энд $D$ нь $x-2y=0$, $x-y=0$, $x=4$ шугамаар хязгаарлагдсан.
+[**14.1.64.**]{#p14-1-64} $\displaystyle \iint\limits_D (x^3+y^3)\,dx\,dy$, энд $D$ нь $x-2y=0$, $x-y=0$, $x=4$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-1-64){.ans-btn}
 
-[**14.1.65.**]{#p14-1-65} $\displaystyle \iint\limits_D \dfrac{x-y}{(x+y)^3}\,dx\,dy$, энд $D$ нь $x=0$, $y=0$, $x=1$, $y=1$ шугамаар хязгаарлагдсан.
+[**14.1.65.**]{#p14-1-65} $\displaystyle \iint\limits_D \dfrac{x-y}{(x+y)^3}\,dx\,dy$, энд $D$ нь $x=0$, $y=0$, $x=1$, $y=1$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-1-65){.ans-btn}
 
-[**14.1.66.**]{#p14-1-66} $\displaystyle \iint\limits_D  y^2\sin x\,dx\,dy$, энд $D$ нь $x=0$, $y=0$, $x=\pi$, $y=1+\cos x$ шугамаар хязгаарлагдсан.
+[**14.1.66.**]{#p14-1-66} $\displaystyle \iint\limits_D  y^2\sin x\,dx\,dy$, энд $D$ нь $x=0$, $y=0$, $x=\pi$, $y=1+\cos x$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-1-66){.ans-btn}
 
-[**14.1.67.**]{#p14-1-67} $\displaystyle \iint\limits_D  y^2\sin^2x\,dx\,dy$, энд $D$ нь $x=-\dfrac\pi2$, $y=0$, $x=\dfrac\pi2$, $y=3\cos x$ шугамаар хязгаарлагдсан.
+[**14.1.67.**]{#p14-1-67} $\displaystyle \iint\limits_D  y^2\sin^2x\,dx\,dy$, энд $D$ нь $x=-\dfrac\pi2$, $y=0$, $x=\dfrac\pi2$, $y=3\cos x$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-1-67){.ans-btn}
 
-[**14.1.68.**]{#p14-1-68} $\displaystyle \iint\limits_{\substack{1\le x\le2\\0\le y\le2}}(x+y^3)\,dS$.
+[**14.1.68.**]{#p14-1-68} $\displaystyle \iint\limits_{\substack{1\le x\le2\\0\le y\le2}}(x+y^3)\,dS$. [Хариу](ans-14.qmd#h14-1-68){.ans-btn}
 
-[**14.1.69.**]{#p14-1-69} $\displaystyle \iint\limits_D \dfrac{x^2}{y^2}\,dx\,dy$, энд $D$ нь $x=2$, $y=x$, $y=\dfrac1x$ шугамаар хязгаарлагдсан.
+[**14.1.69.**]{#p14-1-69} $\displaystyle \iint\limits_D \dfrac{x^2}{y^2}\,dx\,dy$, энд $D$ нь $x=2$, $y=x$, $y=\dfrac1x$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-1-69){.ans-btn}
 
-[**14.1.70.**]{#p14-1-70} $\displaystyle \iint\limits_D  xy\,dx\,dy$, энд $D$ нь $A(0,0)$, $B(1,0)$, $C(0,1)$ оройтой $ABC$ гурвалжин.
+[**14.1.70.**]{#p14-1-70} $\displaystyle \iint\limits_D  xy\,dx\,dy$, энд $D$ нь $A(0,0)$, $B(1,0)$, $C(0,1)$ оройтой $ABC$ гурвалжин. [Хариу](ans-14.qmd#h14-1-70){.ans-btn}
 
-[**14.1.71.**]{#p14-1-71} $\displaystyle \iint\limits_D  y\,dx\,dy$, энд $D$ нь $y=0$, $y=\sqrt x$, $y+x=2$ шугамаар хязгаарлагдсан.
+[**14.1.71.**]{#p14-1-71} $\displaystyle \iint\limits_D  y\,dx\,dy$, энд $D$ нь $y=0$, $y=\sqrt x$, $y+x=2$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-1-71){.ans-btn}
 
 *Өгсөн $f(x,y)$ функцийн заасан $D$ муж дээрх интеграл дундаж утгыг ол:*
 
-[**14.1.72.**]{#p14-1-72} $f(x,y)=e^{x+y}$; $D$ нь $0\le x\le1$, $0\le y\le1$ квадрат.
+[**14.1.72.**]{#p14-1-72} $f(x,y)=e^{x+y}$; $D$ нь $0\le x\le1$, $0\le y\le1$ квадрат. [Хариу](ans-14.qmd#h14-1-72){.ans-btn}
 
-[**14.1.73.**]{#p14-1-73} $f(x,y)=\sin^2x\cdot\sin^2y$; $D$ нь $0\le x\le\pi$, $0\le y\le\pi$ квадрат.
+[**14.1.73.**]{#p14-1-73} $f(x,y)=\sin^2x\cdot\sin^2y$; $D$ нь $0\le x\le\pi$, $0\le y\le\pi$ квадрат. [Хариу](ans-14.qmd#h14-1-73){.ans-btn}
 
-[**14.1.74.**]{#p14-1-74} $f(x,y)=x^2+2y^2+xy$; $D$ муж $x=0$, $y=0$, $x+y=1$ шугамаар хязгаарлагдсан.
+[**14.1.74.**]{#p14-1-74} $f(x,y)=x^2+2y^2+xy$; $D$ муж $x=0$, $y=0$, $x+y=1$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-1-74){.ans-btn}
 
-[**14.1.75.**]{#p14-1-75} $f(x,y)=\cos(x+y)$; $D$ муж $x=0$, $y=\pi$, $y=x$ шугамаар хязгаарлагдсан.
+[**14.1.75.**]{#p14-1-75} $f(x,y)=\cos(x+y)$; $D$ муж $x=0$, $y=\pi$, $y=x$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-1-75){.ans-btn}
 
 ## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
 
@@ -563,13 +563,13 @@ $$
 
 *Интегралчлах дарааллыг соль:*
 
-[**14.1.79.**]{#p14-1-79} $\displaystyle \int\limits_{-2}^{2}dx\int\limits_{-\sqrt{\frac{4-x^2}2}}^{\sqrt{\frac{4-x^2}2}}f\,dy$.
+[**14.1.79.**]{#p14-1-79} $\displaystyle \int\limits_{-2}^{2}dx\int\limits_{-\sqrt{\frac{4-x^2}2}}^{\sqrt{\frac{4-x^2}2}}f\,dy$. [Хариу](ans-14.qmd#h14-1-79){.ans-btn}
 
-[**14.1.80.**]{#p14-1-80} $\displaystyle \int\limits_{0}^{1}dx\int\limits_{0}^{\sqrt[3]{x^2}}f\,dy+\int\limits_{1}^{2}dx\int\limits_{0}^{1-\sqrt{4x-x^2-3}}f\,dy$.
+[**14.1.80.**]{#p14-1-80} $\displaystyle \int\limits_{0}^{1}dx\int\limits_{0}^{\sqrt[3]{x^2}}f\,dy+\int\limits_{1}^{2}dx\int\limits_{0}^{1-\sqrt{4x-x^2-3}}f\,dy$. [Хариу](ans-14.qmd#h14-1-80){.ans-btn}
 
-[**14.1.81.**]{#p14-1-81} $\displaystyle \int\limits_{0}^{4}dx\int\limits_{-x}^{\sqrt{4x-x^2}}f\,dy$.
+[**14.1.81.**]{#p14-1-81} $\displaystyle \int\limits_{0}^{4}dx\int\limits_{-x}^{\sqrt{4x-x^2}}f\,dy$. [Хариу](ans-14.qmd#h14-1-81){.ans-btn}
 
-[**14.1.82.**]{#p14-1-82} $\displaystyle \int\limits_{-2}^{0}dy\int\limits_{-1}^{y+1}f\,dx+\int\limits_{0}^{\pi}dy\int\limits_{-1}^{\cos y}f\,dx$.
+[**14.1.82.**]{#p14-1-82} $\displaystyle \int\limits_{-2}^{0}dy\int\limits_{-1}^{y+1}f\,dx+\int\limits_{0}^{\pi}dy\int\limits_{-1}^{\cos y}f\,dx$. [Хариу](ans-14.qmd#h14-1-82){.ans-btn}
 
 *$D$ муж дараах шугамуудаар хязгаарлагдсан бол*
 
@@ -577,45 +577,45 @@ $$
 
 *хоёрлосон интегралыг дараалсан интеграл хэлбэрээр бич:*
 
-[**14.1.83.**]{#p14-1-83} $y=-x^2+3x$, $y=\dfrac34x$.
+[**14.1.83.**]{#p14-1-83} $y=-x^2+3x$, $y=\dfrac34x$. [Хариу](ans-14.qmd#h14-1-83){.ans-btn}
 
-[**14.1.84.**]{#p14-1-84} $y=1+\sin x$, $y=-1$, $x=0$, $x=2\pi$.
+[**14.1.84.**]{#p14-1-84} $y=1+\sin x$, $y=-1$, $x=0$, $x=2\pi$. [Хариу](ans-14.qmd#h14-1-84){.ans-btn}
 
-[**14.1.85.**]{#p14-1-85} $x^2+y^2=2a^2$, $x^2=ay$ ($a>0$).
+[**14.1.85.**]{#p14-1-85} $x^2+y^2=2a^2$, $x^2=ay$ ($a>0$). [Хариу](ans-14.qmd#h14-1-85){.ans-btn}
 
-[**14.1.86.**]{#p14-1-86} $x^2+y^2=ax$, $x^2+y^2=2ax$, $y=0$ ($a>0$).
+[**14.1.86.**]{#p14-1-86} $x^2+y^2=ax$, $x^2+y^2=2ax$, $y=0$ ($a>0$). [Хариу](ans-14.qmd#h14-1-86){.ans-btn}
 
 *Интегралуудыг бод:*
 
-[**14.1.87.**]{#p14-1-87} $\displaystyle \iint\limits_D (x+y)\,dx\,dy$, $D$ нь $x=0$, $y=x^2+2x-3$, $2y=3x$ шугамаар хязгаарлагдсан.
+[**14.1.87.**]{#p14-1-87} $\displaystyle \iint\limits_D (x+y)\,dx\,dy$, $D$ нь $x=0$, $y=x^2+2x-3$, $2y=3x$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-1-87){.ans-btn}
 
-[**14.1.88.**]{#p14-1-88} $\displaystyle \iint\limits_{\substack{(x-2)^2+y^2\le1\\y\ge0}}xy\,dx\,dy$.
+[**14.1.88.**]{#p14-1-88} $\displaystyle \iint\limits_{\substack{(x-2)^2+y^2\le1\\y\ge0}}xy\,dx\,dy$. [Хариу](ans-14.qmd#h14-1-88){.ans-btn}
 
-[**14.1.89.**]{#p14-1-89} $\displaystyle \iint\limits_{\substack{0\le x\le1\\2\le y\le3}}(2x^2y-xy^2)\,dx\,dy$.
+[**14.1.89.**]{#p14-1-89} $\displaystyle \iint\limits_{\substack{0\le x\le1\\2\le y\le3}}(2x^2y-xy^2)\,dx\,dy$. [Хариу](ans-14.qmd#h14-1-89){.ans-btn}
 
-[**14.1.90.**]{#p14-1-90} $\displaystyle \iint\limits_D \dfrac{y^3}{x^2}\,dx\,dy$, $D$ нь $y=\dfrac13x$, $y=\sqrt x$, $x=1$ шугамаар хязгаарлагдсан.[^s14u]
+[**14.1.90.**]{#p14-1-90} $\displaystyle \iint\limits_D \dfrac{y^3}{x^2}\,dx\,dy$, $D$ нь $y=\dfrac13x$, $y=\sqrt x$, $x=1$ шугамаар хязгаарлагдсан.[^s14u] [Хариу](ans-14.qmd#h14-1-90){.ans-btn}
 
-[**14.1.91.**]{#p14-1-91} $\displaystyle \iint\limits_{x^2+y^2\le a^2}\dfrac{dx\,dy}{\sqrt{a^2-x^2-y^2}}$.
+[**14.1.91.**]{#p14-1-91} $\displaystyle \iint\limits_{x^2+y^2\le a^2}\dfrac{dx\,dy}{\sqrt{a^2-x^2-y^2}}$. [Хариу](ans-14.qmd#h14-1-91){.ans-btn}
 
-[**14.1.92.**]{#p14-1-92} $\displaystyle \iint\limits_D (x^2+y)\,dx\,dy$, $D$ нь $x-2y=0$, $2x-y=0$, $xy=2$ шугамаар хязгаарлагдсан.
+[**14.1.92.**]{#p14-1-92} $\displaystyle \iint\limits_D (x^2+y)\,dx\,dy$, $D$ нь $x-2y=0$, $2x-y=0$, $xy=2$ шугамаар хязгаарлагдсан. [Хариу](ans-14.qmd#h14-1-92){.ans-btn}
 
 *Интегралуудыг үнэл:*
 
-[**14.1.93.**]{#p14-1-93} $\displaystyle \iint\limits_{x^2+y^2\le9}(x^2+4y^2+10)\,dx\,dy$.
+[**14.1.93.**]{#p14-1-93} $\displaystyle \iint\limits_{x^2+y^2\le9}(x^2+4y^2+10)\,dx\,dy$. [Хариу](ans-14.qmd#h14-1-93){.ans-btn}
 
-[**14.1.94.**]{#p14-1-94} $\displaystyle \iint\limits_{3|x|+4|y|\le12}(x^2+y^2)\,dx\,dy$.
+[**14.1.94.**]{#p14-1-94} $\displaystyle \iint\limits_{3|x|+4|y|\le12}(x^2+y^2)\,dx\,dy$. [Хариу](ans-14.qmd#h14-1-94){.ans-btn}
 
-[**14.1.95.**]{#p14-1-95} $\displaystyle \iint\limits_{\substack{1\le x\le2\\2\le y\le3}}(x+y+xy)\,dx\,dy$.
+[**14.1.95.**]{#p14-1-95} $\displaystyle \iint\limits_{\substack{1\le x\le2\\2\le y\le3}}(x+y+xy)\,dx\,dy$. [Хариу](ans-14.qmd#h14-1-95){.ans-btn}
 
-[**14.1.96.**]{#p14-1-96} $\displaystyle \iint\limits_{(x-1)^2+(y-1)^2\le1}(1-x^2-y^2)\,dx\,dy$.
+[**14.1.96.**]{#p14-1-96} $\displaystyle \iint\limits_{(x-1)^2+(y-1)^2\le1}(1-x^2-y^2)\,dx\,dy$. [Хариу](ans-14.qmd#h14-1-96){.ans-btn}
 
 *Дараах хоёрлосон интегралууд яагаад интегралчлах дарааллаас хамаарах вэ?*
 
-[**14.1.97.**]{#p14-1-97} $\displaystyle \iint\limits_{\substack{0\le x\le1\\0\le y\le1}}\left(\dfrac{x^5}{y^4}-\dfrac{2x^3}{y^3}\right)e^{-\frac{x^2}y}\,dx\,dy$.[^s14h]
+[**14.1.97.**]{#p14-1-97} $\displaystyle \iint\limits_{\substack{0\le x\le1\\0\le y\le1}}\left(\dfrac{x^5}{y^4}-\dfrac{2x^3}{y^3}\right)e^{-\frac{x^2}y}\,dx\,dy$.[^s14h] [Хариу](ans-14.qmd#h14-1-97){.ans-btn}
 
-[**14.1.98.**]{#p14-1-98} $\displaystyle \iint\limits_{\substack{0\le x\le1\\0\le y\le1}}\dfrac{x^2-y^2}{(x^2+y^2)^2}\,dx\,dy$.
+[**14.1.98.**]{#p14-1-98} $\displaystyle \iint\limits_{\substack{0\le x\le1\\0\le y\le1}}\dfrac{x^2-y^2}{(x^2+y^2)^2}\,dx\,dy$. [Хариу](ans-14.qmd#h14-1-98){.ans-btn}
 
-[**14.1.99.**]{#p14-1-99} $\displaystyle I=\iint\limits_{\substack{0\le x\le1\\0\le y\le2}}(x+xy-x^2-y^2)\,dx\,dy$ интегралыг дээрээс нь үнэл.
+[**14.1.99.**]{#p14-1-99} $\displaystyle I=\iint\limits_{\substack{0\le x\le1\\0\le y\le2}}(x+xy-x^2-y^2)\,dx\,dy$ интегралыг дээрээс нь үнэл. [Хариу](ans-14.qmd#h14-1-99){.ans-btn}
 
 [^s14u]: Эх номын (2-р курс) 142-р хуудсанд интегралын доорх функцийг $\dfrac{y^3}{x^3}$ гэж хэвлэгджээ; тэгвэл интеграл сарнина. Номын хариу $\dfrac{y^3}{x^2}$-д таарна.
 [^s14h]: Эх номын (2-р курс) 142-р хуудсанд зэрэг илтгэгч нь $-\dfrac x{y^2}$ гэж хэвлэгджээ. Ингэвэл дараалсан хоёр интеграл хоорондоо тэнцүү гардаг. Харин $-\dfrac{x^2}y$ үед интегралын доорх функц нь $\dfrac{\partial}{\partial y}\left(\dfrac{x^3}{y^2}e^{-\frac{x^2}y}\right)$ бөгөөд дараалсан интегралууд үнэхээр ялгаатай.

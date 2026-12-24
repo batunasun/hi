@@ -114,11 +114,11 @@ $$
 
 *Өгөгдсөн матрицуудын шугаман эвлүүлгийг ол:*
 
-[**1.1.2.**]{#p1-1-2} $A-\lambda E$, $A=\begin{pmatrix}2 & -1 & 2 \\ 5 & -3 & 3 \\ -1 & 0 & -2\end{pmatrix}$.
+[**1.1.2.**]{#p1-1-2} $A-\lambda E$, $A=\begin{pmatrix}2 & -1 & 2 \\ 5 & -3 & 3 \\ -1 & 0 & -2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-2){.ans-btn}
 
-[**1.1.3.**]{#p1-1-3} $4A-5B$, $A=\begin{pmatrix}2 & -1 & 0 \\ 3 & 4 & -2 \\ -3 & 1 & 5\end{pmatrix}$, $B=\begin{pmatrix}3 & 1 & 2 \\ -2 & 1 & 3 \\ 0 & 2 & -4\end{pmatrix}$.
+[**1.1.3.**]{#p1-1-3} $4A-5B$, $A=\begin{pmatrix}2 & -1 & 0 \\ 3 & 4 & -2 \\ -3 & 1 & 5\end{pmatrix}$, $B=\begin{pmatrix}3 & 1 & 2 \\ -2 & 1 & 3 \\ 0 & 2 & -4\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-3){.ans-btn}
 
-[**1.1.4.**]{#p1-1-4} $3A+4B$, $A=\begin{pmatrix}7 & -2 & 3 & -4 \\ 0 & 2 & 1 & -1 \\ -5 & 3 & 2 & 0\end{pmatrix}$, $B=\begin{pmatrix}2 & -1 & -3 & 1 \\ 7 & -1 & 0 & 4 \\ 8 & -2 & 1 & 5\end{pmatrix}$.
+[**1.1.4.**]{#p1-1-4} $3A+4B$, $A=\begin{pmatrix}7 & -2 & 3 & -4 \\ 0 & 2 & 1 & -1 \\ -5 & 3 & 2 & 0\end{pmatrix}$, $B=\begin{pmatrix}2 & -1 & -3 & 1 \\ 7 & -1 & 0 & 4 \\ 8 & -2 & 1 & 5\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-4){.ans-btn}
 
 ::: {#p1-1-5 .book-example}
 **1.1.5.** $A=\begin{pmatrix}1 & 2 & 3 \\ 1 & 0 & -1\end{pmatrix}$, $B=\begin{pmatrix}3 & 4 & 5 \\ 6 & 0 & -2 \\ 7 & 1 & 8\end{pmatrix}$ байг. $AB$ ба $BA$ үржвэрийг ол (боломжтой бол).
@@ -141,15 +141,15 @@ $B$ матрицын баганын тоо $A$ матрицын мөрийн т�
 
 *$AB$ ба $BA$ үржвэрийг ол (оршин байвал):*
 
-[**1.1.6.**]{#p1-1-6} $A=\begin{pmatrix}3 & -2 \\ 5 & -4\end{pmatrix}$, $B=\begin{pmatrix}3 & 4 \\ 2 & 5\end{pmatrix}$.
+[**1.1.6.**]{#p1-1-6} $A=\begin{pmatrix}3 & -2 \\ 5 & -4\end{pmatrix}$, $B=\begin{pmatrix}3 & 4 \\ 2 & 5\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-6){.ans-btn}
 
-[**1.1.7.**]{#p1-1-7} $A=\begin{pmatrix}4 & 0 & -2 & 3 & 1\end{pmatrix}$, $B=\begin{pmatrix}3 \\ 1 \\ -1 \\ 5 \\ 2\end{pmatrix}$.
+[**1.1.7.**]{#p1-1-7} $A=\begin{pmatrix}4 & 0 & -2 & 3 & 1\end{pmatrix}$, $B=\begin{pmatrix}3 \\ 1 \\ -1 \\ 5 \\ 2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-7){.ans-btn}
 
-[**1.1.8.**]{#p1-1-8} $A=\begin{pmatrix}1 & 2 \\ 3 & 6\end{pmatrix}$, $B=\begin{pmatrix}2 & 6 \\ -1 & -3\end{pmatrix}$.
+[**1.1.8.**]{#p1-1-8} $A=\begin{pmatrix}1 & 2 \\ 3 & 6\end{pmatrix}$, $B=\begin{pmatrix}2 & 6 \\ -1 & -3\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-8){.ans-btn}
 
-[**1.1.9.**]{#p1-1-9} $A=\begin{pmatrix}2 & 1 \\ 5 & 3\end{pmatrix}$, $B=\begin{pmatrix}3 & -1 \\ -5 & 2\end{pmatrix}$.
+[**1.1.9.**]{#p1-1-9} $A=\begin{pmatrix}2 & 1 \\ 5 & 3\end{pmatrix}$, $B=\begin{pmatrix}3 & -1 \\ -5 & 2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-9){.ans-btn}
 
-[**1.1.10.**]{#p1-1-10} $A=\begin{pmatrix}1 & 2 \\ 3 & 4\end{pmatrix}$, $B=\begin{pmatrix}1 & 3 \\ -2 & 2 \\ -1 & 0\end{pmatrix}$.
+[**1.1.10.**]{#p1-1-10} $A=\begin{pmatrix}1 & 2 \\ 3 & 4\end{pmatrix}$, $B=\begin{pmatrix}1 & 3 \\ -2 & 2 \\ -1 & 0\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-10){.ans-btn}
 
 ::: {#p1-1-11 .book-example}
 **1.1.11.** $f(x)=-2x^2+5x+9$, $A=\begin{pmatrix}1 & 2 \\ 3 & 0\end{pmatrix}$ бол матрицан олон гишүүнт $f(A)$-ийн утгыг ол.
@@ -167,23 +167,23 @@ $$
 
 *Матрицан олон гишүүнт $f(A)$-ийн утгыг ол:*
 
-[**1.1.12.**]{#p1-1-12} $f(x)=3x^3+x^2+2$, $A=\begin{pmatrix}1 & 5 \\ 0 & -3\end{pmatrix}$.
+[**1.1.12.**]{#p1-1-12} $f(x)=3x^3+x^2+2$, $A=\begin{pmatrix}1 & 5 \\ 0 & -3\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-12){.ans-btn}
 
-[**1.1.13.**]{#p1-1-13} $f(x)=2x^3-3x^2+5$, $A=\begin{pmatrix}1 & 2 \\ -2 & 3\end{pmatrix}$.
+[**1.1.13.**]{#p1-1-13} $f(x)=2x^3-3x^2+5$, $A=\begin{pmatrix}1 & 2 \\ -2 & 3\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-13){.ans-btn}
 
-[**1.1.14.**]{#p1-1-14} $f(x)=3x^2-5x+2$, $A=\begin{pmatrix}1 & 2 & 0 \\ 0 & 2 & -1 \\ -2 & 1 & 4\end{pmatrix}$.
+[**1.1.14.**]{#p1-1-14} $f(x)=3x^2-5x+2$, $A=\begin{pmatrix}1 & 2 & 0 \\ 0 & 2 & -1 \\ -2 & 1 & 4\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-14){.ans-btn}
 
-[**1.1.15.**]{#p1-1-15} $f(x)=x^3-6x^2+9x+4$, $A=\begin{pmatrix}1 & 0 & 0 \\ 0 & 2 & -1 \\ 0 & 1 & 4\end{pmatrix}$.
+[**1.1.15.**]{#p1-1-15} $f(x)=x^3-6x^2+9x+4$, $A=\begin{pmatrix}1 & 0 & 0 \\ 0 & 2 & -1 \\ 0 & 1 & 4\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-15){.ans-btn}
 
 *$A$ ба $B$ матриц коммутатив эсэхийг шалга:*
 
-[**1.1.16.**]{#p1-1-16} $A=\begin{pmatrix}1 & 2 \\ 4 & -1\end{pmatrix}$, $B=\begin{pmatrix}2 & -3 \\ -4 & 1\end{pmatrix}$.
+[**1.1.16.**]{#p1-1-16} $A=\begin{pmatrix}1 & 2 \\ 4 & -1\end{pmatrix}$, $B=\begin{pmatrix}2 & -3 \\ -4 & 1\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-16){.ans-btn}
 
-[**1.1.17.**]{#p1-1-17} $A=\begin{pmatrix}1 & 3 \\ -1 & 2\end{pmatrix}$, $B=\begin{pmatrix}1 & -1 \\ 3 & 2\end{pmatrix}$.
+[**1.1.17.**]{#p1-1-17} $A=\begin{pmatrix}1 & 3 \\ -1 & 2\end{pmatrix}$, $B=\begin{pmatrix}1 & -1 \\ 3 & 2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-17){.ans-btn}
 
-[**1.1.18.**]{#p1-1-18} $A=\begin{pmatrix}1 & 0 & 0 \\ 0 & -3 & 0 \\ 0 & 0 & 2\end{pmatrix}$ ба $B=\begin{pmatrix}-3 & 0 & 0 \\ 0 & 4 & 0 \\ 0 & 0 & 2\end{pmatrix}$.
+[**1.1.18.**]{#p1-1-18} $A=\begin{pmatrix}1 & 0 & 0 \\ 0 & -3 & 0 \\ 0 & 0 & 2\end{pmatrix}$ ба $B=\begin{pmatrix}-3 & 0 & 0 \\ 0 & 4 & 0 \\ 0 & 0 & 2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-18){.ans-btn}
 
-[**1.1.19.**]{#p1-1-19} $A=\begin{pmatrix}1 & 2 & 1 \\ 0 & 1 & 3 \\ 1 & -2 & 4\end{pmatrix}$ ба $B=\begin{pmatrix}2 & 0 & 3 \\ -1 & 2 & -4 \\ 4 & 1 & 2\end{pmatrix}$.
+[**1.1.19.**]{#p1-1-19} $A=\begin{pmatrix}1 & 2 & 1 \\ 0 & 1 & 3 \\ 1 & -2 & 4\end{pmatrix}$ ба $B=\begin{pmatrix}2 & 0 & 3 \\ -1 & 2 & -4 \\ 4 & 1 & 2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-19){.ans-btn}
 
 ::: {#p1-1-20 .book-example}
 **1.1.20.** $A=\begin{pmatrix}0 & 2 \\ -3 & 1\end{pmatrix}$ матрицыг хөрвүүл.
@@ -201,17 +201,17 @@ $$
 
 *Дараах матрицуудыг хөрвүүл:*
 
-[**1.1.22.**]{#p1-1-22} $A=\begin{pmatrix}3 & 0 \\ 2 & -5\end{pmatrix}$.
+[**1.1.22.**]{#p1-1-22} $A=\begin{pmatrix}3 & 0 \\ 2 & -5\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-22){.ans-btn}
 
-[**1.1.23.**]{#p1-1-23} $A=\begin{pmatrix}1 & 0 \\ -3 & 2 \\ 5 & -1\end{pmatrix}$.
+[**1.1.23.**]{#p1-1-23} $A=\begin{pmatrix}1 & 0 \\ -3 & 2 \\ 5 & -1\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-23){.ans-btn}
 
 *Өгөгдсөн $A$ матрицын хувьд $AA^T$ ба $A^TA$ үржвэрийг бод:*
 
-[**1.1.24.**]{#p1-1-24} $A=\begin{pmatrix}1 \\ 2 \\ 3 \\ 0\end{pmatrix}$.
+[**1.1.24.**]{#p1-1-24} $A=\begin{pmatrix}1 \\ 2 \\ 3 \\ 0\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-24){.ans-btn}
 
-[**1.1.25.**]{#p1-1-25} $A=\begin{pmatrix}1 & 2 \\ -3 & 0 \\ -2 & 4\end{pmatrix}$.
+[**1.1.25.**]{#p1-1-25} $A=\begin{pmatrix}1 & 2 \\ -3 & 0 \\ -2 & 4\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-25){.ans-btn}
 
-[**1.1.26.**]{#p1-1-26} $A=\begin{pmatrix}1 & 2 & 1 & 3 \\ 4 & -1 & 5 & -1\end{pmatrix}$.
+[**1.1.26.**]{#p1-1-26} $A=\begin{pmatrix}1 & 2 & 1 & 3 \\ 4 & -1 & 5 & -1\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-26){.ans-btn}
 
 ::: {#p1-1-27 .book-example}
 **1.1.27.** $A$ матрицыг мөр дээрх элементар хувиргалтаар шаталсан хэлбэрт шилжүүл:
@@ -267,17 +267,17 @@ $$
 
 *Матрицуудыг шаталсан хэлбэрт шилжүүл:*
 
-[**1.1.30.**]{#p1-1-30} $\begin{pmatrix}2 & 3 & -2 \\ 3 & 1 & 1 \\ 1 & 5 & -5\end{pmatrix}$.
+[**1.1.30.**]{#p1-1-30} $\begin{pmatrix}2 & 3 & -2 \\ 3 & 1 & 1 \\ 1 & 5 & -5\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-30){.ans-btn}
 
-[**1.1.31.**]{#p1-1-31} $\begin{pmatrix}2 & 3 & -2 & 3 \\ 3 & 1 & 1 & 2 \\ 1 & 5 & -5 & 4\end{pmatrix}$.
+[**1.1.31.**]{#p1-1-31} $\begin{pmatrix}2 & 3 & -2 & 3 \\ 3 & 1 & 1 & 2 \\ 1 & 5 & -5 & 4\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-31){.ans-btn}
 
-[**1.1.32.**]{#p1-1-32} $\begin{pmatrix}1 & -3 & 1 & 13 \\ 3 & 1 & -7 & 9 \\ -1 & 2 & 0 & -10 \\ 2 & 1 & -5 & 5\end{pmatrix}$.
+[**1.1.32.**]{#p1-1-32} $\begin{pmatrix}1 & -3 & 1 & 13 \\ 3 & 1 & -7 & 9 \\ -1 & 2 & 0 & -10 \\ 2 & 1 & -5 & 5\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-32){.ans-btn}
 
-[**1.1.33.**]{#p1-1-33} $\begin{pmatrix}1 & -2 & 1 & 11 \\ 3 & -1 & 2 & 5 \\ 2 & 1 & -3 & -18 \\ 5 & 0 & -1 & -13\end{pmatrix}$.
+[**1.1.33.**]{#p1-1-33} $\begin{pmatrix}1 & -2 & 1 & 11 \\ 3 & -1 & 2 & 5 \\ 2 & 1 & -3 & -18 \\ 5 & 0 & -1 & -13\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-33){.ans-btn}
 
-[**1.1.34.**]{#p1-1-34} $\begin{pmatrix}1 & 1 & 1 & 1 & 1 & 7 \\ 3 & 2 & 1 & 1 & -3 & -2 \\ 0 & 1 & 2 & 2 & 6 & 23 \\ 5 & 4 & 3 & 3 & -1 & 12\end{pmatrix}$.
+[**1.1.34.**]{#p1-1-34} $\begin{pmatrix}1 & 1 & 1 & 1 & 1 & 7 \\ 3 & 2 & 1 & 1 & -3 & -2 \\ 0 & 1 & 2 & 2 & 6 & 23 \\ 5 & 4 & 3 & 3 & -1 & 12\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-34){.ans-btn}
 
-[**1.1.35.**]{#p1-1-35} $\begin{pmatrix}1 & -2 & 1 & 1 & -1 \\ 2 & 1 & -1 & -1 & 1 \\ 1 & 7 & -5 & -5 & 5 \\ 3 & -1 & -2 & 1 & -1\end{pmatrix}$.
+[**1.1.35.**]{#p1-1-35} $\begin{pmatrix}1 & -2 & 1 & 1 & -1 \\ 2 & 1 & -1 & -1 & 1 \\ 1 & 7 & -5 & -5 & 5 \\ 3 & -1 & -2 & 1 & -1\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-35){.ans-btn}
 
 ## Нэмэлт бодлого {.unnumbered}
 
@@ -287,125 +287,125 @@ $$
 
 *Матрицуудын шугаман эвлүүлгийг ол:*
 
-[**1.1.36.**]{#p1-1-36} $3A-2B$, $A=\begin{pmatrix}1 & 2 \\ 3 & 4\end{pmatrix}$, $B=\begin{pmatrix}0 & 1 \\ 1 & -2\end{pmatrix}$.
+[**1.1.36.**]{#p1-1-36} $3A-2B$, $A=\begin{pmatrix}1 & 2 \\ 3 & 4\end{pmatrix}$, $B=\begin{pmatrix}0 & 1 \\ 1 & -2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-36){.ans-btn}
 
-[**1.1.37.**]{#p1-1-37} $2B-5A$, $A=\begin{pmatrix}0 & 2 & 4 \\ -6 & 4 & 0\end{pmatrix}$, $B=\begin{pmatrix}0 & 5 & 10 \\ -15 & 10 & 0\end{pmatrix}$.
+[**1.1.37.**]{#p1-1-37} $2B-5A$, $A=\begin{pmatrix}0 & 2 & 4 \\ -6 & 4 & 0\end{pmatrix}$, $B=\begin{pmatrix}0 & 5 & 10 \\ -15 & 10 & 0\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-37){.ans-btn}
 
-[**1.1.38.**]{#p1-1-38} $A-\lambda E$, $A=\begin{pmatrix}2 & 3 \\ 3 & -2\end{pmatrix}$.
+[**1.1.38.**]{#p1-1-38} $A-\lambda E$, $A=\begin{pmatrix}2 & 3 \\ 3 & -2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-38){.ans-btn}
 
-[**1.1.39.**]{#p1-1-39} $4A-7B$, $A=\begin{pmatrix}1 & -2 & 5 & 3 \\ 2 & 0 & -3 & 1 \\ 5 & -1 & 0 & 4\end{pmatrix}$, $B=\begin{pmatrix}0 & 2 & 7 & -5 \\ -8 & 1 & 3 & 0 \\ 4 & 2 & -2 & 5\end{pmatrix}$.
+[**1.1.39.**]{#p1-1-39} $4A-7B$, $A=\begin{pmatrix}1 & -2 & 5 & 3 \\ 2 & 0 & -3 & 1 \\ 5 & -1 & 0 & 4\end{pmatrix}$, $B=\begin{pmatrix}0 & 2 & 7 & -5 \\ -8 & 1 & 3 & 0 \\ 4 & 2 & -2 & 5\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-39){.ans-btn}
 
-[**1.1.40.**]{#p1-1-40} $5A-3B+2C$, $A=\begin{pmatrix}1 & -2 & 0 \\ 3 & 5 & 1 \\ -1 & 2 & 4\end{pmatrix}$, $B=\begin{pmatrix}5 & 1 & -2 \\ -3 & 2 & 7 \\ 4 & 0 & -1\end{pmatrix}$, $C=\begin{pmatrix}-5 & 3 & 1 \\ 2 & 0 & 5 \\ 6 & 4 & 2\end{pmatrix}$.
+[**1.1.40.**]{#p1-1-40} $5A-3B+2C$, $A=\begin{pmatrix}1 & -2 & 0 \\ 3 & 5 & 1 \\ -1 & 2 & 4\end{pmatrix}$, $B=\begin{pmatrix}5 & 1 & -2 \\ -3 & 2 & 7 \\ 4 & 0 & -1\end{pmatrix}$, $C=\begin{pmatrix}-5 & 3 & 1 \\ 2 & 0 & 5 \\ 6 & 4 & 2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-40){.ans-btn}
 
 *$AB$ ба $BA$ үржвэрийг ол (боломжтой бол):*
 
-[**1.1.41.**]{#p1-1-41} $A=\begin{pmatrix}1 & 2 \\ 3 & 4\end{pmatrix}$, $B=\begin{pmatrix}0 & -1 \\ 1 & 2\end{pmatrix}$.
+[**1.1.41.**]{#p1-1-41} $A=\begin{pmatrix}1 & 2 \\ 3 & 4\end{pmatrix}$, $B=\begin{pmatrix}0 & -1 \\ 1 & 2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-41){.ans-btn}
 
-[**1.1.42.**]{#p1-1-42} $A=\begin{pmatrix}1 & -2 & 3 & 0\end{pmatrix}$, $B=\begin{pmatrix}5 \\ -3 \\ -4 \\ 1\end{pmatrix}$.
+[**1.1.42.**]{#p1-1-42} $A=\begin{pmatrix}1 & -2 & 3 & 0\end{pmatrix}$, $B=\begin{pmatrix}5 \\ -3 \\ -4 \\ 1\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-42){.ans-btn}
 
-[**1.1.43.**]{#p1-1-43} $A=\begin{pmatrix}2 & 0 & 3 \\ -1 & 2 & 1\end{pmatrix}$, $B=\begin{pmatrix}-4 \\ -3 \\ 5\end{pmatrix}$.
+[**1.1.43.**]{#p1-1-43} $A=\begin{pmatrix}2 & 0 & 3 \\ -1 & 2 & 1\end{pmatrix}$, $B=\begin{pmatrix}-4 \\ -3 \\ 5\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-43){.ans-btn}
 
-[**1.1.44.**]{#p1-1-44} $A=\begin{pmatrix}3 & 5 & -1 \\ 2 & -2 & 0\end{pmatrix}$, $B=\begin{pmatrix}2 & 4 \\ -3 & 0 \\ 5 & 1\end{pmatrix}$.
+[**1.1.44.**]{#p1-1-44} $A=\begin{pmatrix}3 & 5 & -1 \\ 2 & -2 & 0\end{pmatrix}$, $B=\begin{pmatrix}2 & 4 \\ -3 & 0 \\ 5 & 1\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-44){.ans-btn}
 
-[**1.1.45.**]{#p1-1-45} $A=\begin{pmatrix}-2 & 3 & 1 \\ 5 & 4 & 0 \\ 2 & -1 & -5\end{pmatrix}$, $B=\begin{pmatrix}1 & -2 & -3 \\ 0 & -3 & 1 \\ 4 & -4 & 5\end{pmatrix}$.
+[**1.1.45.**]{#p1-1-45} $A=\begin{pmatrix}-2 & 3 & 1 \\ 5 & 4 & 0 \\ 2 & -1 & -5\end{pmatrix}$, $B=\begin{pmatrix}1 & -2 & -3 \\ 0 & -3 & 1 \\ 4 & -4 & 5\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-45){.ans-btn}
 
 *$(AB)\cdot C$ ба $A\cdot(BC)$ үржвэрийг ол:*
 
-[**1.1.46.**]{#p1-1-46} $A=\begin{pmatrix}1 & -1 \\ -1 & 1\end{pmatrix}$, $B=\begin{pmatrix}2 & 0 \\ -3 & 1\end{pmatrix}$, $C=\begin{pmatrix}3 & -1 \\ 2 & 3\end{pmatrix}$.
+[**1.1.46.**]{#p1-1-46} $A=\begin{pmatrix}1 & -1 \\ -1 & 1\end{pmatrix}$, $B=\begin{pmatrix}2 & 0 \\ -3 & 1\end{pmatrix}$, $C=\begin{pmatrix}3 & -1 \\ 2 & 3\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-46){.ans-btn}
 
-[**1.1.47.**]{#p1-1-47} $A=\begin{pmatrix}1 & 3 \\ 2 & 5\end{pmatrix}$, $B=\begin{pmatrix}-5 & 3 \\ 2 & -1\end{pmatrix}$, $C=\begin{pmatrix}1 & 3 \\ 2 & 5\end{pmatrix}$.
+[**1.1.47.**]{#p1-1-47} $A=\begin{pmatrix}1 & 3 \\ 2 & 5\end{pmatrix}$, $B=\begin{pmatrix}-5 & 3 \\ 2 & -1\end{pmatrix}$, $C=\begin{pmatrix}1 & 3 \\ 2 & 5\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-47){.ans-btn}
 
-[**1.1.48.**]{#p1-1-48} $A=\begin{pmatrix}1 & -3\end{pmatrix}$, $B=\begin{pmatrix}-3 & 2 & 0 \\ -2 & 5 & -1\end{pmatrix}$, $C=\begin{pmatrix}-2 & 4 & -3 & 0 \\ 0 & 2 & 5 & -2 \\ 3 & -1 & 2 & 4\end{pmatrix}$.
+[**1.1.48.**]{#p1-1-48} $A=\begin{pmatrix}1 & -3\end{pmatrix}$, $B=\begin{pmatrix}-3 & 2 & 0 \\ -2 & 5 & -1\end{pmatrix}$, $C=\begin{pmatrix}-2 & 4 & -3 & 0 \\ 0 & 2 & 5 & -2 \\ 3 & -1 & 2 & 4\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-48){.ans-btn}
 
-[**1.1.49.**]{#p1-1-49} $A=\begin{pmatrix}-5 & 0 & 3 \\ 4 & 1 & -1 \\ 2 & -3 & 2 \\ 1 & 5 & 3\end{pmatrix}$, $B=\begin{pmatrix}3 & 0 \\ -2 & 1 \\ 4 & 3\end{pmatrix}$, $C=\begin{pmatrix}-2 \\ 3\end{pmatrix}$.
+[**1.1.49.**]{#p1-1-49} $A=\begin{pmatrix}-5 & 0 & 3 \\ 4 & 1 & -1 \\ 2 & -3 & 2 \\ 1 & 5 & 3\end{pmatrix}$, $B=\begin{pmatrix}3 & 0 \\ -2 & 1 \\ 4 & 3\end{pmatrix}$, $C=\begin{pmatrix}-2 \\ 3\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-49){.ans-btn}
 
 *$A^n$ матрицыг ол:*
 
-[**1.1.50.**]{#p1-1-50} $A=\begin{pmatrix}1 & 1 \\ 0 & 1\end{pmatrix}$.
+[**1.1.50.**]{#p1-1-50} $A=\begin{pmatrix}1 & 1 \\ 0 & 1\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-50){.ans-btn}
 
-[**1.1.51.**]{#p1-1-51} $A=\begin{pmatrix}1 & 1 & 1 \\ 0 & 0 & 0 \\ 0 & 0 & 0\end{pmatrix}$.
+[**1.1.51.**]{#p1-1-51} $A=\begin{pmatrix}1 & 1 & 1 \\ 0 & 0 & 0 \\ 0 & 0 & 0\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-51){.ans-btn}
 
-[**1.1.52.**]{#p1-1-52} $A=\begin{pmatrix}0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0\end{pmatrix}$.
+[**1.1.52.**]{#p1-1-52} $A=\begin{pmatrix}0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-52){.ans-btn}
 
 *Матрицан олон гишүүнт $f(A)$-ийн утгыг ол:*
 
-[**1.1.53.**]{#p1-1-53} $f(x)=2x^2-3x+1$, $A=\begin{pmatrix}1 & 0 \\ 0 & -1\end{pmatrix}$.
+[**1.1.53.**]{#p1-1-53} $f(x)=2x^2-3x+1$, $A=\begin{pmatrix}1 & 0 \\ 0 & -1\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-53){.ans-btn}
 
-[**1.1.54.**]{#p1-1-54} $f(x)=3x^2+2x+5$, $A=\begin{pmatrix}2 & -3 \\ 0 & 4\end{pmatrix}$.
+[**1.1.54.**]{#p1-1-54} $f(x)=3x^2+2x+5$, $A=\begin{pmatrix}2 & -3 \\ 0 & 4\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-54){.ans-btn}
 
-[**1.1.55.**]{#p1-1-55} $f(x)=2x^3-x^2+3$, $A=\begin{pmatrix}-1 & 2 \\ -3 & 1\end{pmatrix}$.
+[**1.1.55.**]{#p1-1-55} $f(x)=2x^3-x^2+3$, $A=\begin{pmatrix}-1 & 2 \\ -3 & 1\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-55){.ans-btn}
 
-[**1.1.56.**]{#p1-1-56} $f(x)=4x^3-2x^2+3x-2$, $A=\begin{pmatrix}-2 & 3 \\ 1 & 0\end{pmatrix}$.
+[**1.1.56.**]{#p1-1-56} $f(x)=4x^3-2x^2+3x-2$, $A=\begin{pmatrix}-2 & 3 \\ 1 & 0\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-56){.ans-btn}
 
-[**1.1.57.**]{#p1-1-57} $f(x)=x^2-3x+2$, $A=\begin{pmatrix}1 & -3 & 0 \\ 0 & 2 & 1 \\ 3 & -3 & 2\end{pmatrix}$.
+[**1.1.57.**]{#p1-1-57} $f(x)=x^2-3x+2$, $A=\begin{pmatrix}1 & -3 & 0 \\ 0 & 2 & 1 \\ 3 & -3 & 2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-57){.ans-btn}
 
-[**1.1.58.**]{#p1-1-58} $f(x)=3x^2+5x-2$, $A=\begin{pmatrix}2 & 3 & -3 \\ 0 & 1 & 4 \\ 5 & -2 & 1\end{pmatrix}$.
+[**1.1.58.**]{#p1-1-58} $f(x)=3x^2+5x-2$, $A=\begin{pmatrix}2 & 3 & -3 \\ 0 & 1 & 4 \\ 5 & -2 & 1\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-58){.ans-btn}
 
-[**1.1.59.**]{#p1-1-59} $f(x)=x^3-x^2+5$, $A=\begin{pmatrix}1 & 0 & 1 \\ 3 & -1 & 0 \\ 0 & 0 & 2\end{pmatrix}$.
+[**1.1.59.**]{#p1-1-59} $f(x)=x^3-x^2+5$, $A=\begin{pmatrix}1 & 0 & 1 \\ 3 & -1 & 0 \\ 0 & 0 & 2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-59){.ans-btn}
 
-[**1.1.60.**]{#p1-1-60} $f(x)=2x^3-x^2+3x-2$, $A=\begin{pmatrix}2 & -3 & 4 \\ 0 & 5 & -1 \\ -2 & -1 & 3\end{pmatrix}$.
+[**1.1.60.**]{#p1-1-60} $f(x)=2x^3-x^2+3x-2$, $A=\begin{pmatrix}2 & -3 & 4 \\ 0 & 5 & -1 \\ -2 & -1 & 3\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-60){.ans-btn}
 
 *$A$ ба $B$ матриц коммутатив эсэхийг шалга:*
 
-[**1.1.61.**]{#p1-1-61} $A=\begin{pmatrix}1 & 2 & 3\end{pmatrix}$, $B=\begin{pmatrix}4 \\ 5 \\ 6\end{pmatrix}$.
+[**1.1.61.**]{#p1-1-61} $A=\begin{pmatrix}1 & 2 & 3\end{pmatrix}$, $B=\begin{pmatrix}4 \\ 5 \\ 6\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-61){.ans-btn}
 
-[**1.1.62.**]{#p1-1-62} $A=\begin{pmatrix}1 & 2 \\ 3 & 5\end{pmatrix}$, $B=\begin{pmatrix}-5 & 3 \\ 2 & -1\end{pmatrix}$.
+[**1.1.62.**]{#p1-1-62} $A=\begin{pmatrix}1 & 2 \\ 3 & 5\end{pmatrix}$, $B=\begin{pmatrix}-5 & 3 \\ 2 & -1\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-62){.ans-btn}
 
-[**1.1.63.**]{#p1-1-63} $A=\begin{pmatrix}2 & -3 \\ 4 & 0\end{pmatrix}$, $B=\begin{pmatrix}0 & -2 \\ -4 & 3\end{pmatrix}$.
+[**1.1.63.**]{#p1-1-63} $A=\begin{pmatrix}2 & -3 \\ 4 & 0\end{pmatrix}$, $B=\begin{pmatrix}0 & -2 \\ -4 & 3\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-63){.ans-btn}
 
-[**1.1.64.**]{#p1-1-64} $A=\begin{pmatrix}2 & -1 & 0 \\ 3 & 2 & 5 \\ 4 & -2 & 7\end{pmatrix}$, $B=\begin{pmatrix}-2 & 1 & 0 \\ -3 & -2 & 5 \\ -4 & 2 & -7\end{pmatrix}$.
+[**1.1.64.**]{#p1-1-64} $A=\begin{pmatrix}2 & -1 & 0 \\ 3 & 2 & 5 \\ 4 & -2 & 7\end{pmatrix}$, $B=\begin{pmatrix}-2 & 1 & 0 \\ -3 & -2 & 5 \\ -4 & 2 & -7\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-64){.ans-btn}
 
-[**1.1.65.**]{#p1-1-65} $A=\begin{pmatrix}\alpha & 0 & 0 & 0 \\ 0 & \beta & 0 & 0 \\ 0 & 0 & \gamma & 0 \\ 0 & 0 & 0 & \delta\end{pmatrix}$, $B=\begin{pmatrix}a & 0 & 0 & 0 \\ 0 & b & 0 & 0 \\ 0 & 0 & c & 0 \\ 0 & 0 & 0 & d\end{pmatrix}$.
+[**1.1.65.**]{#p1-1-65} $A=\begin{pmatrix}\alpha & 0 & 0 & 0 \\ 0 & \beta & 0 & 0 \\ 0 & 0 & \gamma & 0 \\ 0 & 0 & 0 & \delta\end{pmatrix}$, $B=\begin{pmatrix}a & 0 & 0 & 0 \\ 0 & b & 0 & 0 \\ 0 & 0 & c & 0 \\ 0 & 0 & 0 & d\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-65){.ans-btn}
 
-[**1.1.66.**]{#p1-1-66} $A=\begin{pmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9\end{pmatrix}$, $B=\begin{pmatrix}-1 & 2 & -3 \\ -4 & 5 & -6 \\ -7 & 8 & -9\end{pmatrix}$.
+[**1.1.66.**]{#p1-1-66} $A=\begin{pmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9\end{pmatrix}$, $B=\begin{pmatrix}-1 & 2 & -3 \\ -4 & 5 & -6 \\ -7 & 8 & -9\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-66){.ans-btn}
 
-[**1.1.67.**]{#p1-1-67} $A=\begin{pmatrix}1 & 2 & -3 & 4 \\ 5 & -6 & 7 & 8 \\ -9 & 0 & 1 & 2 \\ 3 & 4 & 5 & -6\end{pmatrix}$, $B=\begin{pmatrix}-6 & 5 & 4 & 3 \\ 2 & 1 & 0 & -9 \\ 8 & 7 & -6 & 5 \\ 4 & -3 & 2 & 1\end{pmatrix}$.
+[**1.1.67.**]{#p1-1-67} $A=\begin{pmatrix}1 & 2 & -3 & 4 \\ 5 & -6 & 7 & 8 \\ -9 & 0 & 1 & 2 \\ 3 & 4 & 5 & -6\end{pmatrix}$, $B=\begin{pmatrix}-6 & 5 & 4 & 3 \\ 2 & 1 & 0 & -9 \\ 8 & 7 & -6 & 5 \\ 4 & -3 & 2 & 1\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-67){.ans-btn}
 
-[**1.1.68.**]{#p1-1-68} $A=\begin{pmatrix}2 & 7 & 3 \\ 3 & 9 & 4 \\ 1 & 5 & 3\end{pmatrix}$, $B=\begin{pmatrix}7 & -6 & 1 \\ -5 & 3 & 1 \\ 6 & -3 & -3\end{pmatrix}$.
+[**1.1.68.**]{#p1-1-68} $A=\begin{pmatrix}2 & 7 & 3 \\ 3 & 9 & 4 \\ 1 & 5 & 3\end{pmatrix}$, $B=\begin{pmatrix}7 & -6 & 1 \\ -5 & 3 & 1 \\ 6 & -3 & -3\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-68){.ans-btn}
 
 *$A^T$ матрицыг ол:*
 
-[**1.1.69.**]{#p1-1-69} $A=\begin{pmatrix}1 & 2 \\ 3 & 4\end{pmatrix}$.
+[**1.1.69.**]{#p1-1-69} $A=\begin{pmatrix}1 & 2 \\ 3 & 4\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-69){.ans-btn}
 
-[**1.1.70.**]{#p1-1-70} $A=\begin{pmatrix}1 & -2 & 0 \\ 3 & 5 & -7 \\ -4 & 1 & 2\end{pmatrix}$.
+[**1.1.70.**]{#p1-1-70} $A=\begin{pmatrix}1 & -2 & 0 \\ 3 & 5 & -7 \\ -4 & 1 & 2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-70){.ans-btn}
 
-[**1.1.71.**]{#p1-1-71} $A=\begin{pmatrix}1 & 2 & 3 & 4\end{pmatrix}$.
+[**1.1.71.**]{#p1-1-71} $A=\begin{pmatrix}1 & 2 & 3 & 4\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-71){.ans-btn}
 
 *$AA^T$ ба $A^TA$ үржвэрийг ол:*
 
-[**1.1.72.**]{#p1-1-72} $A=\begin{pmatrix}1 & 2 \\ 3 & 4\end{pmatrix}$.
+[**1.1.72.**]{#p1-1-72} $A=\begin{pmatrix}1 & 2 \\ 3 & 4\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-72){.ans-btn}
 
-[**1.1.73.**]{#p1-1-73} $A=\begin{pmatrix}1 & 2 & 3 & 4\end{pmatrix}$.
+[**1.1.73.**]{#p1-1-73} $A=\begin{pmatrix}1 & 2 & 3 & 4\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-73){.ans-btn}
 
-[**1.1.74.**]{#p1-1-74} $A=\begin{pmatrix}1 & -2 & 0 \\ 3 & 5 & -7 \\ -4 & 1 & 2\end{pmatrix}$.
+[**1.1.74.**]{#p1-1-74} $A=\begin{pmatrix}1 & -2 & 0 \\ 3 & 5 & -7 \\ -4 & 1 & 2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-74){.ans-btn}
 
-[**1.1.75.**]{#p1-1-75} $A=\begin{pmatrix}2 & 0 & 0 \\ 0 & -3 & 0 \\ 0 & 0 & 5\end{pmatrix}$.
+[**1.1.75.**]{#p1-1-75} $A=\begin{pmatrix}2 & 0 & 0 \\ 0 & -3 & 0 \\ 0 & 0 & 5\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-75){.ans-btn}
 
-[**1.1.76.**]{#p1-1-76} $A=\begin{pmatrix}0 & 0 & -3 \\ 0 & 2 & 0 \\ 5 & 0 & 0\end{pmatrix}$.
+[**1.1.76.**]{#p1-1-76} $A=\begin{pmatrix}0 & 0 & -3 \\ 0 & 2 & 0 \\ 5 & 0 & 0\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-76){.ans-btn}
 
-[**1.1.77.**]{#p1-1-77} $A=\begin{pmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9\end{pmatrix}$.
+[**1.1.77.**]{#p1-1-77} $A=\begin{pmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-77){.ans-btn}
 
 *$A$ матрицыг шаталсан хэлбэрт шилжүүл:*
 
-[**1.1.78.**]{#p1-1-78} $A=\begin{pmatrix}1 & 2 & 3 \\ 4 & 5 & 6\end{pmatrix}$.
+[**1.1.78.**]{#p1-1-78} $A=\begin{pmatrix}1 & 2 & 3 \\ 4 & 5 & 6\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-78){.ans-btn}
 
-[**1.1.79.**]{#p1-1-79} $A=\begin{pmatrix}2 & -1 & 5 \\ 1 & 1 & 3 \\ 1 & -5 & 1\end{pmatrix}$.
+[**1.1.79.**]{#p1-1-79} $A=\begin{pmatrix}2 & -1 & 5 \\ 1 & 1 & 3 \\ 1 & -5 & 1\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-79){.ans-btn}
 
-[**1.1.80.**]{#p1-1-80} $A=\begin{pmatrix}1 & -2 & 3 & 1 \\ 3 & 2 & -4 & 2 \\ 5 & -2 & 2 & 4\end{pmatrix}$.
+[**1.1.80.**]{#p1-1-80} $A=\begin{pmatrix}1 & -2 & 3 & 1 \\ 3 & 2 & -4 & 2 \\ 5 & -2 & 2 & 4\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-80){.ans-btn}
 
-[**1.1.81.**]{#p1-1-81} $A=\begin{pmatrix}1 & 2 & 3 & -1 & 8 \\ 2 & -1 & -4 & 3 & 1 \\ 4 & -7 & -18 & 11 & -13 \\ 3 & 1 & -1 & 2 & 9\end{pmatrix}$.
+[**1.1.81.**]{#p1-1-81} $A=\begin{pmatrix}1 & 2 & 3 & -1 & 8 \\ 2 & -1 & -4 & 3 & 1 \\ 4 & -7 & -18 & 11 & -13 \\ 3 & 1 & -1 & 2 & 9\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-81){.ans-btn}
 
-[**1.1.82.**]{#p1-1-82} $A=\begin{pmatrix}1 & -1 & 5 & -3 & 4 \\ 1 & 2 & -7 & 0 & 7 \\ 2 & -1 & 2 & 3 & -11 \\ 1 & 0 & 1 & -2 & 5\end{pmatrix}$.
+[**1.1.82.**]{#p1-1-82} $A=\begin{pmatrix}1 & -1 & 5 & -3 & 4 \\ 1 & 2 & -7 & 0 & 7 \\ 2 & -1 & 2 & 3 & -11 \\ 1 & 0 & 1 & -2 & 5\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-82){.ans-btn}
 
-[**1.1.83.**]{#p1-1-83} $A=\begin{pmatrix}1 & 1 & -1 & 0 & 4 \\ 3 & -1 & -7 & -4 & 7 \\ 7 & -1 & -15 & -8 & -11 \\ 1 & -1 & -3 & -2 & 5\end{pmatrix}$.
+[**1.1.83.**]{#p1-1-83} $A=\begin{pmatrix}1 & 1 & -1 & 0 & 4 \\ 3 & -1 & -7 & -4 & 7 \\ 7 & -1 & -15 & -8 & -11 \\ 1 & -1 & -3 & -2 & 5\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-83){.ans-btn}
 
-[**1.1.84.**]{#p1-1-84} $A=\begin{pmatrix}1 & 5 & 3 & -10 \\ 3 & -1 & 1 & 10 \\ 2 & 1 & -1 & 0 \\ 7 & 10 & 6 & -10\end{pmatrix}$.
+[**1.1.84.**]{#p1-1-84} $A=\begin{pmatrix}1 & 5 & 3 & -10 \\ 3 & -1 & 1 & 10 \\ 2 & 1 & -1 & 0 \\ 7 & 10 & 6 & -10\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-84){.ans-btn}
 
-[**1.1.85.**]{#p1-1-85} $A=\begin{pmatrix}1 & 1 & -1 \\ 8 & 3 & -6 \\ -4 & -1 & 3\end{pmatrix}$.
+[**1.1.85.**]{#p1-1-85} $A=\begin{pmatrix}1 & 1 & -1 \\ 8 & 3 & -6 \\ -4 & -1 & 3\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-85){.ans-btn}
 
-[**1.1.86.**]{#p1-1-86} $A=\begin{pmatrix}1 & 2 & -1 & 0 \\ 3 & -1 & 2 & 2 \\ 2 & 5 & -1 & 0 \\ 1 & -1 & 0 & 2\end{pmatrix}$.
+[**1.1.86.**]{#p1-1-86} $A=\begin{pmatrix}1 & 2 & -1 & 0 \\ 3 & -1 & 2 & 2 \\ 2 & 5 & -1 & 0 \\ 1 & -1 & 0 & 2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-86){.ans-btn}
 
-[**1.1.87.**]{#p1-1-87} $A=\begin{pmatrix}1 & 0 & 2 & -1 & 3 \\ 3 & -2 & 0 & -4 & 7 \\ 2 & 2 & 10 & -1 & 8 \\ 1 & -2 & -4 & 5 & 2\end{pmatrix}$.
+[**1.1.87.**]{#p1-1-87} $A=\begin{pmatrix}1 & 0 & 2 & -1 & 3 \\ 3 & -2 & 0 & -4 & 7 \\ 2 & 2 & 10 & -1 & 8 \\ 1 & -2 & -4 & 5 & 2\end{pmatrix}$. [Хариу](ans-1.qmd#h1-1-87){.ans-btn}
 
 ## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
 
@@ -413,58 +413,58 @@ $$
 [Хариу →](ans-1.qmd#ans-1-1)
 :::
 
-[**1.1.88.**]{#p1-1-88} $A$ ба $B$ матрицыг үржүүлж болдог бол тэдгээрийг нэмж болох уу?
+[**1.1.88.**]{#p1-1-88} $A$ ба $B$ матрицыг үржүүлж болдог бол тэдгээрийг нэмж болох уу? [Хариу](ans-1.qmd#h1-1-88){.ans-btn}
 
-[**1.1.89.**]{#p1-1-89} $A$ ба $B$ матрицыг нэмж болдог бол тэдгээрийг үржүүлж болох уу?
+[**1.1.89.**]{#p1-1-89} $A$ ба $B$ матрицыг нэмж болдог бол тэдгээрийг үржүүлж болох уу? [Хариу](ans-1.qmd#h1-1-89){.ans-btn}
 
-[**1.1.90.**]{#p1-1-90} Квадрат матрицыг квадрат биш матрицаар үржүүлж болох уу?
+[**1.1.90.**]{#p1-1-90} Квадрат матрицыг квадрат биш матрицаар үржүүлж болох уу? [Хариу](ans-1.qmd#h1-1-90){.ans-btn}
 
-[**1.1.91.**]{#p1-1-91} Квадрат биш матрицуудын үржвэр квадрат матриц байж болох уу?
+[**1.1.91.**]{#p1-1-91} Квадрат биш матрицуудын үржвэр квадрат матриц байж болох уу? [Хариу](ans-1.qmd#h1-1-91){.ans-btn}
 
-[**1.1.92.**]{#p1-1-92} Тэг биш матрицуудыг үржүүлэхэд тэг матриц гарч болох уу?
+[**1.1.92.**]{#p1-1-92} Тэг биш матрицуудыг үржүүлэхэд тэг матриц гарч болох уу? [Хариу](ans-1.qmd#h1-1-92){.ans-btn}
 
-[**1.1.93.**]{#p1-1-93} $A$ ба $A^T$ матриц давхцаж болох уу?
+[**1.1.93.**]{#p1-1-93} $A$ ба $A^T$ матриц давхцаж болох уу? [Хариу](ans-1.qmd#h1-1-93){.ans-btn}
 
-[**1.1.94.**]{#p1-1-94} $(A^T)^T$ матриц ямар матриц байх вэ?
+[**1.1.94.**]{#p1-1-94} $(A^T)^T$ матриц ямар матриц байх вэ? [Хариу](ans-1.qmd#h1-1-94){.ans-btn}
 
-[**1.1.95.**]{#p1-1-95} $(A+B)^T=A^T+B^T$ тэнцэл үнэн үү?
+[**1.1.95.**]{#p1-1-95} $(A+B)^T=A^T+B^T$ тэнцэл үнэн үү? [Хариу](ans-1.qmd#h1-1-95){.ans-btn}
 
-[**1.1.96.**]{#p1-1-96} $(A+E)(A-E)=A^2-E$ тэнцэл үнэн үү?
+[**1.1.96.**]{#p1-1-96} $(A+E)(A-E)=A^2-E$ тэнцэл үнэн үү? [Хариу](ans-1.qmd#h1-1-96){.ans-btn}
 
-[**1.1.97.**]{#p1-1-97} $(A+E)^2=A^2+2A+E$ тэнцэл үнэн үү?
+[**1.1.97.**]{#p1-1-97} $(A+E)^2=A^2+2A+E$ тэнцэл үнэн үү? [Хариу](ans-1.qmd#h1-1-97){.ans-btn}
 
-[**1.1.98.**]{#p1-1-98} $(A+B)(A-B)=A^2-B^2$ тэнцэл үнэн үү?
+[**1.1.98.**]{#p1-1-98} $(A+B)(A-B)=A^2-B^2$ тэнцэл үнэн үү? [Хариу](ans-1.qmd#h1-1-98){.ans-btn}
 
-[**1.1.99.**]{#p1-1-99} $(A+B)^2=A^2+2AB+B^2$ тэнцэл үнэн үү?
+[**1.1.99.**]{#p1-1-99} $(A+B)^2=A^2+2AB+B^2$ тэнцэл үнэн үү? [Хариу](ans-1.qmd#h1-1-99){.ans-btn}
 
-[**1.1.100.**]{#p1-1-100} Мөрийн тоо нь ялгаатай матрицууд эквивалент байж болох уу? Баганын тоо нь ялгаатай бол?
+[**1.1.100.**]{#p1-1-100} Мөрийн тоо нь ялгаатай матрицууд эквивалент байж болох уу? Баганын тоо нь ялгаатай бол? [Хариу](ans-1.qmd#h1-1-100){.ans-btn}
 
-[**1.1.101.**]{#p1-1-101} $AB=E$ бол $BA$ үржвэр заавал оршин байх уу?
+[**1.1.101.**]{#p1-1-101} $AB=E$ бол $BA$ үржвэр заавал оршин байх уу? [Хариу](ans-1.qmd#h1-1-101){.ans-btn}
 
-[**1.1.102.**]{#p1-1-102} Тэг матриц тэг биш матрицтай эквивалент байж болох уу?
+[**1.1.102.**]{#p1-1-102} Тэг матриц тэг биш матрицтай эквивалент байж болох уу? [Хариу](ans-1.qmd#h1-1-102){.ans-btn}
 
-[**1.1.103.**]{#p1-1-103} Матрицуудын үржвэр тоо байж болох уу?
+[**1.1.103.**]{#p1-1-103} Матрицуудын үржвэр тоо байж болох уу? [Хариу](ans-1.qmd#h1-1-103){.ans-btn}
 
-[**1.1.104.**]{#p1-1-104} $A$ матрицын $i$-р ба $j$-р мөрийн байрыг солиход $A$ ба $B$ матрицын үржвэр хэрхэн өөрчлөгдөх вэ?
+[**1.1.104.**]{#p1-1-104} $A$ матрицын $i$-р ба $j$-р мөрийн байрыг солиход $A$ ба $B$ матрицын үржвэр хэрхэн өөрчлөгдөх вэ? [Хариу](ans-1.qmd#h1-1-104){.ans-btn}
 
-[**1.1.105.**]{#p1-1-105} $A$ матрицын $i$-р мөр дээр $c$ тоогоор үржүүлсэн $j$-р мөрийг нэмэхэд $A$ ба $B$ матрицын үржвэр хэрхэн өөрчлөгдөх вэ?
+[**1.1.105.**]{#p1-1-105} $A$ матрицын $i$-р мөр дээр $c$ тоогоор үржүүлсэн $j$-р мөрийг нэмэхэд $A$ ба $B$ матрицын үржвэр хэрхэн өөрчлөгдөх вэ? [Хариу](ans-1.qmd#h1-1-105){.ans-btn}
 
-[**1.1.106.**]{#p1-1-106} $B$ матрицын $i$-р ба $j$-р баганын байрыг солиход $A$ ба $B$ матрицын үржвэр хэрхэн өөрчлөгдөх вэ?
+[**1.1.106.**]{#p1-1-106} $B$ матрицын $i$-р ба $j$-р баганын байрыг солиход $A$ ба $B$ матрицын үржвэр хэрхэн өөрчлөгдөх вэ? [Хариу](ans-1.qmd#h1-1-106){.ans-btn}
 
-[**1.1.107.**]{#p1-1-107} $B$ матрицын $i$-р багана дээр $c$ тоогоор үржүүлсэн $j$-р баганыг нэмэхэд $A$ ба $B$ матрицын үржвэр хэрхэн өөрчлөгдөх вэ?
+[**1.1.107.**]{#p1-1-107} $B$ матрицын $i$-р багана дээр $c$ тоогоор үржүүлсэн $j$-р баганыг нэмэхэд $A$ ба $B$ матрицын үржвэр хэрхэн өөрчлөгдөх вэ? [Хариу](ans-1.qmd#h1-1-107){.ans-btn}
 
-[**1.1.108\*.**]{#p1-1-108} $A^2=E$ байх $2\times2$ хэмжээст бүх квадрат матриц $A$-г ол.
+[**1.1.108\*.**]{#p1-1-108} $A^2=E$ байх $2\times2$ хэмжээст бүх квадрат матриц $A$-г ол. [Хариу](ans-1.qmd#h1-1-108){.ans-btn}
 
-[**1.1.109\*.**]{#p1-1-109} $A^2$ нь тэг матриц байх $2\times2$ хэмжээст бүх квадрат матриц $A$-г ол.
+[**1.1.109\*.**]{#p1-1-109} $A^2$ нь тэг матриц байх $2\times2$ хэмжээст бүх квадрат матриц $A$-г ол. [Хариу](ans-1.qmd#h1-1-109){.ans-btn}
 
 [**1.1.110\*.**]{#p1-1-110} $A$ нь $n$-р эрэмбийн дараах квадрат матриц бол $A^{n-1}$ матрицыг ол:
 $$
 A=\begin{pmatrix}1 & 1 & 0 & 0 & \dots & 0 & 0 \\ 0 & 1 & 1 & 0 & \dots & 0 & 0 \\ 0 & 0 & 1 & 1 & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 0 & 0 & 0 & 0 & \dots & 0 & 1\end{pmatrix}.
-$$
+$$ [Хариу](ans-1.qmd#h1-1-110){.ans-btn}
 
-[**1.1.111\*.**]{#p1-1-111} $\begin{pmatrix}\cos\alpha & -\sin\alpha \\ \sin\alpha & \cos\alpha\end{pmatrix}^n$ матрицыг ол.
+[**1.1.111\*.**]{#p1-1-111} $\begin{pmatrix}\cos\alpha & -\sin\alpha \\ \sin\alpha & \cos\alpha\end{pmatrix}^n$ матрицыг ол. [Хариу](ans-1.qmd#h1-1-111){.ans-btn}
 
-[**1.1.112\*.**]{#p1-1-112} $A=\begin{pmatrix}1 & 2 \\ 3 & 4\end{pmatrix}$ матрицтай коммутатив бүх матрицыг ол.
+[**1.1.112\*.**]{#p1-1-112} $A=\begin{pmatrix}1 & 2 \\ 3 & 4\end{pmatrix}$ матрицтай коммутатив бүх матрицыг ол. [Хариу](ans-1.qmd#h1-1-112){.ans-btn}
 
 [**1.1.113\*.**]{#p1-1-113} $A$ ба $B$ нь $n$-р эрэмбийн квадрат матриц бол $AB$ ба $BA$ матрицын гол диагоналийн бүх элементийн нийлбэрүүд тэнцүү болохыг батал.
 

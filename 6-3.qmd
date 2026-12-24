@@ -191,7 +191,7 @@ $$
 
 [**6.3.3.**]{#p6-3-3} $\alpha_n=\dfrac1{\sqrt n}$.
 
-[**6.3.4.**]{#p6-3-4} $\{\alpha_n\}=\left\{\dfrac1{2n}\right\}$ дараалал төгсгөлгүй бага болохыг баталж, өгөгдсөн $\varepsilon$ бүрд бүх $n\ge N$-ийн хувьд $|\alpha_n|<\varepsilon$ тэнцэтгэл биш биелэх $N$ дугаарыг ол: **1)** $\varepsilon=\dfrac12$; **2)** $\varepsilon=0{,}1$; **3)** $\varepsilon=0{,}015$.
+[**6.3.4.**]{#p6-3-4} $\{\alpha_n\}=\left\{\dfrac1{2n}\right\}$ дараалал төгсгөлгүй бага болохыг баталж, өгөгдсөн $\varepsilon$ бүрд бүх $n\ge N$-ийн хувьд $|\alpha_n|<\varepsilon$ тэнцэтгэл биш биелэх $N$ дугаарыг ол: **1)** $\varepsilon=\dfrac12$; **2)** $\varepsilon=0{,}1$; **3)** $\varepsilon=0{,}015$. [Хариу](ans-6.qmd#h6-3-4){.ans-btn}
 
 ::: {#p6-3-5 .book-example}
 **6.3.5.** Хязгаарын тодорхойлолтыг ашиглан $2,\dfrac32,\dfrac43,\dfrac54,\ldots,\dfrac n{n-1},\ldots$ дараалал 1 тоо руу нийлдэг болохыг батал.
@@ -212,7 +212,7 @@ $$
 
 [**6.3.8.**]{#p6-3-8} $\lim\limits_{n\to\infty}\dfrac{2n^2+1}{n^2}=2$.
 
-[**6.3.9.**]{#p6-3-9} Хязгаарын тодорхойлолтыг ашиглан $\{x_n\}=\left\{\dfrac{\sqrt n+1}{\sqrt n}\right\}$ дараалал 1 тоо руу нийлдэг болохыг баталж, өгөгдсөн $\varepsilon$ бүрд бүх $n\ge N$-ийн хувьд $|x_n-1|<\varepsilon$ тэнцэтгэл биш биелэх $N$ дугаарыг ол: **1)** $\varepsilon=\dfrac14$; **2)** $\varepsilon=0{,}1$; **3)** $\varepsilon=0{,}07$.
+[**6.3.9.**]{#p6-3-9} Хязгаарын тодорхойлолтыг ашиглан $\{x_n\}=\left\{\dfrac{\sqrt n+1}{\sqrt n}\right\}$ дараалал 1 тоо руу нийлдэг болохыг баталж, өгөгдсөн $\varepsilon$ бүрд бүх $n\ge N$-ийн хувьд $|x_n-1|<\varepsilon$ тэнцэтгэл биш биелэх $N$ дугаарыг ол: **1)** $\varepsilon=\dfrac14$; **2)** $\varepsilon=0{,}1$; **3)** $\varepsilon=0{,}07$. [Хариу](ans-6.qmd#h6-3-9){.ans-btn}
 
 ::: {#p6-3-10 .book-example}
 **6.3.10.** Дарааллын хязгаарыг ол: **1)** $\lim\limits_{n\to\infty}\dfrac{3n^2-n+2}{5n^2+2}$; **2)** $\lim\limits_{n\to\infty}(\sqrt{n+1}-\sqrt{n-1})$; **3)** $\lim\limits_{n\to\infty}\dfrac{\sqrt{n^3}}{\sqrt n+1}$.
@@ -257,25 +257,25 @@ $$
 
 *Хязгаарыг ол:*
 
-[**6.3.11.**]{#p6-3-11} $\lim\limits_{n\to\infty}\dfrac{2n-5}n$.
+[**6.3.11.**]{#p6-3-11} $\lim\limits_{n\to\infty}\dfrac{2n-5}n$. [Хариу](ans-6.qmd#h6-3-11){.ans-btn}
 
-[**6.3.12.**]{#p6-3-12} $\lim\limits_{n\to\infty}\dfrac{4-n^2}{3-n^2}$.
+[**6.3.12.**]{#p6-3-12} $\lim\limits_{n\to\infty}\dfrac{4-n^2}{3-n^2}$. [Хариу](ans-6.qmd#h6-3-12){.ans-btn}
 
-[**6.3.13.**]{#p6-3-13} $\lim\limits_{n\to\infty}\dfrac{n^4+5n^2-1}{10n^3-3n+2}$.
+[**6.3.13.**]{#p6-3-13} $\lim\limits_{n\to\infty}\dfrac{n^4+5n^2-1}{10n^3-3n+2}$. [Хариу](ans-6.qmd#h6-3-13){.ans-btn}
 
-[**6.3.14.**]{#p6-3-14} $\lim\limits_{n\to\infty}\dfrac{7n^2-1}{5n^3+4n^2-2n+1}$.
+[**6.3.14.**]{#p6-3-14} $\lim\limits_{n\to\infty}\dfrac{7n^2-1}{5n^3+4n^2-2n+1}$. [Хариу](ans-6.qmd#h6-3-14){.ans-btn}
 
-[**6.3.15.**]{#p6-3-15} $\lim\limits_{n\to\infty}\dfrac{4n^3-5n^2+10n}{21n^3+7n-8}$.
+[**6.3.15.**]{#p6-3-15} $\lim\limits_{n\to\infty}\dfrac{4n^3-5n^2+10n}{21n^3+7n-8}$. [Хариу](ans-6.qmd#h6-3-15){.ans-btn}
 
-[**6.3.16.**]{#p6-3-16} $\lim\limits_{n\to\infty}\dfrac{(n+1)^3-(n-1)^3}{n^2+1}$.
+[**6.3.16.**]{#p6-3-16} $\lim\limits_{n\to\infty}\dfrac{(n+1)^3-(n-1)^3}{n^2+1}$. [Хариу](ans-6.qmd#h6-3-16){.ans-btn}
 
-[**6.3.17.**]{#p6-3-17} $\lim\limits_{n\to\infty}\dfrac{\sqrt{n^2+3n}}{n+2}$.
+[**6.3.17.**]{#p6-3-17} $\lim\limits_{n\to\infty}\dfrac{\sqrt{n^2+3n}}{n+2}$. [Хариу](ans-6.qmd#h6-3-17){.ans-btn}
 
-[**6.3.18.**]{#p6-3-18} $\lim\limits_{n\to\infty}\dfrac{2n+1}{\sqrt[3]{n^2+n+4}}$.
+[**6.3.18.**]{#p6-3-18} $\lim\limits_{n\to\infty}\dfrac{2n+1}{\sqrt[3]{n^2+n+4}}$. [Хариу](ans-6.qmd#h6-3-18){.ans-btn}
 
-[**6.3.19.**]{#p6-3-19} $\lim\limits_{n\to\infty}(\sqrt{n^2+n}-n)$.
+[**6.3.19.**]{#p6-3-19} $\lim\limits_{n\to\infty}(\sqrt{n^2+n}-n)$. [Хариу](ans-6.qmd#h6-3-19){.ans-btn}
 
-[**6.3.20.**]{#p6-3-20} $\lim\limits_{n\to\infty}\dfrac{\sqrt{n^2+n}-\sqrt{9n^2+2n}}{\sqrt[3]{n^3+1}-\sqrt[3]{8n^3+2}}$.
+[**6.3.20.**]{#p6-3-20} $\lim\limits_{n\to\infty}\dfrac{\sqrt{n^2+n}-\sqrt{9n^2+2n}}{\sqrt[3]{n^3+1}-\sqrt[3]{8n^3+2}}$. [Хариу](ans-6.qmd#h6-3-20){.ans-btn}
 
 ## Нэмэлт бодлого {.unnumbered}
 
@@ -291,7 +291,7 @@ $$
 
 [**6.3.23.**]{#p6-3-23} $1,\dfrac12,\dfrac16,\ldots,\dfrac1{n!},\ldots$
 
-[**6.3.24.**]{#p6-3-24} $\{\alpha_n\}=\left\{\dfrac1{n^3+2}\right\}$ дараалал төгсгөлгүй бага болохыг баталж, өгөгдсөн $\varepsilon$ бүрд бүх $n\ge N$-ийн хувьд $|\alpha_n|<\varepsilon$ тэнцэтгэл биш биелэх $N$ дугаарыг ол: **1)** $\varepsilon=0{,}1$; **2)** $\varepsilon=0{,}01$; **3)** $\varepsilon=0{,}001$.
+[**6.3.24.**]{#p6-3-24} $\{\alpha_n\}=\left\{\dfrac1{n^3+2}\right\}$ дараалал төгсгөлгүй бага болохыг баталж, өгөгдсөн $\varepsilon$ бүрд бүх $n\ge N$-ийн хувьд $|\alpha_n|<\varepsilon$ тэнцэтгэл биш биелэх $N$ дугаарыг ол: **1)** $\varepsilon=0{,}1$; **2)** $\varepsilon=0{,}01$; **3)** $\varepsilon=0{,}001$. [Хариу](ans-6.qmd#h6-3-24){.ans-btn}
 
 *Хязгаарын тодорхойлолтыг ашиглан батал:*
 
@@ -301,29 +301,29 @@ $$
 
 [**6.3.27.**]{#p6-3-27} $\lim\limits_{n\to\infty}\dfrac{3^{n+1}-1}{3^n}=3$.
 
-[**6.3.28.**]{#p6-3-28} $x_n=\dfrac{n+\cos\pi n}n$ бол $\{x_n\}$ дарааллын $a$ хязгаарыг ол. $|x_n-a|$ хэмжигдэхүүн $\varepsilon$-оос бага болж эхлэх $N$ дугаарыг ол: **1)** $\varepsilon=\dfrac23$; **2)** $\varepsilon=0{,}1$; **3)** $\varepsilon=\dfrac3{502}$.
+[**6.3.28.**]{#p6-3-28} $x_n=\dfrac{n+\cos\pi n}n$ бол $\{x_n\}$ дарааллын $a$ хязгаарыг ол. $|x_n-a|$ хэмжигдэхүүн $\varepsilon$-оос бага болж эхлэх $N$ дугаарыг ол: **1)** $\varepsilon=\dfrac23$; **2)** $\varepsilon=0{,}1$; **3)** $\varepsilon=\dfrac3{502}$. [Хариу](ans-6.qmd#h6-3-28){.ans-btn}
 
 *Хязгаарыг ол:*
 
-[**6.3.29.**]{#p6-3-29} $\lim\limits_{n\to\infty}\dfrac{(n+2)^3}{5n^3}$.
+[**6.3.29.**]{#p6-3-29} $\lim\limits_{n\to\infty}\dfrac{(n+2)^3}{5n^3}$. [Хариу](ans-6.qmd#h6-3-29){.ans-btn}
 
-[**6.3.30.**]{#p6-3-30} $\lim\limits_{n\to\infty}\left(\dfrac3{n+2}-\dfrac5{2n+1}\right)$.
+[**6.3.30.**]{#p6-3-30} $\lim\limits_{n\to\infty}\left(\dfrac3{n+2}-\dfrac5{2n+1}\right)$. [Хариу](ans-6.qmd#h6-3-30){.ans-btn}
 
-[**6.3.31.**]{#p6-3-31} $\lim\limits_{n\to\infty}\left(\dfrac{2n^2+5}{4n+1}-\dfrac{n^2+4}{2n+3}\right)$.
+[**6.3.31.**]{#p6-3-31} $\lim\limits_{n\to\infty}\left(\dfrac{2n^2+5}{4n+1}-\dfrac{n^2+4}{2n+3}\right)$. [Хариу](ans-6.qmd#h6-3-31){.ans-btn}
 
-[**6.3.32.**]{#p6-3-32} $\lim\limits_{n\to\infty}(\sqrt[3]{n^3-4n^2}-n)$.
+[**6.3.32.**]{#p6-3-32} $\lim\limits_{n\to\infty}(\sqrt[3]{n^3-4n^2}-n)$. [Хариу](ans-6.qmd#h6-3-32){.ans-btn}
 
-[**6.3.33.**]{#p6-3-33} $\lim\limits_{n\to\infty}\dfrac{5^n-1}{5^n+1}$.
+[**6.3.33.**]{#p6-3-33} $\lim\limits_{n\to\infty}\dfrac{5^n-1}{5^n+1}$. [Хариу](ans-6.qmd#h6-3-33){.ans-btn}
 
-[**6.3.34.**]{#p6-3-34} $\lim\limits_{n\to\infty}\dfrac{1+2+3+\cdots+n}{n^2+1}$.
+[**6.3.34.**]{#p6-3-34} $\lim\limits_{n\to\infty}\dfrac{1+2+3+\cdots+n}{n^2+1}$. [Хариу](ans-6.qmd#h6-3-34){.ans-btn}
 
-[**6.3.35.**]{#p6-3-35} $\lim\limits_{n\to\infty}\dfrac{1-q^n}{1-q}$, $q\ne1$.
+[**6.3.35.**]{#p6-3-35} $\lim\limits_{n\to\infty}\dfrac{1-q^n}{1-q}$, $q\ne1$. [Хариу](ans-6.qmd#h6-3-35){.ans-btn}
 
-[**6.3.36.**]{#p6-3-36} $\lim\limits_{n\to\infty}\dfrac{1+\frac13+\frac19+\cdots+\frac1{3^n}}{1+\frac14+\frac1{16}+\cdots+\frac1{4^n}}$.
+[**6.3.36.**]{#p6-3-36} $\lim\limits_{n\to\infty}\dfrac{1+\frac13+\frac19+\cdots+\frac1{3^n}}{1+\frac14+\frac1{16}+\cdots+\frac1{4^n}}$. [Хариу](ans-6.qmd#h6-3-36){.ans-btn}
 
-[**6.3.37.**]{#p6-3-37} $\lim\limits_{n\to\infty}x_n=-1$ бол $\lim\limits_{n\to\infty}\dfrac{x_n+2}{x_n^2+4}$.
+[**6.3.37.**]{#p6-3-37} $\lim\limits_{n\to\infty}x_n=-1$ бол $\lim\limits_{n\to\infty}\dfrac{x_n+2}{x_n^2+4}$. [Хариу](ans-6.qmd#h6-3-37){.ans-btn}
 
-[**6.3.38.**]{#p6-3-38} $\lim\limits_{n\to\infty}\dfrac{\sqrt{n^3+n^2-4}-\sqrt[5]{n^6}}{\sqrt[3]{n^5+2n}+\sqrt[4]{n^6+3n^4+2}}$.
+[**6.3.38.**]{#p6-3-38} $\lim\limits_{n\to\infty}\dfrac{\sqrt{n^3+n^2-4}-\sqrt[5]{n^6}}{\sqrt[3]{n^5+2n}+\sqrt[4]{n^6+3n^4+2}}$. [Хариу](ans-6.qmd#h6-3-38){.ans-btn}
 
 ## Хүндэвтэр бодлого {.unnumbered}
 
@@ -331,24 +331,24 @@ $$
 [Хариу →](ans-6.qmd#ans-6-3)
 :::
 
-[**6.3.39.**]{#p6-3-39} Нэг дараалал ялгаатай хоёр хязгаартай байж чадахгүйг батал.
+[**6.3.39.**]{#p6-3-39} Нэг дараалал ялгаатай хоёр хязгаартай байж чадахгүйг батал. [Хариу](ans-6.qmd#h6-3-39){.ans-btn}
 
-[**6.3.40.**]{#p6-3-40} Төгсгөлгүй бага хоёр дарааллын ноогдвор төгсгөлгүй бага дараалал биш байж болохыг харуул.
+[**6.3.40.**]{#p6-3-40} Төгсгөлгүй бага хоёр дарааллын ноогдвор төгсгөлгүй бага дараалал биш байж болохыг харуул. [Хариу](ans-6.qmd#h6-3-40){.ans-btn}
 
 [**6.3.41.**]{#p6-3-41} Дараах нөхцөлийг хангах төгсгөлгүй бага $\{x_n\}$ дарааллын жишээ гарга: **1)** эхний зуун гишүүн нь 1000-аас их; **2)** эерэг гишүүн ч, сөрөг гишүүн ч төгсгөлгүй олон.
 
 [**6.3.42.**]{#p6-3-42} Дараах $\{x_n\}$ дарааллууд хязгааргүй болохыг батал: **1)** $x_n=(-1)^n$; **2)** $x_n=1+(-1)^n$; **3)** $x_n=\sin\dfrac{\pi n}2$; **4)** $x_n=(-5)^n$; **5)** $x_n=n^2$; **6)** $x_n=1+2+\cdots+n$.
 
-[**6.3.43.**]{#p6-3-43} Сарнидаг боловч $\{|x_n|\}$ дараалал нь нийлдэг $\{x_n\}$ дарааллын жишээ гарга.
+[**6.3.43.**]{#p6-3-43} Сарнидаг боловч $\{|x_n|\}$ дараалал нь нийлдэг $\{x_n\}$ дарааллын жишээ гарга. [Хариу](ans-6.qmd#h6-3-43){.ans-btn}
 
-[**6.3.44.**]{#p6-3-44} Харуул: **1)** төгсгөлгүй их дараалал бүр зааглагдаагүй; **2)** зааглагдаагүй дараалал бүр төгсгөлгүй их байх албагүй.
+[**6.3.44.**]{#p6-3-44} Харуул: **1)** төгсгөлгүй их дараалал бүр зааглагдаагүй; **2)** зааглагдаагүй дараалал бүр төгсгөлгүй их байх албагүй. [Хариу](ans-6.qmd#h6-3-44){.ans-btn}
 
-[**6.3.45.**]{#p6-3-45} Хязгаарыг ол (2) ба 3)-т эхлээд хязгаар оршин байхыг батал): **1)** $\lim\limits_{n\to\infty}x_n=2$ бол $\lim\limits_{n\to\infty}\dfrac{x_n^2-3x_n+2}{x_n-2}$; **2)** $x_n=\sqrt{6+x_{n-1}}$, $x_1=\sqrt6$ бол $\lim\limits_{n\to\infty}x_n$; **3)** $x_n=\dfrac{x_{n-1}^2-9}8$, $x_1=7$ бол $\lim\limits_{n\to\infty}x_n$.
+[**6.3.45.**]{#p6-3-45} Хязгаарыг ол (2) ба 3)-т эхлээд хязгаар оршин байхыг батал): **1)** $\lim\limits_{n\to\infty}x_n=2$ бол $\lim\limits_{n\to\infty}\dfrac{x_n^2-3x_n+2}{x_n-2}$; **2)** $x_n=\sqrt{6+x_{n-1}}$, $x_1=\sqrt6$ бол $\lim\limits_{n\to\infty}x_n$; **3)** $x_n=\dfrac{x_{n-1}^2-9}8$, $x_1=7$ бол $\lim\limits_{n\to\infty}x_n$. [Хариу](ans-6.qmd#h6-3-45){.ans-btn}
 
-[**6.3.46.**]{#p6-3-46} Хязгаарыг ол: **1)** $\lim\limits_{n\to\infty}\left(\dfrac1{1\cdot2}+\dfrac1{2\cdot3}+\cdots+\dfrac1{n(n+1)}\right)$; **2)** $\lim\limits_{n\to\infty}\left(\dfrac1{2\cdot4}+\dfrac1{4\cdot6}+\dfrac1{6\cdot8}+\cdots+\dfrac1{2n(2n+2)}\right)$.
+[**6.3.46.**]{#p6-3-46} Хязгаарыг ол: **1)** $\lim\limits_{n\to\infty}\left(\dfrac1{1\cdot2}+\dfrac1{2\cdot3}+\cdots+\dfrac1{n(n+1)}\right)$; **2)** $\lim\limits_{n\to\infty}\left(\dfrac1{2\cdot4}+\dfrac1{4\cdot6}+\dfrac1{6\cdot8}+\cdots+\dfrac1{2n(2n+2)}\right)$. [Хариу](ans-6.qmd#h6-3-46){.ans-btn}
 
-[**6.3.47.**]{#p6-3-47} $\{x_n\}$ төгсгөлгүй бага, $\{y_n\}$ ба $\{z_n\}$ төгсгөлгүй их дараалал байг. Дараах нь үргэлж үнэн үү: **1)** $\{x_n\cdot y_n\}$ төгсгөлгүй их дараалал; **2)** $\{x_n\cdot y_n\}$ төгсгөлгүй бага дараалал; **3)** $\{x_n\cdot y_n\}$ нийлдэг дараалал; **4)** $\{y_n\cdot z_n\}$ төгсгөлгүй их дараалал; **5)** $\{y_n+z_n\}$ сарнидаг дараалал?
+[**6.3.47.**]{#p6-3-47} $\{x_n\}$ төгсгөлгүй бага, $\{y_n\}$ ба $\{z_n\}$ төгсгөлгүй их дараалал байг. Дараах нь үргэлж үнэн үү: **1)** $\{x_n\cdot y_n\}$ төгсгөлгүй их дараалал; **2)** $\{x_n\cdot y_n\}$ төгсгөлгүй бага дараалал; **3)** $\{x_n\cdot y_n\}$ нийлдэг дараалал; **4)** $\{y_n\cdot z_n\}$ төгсгөлгүй их дараалал; **5)** $\{y_n+z_n\}$ сарнидаг дараалал? [Хариу](ans-6.qmd#h6-3-47){.ans-btn}
 
-[**6.3.48.**]{#p6-3-48} Дараах нөхцөлийг хангах нийлдэг $\{x_n\}$ ба $\{y_n\}$ дарааллын жишээ гарга: **1)** $x_n>y_n$ $\forall n$ боловч $\lim\limits_{n\to\infty}x_n=\lim\limits_{n\to\infty}y_n$; **2)** $x_n>100y_n>0$ $\forall n$ боловч $\lim\limits_{n\to\infty}x_n=\lim\limits_{n\to\infty}y_n$.
+[**6.3.48.**]{#p6-3-48} Дараах нөхцөлийг хангах нийлдэг $\{x_n\}$ ба $\{y_n\}$ дарааллын жишээ гарга: **1)** $x_n>y_n$ $\forall n$ боловч $\lim\limits_{n\to\infty}x_n=\lim\limits_{n\to\infty}y_n$; **2)** $x_n>100y_n>0$ $\forall n$ боловч $\lim\limits_{n\to\infty}x_n=\lim\limits_{n\to\infty}y_n$. [Хариу](ans-6.qmd#h6-3-48){.ans-btn}
 
-[**6.3.49.**]{#p6-3-49} Хязгаарыг ол: **1)** $\lim\limits_{n\to\infty}\left(1+\dfrac1n\right)^{n+k}$, энд $k\in\mathbb N$; **2)** $\lim\limits_{n\to\infty}\left(\dfrac n{1+n}\right)^n$.
+[**6.3.49.**]{#p6-3-49} Хязгаарыг ол: **1)** $\lim\limits_{n\to\infty}\left(1+\dfrac1n\right)^{n+k}$, энд $k\in\mathbb N$; **2)** $\lim\limits_{n\to\infty}\left(\dfrac n{1+n}\right)^n$. [Хариу](ans-6.qmd#h6-3-49){.ans-btn}
