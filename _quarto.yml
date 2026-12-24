@@ -219,6 +219,7 @@ book:
         - ans-18.qmd
         - ans-19.qmd
     - app.qmd
+    - glossary.qmd
 
 format:
   html:
@@ -228,6 +229,9 @@ format:
       dark: darkly
     css: custom.css
     toc: true
+    # Зүүн цэсэнд урт гарчиг багтахаар бага зэрэг өргөсгөв (анхны утга 250px)
+    grid:
+      sidebar-width: 290px
     # Эх номын дугаарлалтыг (1.1, Зураг 1.1.1, (1)) гараар бичсэн тул автомат дугаар хэрэглэхгүй
     number-sections: false
     code-copy: true
