@@ -1586,15 +1586,27 @@ x^2+2y^2+3z^2+xy-z-9=0
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr>
 <ol>
-<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 487-р хуудсанд 2)-ын сүүлийн мөрийн хаалтанд <span class="math inline">\(x^2-3y^2\)</span> гэж хэвлэжээ (<span class="math inline">\(-x^2-3y^2\)</span> байх ёстой). Үр дүн нь зөв.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 488-р хуудсанд хүртвэрийн <span class="math inline">\(2y^2\)</span>-ийг <span class="math inline">\(2y^4\)</span> гэж хэвлэжээ.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Дурын бодит <span class="math inline">\(t\)</span>-ийн хувьд <span class="math inline">\(e^t&gt;t\)</span> тул энэ тэгшитгэл (эх номын 492-р хуудас) бодит шийдгүй. Хариу нь зөвхөн дифференциалчлах дүрмийг хэлбэрийн төдий хэрэглэсэн үр дүн.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 493-р хуудсанд <span class="math inline">\(\frac{\partial^3u}{\partial x\partial y\partial z}\)</span> гэж хэвлэсэн боловч <span class="math inline">\(u\)</span> нь <span class="math inline">\(z\)</span>-ээс хамаарахгүй. Номын хариу <span class="math inline">\(-6(\cos x+\cos y)\)</span> нь <span class="math inline">\(\frac{\partial^6u}{\partial x^3\partial y^3}\)</span>-д харгалзана.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn1"><p>Эх номын 487-р хуудсанд 2)-ын сүүлийн мөрийн хаалтанд <span class="math inline">\(x^2-3y^2\)</span> гэж хэвлэжээ (<span class="math inline">\(-x^2-3y^2\)</span> байх ёстой). Үр дүн нь зөв.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Эх номын 488-р хуудсанд хүртвэрийн <span class="math inline">\(2y^2\)</span>-ийг <span class="math inline">\(2y^4\)</span> гэж хэвлэжээ.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Дурын бодит <span class="math inline">\(t\)</span>-ийн хувьд <span class="math inline">\(e^t&gt;t\)</span> тул энэ тэгшитгэл (эх номын 492-р хуудас) бодит шийдгүй. Хариу нь зөвхөн дифференциалчлах дүрмийг хэлбэрийн төдий хэрэглэсэн үр дүн.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Эх номын 493-р хуудсанд <span class="math inline">\(\frac{\partial^3u}{\partial x\partial y\partial z}\)</span> гэж хэвлэсэн боловч <span class="math inline">\(u\)</span> нь <span class="math inline">\(z\)</span>-ээс хамаарахгүй. Номын хариу <span class="math inline">\(-6(\cos x+\cos y)\)</span> нь <span class="math inline">\(\frac{\partial^6u}{\partial x^3\partial y^3}\)</span>-д харгалзана.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
 
 </main> <!-- /main -->
 <script>
+// Хуудасны доорх зүүлт тайлбарын дээр нэг гарчиг тавина («Зохиогчийн тайлбар.» гэж тэмдэглэснээс бусад нь орчуулагчийнх).
+document.addEventListener("DOMContentLoaded", function () {
+  const list = document.querySelector("section.footnotes > ol");
+  if (!list || !Array.from(list.children).some(function (li) {
+    return !li.textContent.trim().startsWith("Зохиогчийн тайлбар.");
+  })) return;
+  const title = document.createElement("p");
+  title.className = "footnotes-title";
+  title.textContent = "Орчуулагчийн тайлбар";
+  list.before(title);
+});
+
 // Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
@@ -1615,13 +1627,28 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  function problem(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");

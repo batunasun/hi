@@ -151,3 +151,6 @@ main h1 + section.level2 > h2 { margin-top: 1.2rem; }
 
 /* Зүүн цэс: хоёр мөр болсон урт нэрийн мөр хоорондын зай */
 #quarto-sidebar .sidebar-item .menu-text { line-height: 1.2; }
+
+/* Зүүлт тайлбарын нийтлэг гарчиг (xref-hover.html тавина) */
+.footnotes-title { font-weight: 700; margin: 0 0 .6em; }

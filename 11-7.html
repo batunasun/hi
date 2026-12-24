@@ -1319,7 +1319,7 @@ window.Quarto = {
 <p>Экстремумын цэгүүдийн орчинд <span class="math inline">\(f(x;y)\)</span> дифференциалчлагддаг функц бол экстремумыг (максимум эсвэл минимумыг) тодорхойлох асуудал зарим тохиолдолд хялбар шийдэгдэнэ.</p>
 <div id="t11-18" class="book-theorem">
 <p><strong>Теорем 11.18.</strong> (экстремумын зайлшгүй нөхцөл). <span class="math inline">\(f(x;y)\)</span> функц <span class="math inline">\((x_0;y_0)\)</span> цэгт дифференциалчлагддаг бөгөөд энэ цэгт экстремумтай бол дифференциал нь тэгтэй тэнцүү: <span class="math display">\[
-df(x_0;y_0)=0\iff\begin{cases}f'_x(x_0,\\ y_0)=0,\\ f'_y(x_0,\\ y_0)=0.\end{cases}
+df(x_0;y_0)=0\iff\begin{cases}f'_x(x_0;y_0)=0,\\ f'_y(x_0;y_0)=0.\end{cases}
 \]</span></p>
 </div>
 <div class="book-def">
@@ -1750,18 +1750,30 @@ F(x;y;\lambda)=-10xy^2+x^2+10x+1+\lambda\left(-\frac x7+\frac y2-1\right).
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr>
 <ol>
-<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 502-р хуудсанд <span class="math inline">\(x+0=1\)</span> гэж хэвлэжээ.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 502-р хуудсанд хоёр дахь гишүүнийг <span class="math inline">\(2y^2y\)</span> гэж хэвлэжээ. Номын хариу <span class="math inline">\(2y^2\)</span>-д харгалзана.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 504-р хуудсанд зүүн талыг <span class="math inline">\(\cos x-\cos y\)</span> гэж хэвлэжээ. Баруун талтай тэнцүү нь <span class="math inline">\(\cos y-\cos x\)</span>. Үр дүнд нөлөөлөхгүй.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 505–506-р хуудсанд: 1) <span class="math inline">\(z'_y\)</span>-ийн хүртвэрийг <span class="math inline">\(4y\)</span>-ийн оронд <span class="math inline">\(y\)</span> гэж бичсэнээс <span class="math inline">\(C=\frac12\)</span> гарчээ (зөв нь <span class="math inline">\(C=2\)</span>; дүгнэлт өөрчлөгдөхгүй), <span class="math inline">\(z''_{y^2}\)</span>-ийн хүртвэрт <span class="math inline">\(z'_y\)</span> үржигдэхүүн орхигджээ; 2) <span class="math inline">\((0;0)\)</span> цэгт <span class="math inline">\(f'_z=0\)</span> тул уг цэгийг судлахгүй гэсэн нь буруу: <span class="math inline">\(f'_z(0;0;0)=1\)</span>. Энэ цэгийн тайлбарыг засаж бичив.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn5"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 508-р хуудсанд координатуудыг бүдүүвч дугуйлж (<span class="math inline">\(-1{,}75;1{,}5\)</span> ба <span class="math inline">\(-6{,}65;0{,}1\)</span>), <span class="math inline">\(z(M_1)\approx-25{,}935\)</span>, <span class="math inline">\(z(M_2)\approx-22{,}9\)</span>, <span class="math inline">\(z(C)=20\)</span> гэж хэвлэсэн нь буруу. Эцсийн дүгнэлт зөв.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn6"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 509-р хуудсанд 6-р мөрийн сүүлчийн тоог 0,001 гэж хэвлэжээ (<span class="math inline">\(0{,}01^2=0{,}0001\)</span>).<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn7"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 510-р хуудсанд хоёр дахь <span class="math inline">\(x\)</span>-ийг 0,1 гэж хэвлэсэн нь 1,0-ийн үсгийн алдаа бололтой: <span class="math inline">\(x\)</span> өсөх дарааллаар бичигдсэн бөгөөд номын хариу ч 1,0-д ойр.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn1"><p>Эх номын 502-р хуудсанд <span class="math inline">\(x+0=1\)</span> гэж хэвлэжээ.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Эх номын 502-р хуудсанд хоёр дахь гишүүнийг <span class="math inline">\(2y^2y\)</span> гэж хэвлэжээ. Номын хариу <span class="math inline">\(2y^2\)</span>-д харгалзана.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Эх номын 504-р хуудсанд зүүн талыг <span class="math inline">\(\cos x-\cos y\)</span> гэж хэвлэжээ. Баруун талтай тэнцүү нь <span class="math inline">\(\cos y-\cos x\)</span>. Үр дүнд нөлөөлөхгүй.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Эх номын 505–506-р хуудсанд: 1) <span class="math inline">\(z'_y\)</span>-ийн хүртвэрийг <span class="math inline">\(4y\)</span>-ийн оронд <span class="math inline">\(y\)</span> гэж бичсэнээс <span class="math inline">\(C=\frac12\)</span> гарчээ (зөв нь <span class="math inline">\(C=2\)</span>; дүгнэлт өөрчлөгдөхгүй), <span class="math inline">\(z''_{y^2}\)</span>-ийн хүртвэрт <span class="math inline">\(z'_y\)</span> үржигдэхүүн орхигджээ; 2) <span class="math inline">\((0;0)\)</span> цэгт <span class="math inline">\(f'_z=0\)</span> тул уг цэгийг судлахгүй гэсэн нь буруу: <span class="math inline">\(f'_z(0;0;0)=1\)</span>. Энэ цэгийн тайлбарыг засаж бичив.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Эх номын 508-р хуудсанд координатуудыг бүдүүвч дугуйлж (<span class="math inline">\(-1{,}75;1{,}5\)</span> ба <span class="math inline">\(-6{,}65;0{,}1\)</span>), <span class="math inline">\(z(M_1)\approx-25{,}935\)</span>, <span class="math inline">\(z(M_2)\approx-22{,}9\)</span>, <span class="math inline">\(z(C)=20\)</span> гэж хэвлэсэн нь буруу. Эцсийн дүгнэлт зөв.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Эх номын 509-р хуудсанд 6-р мөрийн сүүлчийн тоог 0,001 гэж хэвлэжээ (<span class="math inline">\(0{,}01^2=0{,}0001\)</span>).<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>Эх номын 510-р хуудсанд хоёр дахь <span class="math inline">\(x\)</span>-ийг 0,1 гэж хэвлэсэн нь 1,0-ийн үсгийн алдаа бололтой: <span class="math inline">\(x\)</span> өсөх дарааллаар бичигдсэн бөгөөд номын хариу ч 1,0-д ойр.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
 
 </main> <!-- /main -->
 <script>
+// Хуудасны доорх зүүлт тайлбарын дээр нэг гарчиг тавина («Зохиогчийн тайлбар.» гэж тэмдэглэснээс бусад нь орчуулагчийнх).
+document.addEventListener("DOMContentLoaded", function () {
+  const list = document.querySelector("section.footnotes > ol");
+  if (!list || !Array.from(list.children).some(function (li) {
+    return !li.textContent.trim().startsWith("Зохиогчийн тайлбар.");
+  })) return;
+  const title = document.createElement("p");
+  title.className = "footnotes-title";
+  title.textContent = "Орчуулагчийн тайлбар";
+  list.before(title);
+});
+
 // Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
@@ -1782,13 +1794,28 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  function problem(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");

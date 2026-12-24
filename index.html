@@ -1328,7 +1328,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container callout-body">
 <p>Энэхүү цахим ном нь К. Н. Лунгу, Д. Т. Письменный, С. Н. Федин, Ю. А. Шевченко болон бусад зохиогчийн <em>Сборник задач по высшей математике</em> номын хоёр ботийн (1-р курс, 2-р курс) монгол орчуулга юм.</p>
-<p>Хоёр ботийг нэгтгэн цахим ном болгон бэлтгэж, бүлгүүдийг 1-ээс 19 хүртэл үргэлжлүүлэн дугаарлав. 1–11-р бүлэг нь 1-р боть, 12–19-р бүлэг нь 2-р ботийн 1–8-р бүлэг болно. Жишээлбэл, 2-р ботийн 1.1.5 бодлого энд 12.1.5 дугаартай. Хэсэг, бодлого, томьёоны дотоод дугаарыг эх номын дагуу үлдээсэн. Эх номын хэвлэлийн алдааг засаж, засвар бүрийг «Орчуулагчийн тайлбар» зүүлтээр тэмдэглэв.</p>
+<p>Хоёр ботийг нэгтгэн цахим ном болгон бэлтгэж, бүлгүүдийг 1-ээс 19 хүртэл үргэлжлүүлэн дугаарлав. 1–11-р бүлэг нь 1-р боть, 12–19-р бүлэг нь 2-р ботийн 1–8-р бүлэг болно. Жишээлбэл, 2-р ботийн 1.1.5 бодлого энд 12.1.5 дугаартай. Хэсэг, бодлого, томьёоны дотоод дугаарыг эх номын дагуу үлдээсэн. Эх номын хэвлэлийн алдааг засаж, засвар бүрийг хуудасны доорх «Орчуулагчийн тайлбар» хэсэгт тайлбарлав. Эх номын зохиогчдын өөрсдийнх нь зүүлтийг «Зохиогчийн тайлбар» гэж тэмдэглэсэн.</p>
 <details class="src-book">
 <summary>
 Эх ном
@@ -1454,6 +1454,18 @@ window.Quarto = {
 
 </main> <!-- /main -->
 <script>
+// Хуудасны доорх зүүлт тайлбарын дээр нэг гарчиг тавина («Зохиогчийн тайлбар.» гэж тэмдэглэснээс бусад нь орчуулагчийнх).
+document.addEventListener("DOMContentLoaded", function () {
+  const list = document.querySelector("section.footnotes > ol");
+  if (!list || !Array.from(list.children).some(function (li) {
+    return !li.textContent.trim().startsWith("Зохиогчийн тайлбар.");
+  })) return;
+  const title = document.createElement("p");
+  title.className = "footnotes-title";
+  title.textContent = "Орчуулагчийн тайлбар";
+  list.before(title);
+});
+
 // Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
@@ -1474,13 +1486,28 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  function problem(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");

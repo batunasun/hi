@@ -1540,15 +1540,27 @@ P(x)=2+7(x-1)+8(x-1)^2+3(x-1)^3+(x-1)^4.
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr>
 <ol>
-<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 308-р хуудсанд <span class="math inline">\(g(x)\)</span>-ийн хязгаарыг <span class="math inline">\(x\to0\)</span> үед гэж хэвлэжээ.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 312-р хуудсанд эцсийн томьёоны зүүн талд <span class="math inline">\(P(1)\)</span> гэж, өмнө нь нэмэгдэхүүний ерөнхий хэлбэрт <span class="math inline">\((x-x_0)^k\)</span>-ийн <span class="math inline">\(k\)</span> зэргийг орхиж хэвлэжээ.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 315-р хуудсанд <span class="math inline">\(x\in\mathbb R\)</span> гэсэн; <span class="math inline">\(x=0\)</span> үед тэнцэтгэл биелнэ.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 315-р хуудсанд зүүн талыг <span class="math inline">\(n(a-b)a^{n-1}\)</span> гэж хэвлэжээ; тэр нь сөрөг тоо тул тэнцэтгэл биш илэрхий болох байсан.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn1"><p>Эх номын 308-р хуудсанд <span class="math inline">\(g(x)\)</span>-ийн хязгаарыг <span class="math inline">\(x\to0\)</span> үед гэж хэвлэжээ.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Эх номын 312-р хуудсанд эцсийн томьёоны зүүн талд <span class="math inline">\(P(1)\)</span> гэж, өмнө нь нэмэгдэхүүний ерөнхий хэлбэрт <span class="math inline">\((x-x_0)^k\)</span>-ийн <span class="math inline">\(k\)</span> зэргийг орхиж хэвлэжээ.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Эх номын 315-р хуудсанд <span class="math inline">\(x\in\mathbb R\)</span> гэсэн; <span class="math inline">\(x=0\)</span> үед тэнцэтгэл биелнэ.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Эх номын 315-р хуудсанд зүүн талыг <span class="math inline">\(n(a-b)a^{n-1}\)</span> гэж хэвлэжээ; тэр нь сөрөг тоо тул тэнцэтгэл биш илэрхий болох байсан.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
 
 </main> <!-- /main -->
 <script>
+// Хуудасны доорх зүүлт тайлбарын дээр нэг гарчиг тавина («Зохиогчийн тайлбар.» гэж тэмдэглэснээс бусад нь орчуулагчийнх).
+document.addEventListener("DOMContentLoaded", function () {
+  const list = document.querySelector("section.footnotes > ol");
+  if (!list || !Array.from(list.children).some(function (li) {
+    return !li.textContent.trim().startsWith("Зохиогчийн тайлбар.");
+  })) return;
+  const title = document.createElement("p");
+  title.className = "footnotes-title";
+  title.textContent = "Орчуулагчийн тайлбар";
+  list.before(title);
+});
+
 // Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
@@ -1569,13 +1581,28 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  function problem(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");

@@ -1548,15 +1548,27 @@ f''(x)=\frac{8x(12+x^2)}{(4-x^2)^3}.
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr>
 <ol>
-<li id="fn1"><p>Үүнд <span class="math inline">\(a=-\infty\)</span>, <span class="math inline">\(b=+\infty\)</span> тохиолдол ч хамаарна.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn2"><p>Энд өгсөн асимптотын ойлгомжтой дүрслэл нь ерөнхийдөө математикийн нарийн тодорхойлолт биш юм.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 320-р хуудсанд функцийг <span class="math inline">\(f(x)=x^3-6x^2+5\)</span>, уламжлалыг <span class="math inline">\(f'(x)=3x^2-12x=3(x-2)(x+2)\)</span> гэж хэвлэжээ. Бодолтын үлдсэн хэсэг ба хариу нь <span class="math inline">\(x^3-12x+5\)</span> функцэд тохирно. (<span class="math inline">\(x^3-6x^2+5\)</span>-ын хувьд <span class="math inline">\(f'(x)=3x(x-4)\)</span>: функц <span class="math inline">\((-\infty;0)\)</span>, <span class="math inline">\((4;+\infty)\)</span> дээр өсөж, <span class="math inline">\((0;4)\)</span> дээр буурна.)<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 322-р хуудсанд <span class="math inline">\(\dfrac{x^2}{x-1}-x\)</span> ялгаврыг <span class="math inline">\(\dfrac1{x-1}\)</span> гэж бодож, <span class="math inline">\(b=0\)</span> ба <span class="math inline">\(y=x\)</span> асимптот гаргажээ. Үнэндээ <span class="math inline">\(\dfrac{x^2}{x-1}-x=\dfrac x{x-1}\to1\)</span> тул асимптот нь <span class="math inline">\(y=x+1\)</span>.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn1"><p><strong>Зохиогчийн тайлбар.</strong> Үүнд <span class="math inline">\(a=-\infty\)</span>, <span class="math inline">\(b=+\infty\)</span> тохиолдол ч хамаарна.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><strong>Зохиогчийн тайлбар.</strong> Энд өгсөн асимптотын ойлгомжтой дүрслэл нь ерөнхийдөө математикийн нарийн тодорхойлолт биш юм.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Эх номын 320-р хуудсанд функцийг <span class="math inline">\(f(x)=x^3-6x^2+5\)</span>, уламжлалыг <span class="math inline">\(f'(x)=3x^2-12x=3(x-2)(x+2)\)</span> гэж хэвлэжээ. Бодолтын үлдсэн хэсэг ба хариу нь <span class="math inline">\(x^3-12x+5\)</span> функцэд тохирно. (<span class="math inline">\(x^3-6x^2+5\)</span>-ын хувьд <span class="math inline">\(f'(x)=3x(x-4)\)</span>: функц <span class="math inline">\((-\infty;0)\)</span>, <span class="math inline">\((4;+\infty)\)</span> дээр өсөж, <span class="math inline">\((0;4)\)</span> дээр буурна.)<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Эх номын 322-р хуудсанд <span class="math inline">\(\dfrac{x^2}{x-1}-x\)</span> ялгаврыг <span class="math inline">\(\dfrac1{x-1}\)</span> гэж бодож, <span class="math inline">\(b=0\)</span> ба <span class="math inline">\(y=x\)</span> асимптот гаргажээ. Үнэндээ <span class="math inline">\(\dfrac{x^2}{x-1}-x=\dfrac x{x-1}\to1\)</span> тул асимптот нь <span class="math inline">\(y=x+1\)</span>.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
 
 </main> <!-- /main -->
 <script>
+// Хуудасны доорх зүүлт тайлбарын дээр нэг гарчиг тавина («Зохиогчийн тайлбар.» гэж тэмдэглэснээс бусад нь орчуулагчийнх).
+document.addEventListener("DOMContentLoaded", function () {
+  const list = document.querySelector("section.footnotes > ol");
+  if (!list || !Array.from(list.children).some(function (li) {
+    return !li.textContent.trim().startsWith("Зохиогчийн тайлбар.");
+  })) return;
+  const title = document.createElement("p");
+  title.className = "footnotes-title";
+  title.textContent = "Орчуулагчийн тайлбар";
+  list.before(title);
+});
+
 // Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
@@ -1577,13 +1589,28 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  function problem(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");

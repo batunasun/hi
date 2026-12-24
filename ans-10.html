@@ -1356,16 +1356,28 @@ window.Quarto = {
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr>
 <ol>
-<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 565-р хуудсанд а)-ийн алгебр хэлбэрийг <span class="math inline">\(-5\)</span> гэж хэвлэжээ.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 565-р хуудсанд а)-ийн аргументыг <span class="math inline">\(-\operatorname{arctg}\frac43\)</span> гэж хэвлэжээ. <span class="math inline">\(x&lt;0\)</span>, <span class="math inline">\(y&gt;0\)</span> тул <span class="math inline">\(\pi\)</span>-г нэмэх ёстой.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 566-р хуудсанд а)-г <span class="math inline">\(x=\frac32\)</span>; <span class="math inline">\(y=\frac32\)</span> гэж хэвлэжээ. Энэ хос зөвхөн эхний тэгшитгэлийг хангана (хоёр дахийн зүүн тал 9 болно). Системийн цорын ганц шийд нь б) тул бодит шийд байхгүй.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 566-р хуудсанд б)-гийн илтгэгчийг <span class="math inline">\(-\frac\pi9+\frac23\pi k\)</span> гэж хэвлэсэн нь куб язгуурт харгалзана.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn5"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 566-р хуудсанд <span class="math inline">\(z=\sqrt3\)</span> гэж хэвлэсэн нь хамгийн их аргументтай тоо (<span class="math inline">\(\arg z=0\)</span>). Хамгийн бага аргумент нь <span class="math inline">\(-\frac\pi3\)</span>.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn1"><p>Эх номын 565-р хуудсанд а)-ийн алгебр хэлбэрийг <span class="math inline">\(-5\)</span> гэж хэвлэжээ.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Эх номын 565-р хуудсанд а)-ийн аргументыг <span class="math inline">\(-\operatorname{arctg}\frac43\)</span> гэж хэвлэжээ. <span class="math inline">\(x&lt;0\)</span>, <span class="math inline">\(y&gt;0\)</span> тул <span class="math inline">\(\pi\)</span>-г нэмэх ёстой.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Эх номын 566-р хуудсанд а)-г <span class="math inline">\(x=\frac32\)</span>; <span class="math inline">\(y=\frac32\)</span> гэж хэвлэжээ. Энэ хос зөвхөн эхний тэгшитгэлийг хангана (хоёр дахийн зүүн тал 9 болно). Системийн цорын ганц шийд нь б) тул бодит шийд байхгүй.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Эх номын 566-р хуудсанд б)-гийн илтгэгчийг <span class="math inline">\(-\frac\pi9+\frac23\pi k\)</span> гэж хэвлэсэн нь куб язгуурт харгалзана.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Эх номын 566-р хуудсанд <span class="math inline">\(z=\sqrt3\)</span> гэж хэвлэсэн нь хамгийн их аргументтай тоо (<span class="math inline">\(\arg z=0\)</span>). Хамгийн бага аргумент нь <span class="math inline">\(-\frac\pi3\)</span>.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
 
 </main> <!-- /main -->
 <script>
+// Хуудасны доорх зүүлт тайлбарын дээр нэг гарчиг тавина («Зохиогчийн тайлбар.» гэж тэмдэглэснээс бусад нь орчуулагчийнх).
+document.addEventListener("DOMContentLoaded", function () {
+  const list = document.querySelector("section.footnotes > ol");
+  if (!list || !Array.from(list.children).some(function (li) {
+    return !li.textContent.trim().startsWith("Зохиогчийн тайлбар.");
+  })) return;
+  const title = document.createElement("p");
+  title.className = "footnotes-title";
+  title.textContent = "Орчуулагчийн тайлбар";
+  list.before(title);
+});
+
 // Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
@@ -1386,13 +1398,28 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  function problem(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");

@@ -1636,16 +1636,28 @@ z'_y=-\frac{3x^2+2yz^2+1}{3z^2+x+2y^2z}.
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr>
 <ol>
-<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 475-р хуудсанд илтгэгч дэх <span class="math inline">\(a^2\)</span>-ийг <span class="math inline">\(a\)</span> гэж хэвлэжээ. Хариу өөрчлөгдөхгүй.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 482-р хуудсанд «координатын хавтгайнууд дээр» гэжээ. Хариунаас үзвэл координатын тэнхлэгүүдийн тухай юм.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 483-р хуудсанд гурав дахь гишүүнийг <span class="math inline">\(-6y^2\)</span> гэж хэвлэсэн боловч номын хариу <span class="math inline">\(-6x^2y^2\)</span> гишүүнтэй тэгшитгэлд харгалзана.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 483-р хуудсанд сүүлийн гишүүдийг <span class="math inline">\(+2x+6\)</span> гэж хэвлэсэн боловч <span class="math inline">\((1;2)\)</span> цэг тэр тэгшитгэлийг хангахгүй. <span class="math inline">\(+2y+4\)</span> үед <span class="math inline">\((1;2)\)</span> шийд болж, номын хариунд заасан бүх язгуур (<span class="math inline">\(x=1\)</span> үед <span class="math inline">\(y=2\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(y=2\)</span> үед <span class="math inline">\(x=1\)</span>, <span class="math inline">\(x=20\)</span>) гарна.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn5"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 485-р хуудсанд эхний нөхцөлийг «<span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span> бол» гэж хэвлэжээ.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn1"><p>Эх номын 475-р хуудсанд илтгэгч дэх <span class="math inline">\(a^2\)</span>-ийг <span class="math inline">\(a\)</span> гэж хэвлэжээ. Хариу өөрчлөгдөхгүй.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Эх номын 482-р хуудсанд «координатын хавтгайнууд дээр» гэжээ. Хариунаас үзвэл координатын тэнхлэгүүдийн тухай юм.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Эх номын 483-р хуудсанд гурав дахь гишүүнийг <span class="math inline">\(-6y^2\)</span> гэж хэвлэсэн боловч номын хариу <span class="math inline">\(-6x^2y^2\)</span> гишүүнтэй тэгшитгэлд харгалзана.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Эх номын 483-р хуудсанд сүүлийн гишүүдийг <span class="math inline">\(+2x+6\)</span> гэж хэвлэсэн боловч <span class="math inline">\((1;2)\)</span> цэг тэр тэгшитгэлийг хангахгүй. <span class="math inline">\(+2y+4\)</span> үед <span class="math inline">\((1;2)\)</span> шийд болж, номын хариунд заасан бүх язгуур (<span class="math inline">\(x=1\)</span> үед <span class="math inline">\(y=2\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(y=2\)</span> үед <span class="math inline">\(x=1\)</span>, <span class="math inline">\(x=20\)</span>) гарна.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Эх номын 485-р хуудсанд эхний нөхцөлийг «<span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span> бол» гэж хэвлэжээ.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
 
 </main> <!-- /main -->
 <script>
+// Хуудасны доорх зүүлт тайлбарын дээр нэг гарчиг тавина («Зохиогчийн тайлбар.» гэж тэмдэглэснээс бусад нь орчуулагчийнх).
+document.addEventListener("DOMContentLoaded", function () {
+  const list = document.querySelector("section.footnotes > ol");
+  if (!list || !Array.from(list.children).some(function (li) {
+    return !li.textContent.trim().startsWith("Зохиогчийн тайлбар.");
+  })) return;
+  const title = document.createElement("p");
+  title.className = "footnotes-title";
+  title.textContent = "Орчуулагчийн тайлбар";
+  list.before(title);
+});
+
 // Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
@@ -1666,13 +1678,28 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
+  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  function problem(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
   function preview(doc, id) {
     let el = doc.getElementById(id);
     if (!el) return null;
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    box.appendChild(document.importNode(el, true));
+    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
