@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1350,9 +1355,9 @@ window.Quarto = {
 </div>
 <p><strong>Бодолт.</strong> <span class="math inline">\(S=S_{\text{трап}}=\dfrac12(x+y)h\)</span> (зураг 121), харин <span class="math inline">\(\triangle FCB\)</span>-ээс <span class="math inline">\(h^2=z^2-BF^2\)</span>, энд <span class="math inline">\(BF=AE=\dfrac12(x-y)\)</span>. Олох функц <span class="math inline">\(S=\dfrac12(x+y)\sqrt{z^2-\dfrac14(x-y)^2}\)</span> хэлбэртэй. Энэ нь <span class="math inline">\(0\le x-y\le2z\)</span> тодорхойлогдох мужтай, <span class="math inline">\(x;y;z\)</span> гурван хувьсагчийн функц байна.</p>
 </div>
-<p><span id="p11-1-3"><strong>11.1.3.</strong></span> Гурвалжны хагас периметр <span class="math inline">\(p\)</span> мэдэгдэж байгаа бол талбайг нь хоёр талынх нь урт <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span>-ийн функц болгон илэрхийл.</p>
-<p><span id="p11-1-4"><strong>11.1.4.</strong></span> <span class="math inline">\(R\)</span> радиустай бөмбөлөгт тэгш өнцөгт суурьтай пирамид багтсан ба пирамидын орой нь тэгш өнцөгтийн диагоналиудын огтлолцлын цэгт проекцлогдоно. Пирамидын <span class="math inline">\(V\)</span> эзлэхүүнийг суурийн талууд <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн функц болгон илэрхийл. Энэ функц нэг утгатай юу, үгүй юу? Функцийн тодорхойлогдох мужийг ол.</p>
-<p><span id="p11-1-5"><strong>11.1.5.</strong></span> Конусын <span class="math inline">\(V\)</span> эзлэхүүнийг байгуулагч <span class="math inline">\(l\)</span> ба өндөр <span class="math inline">\(h\)</span>-ийн функц болгон илэрхийл. Энэ функцийн тодорхойлогдох мужийг заа.</p>
+<p><span id="p11-1-3"><strong>11.1.3.</strong></span> Гурвалжны хагас периметр <span class="math inline">\(p\)</span> мэдэгдэж байгаа бол талбайг нь хоёр талынх нь урт <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span>-ийн функц болгон илэрхийл. <a href="./ans-11.html#h11-1-3" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-4"><strong>11.1.4.</strong></span> <span class="math inline">\(R\)</span> радиустай бөмбөлөгт тэгш өнцөгт суурьтай пирамид багтсан ба пирамидын орой нь тэгш өнцөгтийн диагоналиудын огтлолцлын цэгт проекцлогдоно. Пирамидын <span class="math inline">\(V\)</span> эзлэхүүнийг суурийн талууд <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн функц болгон илэрхийл. Энэ функц нэг утгатай юу, үгүй юу? Функцийн тодорхойлогдох мужийг ол. <a href="./ans-11.html#h11-1-4" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-5"><strong>11.1.5.</strong></span> Конусын <span class="math inline">\(V\)</span> эзлэхүүнийг байгуулагч <span class="math inline">\(l\)</span> ба өндөр <span class="math inline">\(h\)</span>-ийн функц болгон илэрхийл. Энэ функцийн тодорхойлогдох мужийг заа. <a href="./ans-11.html#h11-1-5" class="ans-btn">Хариу</a></p>
 <div id="p11-1-6" class="book-example">
 <p><strong>11.1.6.</strong> <span class="math inline">\(f(x;y)=\dfrac{(x+y)^2}{2xy}\)</span> өгөгдөв. Ол: <strong>а)</strong> <span class="math inline">\(f(2;3)\)</span>; <strong>б)</strong> <span class="math inline">\(f\left(1;\dfrac yx\right)\)</span>; <strong>в)</strong> <span class="math inline">\(f(x;-x)\)</span>; <strong>г)</strong> <span class="math inline">\(f(0;y)\)</span>; <strong>д)</strong> <span class="math inline">\(f\left(\dfrac1x;\dfrac1y\right)\)</span>.</p>
 <p><strong>Бодолт.</strong> <strong>а)</strong> <span class="math inline">\(f(2;3)\)</span>-ийг олохын тулд <span class="math inline">\(f(x;y)\)</span>-ийн илэрхийлэлд <span class="math inline">\(x=2\)</span>, <span class="math inline">\(y=3\)</span> гэж орлуулан <span class="math inline">\(f\)</span>-д заасан үйлдлүүдийг гүйцэтгэнэ: <span class="math inline">\(f(2;3)=\dfrac{(2+3)^2}{2\cdot2\cdot3}=\dfrac{25}{12}\)</span>.</p>
@@ -1361,8 +1366,8 @@ window.Quarto = {
 <p><strong>г)</strong> <span class="math inline">\(f(0;y)=\dfrac{(0+y)^2}{2\cdot0\cdot y}\)</span> — оршин байхгүй.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
 <p><strong>д)</strong> <span class="math inline">\(f\left(\dfrac1x;\dfrac1y\right)=\dfrac{\left(\frac1x+\frac1y\right)^2}{2\cdot\frac1x\cdot\frac1y}=\dfrac{(x+y)^2}{2xy}=f(x;y)\)</span>.</p>
 </div>
-<p><span id="p11-1-7"><strong>11.1.7.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{x^2-y^2}{2xy}\)</span> функцийн хувьд ол: <strong>а)</strong> <span class="math inline">\(f\left(\dfrac1x;\dfrac1y\right)\)</span>; <strong>б)</strong> <span class="math inline">\(f(-x;-y)\)</span>; <strong>в)</strong> <span class="math inline">\(f(y;x)\)</span>; <strong>г)</strong> <span class="math inline">\(\dfrac1{f(x;y)}\)</span>.</p>
-<p><span id="p11-1-8"><strong>11.1.8.</strong></span> <span class="math inline">\(f(x;y)=xy+\dfrac xy\)</span> функцийн хувьд ол: <strong>а)</strong> <span class="math inline">\(f(1;-1)\)</span>; <strong>б)</strong> <span class="math inline">\(f\left(\dfrac12;3\right)\)</span>; <strong>в)</strong> <span class="math inline">\(f(y;x)\)</span>; <strong>г)</strong> <span class="math inline">\(f\left(1;\dfrac yx\right)\)</span>; <strong>д)</strong> <span class="math inline">\(f\left(\dfrac xy;\dfrac yx\right)\)</span>; <strong>е)</strong> <span class="math inline">\(f(x-y;x+y)\)</span>.</p>
+<p><span id="p11-1-7"><strong>11.1.7.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{x^2-y^2}{2xy}\)</span> функцийн хувьд ол: <strong>а)</strong> <span class="math inline">\(f\left(\dfrac1x;\dfrac1y\right)\)</span>; <strong>б)</strong> <span class="math inline">\(f(-x;-y)\)</span>; <strong>в)</strong> <span class="math inline">\(f(y;x)\)</span>; <strong>г)</strong> <span class="math inline">\(\dfrac1{f(x;y)}\)</span>. <a href="./ans-11.html#h11-1-7" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-8"><strong>11.1.8.</strong></span> <span class="math inline">\(f(x;y)=xy+\dfrac xy\)</span> функцийн хувьд ол: <strong>а)</strong> <span class="math inline">\(f(1;-1)\)</span>; <strong>б)</strong> <span class="math inline">\(f\left(\dfrac12;3\right)\)</span>; <strong>в)</strong> <span class="math inline">\(f(y;x)\)</span>; <strong>г)</strong> <span class="math inline">\(f\left(1;\dfrac yx\right)\)</span>; <strong>д)</strong> <span class="math inline">\(f\left(\dfrac xy;\dfrac yx\right)\)</span>; <strong>е)</strong> <span class="math inline">\(f(x-y;x+y)\)</span>. <a href="./ans-11.html#h11-1-8" class="ans-btn">Хариу</a></p>
 <div id="p11-1-9" class="book-example">
 <p><strong>11.1.9.</strong> <span class="math inline">\(f(x+y;x-y)=(x+y)^2y^2\)</span> бол <span class="math inline">\(f(x;y)\)</span>-ийг ол.</p>
 <p><strong>Бодолт.</strong> Дараах тэмдэглэгээг оруулъя: <span class="math display">\[
@@ -1373,9 +1378,9 @@ window.Quarto = {
 \]</span></p>
 <p><span class="math inline">\(f(u;v)=u^2\dfrac{(u-v)^2}4\)</span>-өөс <span class="math inline">\(f(x;y)=x^2\dfrac{(x-y)^2}4\)</span> гэж мөрдөнө.</p>
 </div>
-<p><span id="p11-1-10"><strong>11.1.10.</strong></span> <span class="math inline">\(f\left(\dfrac yx\right)=\dfrac{\sqrt{x^2+y^2}}x\)</span> (<span class="math inline">\(x&gt;0\)</span>) бол <span class="math inline">\(f(x)\)</span>-ийг ол.</p>
-<p><span id="p11-1-11"><strong>11.1.11.</strong></span> <span class="math inline">\(f\left(x+y;\dfrac yx\right)=x^2-y^2\)</span> бол <span class="math inline">\(f(x;y)\)</span>-ийг ол.</p>
-<p><span id="p11-1-12"><strong>11.1.12.</strong></span> <span class="math inline">\(z=x+y+f(x-y)\)</span> байг. <span class="math inline">\(y=0\)</span> үед <span class="math inline">\(z=x^2\)</span> гэж мэдэгдэж байгаа бол <span class="math inline">\(f\)</span> ба <span class="math inline">\(z\)</span>-ийн хэлбэрийг тодорхойл.</p>
+<p><span id="p11-1-10"><strong>11.1.10.</strong></span> <span class="math inline">\(f\left(\dfrac yx\right)=\dfrac{\sqrt{x^2+y^2}}x\)</span> (<span class="math inline">\(x&gt;0\)</span>) бол <span class="math inline">\(f(x)\)</span>-ийг ол. <a href="./ans-11.html#h11-1-10" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-11"><strong>11.1.11.</strong></span> <span class="math inline">\(f\left(x+y;\dfrac yx\right)=x^2-y^2\)</span> бол <span class="math inline">\(f(x;y)\)</span>-ийг ол. <a href="./ans-11.html#h11-1-11" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-12"><strong>11.1.12.</strong></span> <span class="math inline">\(z=x+y+f(x-y)\)</span> байг. <span class="math inline">\(y=0\)</span> үед <span class="math inline">\(z=x^2\)</span> гэж мэдэгдэж байгаа бол <span class="math inline">\(f\)</span> ба <span class="math inline">\(z\)</span>-ийн хэлбэрийг тодорхойл. <a href="./ans-11.html#h11-1-12" class="ans-btn">Хариу</a></p>
 <div id="p11-1-13" class="book-example">
 <p><strong>11.1.13.</strong> <span class="math inline">\(z=\sqrt{R^2-x^2-y^2}\)</span> функцийн тодорхойлогдох муж ба утгын олонлогийг ол. Энэ функцийн график ба <span class="math inline">\(z=c\)</span> түвшний шугамуудыг байгуул.</p>
 <div class="book-figure">
@@ -1402,11 +1407,11 @@ window.Quarto = {
 <p>Зураг 124</p>
 </div>
 <p><em>Дараах функцийн тодорхойлогдох мужийг олж дүрсэл:</em></p>
-<p><span id="p11-1-15"><strong>11.1.15.</strong></span> <span class="math inline">\(z=\sqrt{y\sin x}\)</span>.</p>
-<p><span id="p11-1-16"><strong>11.1.16.</strong></span> <span class="math inline">\(z=\sqrt{1+\sqrt{-(x+y)^2}}\)</span>.</p>
-<p><span id="p11-1-17"><strong>11.1.17.</strong></span> <span class="math inline">\(z=x+\arccos y\)</span>.</p>
-<p><span id="p11-1-18"><strong>11.1.18.</strong></span> <span class="math inline">\(z=\dfrac1{\sqrt{y-\sqrt x}}\)</span>.</p>
-<p><span id="p11-1-19"><strong>11.1.19.</strong></span> <span class="math inline">\(z=\sqrt{x^2-4}+\sqrt{4-y^2}\)</span>.</p>
+<p><span id="p11-1-15"><strong>11.1.15.</strong></span> <span class="math inline">\(z=\sqrt{y\sin x}\)</span>. <a href="./ans-11.html#h11-1-15" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-16"><strong>11.1.16.</strong></span> <span class="math inline">\(z=\sqrt{1+\sqrt{-(x+y)^2}}\)</span>. <a href="./ans-11.html#h11-1-16" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-17"><strong>11.1.17.</strong></span> <span class="math inline">\(z=x+\arccos y\)</span>. <a href="./ans-11.html#h11-1-17" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-18"><strong>11.1.18.</strong></span> <span class="math inline">\(z=\dfrac1{\sqrt{y-\sqrt x}}\)</span>. <a href="./ans-11.html#h11-1-18" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-19"><strong>11.1.19.</strong></span> <span class="math inline">\(z=\sqrt{x^2-4}+\sqrt{4-y^2}\)</span>. <a href="./ans-11.html#h11-1-19" class="ans-btn">Хариу</a></p>
 <div id="p11-1-20" class="book-example">
 <p><strong>11.1.20.</strong> <span class="math inline">\(u(x;y;z)=\arccos\dfrac x2+\arcsin\dfrac y2+\operatorname{arctg} z\)</span> функцийн тодорхойлогдох мужийг ол.</p>
 <div class="book-figure">
@@ -1420,61 +1425,61 @@ window.Quarto = {
 <p><strong>Бодолт.</strong> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}\le1\)</span> тэнцэтгэл биш эллипсоидын битүү дотор хэсгийг тодорхойлно.</p>
 </div>
 <p><em>Дараах гурван хувьсагчийн функцийн тодорхойлогдох мужийг ол:</em></p>
-<p><span id="p11-1-22"><strong>11.1.22.</strong></span> <span class="math inline">\(u=\sqrt{z-\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}}\)</span>.</p>
-<p><span id="p11-1-23"><strong>11.1.23.</strong></span> <span class="math inline">\(u=\sqrt{z-\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}}\)</span>.</p>
-<p><span id="p11-1-24"><strong>11.1.24.</strong></span> <span class="math inline">\(u=\ln xyz\)</span>.</p>
-<p><span id="p11-1-25"><strong>11.1.25.</strong></span> <span class="math inline">\(u=\sqrt{1-x-y-z}\)</span>.</p>
+<p><span id="p11-1-22"><strong>11.1.22.</strong></span> <span class="math inline">\(u=\sqrt{z-\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}}\)</span>. <a href="./ans-11.html#h11-1-22" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-23"><strong>11.1.23.</strong></span> <span class="math inline">\(u=\sqrt{z-\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}}\)</span>. <a href="./ans-11.html#h11-1-23" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-24"><strong>11.1.24.</strong></span> <span class="math inline">\(u=\ln xyz\)</span>. <a href="./ans-11.html#h11-1-24" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-25"><strong>11.1.25.</strong></span> <span class="math inline">\(u=\sqrt{1-x-y-z}\)</span>. <a href="./ans-11.html#h11-1-25" class="ans-btn">Хариу</a></p>
 <div id="p11-1-26" class="book-example">
 <p><strong>11.1.26.</strong> <span class="math inline">\(z=\dfrac x{\sqrt y}\)</span> функцийн түвшний шугамуудыг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(z=c\)</span> түвшний шугам <span class="math inline">\(x=c\sqrt y\)</span> тэгшитгэлээр тодорхойлогдоно. Энэ нь <span class="math inline">\(c&gt;0\)</span> үед <span class="math inline">\(Oxy\)</span> хавтгайн нэгдүгээр мөчид, <span class="math inline">\(c&lt;0\)</span> үед хоёрдугаар мөчид орших хагас парабол, <span class="math inline">\(c=0\)</span> бол <span class="math inline">\(Oy\)</span> хагас тэнхлэг (<span class="math inline">\(x=0\)</span>, <span class="math inline">\(y&gt;0\)</span>) байна.</p>
 </div>
 <p><em>Дараах функцийн түвшний шугамыг ол:</em></p>
-<p><span id="p11-1-27"><strong>11.1.27.</strong></span> <span class="math inline">\(z=x+y\)</span>.</p>
-<p><span id="p11-1-28"><strong>11.1.28.</strong></span> <span class="math inline">\(z=\sqrt{xy}\)</span>.</p>
-<p><span id="p11-1-29"><strong>11.1.29.</strong></span> <span class="math inline">\(z=x^2-y^2\)</span>.</p>
-<p><span id="p11-1-30"><strong>11.1.30.</strong></span> <span class="math inline">\(z=(1+x+y)^2\)</span>.</p>
+<p><span id="p11-1-27"><strong>11.1.27.</strong></span> <span class="math inline">\(z=x+y\)</span>. <a href="./ans-11.html#h11-1-27" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-28"><strong>11.1.28.</strong></span> <span class="math inline">\(z=\sqrt{xy}\)</span>. <a href="./ans-11.html#h11-1-28" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-29"><strong>11.1.29.</strong></span> <span class="math inline">\(z=x^2-y^2\)</span>. <a href="./ans-11.html#h11-1-29" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-30"><strong>11.1.30.</strong></span> <span class="math inline">\(z=(1+x+y)^2\)</span>. <a href="./ans-11.html#h11-1-30" class="ans-btn">Хариу</a></p>
 <div id="p11-1-31" class="book-example">
 <p><strong>11.1.31.</strong> <span class="math inline">\(u=\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}\)</span> функцийн түвшний гадаргууг ол.</p>
 <p><strong>Бодолт.</strong> Энэ функцийн түвшний гадаргуу нь <span class="math inline">\(u&gt;0\)</span> үед <span class="math inline">\(\dfrac{x^2}{ua^2}+\dfrac{y^2}{ub^2}+\dfrac{z^2}{uc^2}=1\)</span> эллипсоидууд, харин <span class="math inline">\(u=0\)</span> үед <span class="math inline">\(O(0;0;0)\)</span> цэг байна.</p>
 </div>
 <p><em>Дараах гурван хувьсагчийн функцийн түвшний гадаргууг ол:</em></p>
-<p><span id="p11-1-32"><strong>11.1.32.</strong></span> <span class="math inline">\(u=x+y+z\)</span>.</p>
-<p><span id="p11-1-33"><strong>11.1.33.</strong></span> <span class="math inline">\(u=x^2+y^2+z^2\)</span>.</p>
-<p><span id="p11-1-34"><strong>11.1.34.</strong></span> <span class="math inline">\(u=x^2+y^2-z^2\)</span>.</p>
+<p><span id="p11-1-32"><strong>11.1.32.</strong></span> <span class="math inline">\(u=x+y+z\)</span>. <a href="./ans-11.html#h11-1-32" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-33"><strong>11.1.33.</strong></span> <span class="math inline">\(u=x^2+y^2+z^2\)</span>. <a href="./ans-11.html#h11-1-33" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-34"><strong>11.1.34.</strong></span> <span class="math inline">\(u=x^2+y^2-z^2\)</span>. <a href="./ans-11.html#h11-1-34" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-11.html#ans-11-1">Хариу →</a></p>
 </div>
-<p><span id="p11-1-35"><strong>11.1.35.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{x^3+y^3}{x^2+y^2}-\dfrac{x+y}{x-y}\)</span> өгөгдөв. Ол: <strong>а)</strong> <span class="math inline">\(f(y;x)\)</span>; <strong>б)</strong> <span class="math inline">\(f\left(\dfrac1x;\dfrac1y\right)\)</span>; <strong>в)</strong> <span class="math inline">\(f(-x;-y)\)</span>; <strong>г)</strong> <span class="math inline">\(f\left(1;\dfrac yx\right)\)</span>.</p>
-<p><span id="p11-1-36"><strong>11.1.36.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{x^4+2x^2y^2+y^4}{10-x^2-y^2}\)</span> функцийн <span class="math inline">\(x^2+y^2=R^2\)</span> тойргийн цэгүүд дэх утгыг ол.</p>
-<p><span id="p11-1-37"><strong>11.1.37.</strong></span> <span class="math inline">\(f(x;y)=x^2+y^2\)</span>, <span class="math inline">\(g(x;y)=x^2-y^2\)</span> функц өгөгдөв. Ол: <strong>а)</strong> <span class="math inline">\(f(g(x;y);y^2)\)</span>; <strong>б)</strong> <span class="math inline">\(g(f(x;y);g(x;y))\)</span>.</p>
+<p><span id="p11-1-35"><strong>11.1.35.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{x^3+y^3}{x^2+y^2}-\dfrac{x+y}{x-y}\)</span> өгөгдөв. Ол: <strong>а)</strong> <span class="math inline">\(f(y;x)\)</span>; <strong>б)</strong> <span class="math inline">\(f\left(\dfrac1x;\dfrac1y\right)\)</span>; <strong>в)</strong> <span class="math inline">\(f(-x;-y)\)</span>; <strong>г)</strong> <span class="math inline">\(f\left(1;\dfrac yx\right)\)</span>. <a href="./ans-11.html#h11-1-35" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-36"><strong>11.1.36.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{x^4+2x^2y^2+y^4}{10-x^2-y^2}\)</span> функцийн <span class="math inline">\(x^2+y^2=R^2\)</span> тойргийн цэгүүд дэх утгыг ол. <a href="./ans-11.html#h11-1-36" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-37"><strong>11.1.37.</strong></span> <span class="math inline">\(f(x;y)=x^2+y^2\)</span>, <span class="math inline">\(g(x;y)=x^2-y^2\)</span> функц өгөгдөв. Ол: <strong>а)</strong> <span class="math inline">\(f(g(x;y);y^2)\)</span>; <strong>б)</strong> <span class="math inline">\(g(f(x;y);g(x;y))\)</span>. <a href="./ans-11.html#h11-1-37" class="ans-btn">Хариу</a></p>
 <p><span id="p11-1-38"><strong>11.1.38.</strong></span> <span class="math inline">\(f(x;y)=e^x\cos y\)</span>, <span class="math inline">\(g(x;y)=e^x\sin y\)</span> функц өгөгдөв. Тэнцэтгэлийг батал: <strong>а)</strong> <span class="math inline">\(f^2(x;y)-g^2(x;y)=f(2x;2y)\)</span>; <strong>б)</strong> <span class="math inline">\(2f(x;y)g(x;y)=g(2x;2y)\)</span>.</p>
-<p><span id="p11-1-39"><strong>11.1.39.</strong></span> <span class="math inline">\(f(x;y)=x^2-y^2\)</span>, <span class="math inline">\(g(x)=\cos x\)</span>, <span class="math inline">\(\varphi(x)=\sin x\)</span> функц өгөгдөв. Ол: <strong>а)</strong> <span class="math inline">\(f(g(x);\varphi(x))\)</span>; <strong>б)</strong> <span class="math inline">\(g(f(x;y))\)</span>.</p>
+<p><span id="p11-1-39"><strong>11.1.39.</strong></span> <span class="math inline">\(f(x;y)=x^2-y^2\)</span>, <span class="math inline">\(g(x)=\cos x\)</span>, <span class="math inline">\(\varphi(x)=\sin x\)</span> функц өгөгдөв. Ол: <strong>а)</strong> <span class="math inline">\(f(g(x);\varphi(x))\)</span>; <strong>б)</strong> <span class="math inline">\(g(f(x;y))\)</span>. <a href="./ans-11.html#h11-1-39" class="ans-btn">Хариу</a></p>
 <p><em>Дараах функцийн тодорхойлогдох мужийг ол (бичиж тайлбарла, дүрсэл):</em></p>
-<p><span id="p11-1-40"><strong>11.1.40.</strong></span> <span class="math inline">\(z=\sqrt{y^2-1}+\sqrt{1-x^2}\)</span>.</p>
-<p><span id="p11-1-41"><strong>11.1.41.</strong></span> <span class="math inline">\(z=\sqrt{(x^2+y^2-4)(9-x^2-y^2)}\)</span>.</p>
-<p><span id="p11-1-42"><strong>11.1.42.</strong></span> <span class="math inline">\(z=\log_3(x^2+y^2-1)+\sqrt{16-x^2-y^2}\)</span>.</p>
-<p><span id="p11-1-43"><strong>11.1.43.</strong></span> <span class="math inline">\(z=\arccos\dfrac{x+y}{x^2+y^2}\)</span>.</p>
-<p><span id="p11-1-44"><strong>11.1.44.</strong></span> <span class="math inline">\(z=\sqrt{1+y-x^2}-\sqrt{1-y-x^2}\)</span>.</p>
-<p><span id="p11-1-45"><strong>11.1.45.</strong></span> <span class="math inline">\(z=\arcsin\dfrac xy\)</span>.</p>
-<p><span id="p11-1-46"><strong>11.1.46.</strong></span> <span class="math inline">\(z=\sqrt{\dfrac{x^2+2x+y^2}{x^2-2x+y^2}}\)</span>.</p>
-<p><span id="p11-1-47"><strong>11.1.47.</strong></span> <span class="math inline">\(z=\sqrt{\cos(x^2+y^2)}\)</span>.</p>
-<p><span id="p11-1-48"><strong>11.1.48.</strong></span> <span class="math inline">\(u=\sqrt x+\sqrt y+\sqrt z\)</span>.</p>
-<p><span id="p11-1-49"><strong>11.1.49.</strong></span> <span class="math inline">\(u=\sqrt{x^2+y^2+z^2-r^2}+\sqrt{R^2-x^2-y^2-z^2}\)</span> (<span class="math inline">\(r&lt;R\)</span>).</p>
-<p><span id="p11-1-50"><strong>11.1.50.</strong></span> <span class="math inline">\(u=\arccos\dfrac{\sqrt{x^2+y^2}}z\)</span>.</p>
+<p><span id="p11-1-40"><strong>11.1.40.</strong></span> <span class="math inline">\(z=\sqrt{y^2-1}+\sqrt{1-x^2}\)</span>. <a href="./ans-11.html#h11-1-40" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-41"><strong>11.1.41.</strong></span> <span class="math inline">\(z=\sqrt{(x^2+y^2-4)(9-x^2-y^2)}\)</span>. <a href="./ans-11.html#h11-1-41" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-42"><strong>11.1.42.</strong></span> <span class="math inline">\(z=\log_3(x^2+y^2-1)+\sqrt{16-x^2-y^2}\)</span>. <a href="./ans-11.html#h11-1-42" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-43"><strong>11.1.43.</strong></span> <span class="math inline">\(z=\arccos\dfrac{x+y}{x^2+y^2}\)</span>. <a href="./ans-11.html#h11-1-43" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-44"><strong>11.1.44.</strong></span> <span class="math inline">\(z=\sqrt{1+y-x^2}-\sqrt{1-y-x^2}\)</span>. <a href="./ans-11.html#h11-1-44" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-45"><strong>11.1.45.</strong></span> <span class="math inline">\(z=\arcsin\dfrac xy\)</span>. <a href="./ans-11.html#h11-1-45" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-46"><strong>11.1.46.</strong></span> <span class="math inline">\(z=\sqrt{\dfrac{x^2+2x+y^2}{x^2-2x+y^2}}\)</span>. <a href="./ans-11.html#h11-1-46" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-47"><strong>11.1.47.</strong></span> <span class="math inline">\(z=\sqrt{\cos(x^2+y^2)}\)</span>. <a href="./ans-11.html#h11-1-47" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-48"><strong>11.1.48.</strong></span> <span class="math inline">\(u=\sqrt x+\sqrt y+\sqrt z\)</span>. <a href="./ans-11.html#h11-1-48" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-49"><strong>11.1.49.</strong></span> <span class="math inline">\(u=\sqrt{x^2+y^2+z^2-r^2}+\sqrt{R^2-x^2-y^2-z^2}\)</span> (<span class="math inline">\(r&lt;R\)</span>). <a href="./ans-11.html#h11-1-49" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-50"><strong>11.1.50.</strong></span> <span class="math inline">\(u=\arccos\dfrac{\sqrt{x^2+y^2}}z\)</span>. <a href="./ans-11.html#h11-1-50" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хүндэвтэр-бодлого">Хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-11.html#ans-11-1">Хариу →</a></p>
 </div>
-<p><span id="p11-1-51"><strong>11.1.51.</strong></span> Тодорхойлогдох муж нь дараах олонлог байх хоёр хувьсагчийн <span class="math inline">\(z=f(x;y)\)</span> функцийн аналитик илэрхийллийг сонго: <strong>а)</strong> <span class="math inline">\(A(2;-3)\)</span> цэгийг хассан хавтгай; <strong>б)</strong> <span class="math inline">\(A(2;-3)\)</span> ба <span class="math inline">\(B(3;-2)\)</span> цэгийг хассан хавтгай; <strong>в)</strong> <span class="math inline">\(x^2+y^2=4\)</span> тойргийг хассан хавтгай; <strong>г)</strong> <span class="math inline">\(x^2=2y\)</span> парабол ба <span class="math inline">\(x=-2\)</span> шулууныг хассан хавтгай; <strong>д)</strong> <span class="math inline">\(A(m;0)\)</span>, <span class="math inline">\(m\in\mathbb Z\)</span> хэлбэрийн цэгүүдийг хассан хавтгай (<span class="math inline">\(\mathbb Z\)</span> — бүхэл тоонуудын олонлог гэдгийг сануулъя); <strong>е)</strong> <span class="math inline">\(B(0;n)\)</span>, <span class="math inline">\(n\in\mathbb Z\)</span> хэлбэрийн цэгүүдийг хассан хавтгай; <strong>ж)</strong> <span class="math inline">\(C(m;n)\)</span>, <span class="math inline">\(m,n\in\mathbb Z\)</span> цэгүүдийг хассан хавтгай; <strong>з)</strong> <span class="math inline">\(x^2+y^2\le4\)</span>, <span class="math inline">\(y&lt;0\)</span> хагас дугуй; <strong>и)</strong> <span class="math inline">\(x^2+y^2&lt;4\)</span>, <span class="math inline">\(y\le0\)</span> хагас дугуй; <strong>к)</strong> <span class="math inline">\(x^2+(y-3)^2&gt;9\)</span>, дугуйн гадна хэсэг; <strong>л)</strong> <span class="math inline">\(y^2=4x\)</span> парабол ба <span class="math inline">\(x-y-4=0\)</span> шулуунаар зааглагдсан хавтгайн хэсэг; <strong>м)</strong> <span class="math inline">\(y^2=x\)</span> ба <span class="math inline">\(y^2=4x\)</span> парабол, <span class="math inline">\(xy=4\)</span>, <span class="math inline">\(xy=8\)</span> гиперболоор зааглагдсан муж.</p>
-<p><span id="p11-1-52"><strong>11.1.52.</strong></span> Дараах томьёо биелж байхаар <span class="math inline">\(f(x)\)</span> ба <span class="math inline">\(g(x)\)</span> функцийг сонго: <strong>а)</strong> <span class="math inline">\(f(x+y)=f(x)g(y)+g(x)f(y)\)</span>; <strong>б)</strong> <span class="math inline">\(g(x+y)=f(x)f(y)-g(x)g(y)\)</span>; <strong>в)</strong> <span class="math inline">\(f(x+y)=\dfrac{f(x)+f(y)}{1-f(x)f(y)}\)</span>; <strong>г)</strong> <span class="math inline">\(f(x+y)=f(x)f(y)\)</span>.</p>
+<p><span id="p11-1-51"><strong>11.1.51.</strong></span> Тодорхойлогдох муж нь дараах олонлог байх хоёр хувьсагчийн <span class="math inline">\(z=f(x;y)\)</span> функцийн аналитик илэрхийллийг сонго: <strong>а)</strong> <span class="math inline">\(A(2;-3)\)</span> цэгийг хассан хавтгай; <strong>б)</strong> <span class="math inline">\(A(2;-3)\)</span> ба <span class="math inline">\(B(3;-2)\)</span> цэгийг хассан хавтгай; <strong>в)</strong> <span class="math inline">\(x^2+y^2=4\)</span> тойргийг хассан хавтгай; <strong>г)</strong> <span class="math inline">\(x^2=2y\)</span> парабол ба <span class="math inline">\(x=-2\)</span> шулууныг хассан хавтгай; <strong>д)</strong> <span class="math inline">\(A(m;0)\)</span>, <span class="math inline">\(m\in\mathbb Z\)</span> хэлбэрийн цэгүүдийг хассан хавтгай (<span class="math inline">\(\mathbb Z\)</span> — бүхэл тоонуудын олонлог гэдгийг сануулъя); <strong>е)</strong> <span class="math inline">\(B(0;n)\)</span>, <span class="math inline">\(n\in\mathbb Z\)</span> хэлбэрийн цэгүүдийг хассан хавтгай; <strong>ж)</strong> <span class="math inline">\(C(m;n)\)</span>, <span class="math inline">\(m,n\in\mathbb Z\)</span> цэгүүдийг хассан хавтгай; <strong>з)</strong> <span class="math inline">\(x^2+y^2\le4\)</span>, <span class="math inline">\(y&lt;0\)</span> хагас дугуй; <strong>и)</strong> <span class="math inline">\(x^2+y^2&lt;4\)</span>, <span class="math inline">\(y\le0\)</span> хагас дугуй; <strong>к)</strong> <span class="math inline">\(x^2+(y-3)^2&gt;9\)</span>, дугуйн гадна хэсэг; <strong>л)</strong> <span class="math inline">\(y^2=4x\)</span> парабол ба <span class="math inline">\(x-y-4=0\)</span> шулуунаар зааглагдсан хавтгайн хэсэг; <strong>м)</strong> <span class="math inline">\(y^2=x\)</span> ба <span class="math inline">\(y^2=4x\)</span> парабол, <span class="math inline">\(xy=4\)</span>, <span class="math inline">\(xy=8\)</span> гиперболоор зааглагдсан муж. <a href="./ans-11.html#h11-1-51" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-52"><strong>11.1.52.</strong></span> Дараах томьёо биелж байхаар <span class="math inline">\(f(x)\)</span> ба <span class="math inline">\(g(x)\)</span> функцийг сонго: <strong>а)</strong> <span class="math inline">\(f(x+y)=f(x)g(y)+g(x)f(y)\)</span>; <strong>б)</strong> <span class="math inline">\(g(x+y)=f(x)f(y)-g(x)g(y)\)</span>; <strong>в)</strong> <span class="math inline">\(f(x+y)=\dfrac{f(x)+f(y)}{1-f(x)f(y)}\)</span>; <strong>г)</strong> <span class="math inline">\(f(x+y)=f(x)f(y)\)</span>. <a href="./ans-11.html#h11-1-52" class="ans-btn">Хариу</a></p>
 <p><span id="p11-1-53"><strong>11.1.53.</strong></span> <span class="math inline">\(F(x;y)=\ln x\cdot\ln y\)</span> функц <span class="math inline">\(F(xy;uv)=F(x;u)+F(x;v)+F(y;u)+F(y;v)\)</span> тэгшитгэлийг хангахыг харуул.</p>
-<p><span id="p11-1-54"><strong>11.1.54.</strong></span> <span class="math inline">\(x=u\cos v\)</span>, <span class="math inline">\(y=u\sin v\)</span> бол <span class="math inline">\(z=(x^2+y^2)^4\ln\operatorname{arctg}\dfrac yx\)</span> функцийг <span class="math inline">\(u\)</span> ба <span class="math inline">\(v\)</span> хувьсагчаар илэрхийл.</p>
-<p><span id="p11-1-55"><strong>11.1.55.</strong></span> <span class="math inline">\(z=g(u;v)=\arcsin(u+v)\)</span>, <span class="math inline">\(u=2x-3y\)</span>, <span class="math inline">\(v=x+y\)</span> байг. <span class="math inline">\(z=\varphi(x;y)\)</span> функцийн тодорхойлогдох мужийг заа.</p>
+<p><span id="p11-1-54"><strong>11.1.54.</strong></span> <span class="math inline">\(x=u\cos v\)</span>, <span class="math inline">\(y=u\sin v\)</span> бол <span class="math inline">\(z=(x^2+y^2)^4\ln\operatorname{arctg}\dfrac yx\)</span> функцийг <span class="math inline">\(u\)</span> ба <span class="math inline">\(v\)</span> хувьсагчаар илэрхийл. <a href="./ans-11.html#h11-1-54" class="ans-btn">Хариу</a></p>
+<p><span id="p11-1-55"><strong>11.1.55.</strong></span> <span class="math inline">\(z=g(u;v)=\arcsin(u+v)\)</span>, <span class="math inline">\(u=2x-3y\)</span>, <span class="math inline">\(v=x+y\)</span> байг. <span class="math inline">\(z=\varphi(x;y)\)</span> функцийн тодорхойлогдох мужийг заа. <a href="./ans-11.html#h11-1-55" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1504,7 +1509,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1520,13 +1525,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1539,9 +1544,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1553,12 +1572,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1568,7 +1588,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1578,8 +1598,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1587,6 +1612,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

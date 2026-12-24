@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1344,8 +1349,8 @@ window.Quarto = {
 \end{aligned}
 \]</span></p>
 </div>
-<p><span id="p3-2-2"><strong>3.2.2.</strong></span> Өгөгдсөн нь: <span class="math inline">\(|\bar a|=2\)</span>, <span class="math inline">\(|\bar b|=1\)</span>, <span class="math inline">\(\varphi=(\widehat{\bar a,\bar b})=\frac\pi3\)</span>. <span class="math inline">\(\bar c=2\bar a-3\bar b\)</span> векторын модулийг ол.</p>
-<p><span id="p3-2-3"><strong>3.2.3.</strong></span> Өгөгдсөн нь: <span class="math inline">\(|\bar a|=3\)</span>, <span class="math inline">\(|\bar b|=4\)</span>, <span class="math inline">\(\varphi=(\widehat{\bar a,\bar b})=120^\circ\)</span>. <span class="math inline">\(\bar c=3\bar a+2\bar b\)</span> векторын модулийг ол.</p>
+<p><span id="p3-2-2"><strong>3.2.2.</strong></span> Өгөгдсөн нь: <span class="math inline">\(|\bar a|=2\)</span>, <span class="math inline">\(|\bar b|=1\)</span>, <span class="math inline">\(\varphi=(\widehat{\bar a,\bar b})=\frac\pi3\)</span>. <span class="math inline">\(\bar c=2\bar a-3\bar b\)</span> векторын модулийг ол. <a href="./ans-3.html#h3-2-2" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-3"><strong>3.2.3.</strong></span> Өгөгдсөн нь: <span class="math inline">\(|\bar a|=3\)</span>, <span class="math inline">\(|\bar b|=4\)</span>, <span class="math inline">\(\varphi=(\widehat{\bar a,\bar b})=120^\circ\)</span>. <span class="math inline">\(\bar c=3\bar a+2\bar b\)</span> векторын модулийг ол. <a href="./ans-3.html#h3-2-3" class="ans-btn">Хариу</a></p>
 <div id="p3-2-4" class="book-example">
 <p><strong>3.2.4.</strong> Дурын гурвалжны медиануудын уртыг талуудынх нь уртаар илэрхийл.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(ABC\)</span> гурвалжныг авч үзье. <span class="math inline">\(AD\)</span> нь гурвалжны медиануудын нэг байг (зураг 9). <span class="math inline">\(\overline{AB}=\bar c\)</span>, <span class="math inline">\(\overline{AC}=\bar b\)</span>, <span class="math inline">\(\overline{AD}=\overline m\)</span> векторыг оруулъя. Тэгвэл <span class="math inline">\(\overline m=\frac12(\bar b+\bar c)\)</span>.</p>
@@ -1365,8 +1370,8 @@ window.Quarto = {
 \]</span></p>
 <p>Эхний хоёр тэгшитгэлээс <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийг <span class="math inline">\(z\)</span>-ээр илэрхийлж (<span class="math inline">\(x=-3z\)</span>, <span class="math inline">\(y=\frac92z\)</span>), утгыг нь системийн гурав дахь тэгшитгэлд орлуулбал <span class="math inline">\(9z^2+\frac{81}{4}z^2+z^2=121\)</span>. Эндээс <span class="math inline">\(z_1=-2\)</span>, <span class="math inline">\(z_2=2\)</span>. Тэгвэл <span class="math inline">\(x_1=6\)</span>, <span class="math inline">\(x_2=-6\)</span> ба <span class="math inline">\(y_1=-9\)</span>, <span class="math inline">\(y_2=9\)</span>. Ингээд <span class="math inline">\(\bar c=\pm(6\bar i-9\bar j-2\bar k)\)</span>.</p>
 </div>
-<p><span id="p3-2-6"><strong>3.2.6.</strong></span> <span class="math inline">\(\bar a=2\bar i+\bar j\)</span> ба <span class="math inline">\(\bar b=-\bar j+2\bar k\)</span> вектор дээр байгуулсан параллелограммын диагоналиудын хоорондох өнцгийг ол.</p>
-<p><span id="p3-2-7"><strong>3.2.7.</strong></span> <span class="math inline">\(\bar x\perp\bar a\)</span>, <span class="math inline">\(\bar a=(1;0;1)\)</span>, <span class="math inline">\(\bar x\perp\bar b\)</span>, <span class="math inline">\(\bar b=(0;2;-1)\)</span> бөгөөд <span class="math inline">\(\bar x\)</span> векторын <span class="math inline">\(\bar c=(1;2;2)\)</span> вектор дээрх проекц 1-тэй тэнцүү бол <span class="math inline">\(\bar x\)</span> векторыг ол.</p>
+<p><span id="p3-2-6"><strong>3.2.6.</strong></span> <span class="math inline">\(\bar a=2\bar i+\bar j\)</span> ба <span class="math inline">\(\bar b=-\bar j+2\bar k\)</span> вектор дээр байгуулсан параллелограммын диагоналиудын хоорондох өнцгийг ол. <a href="./ans-3.html#h3-2-6" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-7"><strong>3.2.7.</strong></span> <span class="math inline">\(\bar x\perp\bar a\)</span>, <span class="math inline">\(\bar a=(1;0;1)\)</span>, <span class="math inline">\(\bar x\perp\bar b\)</span>, <span class="math inline">\(\bar b=(0;2;-1)\)</span> бөгөөд <span class="math inline">\(\bar x\)</span> векторын <span class="math inline">\(\bar c=(1;2;2)\)</span> вектор дээрх проекц 1-тэй тэнцүү бол <span class="math inline">\(\bar x\)</span> векторыг ол. <a href="./ans-3.html#h3-2-7" class="ans-btn">Хариу</a></p>
 <div id="p3-2-8" class="book-example">
 <p><strong>3.2.8.</strong> Гурвалжны <span class="math inline">\(A(2;3;-1)\)</span>, <span class="math inline">\(B(4;1;-2)\)</span>, <span class="math inline">\(C(1;0;2)\)</span> оройнууд өгөгдөв. Ол: <strong>а)</strong> <span class="math inline">\(C\)</span> оройн дотоод өнцөг; <strong>б)</strong> <span class="math inline">\(\text{пр}_{\overline{CA}}\,\overline{CB}\)</span>.</p>
 <p><strong>Бодолт.</strong> а) <span class="math inline">\(C\)</span> оройн <span class="math inline">\(\varphi\)</span> өнцөг нь <span class="math inline">\(\overline{CB}\)</span> ба <span class="math inline">\(\overline{CA}\)</span> векторын хоорондох өнцөг юм. Эдгээр векторын координатыг тодорхойлъё: <span class="math display">\[
@@ -1388,9 +1393,9 @@ window.Quarto = {
 \text{пр}_{\overline{CA}}\,\overline{CB}=\frac{\overline{CB}\cdot\overline{CA}}{|\overline{CA}|}=\frac{18}{\sqrt{19}}.
 \]</span></p>
 </div>
-<p><span id="p3-2-9"><strong>3.2.9.</strong></span> <span class="math inline">\(\bar a=(3;-6;-1)\)</span>, <span class="math inline">\(\bar b=(1;4;-5)\)</span>, <span class="math inline">\(\bar c=(3;-4;12)\)</span> векторууд өгөгдөв. <span class="math inline">\(\text{пр}_{\bar c}(\bar a+\bar b)\)</span>-г ол.</p>
-<p><span id="p3-2-10"><strong>3.2.10.</strong></span> Компланар биш <span class="math inline">\(\bar a\)</span>, <span class="math inline">\(\bar b\)</span>, <span class="math inline">\(\bar c\)</span> векторууд өгөгдөв, <span class="math inline">\(|\bar a|=|\bar b|=1\)</span>, <span class="math inline">\(|\bar c|=4\)</span>, <span class="math inline">\(\bar a\perp\bar b\)</span>, <span class="math inline">\((\widehat{\bar c,\bar a})=(\widehat{\bar c,\bar b})=60^\circ\)</span>. Ол: <strong>а)</strong> <span class="math inline">\((\bar a-2\bar b)\cdot(\bar c-\bar a)\)</span>; <strong>б)</strong> <span class="math inline">\((\bar a+\bar b+\bar c)^2\)</span>.</p>
-<p><span id="p3-2-11"><strong>3.2.11.</strong></span> <span class="math inline">\(\bar a=(1;-3;4)\)</span>, <span class="math inline">\(\bar b=(3;-4;2)\)</span>, <span class="math inline">\(\bar c=(-1;1;4)\)</span> векторууд өгөгдөв. <span class="math inline">\(\text{пр}_{\bar b+\bar c}\,\bar a\)</span>-г ол.</p>
+<p><span id="p3-2-9"><strong>3.2.9.</strong></span> <span class="math inline">\(\bar a=(3;-6;-1)\)</span>, <span class="math inline">\(\bar b=(1;4;-5)\)</span>, <span class="math inline">\(\bar c=(3;-4;12)\)</span> векторууд өгөгдөв. <span class="math inline">\(\text{пр}_{\bar c}(\bar a+\bar b)\)</span>-г ол. <a href="./ans-3.html#h3-2-9" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-10"><strong>3.2.10.</strong></span> Компланар биш <span class="math inline">\(\bar a\)</span>, <span class="math inline">\(\bar b\)</span>, <span class="math inline">\(\bar c\)</span> векторууд өгөгдөв, <span class="math inline">\(|\bar a|=|\bar b|=1\)</span>, <span class="math inline">\(|\bar c|=4\)</span>, <span class="math inline">\(\bar a\perp\bar b\)</span>, <span class="math inline">\((\widehat{\bar c,\bar a})=(\widehat{\bar c,\bar b})=60^\circ\)</span>. Ол: <strong>а)</strong> <span class="math inline">\((\bar a-2\bar b)\cdot(\bar c-\bar a)\)</span>; <strong>б)</strong> <span class="math inline">\((\bar a+\bar b+\bar c)^2\)</span>. <a href="./ans-3.html#h3-2-10" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-11"><strong>3.2.11.</strong></span> <span class="math inline">\(\bar a=(1;-3;4)\)</span>, <span class="math inline">\(\bar b=(3;-4;2)\)</span>, <span class="math inline">\(\bar c=(-1;1;4)\)</span> векторууд өгөгдөв. <span class="math inline">\(\text{пр}_{\bar b+\bar c}\,\bar a\)</span>-г ол. <a href="./ans-3.html#h3-2-11" class="ans-btn">Хариу</a></p>
 <div id="p3-2-12" class="book-example">
 <p><strong>3.2.12.</strong> <span class="math inline">\(ABC\)</span> гурвалжинд <span class="math inline">\(\overline{AB}=\bar b\)</span>, <span class="math inline">\(\overline{AC}=\bar c\)</span>. <span class="math inline">\(AH\)</span> өндрийн дагуу чиглэсэн <span class="math inline">\(\bar h\)</span> векторыг <span class="math inline">\(\bar b\)</span> ба <span class="math inline">\(\bar c\)</span> вектороор илэрхийл.</p>
 <p><strong>Бодолт.</strong> Зураг 10-аас <span class="math inline">\(\bar h=\bar b+\overline{BH}\)</span>. Харин <span class="math inline">\(\overline{BH}\parallel\overline{BC}\)</span>, энд <span class="math inline">\(\overline{BC}=\bar c-\bar b\)</span>. Иймд <span class="math inline">\(\overline{BH}=\lambda(\bar c-\bar b)\)</span> ба <span class="math inline">\(\bar h=\bar b+\lambda(\bar c-\bar b)\)</span>.</p>
@@ -1402,9 +1407,9 @@ window.Quarto = {
 \bar h=\bar b+\frac{\bar b\cdot(\bar b-\bar c)}{|\bar c-\bar b|^2}\cdot(\bar c-\bar b).
 \]</span></p>
 </div>
-<p><span id="p3-2-13"><strong>3.2.13.</strong></span> <span class="math inline">\(\bar e_1\)</span>, <span class="math inline">\(\bar e_2\)</span>, <span class="math inline">\(\bar e_3\)</span> нэгж векторууд <span class="math inline">\(\bar e_1+\bar e_2+\bar e_3=\bar0\)</span> нөхцөлийг хангана. <span class="math inline">\(\bar e_1\cdot\bar e_2+\bar e_2\cdot\bar e_3+\bar e_3\cdot\bar e_1\)</span>-ийг ол.</p>
-<p><span id="p3-2-14"><strong>3.2.14.</strong></span> Өгөгдсөн нь: <span class="math inline">\(|\bar a|=3\)</span>, <span class="math inline">\(|\bar b|=2\)</span>, <span class="math inline">\(|\bar c|=5\)</span>, <span class="math inline">\((\widehat{\bar a,\bar b})=(\widehat{\bar b,\bar c})=\frac\pi3\)</span>, <span class="math inline">\(\bar a\)</span>, <span class="math inline">\(\bar b\)</span>, <span class="math inline">\(\bar c\)</span> векторууд компланар. <span class="math inline">\(\bar d=\bar a+\bar b-\bar c\)</span> векторын модулийг ол.</p>
-<p><span id="p3-2-15"><strong>3.2.15.</strong></span> <span class="math inline">\(\bar x\)</span> вектор <span class="math inline">\(Oz\)</span> тэнхлэгт перпендикуляр бөгөөд <span class="math inline">\(\bar x\cdot\bar a=9\)</span>, <span class="math inline">\(\bar x\cdot\bar b=-4\)</span> нөхцөлийг хангадаг бол түүнийг ол, энд <span class="math inline">\(\bar a=(3;-1;5)\)</span>, <span class="math inline">\(\bar b=(1;2;-3)\)</span>.</p>
+<p><span id="p3-2-13"><strong>3.2.13.</strong></span> <span class="math inline">\(\bar e_1\)</span>, <span class="math inline">\(\bar e_2\)</span>, <span class="math inline">\(\bar e_3\)</span> нэгж векторууд <span class="math inline">\(\bar e_1+\bar e_2+\bar e_3=\bar0\)</span> нөхцөлийг хангана. <span class="math inline">\(\bar e_1\cdot\bar e_2+\bar e_2\cdot\bar e_3+\bar e_3\cdot\bar e_1\)</span>-ийг ол. <a href="./ans-3.html#h3-2-13" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-14"><strong>3.2.14.</strong></span> Өгөгдсөн нь: <span class="math inline">\(|\bar a|=3\)</span>, <span class="math inline">\(|\bar b|=2\)</span>, <span class="math inline">\(|\bar c|=5\)</span>, <span class="math inline">\((\widehat{\bar a,\bar b})=(\widehat{\bar b,\bar c})=\frac\pi3\)</span>, <span class="math inline">\(\bar a\)</span>, <span class="math inline">\(\bar b\)</span>, <span class="math inline">\(\bar c\)</span> векторууд компланар. <span class="math inline">\(\bar d=\bar a+\bar b-\bar c\)</span> векторын модулийг ол. <a href="./ans-3.html#h3-2-14" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-15"><strong>3.2.15.</strong></span> <span class="math inline">\(\bar x\)</span> вектор <span class="math inline">\(Oz\)</span> тэнхлэгт перпендикуляр бөгөөд <span class="math inline">\(\bar x\cdot\bar a=9\)</span>, <span class="math inline">\(\bar x\cdot\bar b=-4\)</span> нөхцөлийг хангадаг бол түүнийг ол, энд <span class="math inline">\(\bar a=(3;-1;5)\)</span>, <span class="math inline">\(\bar b=(1;2;-3)\)</span>. <a href="./ans-3.html#h3-2-15" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1413,24 +1418,24 @@ window.Quarto = {
 </div>
 <p><span id="p3-2-16"><strong>3.2.16.</strong></span> <span class="math inline">\(A(-5;3;4)\)</span>, <span class="math inline">\(B(-1;-7;5)\)</span>, <span class="math inline">\(C(6;-5;-3)\)</span>, <span class="math inline">\(D(2;5;-4)\)</span> оройтой дөрвөн өнцөгт квадрат болохыг харуул.</p>
 <p><span id="p3-2-17"><strong>3.2.17.</strong></span> <span class="math inline">\(\bar d=\bar c\cdot(\bar b\cdot\bar a)-\bar a\cdot(\bar b\cdot\bar c)\)</span> вектор <span class="math inline">\(\bar b\)</span> векторт перпендикуляр болохыг батал.</p>
-<p><span id="p3-2-18"><strong>3.2.18.</strong></span> <span class="math inline">\(\bar a=\bar i+2\bar j-3\bar k\)</span> вектортой коллинеар, <span class="math inline">\(\bar b\cdot\bar a=28\)</span> нөхцөлийг хангах <span class="math inline">\(\bar b\)</span> векторыг ол.</p>
-<p><span id="p3-2-19"><strong>3.2.19.</strong></span> Өгөгдсөн нь: <span class="math inline">\(\bar a=4\bar i-\bar j-2\bar k\)</span>, <span class="math inline">\(\bar b=(2;1;2)\)</span>. Ол: <strong>а)</strong> <span class="math inline">\(\bar a\cdot\bar b\)</span>; <strong>б)</strong> <span class="math inline">\((\widehat{\bar a,\bar b})\)</span>; <strong>в)</strong> <span class="math inline">\(\text{пр}_{\bar a}\,\bar b\)</span>; <strong>г)</strong> <span class="math inline">\(\text{пр}_{\bar b}\,\bar a\)</span>.</p>
-<p><span id="p3-2-20"><strong>3.2.20.</strong></span> <span class="math inline">\(\overline F=(2;-1;-4)\)</span> хүчний үйлчлэх цэг <span class="math inline">\(A(1;-2;3)\)</span> цэгээс <span class="math inline">\(B(5;-6;1)\)</span> цэг хүртэл шулуунаар шилжихэд хүч ямар ажил хийх вэ?</p>
-<p><span id="p3-2-21"><strong>3.2.21.</strong></span> <span class="math inline">\(\overline F_1=\bar i-\bar j+\bar k\)</span> ба <span class="math inline">\(\overline F_2=2\bar i+\bar j+3\bar k\)</span> хүчний тэнцүү үйлчлэгчийн үйлчлэх цэг координатын эхээс <span class="math inline">\(M(2;-1;-1)\)</span> цэг хүртэл шилжихэд уг тэнцүү үйлчлэгчийн хийх ажлыг ол.</p>
-<p><span id="p3-2-22"><strong>3.2.22.</strong></span> <span class="math inline">\(\lambda\)</span>-ийн ямар утганд <span class="math inline">\(\bar b=\lambda\bar i-5\bar j+3\bar k\)</span> ба <span class="math inline">\(\bar c=\bar i+2\bar j-\lambda\bar k\)</span> векторууд харилцан перпендикуляр байх вэ?</p>
-<p><span id="p3-2-23"><strong>3.2.23.</strong></span> <span class="math inline">\(ABC\)</span> гурвалжны оройнууд <span class="math inline">\(A(1;1;-1)\)</span>, <span class="math inline">\(B(2;3;1)\)</span>, <span class="math inline">\(C(3;2;1)\)</span> координаттай. Ол: <strong>а)</strong> талуудын урт; <strong>б)</strong> дотоод өнцгүүд; <strong>в)</strong> <span class="math inline">\(BD\)</span> медиан ба <span class="math inline">\(AC\)</span> талын хоорондох хурц өнцөг.</p>
-<p><span id="p3-2-24"><strong>3.2.24.</strong></span> Координатын тэнхлэгүүд ба <span class="math inline">\(M(-2;3;1)\)</span> цэгийн радиус векторын хоорондох өнцгүүдийг ол.</p>
+<p><span id="p3-2-18"><strong>3.2.18.</strong></span> <span class="math inline">\(\bar a=\bar i+2\bar j-3\bar k\)</span> вектортой коллинеар, <span class="math inline">\(\bar b\cdot\bar a=28\)</span> нөхцөлийг хангах <span class="math inline">\(\bar b\)</span> векторыг ол. <a href="./ans-3.html#h3-2-18" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-19"><strong>3.2.19.</strong></span> Өгөгдсөн нь: <span class="math inline">\(\bar a=4\bar i-\bar j-2\bar k\)</span>, <span class="math inline">\(\bar b=(2;1;2)\)</span>. Ол: <strong>а)</strong> <span class="math inline">\(\bar a\cdot\bar b\)</span>; <strong>б)</strong> <span class="math inline">\((\widehat{\bar a,\bar b})\)</span>; <strong>в)</strong> <span class="math inline">\(\text{пр}_{\bar a}\,\bar b\)</span>; <strong>г)</strong> <span class="math inline">\(\text{пр}_{\bar b}\,\bar a\)</span>. <a href="./ans-3.html#h3-2-19" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-20"><strong>3.2.20.</strong></span> <span class="math inline">\(\overline F=(2;-1;-4)\)</span> хүчний үйлчлэх цэг <span class="math inline">\(A(1;-2;3)\)</span> цэгээс <span class="math inline">\(B(5;-6;1)\)</span> цэг хүртэл шулуунаар шилжихэд хүч ямар ажил хийх вэ? <a href="./ans-3.html#h3-2-20" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-21"><strong>3.2.21.</strong></span> <span class="math inline">\(\overline F_1=\bar i-\bar j+\bar k\)</span> ба <span class="math inline">\(\overline F_2=2\bar i+\bar j+3\bar k\)</span> хүчний тэнцүү үйлчлэгчийн үйлчлэх цэг координатын эхээс <span class="math inline">\(M(2;-1;-1)\)</span> цэг хүртэл шилжихэд уг тэнцүү үйлчлэгчийн хийх ажлыг ол. <a href="./ans-3.html#h3-2-21" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-22"><strong>3.2.22.</strong></span> <span class="math inline">\(\lambda\)</span>-ийн ямар утганд <span class="math inline">\(\bar b=\lambda\bar i-5\bar j+3\bar k\)</span> ба <span class="math inline">\(\bar c=\bar i+2\bar j-\lambda\bar k\)</span> векторууд харилцан перпендикуляр байх вэ? <a href="./ans-3.html#h3-2-22" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-23"><strong>3.2.23.</strong></span> <span class="math inline">\(ABC\)</span> гурвалжны оройнууд <span class="math inline">\(A(1;1;-1)\)</span>, <span class="math inline">\(B(2;3;1)\)</span>, <span class="math inline">\(C(3;2;1)\)</span> координаттай. Ол: <strong>а)</strong> талуудын урт; <strong>б)</strong> дотоод өнцгүүд; <strong>в)</strong> <span class="math inline">\(BD\)</span> медиан ба <span class="math inline">\(AC\)</span> талын хоорондох хурц өнцөг. <a href="./ans-3.html#h3-2-23" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-24"><strong>3.2.24.</strong></span> Координатын тэнхлэгүүд ба <span class="math inline">\(M(-2;3;1)\)</span> цэгийн радиус векторын хоорондох өнцгүүдийг ол. <a href="./ans-3.html#h3-2-24" class="ans-btn">Хариу</a></p>
 <p><span id="p3-2-25"><strong>3.2.25.</strong></span> <span class="math inline">\(\bar a+\bar b\)</span> ба <span class="math inline">\(\bar a-\bar b\)</span> векторууд перпендикуляр бол <span class="math inline">\(\bar a\)</span> ба <span class="math inline">\(\bar b\)</span> векторын урт тэнцүү болохыг батал.</p>
-<p><span id="p3-2-26"><strong>3.2.26.</strong></span> <span class="math inline">\(\bar a=(\sqrt2;-3;-5)\)</span> векторын <span class="math inline">\(Ox\)</span> ба <span class="math inline">\(Oz\)</span> координатын тэнхлэгтэй <span class="math inline">\(\alpha=45^\circ\)</span> ба <span class="math inline">\(\gamma=60^\circ\)</span> өнцөг, <span class="math inline">\(Oy\)</span> тэнхлэгтэй хурц <span class="math inline">\(\beta\)</span> өнцөг үүсгэх тэнхлэг дээрх проекцыг ол.</p>
-<p><span id="p3-2-27"><strong>3.2.27.</strong></span> <span class="math inline">\(A(3;4;-2)\)</span> ба <span class="math inline">\(B(2;5;-2)\)</span> цэгүүд өгөгдөв. <span class="math inline">\(\overline{AB}\)</span> векторын <span class="math inline">\(Ox\)</span> ба <span class="math inline">\(Oy\)</span> тэнхлэгтэй <span class="math inline">\(\alpha=60^\circ\)</span> ба <span class="math inline">\(\beta=120^\circ\)</span> өнцөг, <span class="math inline">\(Oz\)</span> тэнхлэгтэй мохоо <span class="math inline">\(\gamma\)</span> өнцөг үүсгэх тэнхлэг дээрх проекцыг ол.</p>
-<p><span id="p3-2-28"><strong>3.2.28.</strong></span> <span class="math inline">\(\overline{AB}=2\bar a-6\bar b\)</span>, <span class="math inline">\(\overline{BC}=\bar a+7\bar b\)</span>, <span class="math inline">\(\overline{CA}=-3\bar a-\bar b\)</span> векторууд <span class="math inline">\(ABC\)</span> гурвалжин үүсгэнэ; <span class="math inline">\(\bar a\)</span> ба <span class="math inline">\(\bar b\)</span> нь харилцан перпендикуляр ортууд. <span class="math inline">\(ABC\)</span> гурвалжны өнцгүүдийг ол.</p>
-<p><span id="p3-2-29"><strong>3.2.29.</strong></span> <span class="math inline">\(\bar a+\bar b+\bar c=0\)</span>, <span class="math inline">\(|\bar a|=3\)</span>, <span class="math inline">\(|\bar b|=1\)</span>, <span class="math inline">\(|\bar c|=4\)</span> бол <span class="math inline">\(\bar a\cdot\bar b+\bar b\cdot\bar c+\bar c\cdot\bar a\)</span>-г бод.</p>
-<p><span id="p3-2-30"><strong>3.2.30.</strong></span> <span class="math inline">\(Oxy\)</span> ба <span class="math inline">\(Oyz\)</span> өнцгийн биссектрисүүдийн хоорондох өнцгийг ол.</p>
-<p><span id="p3-2-31"><strong>3.2.31.</strong></span> <span class="math inline">\(\overline m=\bar a+2\bar b\)</span> ба <span class="math inline">\(\bar n=5\bar a-4\bar b\)</span> векторууд харилцан перпендикуляр бол <span class="math inline">\(\bar a\)</span> ба <span class="math inline">\(\bar b\)</span> нэгж векторууд ямар өнцөг үүсгэх вэ?</p>
-<p><span id="p3-2-32"><strong>3.2.32.</strong></span> <span class="math inline">\(\bar a\)</span>, <span class="math inline">\(\bar b\)</span>, <span class="math inline">\(\bar c\)</span> векторууд тэнцүү урттай, хос хосоороо тэнцүү өнцөг үүсгэнэ. <span class="math inline">\(\bar a=(1;1;0)\)</span>, <span class="math inline">\(\bar b=(0;1;-1)\)</span> бол <span class="math inline">\(\bar c\)</span> векторын координатыг ол.</p>
+<p><span id="p3-2-26"><strong>3.2.26.</strong></span> <span class="math inline">\(\bar a=(\sqrt2;-3;-5)\)</span> векторын <span class="math inline">\(Ox\)</span> ба <span class="math inline">\(Oz\)</span> координатын тэнхлэгтэй <span class="math inline">\(\alpha=45^\circ\)</span> ба <span class="math inline">\(\gamma=60^\circ\)</span> өнцөг, <span class="math inline">\(Oy\)</span> тэнхлэгтэй хурц <span class="math inline">\(\beta\)</span> өнцөг үүсгэх тэнхлэг дээрх проекцыг ол. <a href="./ans-3.html#h3-2-26" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-27"><strong>3.2.27.</strong></span> <span class="math inline">\(A(3;4;-2)\)</span> ба <span class="math inline">\(B(2;5;-2)\)</span> цэгүүд өгөгдөв. <span class="math inline">\(\overline{AB}\)</span> векторын <span class="math inline">\(Ox\)</span> ба <span class="math inline">\(Oy\)</span> тэнхлэгтэй <span class="math inline">\(\alpha=60^\circ\)</span> ба <span class="math inline">\(\beta=120^\circ\)</span> өнцөг, <span class="math inline">\(Oz\)</span> тэнхлэгтэй мохоо <span class="math inline">\(\gamma\)</span> өнцөг үүсгэх тэнхлэг дээрх проекцыг ол. <a href="./ans-3.html#h3-2-27" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-28"><strong>3.2.28.</strong></span> <span class="math inline">\(\overline{AB}=2\bar a-6\bar b\)</span>, <span class="math inline">\(\overline{BC}=\bar a+7\bar b\)</span>, <span class="math inline">\(\overline{CA}=-3\bar a-\bar b\)</span> векторууд <span class="math inline">\(ABC\)</span> гурвалжин үүсгэнэ; <span class="math inline">\(\bar a\)</span> ба <span class="math inline">\(\bar b\)</span> нь харилцан перпендикуляр ортууд. <span class="math inline">\(ABC\)</span> гурвалжны өнцгүүдийг ол. <a href="./ans-3.html#h3-2-28" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-29"><strong>3.2.29.</strong></span> <span class="math inline">\(\bar a+\bar b+\bar c=0\)</span>, <span class="math inline">\(|\bar a|=3\)</span>, <span class="math inline">\(|\bar b|=1\)</span>, <span class="math inline">\(|\bar c|=4\)</span> бол <span class="math inline">\(\bar a\cdot\bar b+\bar b\cdot\bar c+\bar c\cdot\bar a\)</span>-г бод. <a href="./ans-3.html#h3-2-29" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-30"><strong>3.2.30.</strong></span> <span class="math inline">\(Oxy\)</span> ба <span class="math inline">\(Oyz\)</span> өнцгийн биссектрисүүдийн хоорондох өнцгийг ол. <a href="./ans-3.html#h3-2-30" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-31"><strong>3.2.31.</strong></span> <span class="math inline">\(\overline m=\bar a+2\bar b\)</span> ба <span class="math inline">\(\bar n=5\bar a-4\bar b\)</span> векторууд харилцан перпендикуляр бол <span class="math inline">\(\bar a\)</span> ба <span class="math inline">\(\bar b\)</span> нэгж векторууд ямар өнцөг үүсгэх вэ? <a href="./ans-3.html#h3-2-31" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-32"><strong>3.2.32.</strong></span> <span class="math inline">\(\bar a\)</span>, <span class="math inline">\(\bar b\)</span>, <span class="math inline">\(\bar c\)</span> векторууд тэнцүү урттай, хос хосоороо тэнцүү өнцөг үүсгэнэ. <span class="math inline">\(\bar a=(1;1;0)\)</span>, <span class="math inline">\(\bar b=(0;1;-1)\)</span> бол <span class="math inline">\(\bar c\)</span> векторын координатыг ол. <a href="./ans-3.html#h3-2-32" class="ans-btn">Хариу</a></p>
 <p><span id="p3-2-33"><strong>3.2.33.</strong></span> <span class="math inline">\(A(-3;-7;-5)\)</span>, <span class="math inline">\(B(0;-1;-2)\)</span>, <span class="math inline">\(C(2;3;0)\)</span> цэгүүд нэг шулуун дээр оршихыг, мөн <span class="math inline">\(B\)</span> цэг <span class="math inline">\(A\)</span> ба <span class="math inline">\(C\)</span> цэгийн хооронд байрлахыг батал.</p>
-<p><span id="p3-2-34"><strong>3.2.34.</strong></span> <span class="math inline">\(ABCD\)</span> параллелограммын дараалсан гурван оройн радиус вектор өгөгдөв: <span class="math inline">\(\bar r_A=2\bar i+2\bar j+\bar k\)</span>, <span class="math inline">\(\bar r_B=\bar i+3\bar j+5\bar k\)</span>, <span class="math inline">\(\bar r_C=7\bar i+9\bar j+11\bar k\)</span>. Дөрөв дэх <span class="math inline">\(D\)</span> оройн радиус векторыг тодорхойл.</p>
-<p><span id="p3-2-35"><strong>3.2.35.</strong></span> Кубын оройд 1, 2, 3 хэмжээтэй, энэ оройг дайрсан талсуудын диагоналийн дагуу чиглэсэн гурван хүч үйлчилнэ. Эдгээр гурван хүчний тэнцүү үйлчлэгчийн хэмжээг ол.</p>
+<p><span id="p3-2-34"><strong>3.2.34.</strong></span> <span class="math inline">\(ABCD\)</span> параллелограммын дараалсан гурван оройн радиус вектор өгөгдөв: <span class="math inline">\(\bar r_A=2\bar i+2\bar j+\bar k\)</span>, <span class="math inline">\(\bar r_B=\bar i+3\bar j+5\bar k\)</span>, <span class="math inline">\(\bar r_C=7\bar i+9\bar j+11\bar k\)</span>. Дөрөв дэх <span class="math inline">\(D\)</span> оройн радиус векторыг тодорхойл. <a href="./ans-3.html#h3-2-34" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-35"><strong>3.2.35.</strong></span> Кубын оройд 1, 2, 3 хэмжээтэй, энэ оройг дайрсан талсуудын диагоналийн дагуу чиглэсэн гурван хүч үйлчилнэ. Эдгээр гурван хүчний тэнцүү үйлчлэгчийн хэмжээг ол. <a href="./ans-3.html#h3-2-35" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1438,20 +1443,20 @@ window.Quarto = {
 <p><a href="./ans-3.html#ans-3-2">Хариу →</a></p>
 </div>
 <p><span id="p3-2-36"><strong>3.2.36.</strong></span> Огторгуйн дурын дөрвөн <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span>, <span class="math inline">\(D\)</span> цэгийн хувьд <span class="math inline">\(\overline{AB}\cdot\overline{CD}+\overline{AC}\cdot\overline{DB}+\overline{BC}\cdot\overline{AD}=0\)</span> тэнцэл биелэхийг батал.</p>
-<p><span id="p3-2-37"><strong>3.2.37.</strong></span> Хувьсах <span class="math inline">\(\bar x\)</span> векторын эхлэл <span class="math inline">\(A\)</span> цэгт байрладаг бөгөөд <span class="math inline">\(\bar x\)</span> вектор <span class="math inline">\(\bar x\cdot\bar a=\alpha\)</span> нөхцөлийг хангадаг бол түүний төгсгөлүүдийн геометр байрыг тодорхойл, энд <span class="math inline">\(\bar a\)</span> нь өгөгдсөн вектор, <span class="math inline">\(\alpha\)</span> нь өгөгдсөн тоо.</p>
-<p><span id="p3-2-38"><strong>3.2.38.</strong></span> Зөв тетраэдрийн нэг оройгоос татсан хоёр хавтгай өнцгийн биссектрисүүдийн хоорондох өнцгийг ол.</p>
+<p><span id="p3-2-37"><strong>3.2.37.</strong></span> Хувьсах <span class="math inline">\(\bar x\)</span> векторын эхлэл <span class="math inline">\(A\)</span> цэгт байрладаг бөгөөд <span class="math inline">\(\bar x\)</span> вектор <span class="math inline">\(\bar x\cdot\bar a=\alpha\)</span> нөхцөлийг хангадаг бол түүний төгсгөлүүдийн геометр байрыг тодорхойл, энд <span class="math inline">\(\bar a\)</span> нь өгөгдсөн вектор, <span class="math inline">\(\alpha\)</span> нь өгөгдсөн тоо. <a href="./ans-3.html#h3-2-37" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-38"><strong>3.2.38.</strong></span> Зөв тетраэдрийн нэг оройгоос татсан хоёр хавтгай өнцгийн биссектрисүүдийн хоорондох өнцгийг ол. <a href="./ans-3.html#h3-2-38" class="ans-btn">Хариу</a></p>
 <p><span id="p3-2-39"><strong>3.2.39.</strong></span> <span class="math inline">\(ABCS\)</span> гурвалжин пирамидад <span class="math inline">\(AB\perp CS\)</span>, <span class="math inline">\(AC\perp BS\)</span>. <span class="math inline">\(AS\)</span> ба <span class="math inline">\(BC\)</span> ирмэг мөн перпендикуляр болохыг батал.</p>
 <p><span id="p3-2-40"><strong>3.2.40.</strong></span> <span class="math inline">\(\bar e_1\)</span>, <span class="math inline">\(\bar e_2\)</span>, <span class="math inline">\(\bar e_3\)</span> нэгж векторуудыг ашиглан дурын <span class="math inline">\(ABC\)</span> гурвалжны хувьд дараах тэнцэтгэл биш биелэхийг батал: <span class="math display">\[
 \cos A+\cos B+\cos C\leqslant\frac32.
 \]</span></p>
-<p><span id="p3-2-41"><strong>3.2.41.</strong></span> <span class="math inline">\(\bar e\)</span> нь нэгж вектор бол <span class="math inline">\(\bar a\cdot\bar e=\bar b\cdot\bar e\)</span> тэнцлээс <span class="math inline">\(\bar a\)</span> ба <span class="math inline">\(\bar b\)</span> векторын тэнцүү нь мөрдөн гарах уу?</p>
+<p><span id="p3-2-41"><strong>3.2.41.</strong></span> <span class="math inline">\(\bar e\)</span> нь нэгж вектор бол <span class="math inline">\(\bar a\cdot\bar e=\bar b\cdot\bar e\)</span> тэнцлээс <span class="math inline">\(\bar a\)</span> ба <span class="math inline">\(\bar b\)</span> векторын тэнцүү нь мөрдөн гарах уу? <a href="./ans-3.html#h3-2-41" class="ans-btn">Хариу</a></p>
 <p><span id="p3-2-42"><strong>3.2.42.</strong></span> <span class="math inline">\((\bar a+\bar b)^2+(\bar a-\bar b)^2=2(\bar a^2+\bar b^2)\)</span> тэнцлийн геометр утга юу вэ?</p>
 <p><span id="p3-2-43"><strong>3.2.43.</strong></span> <span class="math inline">\(-ab\leqslant\bar a\cdot\bar b\leqslant ab\)</span> (<span class="math inline">\(a=|\bar a|\)</span>, <span class="math inline">\(b=|\bar b|\)</span>) болохыг батал; ямар тохиолдолд тэнцлийн тэмдэг биелэх вэ?</p>
-<p><span id="p3-2-44"><strong>3.2.44.</strong></span> <span class="math inline">\(\bar a\)</span>, <span class="math inline">\(\bar b\)</span>, <span class="math inline">\(\bar c\)</span> нь тэгээс ялгаатай векторууд байг. Харилцан хэрхэн байрласан үед <span class="math inline">\((\bar a\cdot\bar b)\cdot\bar c=\bar a\cdot(\bar b\cdot\bar c)\)</span> тэнцэл биелэх вэ?</p>
-<p><span id="p3-2-45"><strong>3.2.45.</strong></span> Гурван векторын скаляр үржвэрийн тухай ярьж болох уу? Векторын скаляр кубын тухай ярьж болох уу?</p>
-<p><span id="p3-2-46"><strong>3.2.46.</strong></span> Хоёр векторын нэг дээр нь нөгөө үржигдэхүүнд перпендикуляр вектор нэмбэл скаляр үржвэр өөрчлөгдөх үү?</p>
-<p><span id="p3-2-47"><strong>3.2.47.</strong></span> <span class="math inline">\(\bar a=(1;-2;3)\)</span>, <span class="math inline">\(\bar b=(3;0;-1)\)</span> вектороор байгуулсан <span class="math inline">\(\bar c_1=2\bar a+4\bar b\)</span> ба <span class="math inline">\(\bar c_2=3\bar b-\bar a\)</span> векторууд коллинеар уу?</p>
-<p><span id="p3-2-48"><strong>3.2.48.</strong></span> Дараах хоёр тэнцэл эквивалент уу: <strong>а)</strong> <span class="math inline">\(\bar a=\bar b\)</span> ба <span class="math inline">\(\alpha\bar a=\alpha\bar b\)</span>; <strong>б)</strong> <span class="math inline">\(\bar a=\bar b\)</span> ба <span class="math inline">\(\bar a\cdot\bar c=\bar b\cdot\bar c\)</span>; <strong>в)</strong> <span class="math inline">\(\bar a=\bar b\)</span> ба <span class="math inline">\(\bar a+\bar c=\bar b+\bar c\)</span>?</p>
+<p><span id="p3-2-44"><strong>3.2.44.</strong></span> <span class="math inline">\(\bar a\)</span>, <span class="math inline">\(\bar b\)</span>, <span class="math inline">\(\bar c\)</span> нь тэгээс ялгаатай векторууд байг. Харилцан хэрхэн байрласан үед <span class="math inline">\((\bar a\cdot\bar b)\cdot\bar c=\bar a\cdot(\bar b\cdot\bar c)\)</span> тэнцэл биелэх вэ? <a href="./ans-3.html#h3-2-44" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-45"><strong>3.2.45.</strong></span> Гурван векторын скаляр үржвэрийн тухай ярьж болох уу? Векторын скаляр кубын тухай ярьж болох уу? <a href="./ans-3.html#h3-2-45" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-46"><strong>3.2.46.</strong></span> Хоёр векторын нэг дээр нь нөгөө үржигдэхүүнд перпендикуляр вектор нэмбэл скаляр үржвэр өөрчлөгдөх үү? <a href="./ans-3.html#h3-2-46" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-47"><strong>3.2.47.</strong></span> <span class="math inline">\(\bar a=(1;-2;3)\)</span>, <span class="math inline">\(\bar b=(3;0;-1)\)</span> вектороор байгуулсан <span class="math inline">\(\bar c_1=2\bar a+4\bar b\)</span> ба <span class="math inline">\(\bar c_2=3\bar b-\bar a\)</span> векторууд коллинеар уу? <a href="./ans-3.html#h3-2-47" class="ans-btn">Хариу</a></p>
+<p><span id="p3-2-48"><strong>3.2.48.</strong></span> Дараах хоёр тэнцэл эквивалент уу: <strong>а)</strong> <span class="math inline">\(\bar a=\bar b\)</span> ба <span class="math inline">\(\alpha\bar a=\alpha\bar b\)</span>; <strong>б)</strong> <span class="math inline">\(\bar a=\bar b\)</span> ба <span class="math inline">\(\bar a\cdot\bar c=\bar b\cdot\bar c\)</span>; <strong>в)</strong> <span class="math inline">\(\bar a=\bar b\)</span> ба <span class="math inline">\(\bar a+\bar c=\bar b+\bar c\)</span>? <a href="./ans-3.html#h3-2-48" class="ans-btn">Хариу</a></p>
 <p><span id="p3-2-49"><strong>3.2.49.</strong></span> <span class="math inline">\(\overline{MN}^2=16\)</span> бол <span class="math inline">\(MN\)</span> хэрчмийн урт хэд вэ?</p>
 <p><span id="p3-2-50"><strong>3.2.50.</strong></span> <span class="math inline">\(\bar a=(\cos\alpha;\sin\alpha)\)</span> вектор <span class="math inline">\(\bar i\)</span> вектортой ямар өнцөг үүсгэх вэ?</p>
 <p><span id="p3-2-51"><strong>3.2.51.</strong></span> <span class="math inline">\((\overline{AB}+\overline{AC})^2=(\overline{AB}-\overline{AC})^2\)</span> бол <span class="math inline">\(AB\)</span> ба <span class="math inline">\(AC\)</span> шулуунууд хэрхэн байрлах вэ?</p>
@@ -1477,7 +1482,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1493,13 +1498,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1512,9 +1517,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1526,12 +1545,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1541,7 +1561,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1551,8 +1571,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1560,6 +1585,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

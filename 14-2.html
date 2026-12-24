@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1361,10 +1366,10 @@ I=\frac13\iint\limits_G \frac vu\,du\,dv=\frac13\int\limits_{4}^{9}\frac{du}u\in
 \]</span></p>
 </div>
 <p><em>Тохирох хувьсагчийн солилт сонгон, тэгш өнцөгт координатад өгсөн хоёрлосон интегралуудыг бод:</em></p>
-<p><span id="p14-2-3"><strong>14.2.3.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D (y-x)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(y=-\dfrac13x+5\)</span>, <span class="math inline">\(y=x+1\)</span>, <span class="math inline">\(y=x-3\)</span>, <span class="math inline">\(y=-\dfrac13x+\dfrac73\)</span> шугамаар хязгаарлагдсан.</p>
-<p><span id="p14-2-4"><strong>14.2.4.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь талууд нь <span class="math inline">\(y=x\)</span>, <span class="math inline">\(y=x+3\)</span>, <span class="math inline">\(y=-2x+1\)</span>, <span class="math inline">\(y=-2x+5\)</span> шулуунууд дээр орших параллелограмм.</p>
-<p><span id="p14-2-5"><strong>14.2.5.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{xy}\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(y^2=ax\)</span>, <span class="math inline">\(y^2=bx\)</span>, <span class="math inline">\(xy=p\)</span>, <span class="math inline">\(xy=q\)</span> (<span class="math inline">\(0&lt;a&lt;b\)</span>, <span class="math inline">\(0&lt;p&lt;q\)</span>) муруйгаар хязгаарлагдсан.</p>
-<p><span id="p14-2-6"><strong>14.2.6.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D (x+y)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x+y=4\)</span>, <span class="math inline">\(x+y=12\)</span> шулуун ба <span class="math inline">\(y^2=2x\)</span> параболоор хязгаарлагдсан.</p>
+<p><span id="p14-2-3"><strong>14.2.3.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D (y-x)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(y=-\dfrac13x+5\)</span>, <span class="math inline">\(y=x+1\)</span>, <span class="math inline">\(y=x-3\)</span>, <span class="math inline">\(y=-\dfrac13x+\dfrac73\)</span> шугамаар хязгаарлагдсан. <a href="./ans-14.html#h14-2-3" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-4"><strong>14.2.4.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь талууд нь <span class="math inline">\(y=x\)</span>, <span class="math inline">\(y=x+3\)</span>, <span class="math inline">\(y=-2x+1\)</span>, <span class="math inline">\(y=-2x+5\)</span> шулуунууд дээр орших параллелограмм. <a href="./ans-14.html#h14-2-4" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-5"><strong>14.2.5.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{xy}\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(y^2=ax\)</span>, <span class="math inline">\(y^2=bx\)</span>, <span class="math inline">\(xy=p\)</span>, <span class="math inline">\(xy=q\)</span> (<span class="math inline">\(0&lt;a&lt;b\)</span>, <span class="math inline">\(0&lt;p&lt;q\)</span>) муруйгаар хязгаарлагдсан. <a href="./ans-14.html#h14-2-5" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-6"><strong>14.2.6.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D (x+y)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x+y=4\)</span>, <span class="math inline">\(x+y=12\)</span> шулуун ба <span class="math inline">\(y^2=2x\)</span> параболоор хязгаарлагдсан. <a href="./ans-14.html#h14-2-6" class="ans-btn">Хариу</a></p>
 <div id="p14-2-7" class="book-example">
 <p><strong>14.2.7.</strong> Дараах интегралыг бод: <span class="math display">\[
 I=\iint\limits_D \sqrt{4a^2-x^2-y^2}\,dx\,dy,
@@ -1388,9 +1393,9 @@ I=2\int\limits_{0}^{\pi/2}d\varphi\int\limits_{0}^{2a\cos\varphi}\sqrt{4a^2-r^2}
 \]</span></p>
 </div>
 <p><em>Туйлын координатад шилжиж интегралуудыг бод:</em></p>
-<p><span id="p14-2-8"><strong>14.2.8.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{x^2+y^2\le a^2}\sqrt{x^2+y^2}\,dx\,dy\)</span>.</p>
-<p><span id="p14-2-9"><strong>14.2.9.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{x^2+y^2\le1}\sqrt{1-x^2-y^2}\,dx\,dy\)</span>.</p>
-<p><span id="p14-2-10"><strong>14.2.10.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\pi^2\le x^2+y^2\le4\pi^2}\sin\sqrt{x^2+y^2}\,dx\,dy\)</span>.</p>
+<p><span id="p14-2-8"><strong>14.2.8.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{x^2+y^2\le a^2}\sqrt{x^2+y^2}\,dx\,dy\)</span>. <a href="./ans-14.html#h14-2-8" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-9"><strong>14.2.9.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{x^2+y^2\le1}\sqrt{1-x^2-y^2}\,dx\,dy\)</span>. <a href="./ans-14.html#h14-2-9" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-10"><strong>14.2.10.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\pi^2\le x^2+y^2\le4\pi^2}\sin\sqrt{x^2+y^2}\,dx\,dy\)</span>. <a href="./ans-14.html#h14-2-10" class="ans-btn">Хариу</a></p>
 <div id="p14-2-11" class="book-example">
 <p><strong>14.2.11.</strong> <span class="math inline">\(\displaystyle I=\int\limits_{0}^{a}dx\int\limits_{0}^{\sqrt{a^2-x^2}}e^{x^2+y^2}\,dy\)</span> дараалсан интегралыг бод.</p>
 <p><strong>Бодолт.</strong> Эхлээд дараалсан интегралыг хоёрлосон интегралд хувиргая: <span class="math display">\[
@@ -1407,10 +1412,10 @@ I=\iint\limits_G  e^{r^2}r\,dr\,d\varphi=\int\limits_{0}^{\pi/2}d\varphi\int\lim
 \]</span></p>
 </div>
 <p><em>Туйлын координатад шилжиж интегралуудыг бод:</em></p>
-<p><span id="p14-2-12"><strong>14.2.12.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{a}dy\int\limits_{\sqrt{ay-y^2}}^{\sqrt{a^2-y^2}}\sqrt{a^2-y^2-x^2}\,dx\)</span>.</p>
-<p><span id="p14-2-13"><strong>14.2.13.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{x^2+y^2-9}\,dx\,dy\)</span>, <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+y^2=9\)</span> ба <span class="math inline">\(x^2+y^2=25\)</span> тойргоор хязгаарлагдсан цагираг.</p>
-<p><span id="p14-2-14"><strong>14.2.14.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{a}dy\int\limits_{0}^{\sqrt{a^2-y^2}}\sqrt{a^2-x^2-y^2}\,dx\)</span>.</p>
-<p><span id="p14-2-15"><strong>14.2.15.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> муж <span class="math inline">\(x^2+y^2=ax\)</span>, <span class="math inline">\(x^2+y^2=2ax\)</span> тойрог ба <span class="math inline">\(Ox\)</span> тэнхлэгээр хязгаарлагдсан (<span class="math inline">\(y\ge0\)</span>).</p>
+<p><span id="p14-2-12"><strong>14.2.12.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{a}dy\int\limits_{\sqrt{ay-y^2}}^{\sqrt{a^2-y^2}}\sqrt{a^2-y^2-x^2}\,dx\)</span>. <a href="./ans-14.html#h14-2-12" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-13"><strong>14.2.13.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{x^2+y^2-9}\,dx\,dy\)</span>, <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+y^2=9\)</span> ба <span class="math inline">\(x^2+y^2=25\)</span> тойргоор хязгаарлагдсан цагираг. <a href="./ans-14.html#h14-2-13" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-14"><strong>14.2.14.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{a}dy\int\limits_{0}^{\sqrt{a^2-y^2}}\sqrt{a^2-x^2-y^2}\,dx\)</span>. <a href="./ans-14.html#h14-2-14" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-15"><strong>14.2.15.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> муж <span class="math inline">\(x^2+y^2=ax\)</span>, <span class="math inline">\(x^2+y^2=2ax\)</span> тойрог ба <span class="math inline">\(Ox\)</span> тэнхлэгээр хязгаарлагдсан (<span class="math inline">\(y\ge0\)</span>). <a href="./ans-14.html#h14-2-15" class="ans-btn">Хариу</a></p>
 <div id="p14-2-16" class="book-example">
 <p><strong>14.2.16.</strong> Дараах интегралыг бод: <span class="math display">\[
 I=\iint\limits_D  x\sqrt{x^2+y^2}\,dx\,dy,
@@ -1430,32 +1435,32 @@ I=2\iint\limits_{D/2}r^2\cos\varphi\cdot r\,dr\,d\varphi=2\int\limits_{0}^{\frac
 \]</span></p>
 </div>
 <p><em>Туйлын координатад шилжиж интегралуудыг бод:</em></p>
-<p><span id="p14-2-17"><strong>14.2.17.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{a^2-x^2-y^2}\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+y^2\le a^2\)</span>, <span class="math inline">\(y\ge0\)</span> хагас дугуй.</p>
-<p><span id="p14-2-18"><strong>14.2.18.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{a}dx\int\limits_{0}^{\sqrt{a^2-x^2}}\sqrt{x^2+y^2}\,dy\)</span>.</p>
-<p><span id="p14-2-19"><strong>14.2.19.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{a^2-x^2-y^2}\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\((x^2+y^2)^2=a^2(x^2-y^2)\)</span>, <span class="math inline">\(x\ge0\)</span> лемнискатаар хязгаарлагдсан.</p>
-<p><span id="p14-2-20"><strong>14.2.20.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{1-\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}}\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}\le1\)</span> эллипсийн дотоод хэсэг.</p>
+<p><span id="p14-2-17"><strong>14.2.17.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{a^2-x^2-y^2}\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+y^2\le a^2\)</span>, <span class="math inline">\(y\ge0\)</span> хагас дугуй. <a href="./ans-14.html#h14-2-17" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-18"><strong>14.2.18.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{a}dx\int\limits_{0}^{\sqrt{a^2-x^2}}\sqrt{x^2+y^2}\,dy\)</span>. <a href="./ans-14.html#h14-2-18" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-19"><strong>14.2.19.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{a^2-x^2-y^2}\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\((x^2+y^2)^2=a^2(x^2-y^2)\)</span>, <span class="math inline">\(x\ge0\)</span> лемнискатаар хязгаарлагдсан. <a href="./ans-14.html#h14-2-19" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-20"><strong>14.2.20.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{1-\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}}\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}\le1\)</span> эллипсийн дотоод хэсэг. <a href="./ans-14.html#h14-2-20" class="ans-btn">Хариу</a></p>
 <p><em>Дараах хоёрлосон интегралуудад тэгш өнцөгт ба туйлын координатын системийг хэрэглэн интегралчлалын хязгаарыг тавь:</em></p>
-<p><span id="p14-2-21"><strong>14.2.21.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  f(x,y)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+y^2=4x\)</span>, <span class="math inline">\(x^2+y^2=8x\)</span> тойрог ба <span class="math inline">\(y=x\)</span>, <span class="math inline">\(y=2x\)</span> шулуунаар хязгаарлагдсан.</p>
-<p><span id="p14-2-22"><strong>14.2.22.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  f(x,y)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(y=0\)</span>, <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=x\)</span> шулуунаар хязгаарлагдсан.</p>
+<p><span id="p14-2-21"><strong>14.2.21.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  f(x,y)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+y^2=4x\)</span>, <span class="math inline">\(x^2+y^2=8x\)</span> тойрог ба <span class="math inline">\(y=x\)</span>, <span class="math inline">\(y=2x\)</span> шулуунаар хязгаарлагдсан. <a href="./ans-14.html#h14-2-21" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-22"><strong>14.2.22.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  f(x,y)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(y=0\)</span>, <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=x\)</span> шулуунаар хязгаарлагдсан. <a href="./ans-14.html#h14-2-22" class="ans-btn">Хариу</a></p>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-14.html#ans-14-2">Хариу →</a></p>
 </div>
 <p><em>Хоёрлосон интегралуудыг бод:</em></p>
-<p><span id="p14-2-23"><strong>14.2.23.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(y=x\)</span>, <span class="math inline">\(x+y=2a\)</span>, <span class="math inline">\(x=0\)</span> шугамаар хязгаарлагдсан.</p>
-<p><span id="p14-2-24"><strong>14.2.24.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{xy-y^2}\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(A(1,1)\)</span>, <span class="math inline">\(B(5,1)\)</span>, <span class="math inline">\(C(10,2)\)</span>, <span class="math inline">\(K(2,2)\)</span> оройтой трапец.</p>
-<p><span id="p14-2-25"><strong>14.2.25.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  xy\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x+y=2\)</span>, <span class="math inline">\(x^2+y^2=2y\)</span> (<span class="math inline">\(x&gt;0\)</span>) муруйгаар хязгаарлагдсан.</p>
-<p><span id="p14-2-26"><strong>14.2.26.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D (x+2y)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(y=x^2\)</span>, <span class="math inline">\(y=\sqrt x\)</span> муруйгаар хязгаарлагдсан.</p>
+<p><span id="p14-2-23"><strong>14.2.23.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(y=x\)</span>, <span class="math inline">\(x+y=2a\)</span>, <span class="math inline">\(x=0\)</span> шугамаар хязгаарлагдсан. <a href="./ans-14.html#h14-2-23" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-24"><strong>14.2.24.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{xy-y^2}\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(A(1,1)\)</span>, <span class="math inline">\(B(5,1)\)</span>, <span class="math inline">\(C(10,2)\)</span>, <span class="math inline">\(K(2,2)\)</span> оройтой трапец. <a href="./ans-14.html#h14-2-24" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-25"><strong>14.2.25.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  xy\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x+y=2\)</span>, <span class="math inline">\(x^2+y^2=2y\)</span> (<span class="math inline">\(x&gt;0\)</span>) муруйгаар хязгаарлагдсан. <a href="./ans-14.html#h14-2-25" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-26"><strong>14.2.26.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D (x+2y)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(y=x^2\)</span>, <span class="math inline">\(y=\sqrt x\)</span> муруйгаар хязгаарлагдсан. <a href="./ans-14.html#h14-2-26" class="ans-btn">Хариу</a></p>
 <p><em>Дараах интегралуудыг туйлын координатад шилжиж бод:</em></p>
-<p><span id="p14-2-27"><strong>14.2.27.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{9-x^2-y^2}\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(y=x\)</span>, <span class="math inline">\(y=\sqrt3x\)</span>, <span class="math inline">\(x^2+y^2=9\)</span> муруйгаар хязгаарлагдсан.</p>
-<p><span id="p14-2-28"><strong>14.2.28.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+y^2=2Rx\)</span> тойргоор хязгаарлагдсан.</p>
-<p><span id="p14-2-29"><strong>14.2.29.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\((x^2+y^2)^2=2ax^3\)</span> шугамаар хязгаарлагдсан.</p>
-<p><span id="p14-2-30"><strong>14.2.30.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{R^2-x^2-y^2}\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+y^2\le Rx\)</span> дугуй.</p>
-<p><span id="p14-2-31"><strong>14.2.31.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  y\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\((x-a)^2+y^2\le a^2\)</span>, <span class="math inline">\(y\ge0\)</span> хагас дугуй.</p>
-<p><span id="p14-2-32"><strong>14.2.32.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+(y+2)^2\le4\)</span> дугуй.</p>
-<p><span id="p14-2-33"><strong>14.2.33.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \operatorname{arctg}\dfrac yx\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+y^2\le1\)</span>, <span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span> дугуйн дөрөвний нэг.</p>
-<p><span id="p14-2-34"><strong>14.2.34.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\((x^2+y^2)^2=2a^2xy\)</span> лемнискатаар хязгаарлагдсан.</p>
+<p><span id="p14-2-27"><strong>14.2.27.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{9-x^2-y^2}\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(y=x\)</span>, <span class="math inline">\(y=\sqrt3x\)</span>, <span class="math inline">\(x^2+y^2=9\)</span> муруйгаар хязгаарлагдсан. <a href="./ans-14.html#h14-2-27" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-28"><strong>14.2.28.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+y^2=2Rx\)</span> тойргоор хязгаарлагдсан. <a href="./ans-14.html#h14-2-28" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-29"><strong>14.2.29.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\((x^2+y^2)^2=2ax^3\)</span> шугамаар хязгаарлагдсан. <a href="./ans-14.html#h14-2-29" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-30"><strong>14.2.30.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \sqrt{R^2-x^2-y^2}\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+y^2\le Rx\)</span> дугуй. <a href="./ans-14.html#h14-2-30" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-31"><strong>14.2.31.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  y\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\((x-a)^2+y^2\le a^2\)</span>, <span class="math inline">\(y\ge0\)</span> хагас дугуй. <a href="./ans-14.html#h14-2-31" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-32"><strong>14.2.32.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D (x^2+y^2)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+(y+2)^2\le4\)</span> дугуй. <a href="./ans-14.html#h14-2-32" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-33"><strong>14.2.33.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D \operatorname{arctg}\dfrac yx\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+y^2\le1\)</span>, <span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span> дугуйн дөрөвний нэг. <a href="./ans-14.html#h14-2-33" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-34"><strong>14.2.34.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\((x^2+y^2)^2=2a^2xy\)</span> лемнискатаар хязгаарлагдсан. <a href="./ans-14.html#h14-2-34" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1470,31 +1475,31 @@ I=2\iint\limits_{D/2}r^2\cos\varphi\cdot r\,dr\,d\varphi=2\int\limits_{0}^{\frac
 \int\limits_{a}^{x}dx\int\limits_{2x-y}^{3x^2}f(x,y)\,dy
 \]</span> бичлэг гарчээ. Энэ интегралд ямар <span class="math inline">\(D\)</span> муж харгалзаж болох вэ?</p>
 <p><em>Дараах хоёрлосон интегралуудад туйлын координатад шилжиж, интегралчлалын хязгаарыг тавь:</em></p>
-<p><span id="p14-2-40"><strong>14.2.40.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  f(x,y)\,dx\,dy\)</span>, <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+y^2\le ax\)</span> дугуй.</p>
-<p><span id="p14-2-41"><strong>14.2.41.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  f(x,y)\,dx\,dy\)</span>, <span class="math inline">\(D\)</span> муж нь <span class="math inline">\(x^2+y^2\le ax\)</span>, <span class="math inline">\(x^2+y^2\le by\)</span> дугуйн ерөнхий хэсэг.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
-<p><span id="p14-2-42"><strong>14.2.42.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  f(x,y)\,dx\,dy\)</span>, <span class="math inline">\(D\)</span> муж <span class="math inline">\(y=-x\)</span>, <span class="math inline">\(y=x\)</span>, <span class="math inline">\(y=1\)</span> шулуунаар хязгаарлагдсан.</p>
+<p><span id="p14-2-40"><strong>14.2.40.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  f(x,y)\,dx\,dy\)</span>, <span class="math inline">\(D\)</span> нь <span class="math inline">\(x^2+y^2\le ax\)</span> дугуй. <a href="./ans-14.html#h14-2-40" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-41"><strong>14.2.41.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  f(x,y)\,dx\,dy\)</span>, <span class="math inline">\(D\)</span> муж нь <span class="math inline">\(x^2+y^2\le ax\)</span>, <span class="math inline">\(x^2+y^2\le by\)</span> дугуйн ерөнхий хэсэг.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> <a href="./ans-14.html#h14-2-41" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-42"><strong>14.2.42.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  f(x,y)\,dx\,dy\)</span>, <span class="math inline">\(D\)</span> муж <span class="math inline">\(y=-x\)</span>, <span class="math inline">\(y=x\)</span>, <span class="math inline">\(y=1\)</span> шулуунаар хязгаарлагдсан. <a href="./ans-14.html#h14-2-42" class="ans-btn">Хариу</a></p>
 <p><em>Дараах интегралуудад заасан хувьсагчийн солилтыг хийж, интегралчлалын хязгаарыг тавь:</em></p>
-<p><span id="p14-2-43"><strong>14.2.43.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{a}^{b}dx\int\limits_{\alpha x}^{\beta x}f(x,y)\,dy\)</span> (<span class="math inline">\(a&gt;0\)</span>, <span class="math inline">\(\alpha&gt;0\)</span>), <span class="math inline">\(u=x\)</span>, <span class="math inline">\(v=\dfrac yx\)</span>.</p>
-<p><span id="p14-2-44"><strong>14.2.44.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{1}dx\int\limits_{0}^{1}f(x,y)\,dy\)</span>, <span class="math inline">\(u=x+y\)</span>, <span class="math inline">\(v=x-y\)</span>.</p>
+<p><span id="p14-2-43"><strong>14.2.43.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{a}^{b}dx\int\limits_{\alpha x}^{\beta x}f(x,y)\,dy\)</span> (<span class="math inline">\(a&gt;0\)</span>, <span class="math inline">\(\alpha&gt;0\)</span>), <span class="math inline">\(u=x\)</span>, <span class="math inline">\(v=\dfrac yx\)</span>. <a href="./ans-14.html#h14-2-43" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-44"><strong>14.2.44.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{1}dx\int\limits_{0}^{1}f(x,y)\,dy\)</span>, <span class="math inline">\(u=x+y\)</span>, <span class="math inline">\(v=x-y\)</span>. <a href="./ans-14.html#h14-2-44" class="ans-btn">Хариу</a></p>
 <p><span id="p14-2-45"><strong>14.2.45.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  f(x,y)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math display">\[
 \left(x^2+\frac13y^2\right)^2=x^2y
-\]</span> муруйгаар хязгаарлагдсан муж; <span class="math inline">\(x=r\cos\varphi\)</span>, <span class="math inline">\(y=\sqrt3r\sin\varphi\)</span>.</p>
-<p><span id="p14-2-46"><strong>14.2.46.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  f(x,y)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(y=ax^2\)</span>, <span class="math inline">\(y=bx^2\)</span> парабол ба <span class="math inline">\(xy=p\)</span>, <span class="math inline">\(xy=q\)</span> гиперболоор хязгаарлагдсан; <span class="math inline">\(y=ux^2\)</span>, <span class="math inline">\(xy=v\)</span> (<span class="math inline">\(0&lt;a&lt;b\)</span>, <span class="math inline">\(0&lt;p&lt;q\)</span>).<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+\]</span> муруйгаар хязгаарлагдсан муж; <span class="math inline">\(x=r\cos\varphi\)</span>, <span class="math inline">\(y=\sqrt3r\sin\varphi\)</span>. <a href="./ans-14.html#h14-2-45" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-46"><strong>14.2.46.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  f(x,y)\,dx\,dy\)</span>, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(y=ax^2\)</span>, <span class="math inline">\(y=bx^2\)</span> парабол ба <span class="math inline">\(xy=p\)</span>, <span class="math inline">\(xy=q\)</span> гиперболоор хязгаарлагдсан; <span class="math inline">\(y=ux^2\)</span>, <span class="math inline">\(xy=v\)</span> (<span class="math inline">\(0&lt;a&lt;b\)</span>, <span class="math inline">\(0&lt;p&lt;q\)</span>).<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> <a href="./ans-14.html#h14-2-46" class="ans-btn">Хариу</a></p>
 <p><span id="p14-2-47"><strong>14.2.47.</strong></span> <span class="math inline">\(x=ar\cos\varphi\)</span>, <span class="math inline">\(y=br\sin\varphi\)</span> орлуулгын тусламжтайгаар <span class="math display">\[
 \iint\limits_D  f\left(R^2-\frac{x^2}{a^2}-\frac{y^2}{b^2}\right)dx\,dy
-\]</span> интегралыг хувирга, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(1\le\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}\le4\)</span> эллипсэн цагирагийн нэгдүгээр мөчид орших хэсэг.</p>
+\]</span> интегралыг хувирга, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(1\le\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}\le4\)</span> эллипсэн цагирагийн нэгдүгээр мөчид орших хэсэг. <a href="./ans-14.html#h14-2-47" class="ans-btn">Хариу</a></p>
 <p><em><span class="math inline">\((r,\varphi)\)</span> туйлын координатад шилжиж, дараах интегралуудад интегралчлалын хязгаарыг хоёр дарааллаар нь тавь:</em></p>
-<p><span id="p14-2-48"><strong>14.2.48.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{1}dx\int\limits_{0}^{1}f(x,y)\,dy\)</span>.</p>
-<p><span id="p14-2-49"><strong>14.2.49.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{1}dx\int\limits_{1-x}^{\sqrt{1-x^2}}f(x,y)\,dy\)</span>.</p>
-<p><span id="p14-2-50"><strong>14.2.50.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{2}dx\int\limits_{x}^{x\sqrt3}f\left(\sqrt{x^2+y^2}\right)dy\)</span>.</p>
+<p><span id="p14-2-48"><strong>14.2.48.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{1}dx\int\limits_{0}^{1}f(x,y)\,dy\)</span>. <a href="./ans-14.html#h14-2-48" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-49"><strong>14.2.49.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{1}dx\int\limits_{1-x}^{\sqrt{1-x^2}}f(x,y)\,dy\)</span>. <a href="./ans-14.html#h14-2-49" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-50"><strong>14.2.50.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{2}dx\int\limits_{x}^{x\sqrt3}f\left(\sqrt{x^2+y^2}\right)dy\)</span>. <a href="./ans-14.html#h14-2-50" class="ans-btn">Хариу</a></p>
 <p><span id="p14-2-51"><strong>14.2.51.</strong></span> <span class="math inline">\(D\)</span> муж <span class="math inline">\(\sqrt x+\sqrt y=\sqrt a\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span> муруйгаар хязгаарлагдсан бол <span class="math display">\[
 \iint\limits_D  f(x,y)\,dx\,dy
-\]</span> хоёрлосон интегралд <span class="math inline">\(x=u\cos^4v\)</span>, <span class="math inline">\(y=u\sin^4v\)</span> хувьсагчийн солилт хий. Интегралыг дараалсан интегралд шилжүүл.</p>
-<p><span id="p14-2-52"><strong>14.2.52.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  dx\,dy\)</span> интегралыг бод, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=\dfrac xh+\dfrac yk\)</span> муруйгаар хязгаарлагдсан.</p>
-<p><span id="p14-2-53"><strong>14.2.53.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  dx\,dy\)</span> интегралыг бод, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(\sqrt[4]{\dfrac xa}+\sqrt[4]{\dfrac yb}=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span> муруйгаар хязгаарлагдсан.</p>
+\]</span> хоёрлосон интегралд <span class="math inline">\(x=u\cos^4v\)</span>, <span class="math inline">\(y=u\sin^4v\)</span> хувьсагчийн солилт хий. Интегралыг дараалсан интегралд шилжүүл. <a href="./ans-14.html#h14-2-51" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-52"><strong>14.2.52.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  dx\,dy\)</span> интегралыг бод, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=\dfrac xh+\dfrac yk\)</span> муруйгаар хязгаарлагдсан. <a href="./ans-14.html#h14-2-52" class="ans-btn">Хариу</a></p>
+<p><span id="p14-2-53"><strong>14.2.53.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_D  dx\,dy\)</span> интегралыг бод, энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(\sqrt[4]{\dfrac xa}+\sqrt[4]{\dfrac yb}=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span> муруйгаар хязгаарлагдсан. <a href="./ans-14.html#h14-2-53" class="ans-btn">Хариу</a></p>
 <p><span id="p14-2-54"><strong>14.2.54.</strong></span> Дараах интегралыг бод: <span class="math display">\[
 \iint\limits_D  r^2\left|\sin\left(\varphi+\frac\pi4\right)-r\right|dr\,d\varphi,
-\]</span> энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(0\le r\le1\)</span>, <span class="math inline">\(0\le\varphi\le2\pi\)</span> тэгш өнцөгт.</p>
+\]</span> энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(0\le r\le1\)</span>, <span class="math inline">\(0\le\varphi\le2\pi\)</span> тэгш өнцөгт. <a href="./ans-14.html#h14-2-54" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1524,7 +1529,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1540,13 +1545,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1559,9 +1564,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1573,12 +1592,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1588,7 +1608,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1598,8 +1618,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1607,6 +1632,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1387,10 +1392,10 @@ p_2=P\{Y=2\}=\frac{C_3^1\cdot C_4^2}{C_7^3}=\frac{18}{35},\quad p_3=P\{Y=3\}=\fr
 \]</span> <span class="math inline">\(\displaystyle \left(\text{Шалгалт: }\sum\limits_{i=0}^3p_i=\dfrac1{35}+\dfrac{12}{35}+\dfrac{18}{35}+\dfrac4{35}=1.\right)\)</span></p>
 <p>б) <span class="math inline">\(Y\)</span> с.х.-ний тархалтын цувааг ашиглан олох магадлалыг олъё: <span class="math inline">\(P(A)=P\{Y\ge2\}=P\{Y=2\}+P\{Y=3\}=\dfrac{18}{35}+\dfrac4{35}=\dfrac{22}{35}\)</span>.</p>
 </div>
-<p><span id="p17-8-3"><strong>17.8.3.</strong></span> Зоосыг <span class="math inline">\(5\)</span> удаа хаяна. <span class="math inline">\(Z\)</span> — сүлд буух тоо гэсэн д.с.х.-ний тархалтын олон өнцөгтийг байгуул.</p>
-<p><span id="p17-8-4"><strong>17.8.4.</strong></span> Бай руу буудаж буй гурван буудагч нэг нэг удаа буудав. Байг онох магадлал нь харгалзан <span class="math inline">\(0{,}5\)</span>; <span class="math inline">\(0{,}6\)</span>; <span class="math inline">\(0{,}8\)</span>. <span class="math inline">\(X\)</span> — байг онох тоо гэсэн с.х.-ний тархалтын цувааг байгуул.</p>
-<p><span id="p17-8-5"><strong>17.8.5.</strong></span> Автоматад нэг зоос хийхэд зөв ажиллах магадлал <span class="math inline">\(0{,}98\)</span>. Автомат анх зөв ажиллах хүртэл зоос хийх тоо гэсэн с.х.-ний тархалтын цувааг байгуул. <span class="math inline">\(5\)</span> зоос хийх магадлалыг ол. Энэ бодлогыг нийт <span class="math inline">\(3\)</span> зоостой гэсэн нөхцөлд бод.</p>
-<p><span id="p17-8-6"><strong>17.8.6.</strong></span> Нэг цохилтоор хаалганд оруулах магадлал <span class="math inline">\(0{,}7\)</span> бол арван нэгэн метрийн хоёр цохилтоор хаалганд оруулах тооны тархалтын цувааг байгуул.</p>
+<p><span id="p17-8-3"><strong>17.8.3.</strong></span> Зоосыг <span class="math inline">\(5\)</span> удаа хаяна. <span class="math inline">\(Z\)</span> — сүлд буух тоо гэсэн д.с.х.-ний тархалтын олон өнцөгтийг байгуул. <a href="./ans-17.html#h17-8-3" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-4"><strong>17.8.4.</strong></span> Бай руу буудаж буй гурван буудагч нэг нэг удаа буудав. Байг онох магадлал нь харгалзан <span class="math inline">\(0{,}5\)</span>; <span class="math inline">\(0{,}6\)</span>; <span class="math inline">\(0{,}8\)</span>. <span class="math inline">\(X\)</span> — байг онох тоо гэсэн с.х.-ний тархалтын цувааг байгуул. <a href="./ans-17.html#h17-8-4" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-5"><strong>17.8.5.</strong></span> Автоматад нэг зоос хийхэд зөв ажиллах магадлал <span class="math inline">\(0{,}98\)</span>. Автомат анх зөв ажиллах хүртэл зоос хийх тоо гэсэн с.х.-ний тархалтын цувааг байгуул. <span class="math inline">\(5\)</span> зоос хийх магадлалыг ол. Энэ бодлогыг нийт <span class="math inline">\(3\)</span> зоостой гэсэн нөхцөлд бод. <a href="./ans-17.html#h17-8-5" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-6"><strong>17.8.6.</strong></span> Нэг цохилтоор хаалганд оруулах магадлал <span class="math inline">\(0{,}7\)</span> бол арван нэгэн метрийн хоёр цохилтоор хаалганд оруулах тооны тархалтын цувааг байгуул. <a href="./ans-17.html#h17-8-6" class="ans-btn">Хариу</a></p>
 <div id="p17-8-7" class="book-example">
 <p><strong>17.8.7.</strong> <span class="math inline">\(X\)</span> дискрет с.х. тархалтын цуваагаараа өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}x_i&amp;-2&amp;1&amp;2&amp;3\\ \hline \rule[-.55em]{0pt}{1.7em}p_i&amp;0{,}08&amp;0{,}40&amp;0{,}32&amp;0{,}2\\ \hline\end{array}
@@ -1430,14 +1435,14 @@ P(C)&amp;=P\{1&lt;X\le3\}=P\{1\le X&lt;3\}-P\{X=1\}+P\{X=3\}=\\
 F(x)=\begin{cases}0,&amp;x\le1,\\ \dfrac47,&amp;1&lt;x\le2,\\ \dfrac47+\dfrac27=\dfrac67,&amp;2&lt;x\le3,\\ \dfrac47+\dfrac27+\dfrac4{35}=\dfrac{34}{35},&amp;3&lt;x\le4,\\ \dfrac47+\dfrac27+\dfrac4{35}+\dfrac1{35}=1,&amp;x&gt;4.\end{cases}
 \]</span></p>
 </div>
-<p><span id="p17-8-9"><strong>17.8.9.</strong></span> Багийн <span class="math inline">\(16\)</span> тамирчны <span class="math inline">\(6\)</span> нь нэгдүгээр зэрэгтэй. Санамсаргүйгээр хоёр тамирчин сонгоно. Сонгосон тамирчдын дундах нэгдүгээр зэрэгтний тооны тархалтын цуваа ба тархалтын функцийг байгуул.</p>
+<p><span id="p17-8-9"><strong>17.8.9.</strong></span> Багийн <span class="math inline">\(16\)</span> тамирчны <span class="math inline">\(6\)</span> нь нэгдүгээр зэрэгтэй. Санамсаргүйгээр хоёр тамирчин сонгоно. Сонгосон тамирчдын дундах нэгдүгээр зэрэгтний тооны тархалтын цуваа ба тархалтын функцийг байгуул. <a href="./ans-17.html#h17-8-9" class="ans-btn">Хариу</a></p>
 <p><span id="p17-8-10"><strong>17.8.10.</strong></span> <span class="math inline">\(X\)</span> с.х.-ний тархалтын функц өгөгдөв. Тархалтын цуваа, мөн <span class="math inline">\(P\{X=1\}\)</span>, <span class="math inline">\(P\{1&lt;X\le8\}\)</span> магадлалыг ол:</p>
 <p>а) <span class="math inline">\(F(x)=\begin{cases}0,&amp;x\le0,\\ 0{,}3,&amp;0&lt;x\le1,\\ 1,&amp;1&lt;x,\\ \end{cases}\)</span></p>
-<p>б) <span class="math inline">\(F(x)=\begin{cases}0,&amp;x\le1,\\ 0{,}2,&amp;1&lt;x\le3,\\ 0{,}35,&amp;3&lt;x\le6,\\ 0{,}8,&amp;6&lt;x\le8,\\ 1,&amp;8&lt;x.\end{cases}\)</span></p>
+<p>б) <span class="math inline">\(F(x)=\begin{cases}0,&amp;x\le1,\\ 0{,}2,&amp;1&lt;x\le3,\\ 0{,}35,&amp;3&lt;x\le6,\\ 0{,}8,&amp;6&lt;x\le8,\\ 1,&amp;8&lt;x.\end{cases}\)</span> <a href="./ans-17.html#h17-8-10" class="ans-btn">Хариу</a></p>
 <p><span id="p17-8-11"><strong>17.8.11.</strong></span> <span class="math inline">\(X\)</span> дискрет с.х. тархалтын цуваагаараа өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}x_i&amp;1{,}1&amp;1{,}4&amp;1{,}7&amp;2{,}0&amp;2{,}3\\ \hline \rule[-.55em]{0pt}{1.7em}p_i&amp;0{,}1&amp;0{,}2&amp;0{,}3&amp;0{,}3&amp;0{,}1\\ \hline\end{array}
-\]</span> Тархалтын олон өнцөгт, тархалтын функцийн графикийг байгуулж, <span class="math inline">\(P\{X&gt;1{,}4\}\)</span>, <span class="math inline">\(P\{1{,}4\le X\le2{,}3\}\)</span> магадлалыг ол.</p>
-<p><span id="p17-8-12"><strong>17.8.12.</strong></span> Хоёр зоос хаяна. <span class="math inline">\(X\)</span> — сүлд буух тоо гэсэн с.х.-ний тархалтын функцийг ол.</p>
+\]</span> Тархалтын олон өнцөгт, тархалтын функцийн графикийг байгуулж, <span class="math inline">\(P\{X&gt;1{,}4\}\)</span>, <span class="math inline">\(P\{1{,}4\le X\le2{,}3\}\)</span> магадлалыг ол. <a href="./ans-17.html#h17-8-11" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-12"><strong>17.8.12.</strong></span> Хоёр зоос хаяна. <span class="math inline">\(X\)</span> — сүлд буух тоо гэсэн с.х.-ний тархалтын функцийг ол. <a href="./ans-17.html#h17-8-12" class="ans-btn">Хариу</a></p>
 <div id="p17-8-13" class="book-example">
 <p><strong>17.8.13.</strong> <span class="math inline">\(X\)</span> д.с.х.-ний тархалт өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}x_i&amp;-2&amp;-1&amp;1&amp;2&amp;3\\ \hline \rule[-.55em]{0pt}{1.7em}p_i&amp;0{,}20&amp;0{,}25&amp;0{,}30&amp;0{,}15&amp;0{,}10\\ \hline\end{array}
@@ -1474,53 +1479,53 @@ P\{X=3,Y=-1\}=P\{\{X=3\}\cdot\{Y=-1\}\}=P\{X=3\}\cdot P\{Y=-1\}.
 </div>
 <p><span id="p17-8-15"><strong>17.8.15.</strong></span> <span class="math inline">\(X\)</span> дискрет с.х.-ний тархалт өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}x_i&amp;-3&amp;-1&amp;0&amp;1&amp;3&amp;5\\ \hline \rule[-.55em]{0pt}{1.7em}p_i&amp;0{,}05&amp;0{,}20&amp;0{,}25&amp;0{,}30&amp;0{,}15&amp;0{,}05\\ \hline\end{array}
-\]</span> Дараах с.х.-ний тархалтыг ол: а) <span class="math inline">\(Y=|X|\)</span>; б) <span class="math inline">\(Z=X^3+1\)</span>.</p>
+\]</span> Дараах с.х.-ний тархалтыг ол: а) <span class="math inline">\(Y=|X|\)</span>; б) <span class="math inline">\(Z=X^3+1\)</span>. <a href="./ans-17.html#h17-8-15" class="ans-btn">Хариу</a></p>
 <p><span id="p17-8-16"><strong>17.8.16.</strong></span> <span class="math inline">\(X\)</span> дискрет с.х. дараах тархалтын цуваатай: <span class="math display">\[
 \begin{array}{|c|c|c|c|c|c|c|c|}\hline \rule[-1.1em]{0pt}{2.8em}x_i&amp;0&amp;\dfrac\pi4&amp;\dfrac\pi2&amp;\dfrac{3\pi}4&amp;\pi&amp;\dfrac{5\pi}4&amp;\dfrac{3\pi}2\\ \hline \rule[-1.1em]{0pt}{2.8em}p_i&amp;\dfrac1{16}&amp;\dfrac18&amp;\dfrac3{16}&amp;\dfrac14&amp;\dfrac3{16}&amp;\dfrac18&amp;\dfrac1{16}\\ \hline\end{array}
-\]</span> а) <span class="math inline">\(Y=\sin\left(X-\dfrac\pi4\right)\)</span> с.х.-ний тархалтын цувааг; б) <span class="math inline">\(Y\)</span> с.х.-ний тархалтын функцийн графикийг байгуул.</p>
+\]</span> а) <span class="math inline">\(Y=\sin\left(X-\dfrac\pi4\right)\)</span> с.х.-ний тархалтын цувааг; б) <span class="math inline">\(Y\)</span> с.х.-ний тархалтын функцийн графикийг байгуул. <a href="./ans-17.html#h17-8-16" class="ans-btn">Хариу</a></p>
 <p><span id="p17-8-17"><strong>17.8.17.</strong></span> <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> нь <span class="math display">\[
 \begin{array}{|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}x_i&amp;0&amp;1\\ \hline \rule[-.55em]{0pt}{1.7em}p_i&amp;0{,}3&amp;0{,}7\\ \hline\end{array}\quad\text{ба}\quad\begin{array}{|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}y_j&amp;2&amp;3\\ \hline \rule[-.55em]{0pt}{1.7em}p_j&amp;0{,}4&amp;0{,}6\\ \hline\end{array}
-\]</span> тархалтын цуваагаар өгсөн хамааралгүй санамсаргүй хэмжигдэхүүн бол <span class="math inline">\(Z=X+Y\)</span> ба <span class="math inline">\(W=X\cdot Y\)</span> санамсаргүй хэмжигдэхүүний тархалтын цувааг байгуул. <span class="math inline">\(\{Z&gt;2\}\)</span> нөхцөлд <span class="math inline">\(\{Z&lt;4\}\)</span> үзэгдлийн нөхцөлт магадлалыг ол.</p>
-<p><span id="p17-8-18"><strong>17.8.18.</strong></span> <span class="math inline">\(X\)</span> д.с.х.-ний тархалт <span class="math inline">\(P\{X=k\}=C\cdot k\)</span>, <span class="math inline">\(k=2,3,4,5,6\)</span> томьёогоор өгөгдөв. а) <span class="math inline">\(C\)</span>-гийн утгыг; б) <span class="math inline">\(P\{|X-4|&lt;1\}\)</span>-ийг ол.</p>
+\]</span> тархалтын цуваагаар өгсөн хамааралгүй санамсаргүй хэмжигдэхүүн бол <span class="math inline">\(Z=X+Y\)</span> ба <span class="math inline">\(W=X\cdot Y\)</span> санамсаргүй хэмжигдэхүүний тархалтын цувааг байгуул. <span class="math inline">\(\{Z&gt;2\}\)</span> нөхцөлд <span class="math inline">\(\{Z&lt;4\}\)</span> үзэгдлийн нөхцөлт магадлалыг ол. <a href="./ans-17.html#h17-8-17" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-18"><strong>17.8.18.</strong></span> <span class="math inline">\(X\)</span> д.с.х.-ний тархалт <span class="math inline">\(P\{X=k\}=C\cdot k\)</span>, <span class="math inline">\(k=2,3,4,5,6\)</span> томьёогоор өгөгдөв. а) <span class="math inline">\(C\)</span>-гийн утгыг; б) <span class="math inline">\(P\{|X-4|&lt;1\}\)</span>-ийг ол. <a href="./ans-17.html#h17-8-18" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-17.html#ans-17-8">Хариу →</a></p>
 </div>
-<p><span id="p17-8-19"><strong>17.8.19.</strong></span> <span class="math inline">\(2\)</span> шоо хаяв. Дараахын тархалтын цувааг байгуул: а) буусан онооны нийлбэр; б) буусан онооны ялгавар.</p>
-<p><span id="p17-8-20"><strong>17.8.20.</strong></span> Оюутан хэрэгтэй номоо нэг номын сангаас олох магадлал <span class="math inline">\(0{,}4\)</span>. Түүнд дөрвөн номын сан үйлчилдэг бол оюутны очиж болох номын сангийн тооны тархалтын цувааг байгуул.</p>
-<p><span id="p17-8-21"><strong>17.8.21.</strong></span> Автомашин хүрэх газраа очих замдаа <span class="math inline">\(5\)</span> гэрлэн дохиотой тааралдах бөгөөд тус бүр нь түүнийг <span class="math inline">\(\dfrac13\)</span> магадлалтай нэвтрүүлнэ. Анх зогсох хүртэл эсвэл хүрэх газартаа ирэх хүртэл машины өнгөрсөн гэрлэн дохионы тооны тархалтын цувааг байгуул.</p>
-<p><span id="p17-8-22"><strong>17.8.22.</strong></span> Жижүүрт өөр өөр өрөөний <span class="math inline">\(7\)</span> өөр түлхүүр бий. Тэрээр санамсаргүйгээр түлхүүр гарган нэг өрөөний хаалгыг онгойлгохыг оролдоно. Хаалга онгойлгох оролдлогын тооны тархалтын цувааг байгуул (шалгасан түлхүүрийг дахин хэрэглэхгүй). Энэ тархалтын олон өнцөгтийг байгуул.</p>
-<p><span id="p17-8-23"><strong>17.8.23.</strong></span> Телефон станц <span class="math inline">\(1500\)</span> хэрэглэгчид үйлчилдэг. <span class="math inline">\(3\)</span> минутын дотор нэг хэрэглэгчээс дуудлага ирэх магадлал <span class="math inline">\(0{,}002\)</span>. <span class="math inline">\(3\)</span> минутын дотор станцад ирсэн дуудлагын тоотой тэнцүү <span class="math inline">\(X\)</span> с.х.-ний тархалтын цувааг байгуул. Энэ хугацаанд гурваас олон дуудлага ирэх магадлалыг ол.</p>
-<p><span id="p17-8-24"><strong>17.8.24.</strong></span> <span class="math inline">\(20\)</span> бүтээгдэхүүнтэй багцад согогтой дөрвөн бүтээгдэхүүн бий. Чанарыг нь шалгахаар санамсаргүйгээр гурван бүтээгдэхүүн сонгов. Энэ түүвэр дэх согогтой бүтээгдэхүүний тооны тархалтын цувааг байгуул.</p>
-<p><span id="p17-8-25"><strong>17.8.25.</strong></span> <a href="#p17-8-4">17.8.4</a> бодлогын нөхцөлийг ашиглан с.х.-ний тархалтын функцийг олж, графикийг нь байгуул.</p>
-<p><span id="p17-8-26"><strong>17.8.26.</strong></span> <a href="#p17-8-6">17.8.6</a> бодлогын нөхцөлийг ашиглан с.х.-ний тархалтын функцийг олж, графикийг нь байгуул.</p>
-<p><span id="p17-8-27"><strong>17.8.27.</strong></span> <a href="#p17-8-22">17.8.22</a> бодлогын нөхцөлийг ашиглан с.х.-ний тархалтын функцийг олж, графикийг нь байгуул.</p>
-<p><span id="p17-8-28"><strong>17.8.28.</strong></span> <span class="math inline">\(2\)</span> шоо хаяв. <span class="math inline">\(X\)</span> — тэгш оноо буух тоо гэсэн д.с.х.-ний тархалтын цуваа ба тархалтын функцийг байгуул.</p>
+<p><span id="p17-8-19"><strong>17.8.19.</strong></span> <span class="math inline">\(2\)</span> шоо хаяв. Дараахын тархалтын цувааг байгуул: а) буусан онооны нийлбэр; б) буусан онооны ялгавар. <a href="./ans-17.html#h17-8-19" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-20"><strong>17.8.20.</strong></span> Оюутан хэрэгтэй номоо нэг номын сангаас олох магадлал <span class="math inline">\(0{,}4\)</span>. Түүнд дөрвөн номын сан үйлчилдэг бол оюутны очиж болох номын сангийн тооны тархалтын цувааг байгуул. <a href="./ans-17.html#h17-8-20" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-21"><strong>17.8.21.</strong></span> Автомашин хүрэх газраа очих замдаа <span class="math inline">\(5\)</span> гэрлэн дохиотой тааралдах бөгөөд тус бүр нь түүнийг <span class="math inline">\(\dfrac13\)</span> магадлалтай нэвтрүүлнэ. Анх зогсох хүртэл эсвэл хүрэх газартаа ирэх хүртэл машины өнгөрсөн гэрлэн дохионы тооны тархалтын цувааг байгуул. <a href="./ans-17.html#h17-8-21" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-22"><strong>17.8.22.</strong></span> Жижүүрт өөр өөр өрөөний <span class="math inline">\(7\)</span> өөр түлхүүр бий. Тэрээр санамсаргүйгээр түлхүүр гарган нэг өрөөний хаалгыг онгойлгохыг оролдоно. Хаалга онгойлгох оролдлогын тооны тархалтын цувааг байгуул (шалгасан түлхүүрийг дахин хэрэглэхгүй). Энэ тархалтын олон өнцөгтийг байгуул. <a href="./ans-17.html#h17-8-22" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-23"><strong>17.8.23.</strong></span> Телефон станц <span class="math inline">\(1500\)</span> хэрэглэгчид үйлчилдэг. <span class="math inline">\(3\)</span> минутын дотор нэг хэрэглэгчээс дуудлага ирэх магадлал <span class="math inline">\(0{,}002\)</span>. <span class="math inline">\(3\)</span> минутын дотор станцад ирсэн дуудлагын тоотой тэнцүү <span class="math inline">\(X\)</span> с.х.-ний тархалтын цувааг байгуул. Энэ хугацаанд гурваас олон дуудлага ирэх магадлалыг ол. <a href="./ans-17.html#h17-8-23" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-24"><strong>17.8.24.</strong></span> <span class="math inline">\(20\)</span> бүтээгдэхүүнтэй багцад согогтой дөрвөн бүтээгдэхүүн бий. Чанарыг нь шалгахаар санамсаргүйгээр гурван бүтээгдэхүүн сонгов. Энэ түүвэр дэх согогтой бүтээгдэхүүний тооны тархалтын цувааг байгуул. <a href="./ans-17.html#h17-8-24" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-25"><strong>17.8.25.</strong></span> <a href="#p17-8-4">17.8.4</a> бодлогын нөхцөлийг ашиглан с.х.-ний тархалтын функцийг олж, графикийг нь байгуул. <a href="./ans-17.html#h17-8-25" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-26"><strong>17.8.26.</strong></span> <a href="#p17-8-6">17.8.6</a> бодлогын нөхцөлийг ашиглан с.х.-ний тархалтын функцийг олж, графикийг нь байгуул. <a href="./ans-17.html#h17-8-26" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-27"><strong>17.8.27.</strong></span> <a href="#p17-8-22">17.8.22</a> бодлогын нөхцөлийг ашиглан с.х.-ний тархалтын функцийг олж, графикийг нь байгуул. <a href="./ans-17.html#h17-8-27" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-28"><strong>17.8.28.</strong></span> <span class="math inline">\(2\)</span> шоо хаяв. <span class="math inline">\(X\)</span> — тэгш оноо буух тоо гэсэн д.с.х.-ний тархалтын цуваа ба тархалтын функцийг байгуул. <a href="./ans-17.html#h17-8-28" class="ans-btn">Хариу</a></p>
 <p><span id="p17-8-29"><strong>17.8.29.</strong></span> <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> нь тархалтын хүснэгтээр өгсөн хамааралгүй дискрет санамсаргүй хэмжигдэхүүн: <span class="math display">\[
 \begin{array}{|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}x_i&amp;1&amp;2&amp;3\\ \hline \rule[-.55em]{0pt}{1.7em}p_i&amp;0{,}3&amp;0{,}2&amp;0{,}5\\ \hline\end{array}\quad\text{ба}\quad\begin{array}{|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}y_i&amp;2&amp;4\\ \hline \rule[-.55em]{0pt}{1.7em}p_i&amp;0{,}6&amp;0{,}4\\ \hline\end{array}
-\]</span> а) <span class="math inline">\(Z=X\cdot Y\)</span> с.х.-ний тархалтын цуваа; б) <span class="math inline">\(P\{X+Y&gt;5\}\)</span>; в) <span class="math inline">\(P\{(X+Y&gt;5)\mid(X=2)\}\)</span>-ийг ол.</p>
+\]</span> а) <span class="math inline">\(Z=X\cdot Y\)</span> с.х.-ний тархалтын цуваа; б) <span class="math inline">\(P\{X+Y&gt;5\}\)</span>; в) <span class="math inline">\(P\{(X+Y&gt;5)\mid(X=2)\}\)</span>-ийг ол. <a href="./ans-17.html#h17-8-29" class="ans-btn">Хариу</a></p>
 <p><span id="p17-8-30"><strong>17.8.30.</strong></span> Хамааралгүй <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> хоёр санамсаргүй хэмжигдэхүүний тархалт өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}x_i&amp;0&amp;1&amp;2\\ \hline \rule[-.55em]{0pt}{1.7em}p_i&amp;0{,}2&amp;0{,}4&amp;0{,}4\\ \hline\end{array}\quad\text{ба}\quad\begin{array}{|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}y_i&amp;2&amp;3&amp;4\\ \hline \rule[-.55em]{0pt}{1.7em}p_i&amp;0{,}3&amp;0{,}3&amp;0{,}4\\ \hline\end{array}
-\]</span> а) <span class="math inline">\(X\)</span> с.х.-ний тархалтын функцийг ол; б) <span class="math inline">\(Z=X+Y\)</span>, <span class="math inline">\(W=X-Y\)</span> санамсаргүй хэмжигдэхүүний тархалтын цувааг ол; в) <span class="math inline">\(P\{|X-Y|\le2\}\)</span>-ыг ол; г) <span class="math inline">\(Z\)</span> ба <span class="math inline">\(W\)</span> с.х.-ний тархалтын олон өнцөгтийг байгуул.</p>
-<p><span id="p17-8-31"><strong>17.8.31.</strong></span> <span class="math inline">\(X\)</span> нь шоо хаяхад буух онооны тоо бол <span class="math inline">\(Y=\sin\dfrac\pi3X\)</span> с.х.-ний тархалтын функцийг ол.</p>
+\]</span> а) <span class="math inline">\(X\)</span> с.х.-ний тархалтын функцийг ол; б) <span class="math inline">\(Z=X+Y\)</span>, <span class="math inline">\(W=X-Y\)</span> санамсаргүй хэмжигдэхүүний тархалтын цувааг ол; в) <span class="math inline">\(P\{|X-Y|\le2\}\)</span>-ыг ол; г) <span class="math inline">\(Z\)</span> ба <span class="math inline">\(W\)</span> с.х.-ний тархалтын олон өнцөгтийг байгуул. <a href="./ans-17.html#h17-8-30" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-31"><strong>17.8.31.</strong></span> <span class="math inline">\(X\)</span> нь шоо хаяхад буух онооны тоо бол <span class="math inline">\(Y=\sin\dfrac\pi3X\)</span> с.х.-ний тархалтын функцийг ол. <a href="./ans-17.html#h17-8-31" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-17.html#ans-17-8">Хариу →</a></p>
 </div>
-<p><span id="p17-8-32"><strong>17.8.32.</strong></span> Нэг туршилтын амжилтын магадлал нь <span class="math inline">\(p\)</span> байх Бернуллийн схемээрх туршилтыг хоёр амжилт гартал давтана. Явуулсан туршилтын тооны тархалтын цувааг байгуул. Эхний <span class="math inline">\(N\)</span> туршилтад амжилтын тоо <span class="math inline">\(2\)</span>-оос цөөн байх магадлалыг ол.</p>
-<p><span id="p17-8-33"><strong>17.8.33.</strong></span> <a href="#p17-8-29">17.8.29</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(Z=\min\{X,Y\}\)</span> с.х.-ний тархалтын цувааг байгуул.</p>
+<p><span id="p17-8-32"><strong>17.8.32.</strong></span> Нэг туршилтын амжилтын магадлал нь <span class="math inline">\(p\)</span> байх Бернуллийн схемээрх туршилтыг хоёр амжилт гартал давтана. Явуулсан туршилтын тооны тархалтын цувааг байгуул. Эхний <span class="math inline">\(N\)</span> туршилтад амжилтын тоо <span class="math inline">\(2\)</span>-оос цөөн байх магадлалыг ол. <a href="./ans-17.html#h17-8-32" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-33"><strong>17.8.33.</strong></span> <a href="#p17-8-29">17.8.29</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(Z=\min\{X,Y\}\)</span> с.х.-ний тархалтын цувааг байгуул. <a href="./ans-17.html#h17-8-33" class="ans-btn">Хариу</a></p>
 <p><span id="p17-8-34"><strong>17.8.34.</strong></span> Дараах дарааллуудын аль нь ямар нэг дискрет санамсаргүй хэмжигдэхүүний магадлалын тархалт болох вэ? <span class="math display">\[
 a_n=\frac1{n(n+1)};\quad b_n=p^n\cdot(1-p)^2,\ 0&lt;p&lt;1;\quad c_n=\frac{4^{n-1}}{(n-1)!}e^{-4};\quad d_n=\frac2\pi\int\limits_{n-1}^{n}\frac{dx}{1+x^2},\quad n\in\mathbb N.
-\]</span></p>
-<p><span id="p17-8-35"><strong>17.8.35.</strong></span> <span class="math inline">\(X\)</span> дискрет с.х. <span class="math inline">\(x_1=1\)</span>, <span class="math inline">\(x_2=2\)</span>, <span class="math inline">\(x_3=3,\ldots\)</span> бүхэл тоон утга авна. <span class="math inline">\(p_n=P\{X=n\}=\dfrac c{n^2+3n+2}\)</span> нь мэдэгдэж байна. а) <span class="math inline">\(c\)</span> параметрийн утгыг; б) <span class="math inline">\(D=\{X=5\}\)</span> үзэгдлийн магадлалыг ол.</p>
-<p><span id="p17-8-36"><strong>17.8.36.</strong></span> Дараах <span class="math inline">\(F(x)\)</span> функц ямар нэг с.х.-ний тархалтын функц байж болох уу: а) <span class="math inline">\(F(x)=e^{-x}\)</span>; б) <span class="math inline">\(F(x)=e^x\)</span>; в) <span class="math inline">\(F(x)=1-e^x\)</span>; г) <span class="math inline">\(F(x)=1-e^{-x}\)</span>; д) <span class="math inline">\(F(x)=0{,}5+\dfrac1\pi\cdot\operatorname{arctg}(x)\)</span>; е) <span class="math inline">\(F(x)=\begin{cases}0,&amp;x\le0,\\ 0{,}4,&amp;0&lt;x\le1,\\ 0{,}35,&amp;1&lt;x\le5,\\ 1,&amp;5&lt;x?\end{cases}\)</span></p>
-<p><span id="p17-8-37"><strong>17.8.37.</strong></span> <span class="math inline">\(P(C)=0\)</span> бол <span class="math inline">\(C\)</span> үзэгдлийг боломжгүй гэж хэлж болох уу?</p>
-<p><span id="p17-8-38"><strong>17.8.38.</strong></span> <span class="math inline">\(X+X\)</span> ба <span class="math inline">\(2\cdot X\)</span> дискрет санамсаргүй хэмжигдэхүүний тархалтын хууль давхцах уу?</p>
-<p><span id="p17-8-39"><strong>17.8.39.</strong></span> <span class="math inline">\(X\)</span> дискрет с.х. натурал утга авах ба <span class="math inline">\(n\)</span> утгыг <span class="math inline">\(\dfrac1{2^n}\)</span> магадлалтай авна. <span class="math inline">\(Y=\left|\sin\left(\dfrac\pi4X\right)\right|\)</span> с.х.-ний магадлалын тархалтын цувааг байгуул.</p>
+\]</span> <a href="./ans-17.html#h17-8-34" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-35"><strong>17.8.35.</strong></span> <span class="math inline">\(X\)</span> дискрет с.х. <span class="math inline">\(x_1=1\)</span>, <span class="math inline">\(x_2=2\)</span>, <span class="math inline">\(x_3=3,\ldots\)</span> бүхэл тоон утга авна. <span class="math inline">\(p_n=P\{X=n\}=\dfrac c{n^2+3n+2}\)</span> нь мэдэгдэж байна. а) <span class="math inline">\(c\)</span> параметрийн утгыг; б) <span class="math inline">\(D=\{X=5\}\)</span> үзэгдлийн магадлалыг ол. <a href="./ans-17.html#h17-8-35" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-36"><strong>17.8.36.</strong></span> Дараах <span class="math inline">\(F(x)\)</span> функц ямар нэг с.х.-ний тархалтын функц байж болох уу: а) <span class="math inline">\(F(x)=e^{-x}\)</span>; б) <span class="math inline">\(F(x)=e^x\)</span>; в) <span class="math inline">\(F(x)=1-e^x\)</span>; г) <span class="math inline">\(F(x)=1-e^{-x}\)</span>; д) <span class="math inline">\(F(x)=0{,}5+\dfrac1\pi\cdot\operatorname{arctg}(x)\)</span>; е) <span class="math inline">\(F(x)=\begin{cases}0,&amp;x\le0,\\ 0{,}4,&amp;0&lt;x\le1,\\ 0{,}35,&amp;1&lt;x\le5,\\ 1,&amp;5&lt;x?\end{cases}\)</span> <a href="./ans-17.html#h17-8-36" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-37"><strong>17.8.37.</strong></span> <span class="math inline">\(P(C)=0\)</span> бол <span class="math inline">\(C\)</span> үзэгдлийг боломжгүй гэж хэлж болох уу? <a href="./ans-17.html#h17-8-37" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-38"><strong>17.8.38.</strong></span> <span class="math inline">\(X+X\)</span> ба <span class="math inline">\(2\cdot X\)</span> дискрет санамсаргүй хэмжигдэхүүний тархалтын хууль давхцах уу? <a href="./ans-17.html#h17-8-38" class="ans-btn">Хариу</a></p>
+<p><span id="p17-8-39"><strong>17.8.39.</strong></span> <span class="math inline">\(X\)</span> дискрет с.х. натурал утга авах ба <span class="math inline">\(n\)</span> утгыг <span class="math inline">\(\dfrac1{2^n}\)</span> магадлалтай авна. <span class="math inline">\(Y=\left|\sin\left(\dfrac\pi4X\right)\right|\)</span> с.х.-ний магадлалын тархалтын цувааг байгуул. <a href="./ans-17.html#h17-8-39" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1543,7 +1548,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1559,13 +1564,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1578,9 +1583,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1592,12 +1611,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1607,7 +1627,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1617,8 +1637,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1626,6 +1651,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

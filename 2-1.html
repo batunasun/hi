@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1455,22 +1460,22 @@ r(A)=2\neq3=r(A|B)
 <p><em>Хариу.</em> Систем нийцгүй.</p>
 </div>
 <p><em>Шугаман тэгшитгэлийн системүүдийг шинжилж, нийцтэй системийн ерөнхий ба нэг тухайн шийдийг ол:</em></p>
-<p><span id="p2-1-5"><strong>2.1.5.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2=3,\\ x_1-x_2=-1\end{cases}\)</span></p>
-<p><span id="p2-1-6"><strong>2.1.6.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2=3,\\ 2x_1+2x_2=0\end{cases}\)</span></p>
-<p><span id="p2-1-7"><strong>2.1.7.</strong></span> <span class="math inline">\(\begin{cases}x_1-x_2=1,\\ 2x_1-2x_2=2\end{cases}\)</span></p>
-<p><span id="p2-1-8"><strong>2.1.8.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2+x_3=3,\\ 2x_1+2x_2+2x_3=6\end{cases}\)</span></p>
-<p><span id="p2-1-9"><strong>2.1.9.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2+x_3=3,\\ 2x_1-x_2+x_3=2,\\ x_1+4x_2+2x_3=5\end{cases}\)</span></p>
-<p><span id="p2-1-10"><strong>2.1.10.</strong></span> <span class="math inline">\(\begin{cases}3x-y+2z=0,\\ 4x-3y+3z=0,\\ x+3y=0\end{cases}\)</span></p>
-<p><span id="p2-1-11"><strong>2.1.11.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2-x_3=0,\\ 8x_1+3x_2-6x_3=0,\\ 4x_1-x_2+3x_3=0\end{cases}\)</span></p>
-<p><span id="p2-1-12"><strong>2.1.12.</strong></span> <span class="math inline">\(\begin{cases}4x-3y+2z=9,\\ 2x+5y-3z=4,\\ 5x+6y-2z=18\end{cases}\)</span></p>
-<p><span id="p2-1-13"><strong>2.1.13.</strong></span> <span class="math inline">\(\begin{cases}2x-3y=-2,\\ x+2y=2{,}5,\\ -2x-4y=-5,\\ 2\sqrt3x-3\sqrt3y=-2\sqrt3\end{cases}\)</span></p>
-<p><span id="p2-1-14"><strong>2.1.14.</strong></span> <span class="math inline">\(\begin{cases}3x-y+2z=2,\\ 4x-3y+3z=3,\\ x+3y=0,\\ 5x+3z=3\end{cases}\)</span></p>
-<p><span id="p2-1-15"><strong>2.1.15.</strong></span> <span class="math inline">\(\begin{cases}2x_1-x_2+3x_3-5x_4=1,\\ x_1-x_2-5x_3=2,\\ 3x_1-2x_2-2x_3-5x_4=3,\\ 7x_1-5x_2-9x_3+10x_4=8\end{cases}\)</span></p>
-<p><span id="p2-1-16"><strong>2.1.16.</strong></span> <span class="math inline">\(\begin{cases}x_1+2x_2+3x_3-x_4=8,\\ 2x_1-x_2-4x_3+3x_4=1,\\ 4x_1-7x_2-18x_3+11x_4=-13,\\ 3x_1+x_2-x_3+2x_4=9\end{cases}\)</span></p>
-<p><span id="p2-1-17"><strong>2.1.17.</strong></span> <span class="math inline">\(\begin{cases}2x_1-x_2+x_3+2x_4+3x_5=2,\\ 6x_1-3x_2+2x_3+4x_4+5x_5=3,\\ 6x_1-3x_2+4x_3+8x_4+13x_5=9,\\ 4x_1-2x_2+x_3+x_4+2x_5=4\end{cases}\)</span></p>
-<p><span id="p2-1-18"><strong>2.1.18.</strong></span> <span class="math inline">\(\begin{cases}8x_1+6x_2+5x_3+2x_4=21,\\ 3x_1+3x_2+2x_3+x_4=10,\\ 4x_1+2x_2+3x_3+x_4=8,\\ 3x_1+5x_2+x_3+x_4=15,\\ 7x_1+4x_2+5x_3+2x_4=18\end{cases}\)</span></p>
-<p><span id="p2-1-19"><strong>2.1.19.</strong></span> <span class="math inline">\(\begin{cases}x_1-2x_2+x_3-x_4+3x_5=2,\\ 2x_1-4x_2+3x_3-2x_4+6x_5=5,\\ 3x_1-6x_2+4x_3-3x_4+9x_5=7\end{cases}\)</span></p>
-<p><span id="p2-1-20"><strong>2.1.20.</strong></span> <span class="math inline">\(\begin{cases}9x_1-3x_2+5x_3+6x_4=4,\\ 6x_1-2x_2+3x_3+4x_4=5,\\ 3x_1-x_2+3x_3+14x_4=-8\end{cases}\)</span></p>
+<p><span id="p2-1-5"><strong>2.1.5.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2=3,\\ x_1-x_2=-1\end{cases}\)</span> <a href="./ans-2.html#h2-1-5" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-6"><strong>2.1.6.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2=3,\\ 2x_1+2x_2=0\end{cases}\)</span> <a href="./ans-2.html#h2-1-6" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-7"><strong>2.1.7.</strong></span> <span class="math inline">\(\begin{cases}x_1-x_2=1,\\ 2x_1-2x_2=2\end{cases}\)</span> <a href="./ans-2.html#h2-1-7" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-8"><strong>2.1.8.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2+x_3=3,\\ 2x_1+2x_2+2x_3=6\end{cases}\)</span> <a href="./ans-2.html#h2-1-8" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-9"><strong>2.1.9.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2+x_3=3,\\ 2x_1-x_2+x_3=2,\\ x_1+4x_2+2x_3=5\end{cases}\)</span> <a href="./ans-2.html#h2-1-9" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-10"><strong>2.1.10.</strong></span> <span class="math inline">\(\begin{cases}3x-y+2z=0,\\ 4x-3y+3z=0,\\ x+3y=0\end{cases}\)</span> <a href="./ans-2.html#h2-1-10" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-11"><strong>2.1.11.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2-x_3=0,\\ 8x_1+3x_2-6x_3=0,\\ 4x_1-x_2+3x_3=0\end{cases}\)</span> <a href="./ans-2.html#h2-1-11" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-12"><strong>2.1.12.</strong></span> <span class="math inline">\(\begin{cases}4x-3y+2z=9,\\ 2x+5y-3z=4,\\ 5x+6y-2z=18\end{cases}\)</span> <a href="./ans-2.html#h2-1-12" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-13"><strong>2.1.13.</strong></span> <span class="math inline">\(\begin{cases}2x-3y=-2,\\ x+2y=2{,}5,\\ -2x-4y=-5,\\ 2\sqrt3x-3\sqrt3y=-2\sqrt3\end{cases}\)</span> <a href="./ans-2.html#h2-1-13" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-14"><strong>2.1.14.</strong></span> <span class="math inline">\(\begin{cases}3x-y+2z=2,\\ 4x-3y+3z=3,\\ x+3y=0,\\ 5x+3z=3\end{cases}\)</span> <a href="./ans-2.html#h2-1-14" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-15"><strong>2.1.15.</strong></span> <span class="math inline">\(\begin{cases}2x_1-x_2+3x_3-5x_4=1,\\ x_1-x_2-5x_3=2,\\ 3x_1-2x_2-2x_3-5x_4=3,\\ 7x_1-5x_2-9x_3+10x_4=8\end{cases}\)</span> <a href="./ans-2.html#h2-1-15" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-16"><strong>2.1.16.</strong></span> <span class="math inline">\(\begin{cases}x_1+2x_2+3x_3-x_4=8,\\ 2x_1-x_2-4x_3+3x_4=1,\\ 4x_1-7x_2-18x_3+11x_4=-13,\\ 3x_1+x_2-x_3+2x_4=9\end{cases}\)</span> <a href="./ans-2.html#h2-1-16" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-17"><strong>2.1.17.</strong></span> <span class="math inline">\(\begin{cases}2x_1-x_2+x_3+2x_4+3x_5=2,\\ 6x_1-3x_2+2x_3+4x_4+5x_5=3,\\ 6x_1-3x_2+4x_3+8x_4+13x_5=9,\\ 4x_1-2x_2+x_3+x_4+2x_5=4\end{cases}\)</span> <a href="./ans-2.html#h2-1-17" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-18"><strong>2.1.18.</strong></span> <span class="math inline">\(\begin{cases}8x_1+6x_2+5x_3+2x_4=21,\\ 3x_1+3x_2+2x_3+x_4=10,\\ 4x_1+2x_2+3x_3+x_4=8,\\ 3x_1+5x_2+x_3+x_4=15,\\ 7x_1+4x_2+5x_3+2x_4=18\end{cases}\)</span> <a href="./ans-2.html#h2-1-18" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-19"><strong>2.1.19.</strong></span> <span class="math inline">\(\begin{cases}x_1-2x_2+x_3-x_4+3x_5=2,\\ 2x_1-4x_2+3x_3-2x_4+6x_5=5,\\ 3x_1-6x_2+4x_3-3x_4+9x_5=7\end{cases}\)</span> <a href="./ans-2.html#h2-1-19" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-20"><strong>2.1.20.</strong></span> <span class="math inline">\(\begin{cases}9x_1-3x_2+5x_3+6x_4=4,\\ 6x_1-2x_2+3x_3+4x_4=5,\\ 3x_1-x_2+3x_3+14x_4=-8\end{cases}\)</span> <a href="./ans-2.html#h2-1-20" class="ans-btn">Хариу</a></p>
 <div id="p2-1-21" class="book-example">
 <p><strong>2.1.21.</strong> <span class="math inline">\(n\)</span> шугаман тэгшитгэлийн системийг шинжилж, ерөнхий ба нэг тухайн шийдийг ол: <span class="math display">\[
 \begin{cases}
@@ -1496,10 +1501,10 @@ x_1+x_2+\dots+x_{n-1}=n-3.
 <p><em>Хариу.</em> Систем нийцтэй ба тодорхой; ерөнхий шийд (энэ нь мөн тухайн шийд) <span class="math inline">\((-1;1;1;\dots;1)\)</span>.</p>
 </div>
 <p><em><span class="math inline">\(n\)</span> шугаман тэгшитгэлийн системийг шинжилж, ерөнхий ба нэг тухайн шийдийг ол:</em></p>
-<p><span id="p2-1-22"><strong>2.1.22.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2+\dots+x_n=n,\\ 2x_1+2x_2+\dots+2x_n=2n,\\ \dots\dots\dots\dots\dots\dots\\ nx_1+nx_2+\dots+nx_n=n^2\end{cases}\)</span></p>
-<p><span id="p2-1-23"><strong>2.1.23.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2+\dots+x_n=n,\\ 2x_1+2x_2+\dots+2x_n=2n,\\ \dots\dots\dots\dots\dots\dots\\ (n-1)x_1+(n-1)x_2+\dots+(n-1)x_n=(n-1)n,\\ nx_1+nx_2+\dots+nx_n=0\end{cases}\)</span><a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
-<p><span id="p2-1-24"><strong>2.1.24.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2+x_3+x_4+\dots+x_{n-1}+x_n=n,\\ x_1\phantom{{}+x_2}+x_3+x_4+\dots+x_{n-1}+x_n=n-1,\\ x_1+x_2\phantom{{}+x_3}+x_4+\dots+x_{n-1}+x_n=n-2,\\ \dots\dots\dots\dots\dots\dots\dots\dots\\ x_1+x_2+x_3+x_4+\dots\phantom{{}+x_{n-1}}+x_n=2,\\ x_1+x_2+x_3+x_4+\dots+x_{n-1}\phantom{{}+x_n}=1\end{cases}\)</span></p>
-<p><span id="p2-1-25"><strong>2.1.25.</strong></span> <span class="math inline">\(\begin{cases}\phantom{-}x_1+2x_2+3x_3+4x_4+\dots+(n-1)x_{n-1}+nx_n=n,\\ -x_1\phantom{{}+2x_2}+3x_3+4x_4+\dots+(n-1)x_{n-1}+nx_n=-n,\\ -x_1-2x_2\phantom{{}+3x_3}+4x_4+\dots+(n-1)x_{n-1}+nx_n=-n,\\ \dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\\ -x_1-2x_2-3x_3-4x_4-\dots-(n-2)x_{n-2}+nx_n=-n,\\ -x_1-2x_2-3x_3-4x_4-\dots-(n-1)x_{n-1}\phantom{{}+nx_n}=-n\end{cases}\)</span></p>
+<p><span id="p2-1-22"><strong>2.1.22.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2+\dots+x_n=n,\\ 2x_1+2x_2+\dots+2x_n=2n,\\ \dots\dots\dots\dots\dots\dots\\ nx_1+nx_2+\dots+nx_n=n^2\end{cases}\)</span> <a href="./ans-2.html#h2-1-22" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-23"><strong>2.1.23.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2+\dots+x_n=n,\\ 2x_1+2x_2+\dots+2x_n=2n,\\ \dots\dots\dots\dots\dots\dots\\ (n-1)x_1+(n-1)x_2+\dots+(n-1)x_n=(n-1)n,\\ nx_1+nx_2+\dots+nx_n=0\end{cases}\)</span><a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> <a href="./ans-2.html#h2-1-23" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-24"><strong>2.1.24.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2+x_3+x_4+\dots+x_{n-1}+x_n=n,\\ x_1\phantom{{}+x_2}+x_3+x_4+\dots+x_{n-1}+x_n=n-1,\\ x_1+x_2\phantom{{}+x_3}+x_4+\dots+x_{n-1}+x_n=n-2,\\ \dots\dots\dots\dots\dots\dots\dots\dots\\ x_1+x_2+x_3+x_4+\dots\phantom{{}+x_{n-1}}+x_n=2,\\ x_1+x_2+x_3+x_4+\dots+x_{n-1}\phantom{{}+x_n}=1\end{cases}\)</span> <a href="./ans-2.html#h2-1-24" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-25"><strong>2.1.25.</strong></span> <span class="math inline">\(\begin{cases}\phantom{-}x_1+2x_2+3x_3+4x_4+\dots+(n-1)x_{n-1}+nx_n=n,\\ -x_1\phantom{{}+2x_2}+3x_3+4x_4+\dots+(n-1)x_{n-1}+nx_n=-n,\\ -x_1-2x_2\phantom{{}+3x_3}+4x_4+\dots+(n-1)x_{n-1}+nx_n=-n,\\ \dots\dots\dots\dots\dots\dots\dots\dots\dots\dots\\ -x_1-2x_2-3x_3-4x_4-\dots-(n-2)x_{n-2}+nx_n=-n,\\ -x_1-2x_2-3x_3-4x_4-\dots-(n-1)x_{n-1}\phantom{{}+nx_n}=-n\end{cases}\)</span> <a href="./ans-2.html#h2-1-25" class="ans-btn">Хариу</a></p>
 <div id="p2-1-26" class="book-example">
 <p><strong>2.1.26.</strong> Шугаман тэгшитгэлийн системийг <span class="math inline">\(\lambda\)</span> параметрээс хамааруулан шинжил. Систем нийцтэй тохиолдолд ерөнхий ба нэг тухайн шийдийг ол: <span class="math display">\[
 \begin{cases}2x_1-x_2=8,\\ 4x_1-2x_2=\lambda\end{cases}
@@ -1513,11 +1518,11 @@ x_1+x_2+\dots+x_{n-1}=n-3.
 <p><em>Хариу.</em> <span class="math inline">\(\lambda\neq16\)</span> үед систем нийцгүй; <span class="math inline">\(\lambda=16\)</span> үед систем нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((t;2t-8)\)</span>, тухайн шийд <span class="math inline">\((0;-8)\)</span>.</p>
 </div>
 <p><em><span class="math inline">\(\lambda\)</span> параметрээс хамаарсан шугаман тэгшитгэлийн системүүдийг шинжил. Нийцтэй системийн ерөнхий ба нэг тухайн шийдийг ол:</em></p>
-<p><span id="p2-1-27"><strong>2.1.27.</strong></span> <span class="math inline">\(\begin{cases}2x_1-x_2=8,\\ 2x_1+x_2=\lambda\end{cases}\)</span></p>
-<p><span id="p2-1-28"><strong>2.1.28.</strong></span> <span class="math inline">\(\begin{cases}2x_1+\lambda x_2=6,\\ \lambda x_1+8x_2=12\end{cases}\)</span></p>
-<p><span id="p2-1-29"><strong>2.1.29.</strong></span> <span class="math inline">\(\begin{cases}x_1-x_2+2x_3=5,\\ \lambda x_1-2x_2+4x_3=10\end{cases}\)</span></p>
-<p><span id="p2-1-30"><strong>2.1.30.</strong></span> <span class="math inline">\(\begin{cases}x_1+4x_2+2x_3=-1,\\ 2x_1+3x_2-x_3=3,\\ x_1-x_2-3x_3=4,\\ x_1-6x_2-\lambda x_3=9\end{cases}\)</span></p>
-<p><span id="p2-1-31"><strong>2.1.31.</strong></span> <span class="math inline">\(\begin{cases}(1+\lambda)x_1+x_2+x_3=1,\\ x_1+(1+\lambda)x_2+x_3=\lambda,\\ x_1+x_2+(1+\lambda)x_3=\lambda^2\end{cases}\)</span></p>
+<p><span id="p2-1-27"><strong>2.1.27.</strong></span> <span class="math inline">\(\begin{cases}2x_1-x_2=8,\\ 2x_1+x_2=\lambda\end{cases}\)</span> <a href="./ans-2.html#h2-1-27" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-28"><strong>2.1.28.</strong></span> <span class="math inline">\(\begin{cases}2x_1+\lambda x_2=6,\\ \lambda x_1+8x_2=12\end{cases}\)</span> <a href="./ans-2.html#h2-1-28" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-29"><strong>2.1.29.</strong></span> <span class="math inline">\(\begin{cases}x_1-x_2+2x_3=5,\\ \lambda x_1-2x_2+4x_3=10\end{cases}\)</span> <a href="./ans-2.html#h2-1-29" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-30"><strong>2.1.30.</strong></span> <span class="math inline">\(\begin{cases}x_1+4x_2+2x_3=-1,\\ 2x_1+3x_2-x_3=3,\\ x_1-x_2-3x_3=4,\\ x_1-6x_2-\lambda x_3=9\end{cases}\)</span> <a href="./ans-2.html#h2-1-30" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-31"><strong>2.1.31.</strong></span> <span class="math inline">\(\begin{cases}(1+\lambda)x_1+x_2+x_3=1,\\ x_1+(1+\lambda)x_2+x_3=\lambda,\\ x_1+x_2+(1+\lambda)x_3=\lambda^2\end{cases}\)</span> <a href="./ans-2.html#h2-1-31" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1525,35 +1530,35 @@ x_1+x_2+\dots+x_{n-1}=n-3.
 <p><a href="./ans-2.html#ans-2-1">Хариу →</a></p>
 </div>
 <p><em>Шугаман тэгшитгэлийн системүүдийг шинжилж, нийцтэй системийн ерөнхий ба нэг тухайн шийдийг ол:</em></p>
-<p><span id="p2-1-32"><strong>2.1.32.</strong></span> <span class="math inline">\(\begin{cases}x_1-x_2=1,\\ 2x_1-2x_2=5\end{cases}\)</span></p>
-<p><span id="p2-1-33"><strong>2.1.33.</strong></span> <span class="math inline">\(\begin{cases}3x+2y=5,\\ 6x+4y=10\end{cases}\)</span></p>
-<p><span id="p2-1-34"><strong>2.1.34.</strong></span> <span class="math inline">\(\begin{cases}x_1+2x_2=3,\\ -2x_1+3x_2=0,\\ -2x_1-4x_2=1\end{cases}\)</span></p>
-<p><span id="p2-1-35"><strong>2.1.35.</strong></span> <span class="math inline">\(\begin{cases}x-\sqrt3y=1,\\ \sqrt3x-3y=\sqrt3,\\ -\frac{\sqrt3}{3}x+y=-\frac{\sqrt3}{3}\end{cases}\)</span></p>
-<p><span id="p2-1-36"><strong>2.1.36.</strong></span> <span class="math inline">\(\begin{cases}3x-y=-5,\\ 2x+3y=4,\\ -x+\frac13y=\frac53,\\ x+1{,}5y=2\end{cases}\)</span></p>
-<p><span id="p2-1-37"><strong>2.1.37.</strong></span> <span class="math inline">\(\begin{cases}3x+4y+2z=8,\\ 2x-4y-3z=-1,\\ x+5y+z=0\end{cases}\)</span></p>
-<p><span id="p2-1-38"><strong>2.1.38.</strong></span> <span class="math inline">\(\begin{cases}-x+y-3z=5,\\ 3x-y-z=2,\\ 2x+y-9z=0\end{cases}\)</span></p>
-<p><span id="p2-1-39"><strong>2.1.39.</strong></span> <span class="math inline">\(\begin{cases}2x-y-z=0,\\ 3x+4y-2z=0,\\ 3x-2y+4z=0\end{cases}\)</span></p>
-<p><span id="p2-1-40"><strong>2.1.40.</strong></span> <span class="math inline">\(\begin{cases}3x+y-5z=0,\\ x-2y-z=0,\\ 2x+3y-4z=0,\\ x+5y-3z=0\end{cases}\)</span></p>
-<p><span id="p2-1-41"><strong>2.1.41.</strong></span> <span class="math inline">\(\begin{cases}3x_1+2x_2+x_3=5,\\ 2x_1+3x_2+x_3=1,\\ 2x_1+x_2+3x_3=11,\\ 3x_1+4x_2-x_3=-5\end{cases}\)</span></p>
-<p><span id="p2-1-42"><strong>2.1.42.</strong></span> <span class="math inline">\(\begin{cases}2\sqrt5\,x_1-x_2+\sqrt5\,x_3=1,\\ 10x_1-\sqrt5\,x_2+5x_3=\sqrt5,\\ -2x_1+\frac{\sqrt5}{5}x_2-x_3=-\frac{1}{\sqrt5}\end{cases}\)</span></p>
-<p><span id="p2-1-43"><strong>2.1.43.</strong></span> <span class="math inline">\(\begin{cases}3x_1+4x_2+x_3+2x_4=3,\\ 6x_1+8x_2+2x_3+5x_4=7,\\ 9x_1+12x_2+3x_3+10x_4=13\end{cases}\)</span></p>
-<p><span id="p2-1-44"><strong>2.1.44.</strong></span> <span class="math inline">\(\begin{cases}2x_1+x_2+3x_4=4,\\ x_1+x_2-2x_3=0,\\ 3x_1+x_3-x_4=2,\\ 2x_1+x_3+x_4=3,\\ x_1+x_2+4x_3-3x_4=-3\end{cases}\)</span></p>
-<p><span id="p2-1-45"><strong>2.1.45.</strong></span> <span class="math inline">\(\begin{cases}45x_1-28x_2+34x_3-52x_4=9,\\ 36x_1-23x_2+29x_3-43x_4=3,\\ 35x_1-21x_2+28x_3-45x_4=16,\\ 47x_1-32x_2+36x_3-48x_4=-17,\\ 27x_1-19x_2+22x_3-35x_4=6\end{cases}\)</span></p>
-<p><span id="p2-1-46"><strong>2.1.46.</strong></span> <span class="math inline">\(\begin{cases}6x_1+4x_2+5x_3+2x_4+3x_5=1,\\ 3x_1+2x_2+4x_3+x_4+2x_5=3,\\ 3x_1+2x_2-2x_3+x_4=-7,\\ 9x_1+6x_2+x_3+3x_4+2x_5=2\end{cases}\)</span></p>
-<p><span id="p2-1-47"><strong>2.1.47.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2+3x_3-2x_4+3x_5=1,\\ 2x_1+2x_2+4x_3-x_4+3x_5=2,\\ 3x_1+3x_2+5x_3-2x_4+3x_5=1,\\ 2x_1+2x_2+8x_3-3x_4+9x_5=2\end{cases}\)</span></p>
+<p><span id="p2-1-32"><strong>2.1.32.</strong></span> <span class="math inline">\(\begin{cases}x_1-x_2=1,\\ 2x_1-2x_2=5\end{cases}\)</span> <a href="./ans-2.html#h2-1-32" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-33"><strong>2.1.33.</strong></span> <span class="math inline">\(\begin{cases}3x+2y=5,\\ 6x+4y=10\end{cases}\)</span> <a href="./ans-2.html#h2-1-33" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-34"><strong>2.1.34.</strong></span> <span class="math inline">\(\begin{cases}x_1+2x_2=3,\\ -2x_1+3x_2=0,\\ -2x_1-4x_2=1\end{cases}\)</span> <a href="./ans-2.html#h2-1-34" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-35"><strong>2.1.35.</strong></span> <span class="math inline">\(\begin{cases}x-\sqrt3y=1,\\ \sqrt3x-3y=\sqrt3,\\ -\frac{\sqrt3}{3}x+y=-\frac{\sqrt3}{3}\end{cases}\)</span> <a href="./ans-2.html#h2-1-35" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-36"><strong>2.1.36.</strong></span> <span class="math inline">\(\begin{cases}3x-y=-5,\\ 2x+3y=4,\\ -x+\frac13y=\frac53,\\ x+1{,}5y=2\end{cases}\)</span> <a href="./ans-2.html#h2-1-36" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-37"><strong>2.1.37.</strong></span> <span class="math inline">\(\begin{cases}3x+4y+2z=8,\\ 2x-4y-3z=-1,\\ x+5y+z=0\end{cases}\)</span> <a href="./ans-2.html#h2-1-37" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-38"><strong>2.1.38.</strong></span> <span class="math inline">\(\begin{cases}-x+y-3z=5,\\ 3x-y-z=2,\\ 2x+y-9z=0\end{cases}\)</span> <a href="./ans-2.html#h2-1-38" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-39"><strong>2.1.39.</strong></span> <span class="math inline">\(\begin{cases}2x-y-z=0,\\ 3x+4y-2z=0,\\ 3x-2y+4z=0\end{cases}\)</span> <a href="./ans-2.html#h2-1-39" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-40"><strong>2.1.40.</strong></span> <span class="math inline">\(\begin{cases}3x+y-5z=0,\\ x-2y-z=0,\\ 2x+3y-4z=0,\\ x+5y-3z=0\end{cases}\)</span> <a href="./ans-2.html#h2-1-40" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-41"><strong>2.1.41.</strong></span> <span class="math inline">\(\begin{cases}3x_1+2x_2+x_3=5,\\ 2x_1+3x_2+x_3=1,\\ 2x_1+x_2+3x_3=11,\\ 3x_1+4x_2-x_3=-5\end{cases}\)</span> <a href="./ans-2.html#h2-1-41" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-42"><strong>2.1.42.</strong></span> <span class="math inline">\(\begin{cases}2\sqrt5\,x_1-x_2+\sqrt5\,x_3=1,\\ 10x_1-\sqrt5\,x_2+5x_3=\sqrt5,\\ -2x_1+\frac{\sqrt5}{5}x_2-x_3=-\frac{1}{\sqrt5}\end{cases}\)</span> <a href="./ans-2.html#h2-1-42" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-43"><strong>2.1.43.</strong></span> <span class="math inline">\(\begin{cases}3x_1+4x_2+x_3+2x_4=3,\\ 6x_1+8x_2+2x_3+5x_4=7,\\ 9x_1+12x_2+3x_3+10x_4=13\end{cases}\)</span> <a href="./ans-2.html#h2-1-43" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-44"><strong>2.1.44.</strong></span> <span class="math inline">\(\begin{cases}2x_1+x_2+3x_4=4,\\ x_1+x_2-2x_3=0,\\ 3x_1+x_3-x_4=2,\\ 2x_1+x_3+x_4=3,\\ x_1+x_2+4x_3-3x_4=-3\end{cases}\)</span> <a href="./ans-2.html#h2-1-44" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-45"><strong>2.1.45.</strong></span> <span class="math inline">\(\begin{cases}45x_1-28x_2+34x_3-52x_4=9,\\ 36x_1-23x_2+29x_3-43x_4=3,\\ 35x_1-21x_2+28x_3-45x_4=16,\\ 47x_1-32x_2+36x_3-48x_4=-17,\\ 27x_1-19x_2+22x_3-35x_4=6\end{cases}\)</span> <a href="./ans-2.html#h2-1-45" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-46"><strong>2.1.46.</strong></span> <span class="math inline">\(\begin{cases}6x_1+4x_2+5x_3+2x_4+3x_5=1,\\ 3x_1+2x_2+4x_3+x_4+2x_5=3,\\ 3x_1+2x_2-2x_3+x_4=-7,\\ 9x_1+6x_2+x_3+3x_4+2x_5=2\end{cases}\)</span> <a href="./ans-2.html#h2-1-46" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-47"><strong>2.1.47.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2+3x_3-2x_4+3x_5=1,\\ 2x_1+2x_2+4x_3-x_4+3x_5=2,\\ 3x_1+3x_2+5x_3-2x_4+3x_5=1,\\ 2x_1+2x_2+8x_3-3x_4+9x_5=2\end{cases}\)</span> <a href="./ans-2.html#h2-1-47" class="ans-btn">Хариу</a></p>
 <p><em>2.1.48–2.1.50 системүүд тус бүр <span class="math inline">\(n\)</span> тэгшитгэлтэй.</em></p>
-<p><span id="p2-1-48"><strong>2.1.48.</strong></span> <span class="math inline">\(\begin{cases}x_1+2x_2+3x_3+\dots+nx_n=1,\\ 2x_1+4x_2+6x_3+\dots+2nx_n=2,\\ \dots\dots\dots\dots\dots\dots\dots\\ nx_1+2nx_2+3nx_3+\dots+n^2x_n=n\end{cases}\)</span></p>
-<p><span id="p2-1-49"><strong>2.1.49.</strong></span> <span class="math inline">\(\begin{cases}x_1-x_2+x_3-x_4+\dots+(-1)^{n-1}x_n=1,\\ 2x_1-2x_2+2x_3-2x_4+\dots+2\cdot(-1)^{n-1}x_n=2,\\ \dots\dots\dots\dots\dots\dots\dots\dots\dots\\ (n-1)x_1-(n-1)x_2+\dots+(n-1)\cdot(-1)^{n-1}x_n=n-1,\\ nx_1-nx_2+nx_3-nx_4+\dots+n\cdot(-1)^{n-1}x_n=0\end{cases}\)</span></p>
-<p><span id="p2-1-50"><strong>2.1.50.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2+\dots+x_{n-2}+x_{n-1}\phantom{{}+x_n}=1,\\ x_1+x_2+\dots+x_{n-2}\phantom{{}+x_{n-1}}+x_n=2,\\ x_1+x_2+\dots+x_{n-3}+x_{n-1}+x_n=3,\\ \dots\dots\dots\dots\dots\dots\dots\\ x_1+x_3+\dots+x_{n-1}+x_n=n-1,\\ x_1+x_2+x_3+\dots+x_{n-1}+x_n=0\end{cases}\)</span></p>
-<p><span id="p2-1-51"><strong>2.1.51.</strong></span> <span class="math inline">\(\begin{cases}x_1-x_2=1,\\ -x_1+2x_2-x_3=-1,\\ -x_2+2x_3-x_4=0,\\ \dots\dots\dots\dots\dots\\ -x_{n-2}+2x_{n-1}-x_n=0,\\ -x_{n-1}+2x_n=1\end{cases}\)</span></p>
-<p><span id="p2-1-52"><strong>2.1.52.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2=0,\\ x_1+3x_2+2x_3=4,\\ x_2+3x_3+2x_4=6,\\ x_3+3x_4+2x_5=6,\\ \dots\dots\dots\dots\dots\\ x_{n-3}+3x_{n-2}+2x_{n-1}=6,\\ x_{n-2}+3x_{n-1}+2x_n=8,\\ x_{n-1}+3x_n=7\end{cases}\)</span></p>
+<p><span id="p2-1-48"><strong>2.1.48.</strong></span> <span class="math inline">\(\begin{cases}x_1+2x_2+3x_3+\dots+nx_n=1,\\ 2x_1+4x_2+6x_3+\dots+2nx_n=2,\\ \dots\dots\dots\dots\dots\dots\dots\\ nx_1+2nx_2+3nx_3+\dots+n^2x_n=n\end{cases}\)</span> <a href="./ans-2.html#h2-1-48" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-49"><strong>2.1.49.</strong></span> <span class="math inline">\(\begin{cases}x_1-x_2+x_3-x_4+\dots+(-1)^{n-1}x_n=1,\\ 2x_1-2x_2+2x_3-2x_4+\dots+2\cdot(-1)^{n-1}x_n=2,\\ \dots\dots\dots\dots\dots\dots\dots\dots\dots\\ (n-1)x_1-(n-1)x_2+\dots+(n-1)\cdot(-1)^{n-1}x_n=n-1,\\ nx_1-nx_2+nx_3-nx_4+\dots+n\cdot(-1)^{n-1}x_n=0\end{cases}\)</span> <a href="./ans-2.html#h2-1-49" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-50"><strong>2.1.50.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2+\dots+x_{n-2}+x_{n-1}\phantom{{}+x_n}=1,\\ x_1+x_2+\dots+x_{n-2}\phantom{{}+x_{n-1}}+x_n=2,\\ x_1+x_2+\dots+x_{n-3}+x_{n-1}+x_n=3,\\ \dots\dots\dots\dots\dots\dots\dots\\ x_1+x_3+\dots+x_{n-1}+x_n=n-1,\\ x_1+x_2+x_3+\dots+x_{n-1}+x_n=0\end{cases}\)</span> <a href="./ans-2.html#h2-1-50" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-51"><strong>2.1.51.</strong></span> <span class="math inline">\(\begin{cases}x_1-x_2=1,\\ -x_1+2x_2-x_3=-1,\\ -x_2+2x_3-x_4=0,\\ \dots\dots\dots\dots\dots\\ -x_{n-2}+2x_{n-1}-x_n=0,\\ -x_{n-1}+2x_n=1\end{cases}\)</span> <a href="./ans-2.html#h2-1-51" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-52"><strong>2.1.52.</strong></span> <span class="math inline">\(\begin{cases}x_1+x_2=0,\\ x_1+3x_2+2x_3=4,\\ x_2+3x_3+2x_4=6,\\ x_3+3x_4+2x_5=6,\\ \dots\dots\dots\dots\dots\\ x_{n-3}+3x_{n-2}+2x_{n-1}=6,\\ x_{n-2}+3x_{n-1}+2x_n=8,\\ x_{n-1}+3x_n=7\end{cases}\)</span> <a href="./ans-2.html#h2-1-52" class="ans-btn">Хариу</a></p>
 <p><em><span class="math inline">\(\lambda\)</span> параметрээс хамаарсан шугаман тэгшитгэлийн системүүдийг шинжил. Нийцтэй системийн ерөнхий ба нэг тухайн шийдийг ол:</em></p>
-<p><span id="p2-1-53"><strong>2.1.53.</strong></span> <span class="math inline">\(\begin{cases}2x_1-x_2=\lambda,\\ \lambda x_1+x_2=2\end{cases}\)</span></p>
-<p><span id="p2-1-54"><strong>2.1.54.</strong></span> <span class="math inline">\(\begin{cases}\lambda x_1-4x_2=2,\\ x_1-\lambda x_2=-1\end{cases}\)</span></p>
-<p><span id="p2-1-55"><strong>2.1.55.</strong></span> <span class="math inline">\(\begin{cases}\lambda x_1-4x_2=2,\\ x_1-\lambda x_2=1\end{cases}\)</span></p>
-<p><span id="p2-1-56"><strong>2.1.56.</strong></span> <span class="math inline">\(\begin{cases}x_1+2x_2+3x_3=6,\\ 2x_1+5x_2-3x_3=\lambda\end{cases}\)</span></p>
-<p><span id="p2-1-57"><strong>2.1.57.</strong></span> <span class="math inline">\(\begin{cases}\lambda x_1+x_2+x_3=3,\\ x_1+\lambda x_2+x_3=3,\\ x_1+x_2+\lambda x_3=3\end{cases}\)</span></p>
-<p><span id="p2-1-58"><strong>2.1.58.</strong></span> <span class="math inline">\(\begin{cases}\lambda x_1+x_2+x_3+x_4=4,\\ x_1+\lambda x_2+x_3+x_4=4,\\ x_1+x_2+\lambda x_3+x_4=4,\\ x_1+x_2+x_3+\lambda x_4=4\end{cases}\)</span></p>
+<p><span id="p2-1-53"><strong>2.1.53.</strong></span> <span class="math inline">\(\begin{cases}2x_1-x_2=\lambda,\\ \lambda x_1+x_2=2\end{cases}\)</span> <a href="./ans-2.html#h2-1-53" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-54"><strong>2.1.54.</strong></span> <span class="math inline">\(\begin{cases}\lambda x_1-4x_2=2,\\ x_1-\lambda x_2=-1\end{cases}\)</span> <a href="./ans-2.html#h2-1-54" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-55"><strong>2.1.55.</strong></span> <span class="math inline">\(\begin{cases}\lambda x_1-4x_2=2,\\ x_1-\lambda x_2=1\end{cases}\)</span> <a href="./ans-2.html#h2-1-55" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-56"><strong>2.1.56.</strong></span> <span class="math inline">\(\begin{cases}x_1+2x_2+3x_3=6,\\ 2x_1+5x_2-3x_3=\lambda\end{cases}\)</span> <a href="./ans-2.html#h2-1-56" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-57"><strong>2.1.57.</strong></span> <span class="math inline">\(\begin{cases}\lambda x_1+x_2+x_3=3,\\ x_1+\lambda x_2+x_3=3,\\ x_1+x_2+\lambda x_3=3\end{cases}\)</span> <a href="./ans-2.html#h2-1-57" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-58"><strong>2.1.58.</strong></span> <span class="math inline">\(\begin{cases}\lambda x_1+x_2+x_3+x_4=4,\\ x_1+\lambda x_2+x_3+x_4=4,\\ x_1+x_2+\lambda x_3+x_4=4,\\ x_1+x_2+x_3+\lambda x_4=4\end{cases}\)</span> <a href="./ans-2.html#h2-1-58" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1561,23 +1566,23 @@ x_1+x_2+\dots+x_{n-1}=n-3.
 <p><a href="./ans-2.html#ans-2-1">Хариу →</a></p>
 </div>
 <p><em>2.1.59–2.1.68, 2.1.71–2.1.73 бодлогын хариуг жишээгээр баталгаажуул.</em></p>
-<p><span id="p2-1-59"><strong>2.1.59.</strong></span> <span class="math inline">\(n\)</span> үл мэдэгдэгчтэй шугаман тэгшитгэлийн системд <span class="math inline">\(n\)</span> үл мэдэгдэгчтэй дурын нэг тэгшитгэл нэмж бичив. Системийн шийдийн олонлог хэрхэн өөрчлөгдөх вэ?</p>
-<p><span id="p2-1-60"><strong>2.1.60.</strong></span> Нийцгүй шугаман тэгшитгэлийн системээс ямар нэг тэгшитгэлийг хасав. Гарсан систем нийцтэй байх уу?</p>
-<p><span id="p2-1-61"><strong>2.1.61.</strong></span> Шугаман тэгшитгэлийн хоёр системийн шийдийн олонлогууд давхцдаг. Эдгээр системийн өргөтгөсөн матрицууд тэнцүү юу? Эдгээр матрицын рангууд тэнцүү юу?</p>
-<p><span id="p2-1-62"><strong>2.1.62.</strong></span> Үл мэдэгдэгчийн тоо ижил боловч тэгшитгэлийн тоо нь ялгаатай шугаман тэгшитгэлийн хоёр систем эквивалент байж болох уу?</p>
-<p><span id="p2-1-63"><strong>2.1.63.</strong></span> <span class="math inline">\((1;2;3)\)</span> нь шийд нь болох боловч <span class="math inline">\((-1;-2;-3)\)</span> нь шийд нь биш шугаман тэгшитгэлийн систем оршин байх уу? Оршин байвал ийм бүх системийн тухай юу хэлж болох вэ?</p>
-<p><span id="p2-1-64"><strong>2.1.64.</strong></span> Системийн матрицын ранг <span class="math inline">\(r(A)\)</span> ба өргөтгөсөн матрицын ранг <span class="math inline">\(r(A|B)\)</span> тэгтэй тэнцүү бол шугаман тэгшитгэлийн системийн шийдийн олонлогийн тухай юу хэлж болох вэ?</p>
-<p><span id="p2-1-65"><strong>2.1.65.</strong></span> <span class="math inline">\(r(A)&gt;r(A|B)\)</span> бол <span class="math inline">\(A\)</span> матрицтай, <span class="math inline">\((A|B)\)</span> өргөтгөсөн матрицтай шугаман тэгшитгэлийн системийн шийдийн олонлогийн тухай юу хэлж болох вэ?</p>
-<p><span id="p2-1-66"><strong>2.1.66.</strong></span> Шугаман тэгшитгэлийн системийн тухайн шийд ерөнхий шийдтэйгээ давхцаж болох уу?</p>
-<p><span id="p2-1-67"><strong>2.1.67.</strong></span> <span class="math inline">\(A\)</span> матрицтай шугаман тэгшитгэлийн систем <span class="math inline">\(A^T\)</span> матрицтай системтэй ижил шийдийн олонлогтой байж болох уу, хэрэв: <strong>а)</strong> <span class="math inline">\(A\neq0\)</span>; <strong>б)</strong> <span class="math inline">\(A\neq A^T\)</span>; <strong>в)</strong> <span class="math inline">\(A\neq A^T\)</span>, систем нэгэн төрлийн; <strong>г)</strong> <span class="math inline">\(A\neq A^T\)</span>, систем нэгэн төрлийн бус, нийцтэй?</p>
-<p><span id="p2-1-68"><strong>2.1.68.</strong></span> Шугаман тэгшитгэлийн системийн шийдийн олонлог яг нэг шийдээс тогтож болох уу? Хоёр шийдээс? 17 шийдээс?</p>
+<p><span id="p2-1-59"><strong>2.1.59.</strong></span> <span class="math inline">\(n\)</span> үл мэдэгдэгчтэй шугаман тэгшитгэлийн системд <span class="math inline">\(n\)</span> үл мэдэгдэгчтэй дурын нэг тэгшитгэл нэмж бичив. Системийн шийдийн олонлог хэрхэн өөрчлөгдөх вэ? <a href="./ans-2.html#h2-1-59" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-60"><strong>2.1.60.</strong></span> Нийцгүй шугаман тэгшитгэлийн системээс ямар нэг тэгшитгэлийг хасав. Гарсан систем нийцтэй байх уу? <a href="./ans-2.html#h2-1-60" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-61"><strong>2.1.61.</strong></span> Шугаман тэгшитгэлийн хоёр системийн шийдийн олонлогууд давхцдаг. Эдгээр системийн өргөтгөсөн матрицууд тэнцүү юу? Эдгээр матрицын рангууд тэнцүү юу? <a href="./ans-2.html#h2-1-61" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-62"><strong>2.1.62.</strong></span> Үл мэдэгдэгчийн тоо ижил боловч тэгшитгэлийн тоо нь ялгаатай шугаман тэгшитгэлийн хоёр систем эквивалент байж болох уу? <a href="./ans-2.html#h2-1-62" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-63"><strong>2.1.63.</strong></span> <span class="math inline">\((1;2;3)\)</span> нь шийд нь болох боловч <span class="math inline">\((-1;-2;-3)\)</span> нь шийд нь биш шугаман тэгшитгэлийн систем оршин байх уу? Оршин байвал ийм бүх системийн тухай юу хэлж болох вэ? <a href="./ans-2.html#h2-1-63" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-64"><strong>2.1.64.</strong></span> Системийн матрицын ранг <span class="math inline">\(r(A)\)</span> ба өргөтгөсөн матрицын ранг <span class="math inline">\(r(A|B)\)</span> тэгтэй тэнцүү бол шугаман тэгшитгэлийн системийн шийдийн олонлогийн тухай юу хэлж болох вэ? <a href="./ans-2.html#h2-1-64" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-65"><strong>2.1.65.</strong></span> <span class="math inline">\(r(A)&gt;r(A|B)\)</span> бол <span class="math inline">\(A\)</span> матрицтай, <span class="math inline">\((A|B)\)</span> өргөтгөсөн матрицтай шугаман тэгшитгэлийн системийн шийдийн олонлогийн тухай юу хэлж болох вэ? <a href="./ans-2.html#h2-1-65" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-66"><strong>2.1.66.</strong></span> Шугаман тэгшитгэлийн системийн тухайн шийд ерөнхий шийдтэйгээ давхцаж болох уу? <a href="./ans-2.html#h2-1-66" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-67"><strong>2.1.67.</strong></span> <span class="math inline">\(A\)</span> матрицтай шугаман тэгшитгэлийн систем <span class="math inline">\(A^T\)</span> матрицтай системтэй ижил шийдийн олонлогтой байж болох уу, хэрэв: <strong>а)</strong> <span class="math inline">\(A\neq0\)</span>; <strong>б)</strong> <span class="math inline">\(A\neq A^T\)</span>; <strong>в)</strong> <span class="math inline">\(A\neq A^T\)</span>, систем нэгэн төрлийн; <strong>г)</strong> <span class="math inline">\(A\neq A^T\)</span>, систем нэгэн төрлийн бус, нийцтэй? <a href="./ans-2.html#h2-1-67" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-68"><strong>2.1.68.</strong></span> Шугаман тэгшитгэлийн системийн шийдийн олонлог яг нэг шийдээс тогтож болох уу? Хоёр шийдээс? 17 шийдээс? <a href="./ans-2.html#h2-1-68" class="ans-btn">Хариу</a></p>
 <p><span id="p2-1-69"><strong>2.1.69.</strong></span> <span class="math inline">\(a,b,c,d\)</span> гэсэн дөрвөн параметртэй шугаман тэгшитгэлийн системийг бод: <span class="math display">\[
 \begin{cases}-x+y+z+t=a,\\ x-y+z+t=b,\\ x+y-z+t=c,\\ x+y+z-t=d\end{cases}
 \]</span></p>
 <p><span id="p2-1-70"><strong>2.1.70.</strong></span> <span class="math inline">\(n-1\)</span> үл мэдэгдэгчтэй, нийцтэй <span class="math inline">\(n\)</span> шугаман тэгшитгэлийн системийн өргөтгөсөн матрицын тодорхойлогч тэгтэй тэнцүү болохыг батал.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
-<p><span id="p2-1-71"><strong>2.1.71.</strong></span> Өргөтгөсөн матрицынх нь нэгдүгээрээс бусад бүх багана пропорционал бол нийцтэй шугаман тэгшитгэлийн системийн шийдүүд ямар хэлбэртэй вэ?</p>
-<p><span id="p2-1-72"><strong>2.1.72.</strong></span> Нийцтэй шугаман тэгшитгэлийн системийн дурын шийдэд <span class="math inline">\(x_k\)</span> үл мэдэгдэгч нэг ижил утга авдаг бол системийн матрицын тухай юу хэлж болох вэ?</p>
-<p><span id="p2-1-73"><strong>2.1.73.</strong></span> Нийцтэй шугаман тэгшитгэлийн системийн дурын шийдэд <span class="math inline">\(x_k\)</span> үл мэдэгдэгч 0 утга авдаг бол системийн матрицын тухай юу хэлж болох вэ?</p>
+<p><span id="p2-1-71"><strong>2.1.71.</strong></span> Өргөтгөсөн матрицынх нь нэгдүгээрээс бусад бүх багана пропорционал бол нийцтэй шугаман тэгшитгэлийн системийн шийдүүд ямар хэлбэртэй вэ? <a href="./ans-2.html#h2-1-71" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-72"><strong>2.1.72.</strong></span> Нийцтэй шугаман тэгшитгэлийн системийн дурын шийдэд <span class="math inline">\(x_k\)</span> үл мэдэгдэгч нэг ижил утга авдаг бол системийн матрицын тухай юу хэлж болох вэ? <a href="./ans-2.html#h2-1-72" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-73"><strong>2.1.73.</strong></span> Нийцтэй шугаман тэгшитгэлийн системийн дурын шийдэд <span class="math inline">\(x_k\)</span> үл мэдэгдэгч 0 утга авдаг бол системийн матрицын тухай юу хэлж болох вэ? <a href="./ans-2.html#h2-1-73" class="ans-btn">Хариу</a></p>
 <p><span id="p2-1-74"><strong>2.1.74.</strong></span> <span class="math inline">\(2n\)</span> шугаман тэгшитгэлийн системийг бод: <span class="math display">\[
 \begin{cases}
 \phantom{-x_1+{}}x_2+x_3+\dots+x_{2n}=a_1,\\
@@ -1589,14 +1594,14 @@ x_1+x_2+\dots+x_{n-1}=n-3.
 \]</span></p>
 <p><span id="p2-1-75"><strong>2.1.75.</strong></span> Тэгшитгэлийн системийг бод: <span class="math display">\[
 \begin{cases}x_1x_2^2x_3^3=2,\\ x_1^2x_2^3x_3^4=4,\\ x_1^2x_2x_3=2.\end{cases}
-\]</span></p>
+\]</span> <a href="./ans-2.html#h2-1-75" class="ans-btn">Хариу</a></p>
 <p><span id="p2-1-76"><strong>2.1.76.</strong></span> Дараах систем цор ганц шийдтэй: <span class="math display">\[
 \begin{cases}ay+bx=c,\\ cx+az=b,\\ bz+cy=a\end{cases}
-\]</span> <span class="math inline">\(abc\neq0\)</span> болохыг баталж, системийг бод.</p>
+\]</span> <span class="math inline">\(abc\neq0\)</span> болохыг баталж, системийг бод. <a href="./ans-2.html#h2-1-76" class="ans-btn">Хариу</a></p>
 <p><span id="p2-1-77"><strong>2.1.77.</strong></span> Шугаман тэгшитгэлийн системийг <span class="math inline">\(AX=B\)</span> матрицан хэлбэрт бичсэн. Энэ системийн хоёр тухайн шийд <span class="math inline">\(X_1\)</span> ба <span class="math inline">\(X_2\)</span> мэдэгдэж байна. Шийдүүдийн нэг нь <strong>а)</strong> <span class="math inline">\(X_1+X_2\)</span>; <strong>б)</strong> <span class="math inline">\(\lambda X_1\)</span> (<span class="math inline">\(\lambda\)</span> нь ямар нэг тоо) байх систем ямар хэлбэртэй вэ?</p>
 <p><em>Тэгшитгэлийн системийг шинжилж, <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>, <span class="math inline">\(d\)</span> параметрээс хамааруулан ерөнхий шийдийг ол:</em></p>
-<p><span id="p2-1-78"><strong>2.1.78*.</strong></span> <span class="math inline">\(\begin{cases}x+y+z=1,\\ ax+by+cz=d,\\ a^2x+b^2y+c^2z=d^2\end{cases}\)</span></p>
-<p><span id="p2-1-79"><strong>2.1.79*.</strong></span> <span class="math inline">\(\begin{cases}ax+y+z=a,\\ x+by+z=b,\\ x+y+cz=c\end{cases}\)</span></p>
+<p><span id="p2-1-78"><strong>2.1.78*.</strong></span> <span class="math inline">\(\begin{cases}x+y+z=1,\\ ax+by+cz=d,\\ a^2x+b^2y+c^2z=d^2\end{cases}\)</span> <a href="./ans-2.html#h2-1-78" class="ans-btn">Хариу</a></p>
+<p><span id="p2-1-79"><strong>2.1.79*.</strong></span> <span class="math inline">\(\begin{cases}ax+y+z=a,\\ x+by+z=b,\\ x+y+cz=c\end{cases}\)</span> <a href="./ans-2.html#h2-1-79" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1626,7 +1631,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1642,13 +1647,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1661,9 +1666,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1675,12 +1694,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1690,7 +1710,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1700,8 +1720,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1709,6 +1734,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1366,7 +1371,7 @@ P_1(x)\cdot Q_1(y)\,dx+P_2(x)\cdot Q_2(y)\,dy=0 \tag{1.3}
 <p><strong>в)</strong> Далд функцийн уламжлалыг олъё. Үүний тулд <span class="math inline">\(x^2-xy+y^2=C\)</span> тэгшитгэлийн хоёр талыг <span class="math inline">\(x\)</span>-ээр дифференциалчилбал: <span class="math inline">\(2x-y-xy'+2yy'=0\)</span>, эндээс <span class="math inline">\(y'=\dfrac{y-2x}{2y-x}\)</span>, <span class="math inline">\(x\ne2y\)</span>. <span class="math inline">\(y'\)</span>-ийн гарсан илэрхийллийг өгсөн дифференциал тэгшитгэлд орлуулъя: <span class="math inline">\((x-2y)\cdot\dfrac{y-2x}{2y-x}-2x+y=0\)</span>. Тэгшитгэл адилтгал болж байна, өөрөөр хэлбэл <span class="math inline">\(x^2-xy+y^2=C\)</span> функц анхны тэгшитгэлийн интеграл мөн.</p>
 </div>
 <p><span id="p13-1-2"><strong>13.1.2.</strong></span> Өгсөн функц харгалзах дифференциал тэгшитгэлийн шийд болохыг харуул: <strong>а)</strong> <span class="math inline">\(y=\ln\cos x\)</span>, <span class="math inline">\(y'=-\operatorname{tg} x\)</span>; <strong>б)</strong> <span class="math inline">\(x^2+2xy=C\)</span>, <span class="math inline">\((x+y)\,dx+x\,dy=0\)</span>; <strong>в)</strong> <span class="math inline">\(y=C\cdot\sin x\)</span>, <span class="math inline">\(y'\operatorname{tg} x-y=0\)</span>; <strong>г)</strong> <span class="math inline">\(y=Ce^{-3x}\)</span>, <span class="math inline">\(y'+3y=0\)</span>; <strong>д)</strong> <span class="math inline">\(y-x=Ce^y\)</span>, <span class="math inline">\((x-y+1)y'=1\)</span>; <strong>е)</strong> <span class="math inline">\(y=Ce^{x^3}\)</span>, <span class="math inline">\(dy-3x^2y\,dx=0\)</span>.</p>
-<p><span id="p13-1-3"><strong>13.1.3.</strong></span> Заасан функц өгсөн дифференциал тэгшитгэлийн шийд мөн эсэхийг шалга: <strong>а)</strong> <span class="math inline">\(y=\dfrac1{3(x+1)}\)</span>, <span class="math inline">\(y'=3y^2\)</span>; <strong>б)</strong> <span class="math inline">\(v=\dfrac cb\left(1-e^{-\frac{bt}a}\right)\)</span>, <span class="math inline">\(a\dfrac{dv}{dt}+bv-c=0\)</span>; <strong>в)</strong> <span class="math inline">\(y=3-e^{-x^2}\)</span>, <span class="math inline">\(xy'+2y=e^{-x^2}\)</span>; <strong>г)</strong> <span class="math inline">\(x^2+t^2-2t=C\)</span>, <span class="math inline">\(x\dfrac{dx}{dt}+t=1\)</span>.</p>
+<p><span id="p13-1-3"><strong>13.1.3.</strong></span> Заасан функц өгсөн дифференциал тэгшитгэлийн шийд мөн эсэхийг шалга: <strong>а)</strong> <span class="math inline">\(y=\dfrac1{3(x+1)}\)</span>, <span class="math inline">\(y'=3y^2\)</span>; <strong>б)</strong> <span class="math inline">\(v=\dfrac cb\left(1-e^{-\frac{bt}a}\right)\)</span>, <span class="math inline">\(a\dfrac{dv}{dt}+bv-c=0\)</span>; <strong>в)</strong> <span class="math inline">\(y=3-e^{-x^2}\)</span>, <span class="math inline">\(xy'+2y=e^{-x^2}\)</span>; <strong>г)</strong> <span class="math inline">\(x^2+t^2-2t=C\)</span>, <span class="math inline">\(x\dfrac{dx}{dt}+t=1\)</span>. <a href="./ans-13.html#h13-1-3" class="ans-btn">Хариу</a></p>
 <div id="p13-1-4" class="book-example">
 <p><strong>13.1.4.</strong> Кошийн бодлогыг бод: <strong>а)</strong> <span class="math inline">\(y'=\sin5x\)</span>, <span class="math inline">\(y\left(\dfrac\pi2\right)=1\)</span>; <strong>б)</strong> <span class="math inline">\(\dfrac{dx}{dt}=3\)</span>, <span class="math inline">\(t=-1\)</span> үед <span class="math inline">\(x=1\)</span>.</p>
 <p><strong>Бодолт.</strong> <strong>а)</strong> Тэгшитгэлийн хоёр талыг интегралчилъя: <span class="math display">\[
@@ -1375,21 +1380,21 @@ y=\int\sin5x\,dx=-\frac15\cos5x+C.
 <p>Одоо тэгшитгэлийн тухайн шийдийг олъё. Олсон шийдэд <span class="math inline">\(x=\dfrac\pi2\)</span> ба <span class="math inline">\(y=1\)</span>-ийг орлуулбал <span class="math inline">\(C\)</span>-ийн олох утга гарна: <span class="math inline">\(1=-\dfrac15\cos\dfrac{5\pi}2+C\)</span>, эндээс <span class="math inline">\(C=1\)</span>. Ийнхүү Кошийн бодлогын шийд нь <span class="math inline">\(y=-\dfrac15\cos5x+1\)</span> функц.</p>
 <p><strong>б)</strong> Интегралчилбал <span class="math inline">\(x=3t+C\)</span>, эндээс анхны нөхцөлийг тооцвол <span class="math inline">\(1=3\cdot(-1)+C\)</span>, <span class="math inline">\(C=4\)</span>. Олох тухайн шийд нь <span class="math inline">\(x=3t+4\)</span> функц.</p>
 </div>
-<p><span id="p13-1-5"><strong>13.1.5.</strong></span> Кошийн бодлогыг бод: <strong>а)</strong> <span class="math inline">\(y'=2x+1\)</span>, <span class="math inline">\(y(2)=5\)</span>; <strong>б)</strong> <span class="math inline">\(y'=e^{-3x}\)</span>, <span class="math inline">\(y(0)=\dfrac23\)</span>.</p>
+<p><span id="p13-1-5"><strong>13.1.5.</strong></span> Кошийн бодлогыг бод: <strong>а)</strong> <span class="math inline">\(y'=2x+1\)</span>, <span class="math inline">\(y(2)=5\)</span>; <strong>б)</strong> <span class="math inline">\(y'=e^{-3x}\)</span>, <span class="math inline">\(y(0)=\dfrac23\)</span>. <a href="./ans-13.html#h13-1-5" class="ans-btn">Хариу</a></p>
 <div id="p13-1-6" class="book-example">
 <p><strong>13.1.6.</strong> Өгсөн интеграл муруйнуудын бүлээр дифференциал тэгшитгэл зохио: <strong>а)</strong> <span class="math inline">\(y=Cx^3\)</span>; <strong>б)</strong> координатын эх дээр оройтой, тэнхлэг нь абсцисс тэнхлэгтэй давхцах параболуудын бүл.</p>
 <p><strong>Бодолт.</strong> <strong>а)</strong> <span class="math inline">\(y=Cx^3\)</span> тэнцэтгэлийг <span class="math inline">\(x\)</span>-ээр дифференциалчилбал <span class="math inline">\(y'=3Cx^2\)</span>. Үүнээс гадна <span class="math inline">\(C=\dfrac y{x^3}\)</span> нь илэрхий. <span class="math inline">\(C\)</span>-ийн энэ илэрхийллийг <span class="math inline">\(y'=3Cx^2\)</span> тэнцэтгэлд орлуулбал олох дифференциал тэгшитгэл гарна: <span class="math inline">\(y'=3\cdot\dfrac y{x^3}\cdot x^2\)</span>, өөрөөр хэлбэл <span class="math inline">\(xy'=3y\)</span>.</p>
 <p><strong>б)</strong> Нөхцөлд өгөгдсөн параболуудын бүл <span class="math inline">\(y^2=Cx\)</span> тэгшитгэлээр тодорхойлогдоно. Эндээс <span class="math inline">\(2y\cdot y'=C\)</span>. <span class="math inline">\(y^2=Cx\)</span> ба <span class="math inline">\(2y\cdot y'=C\)</span> тэнцэтгэлээс <span class="math inline">\(C\)</span> параметрийг зайлуулбал <span class="math inline">\(2xy'-y=0\)</span> дифференциал тэгшитгэл гарна.</p>
 </div>
-<p><span id="p13-1-7"><strong>13.1.7.</strong></span> Дифференциал тэгшитгэлийн интеграл муруйнуудын бүлийг дүрсэл: <strong>а)</strong> <span class="math inline">\(y'=3\)</span>; <strong>б)</strong> <span class="math inline">\(y'=\dfrac2x\)</span>.</p>
-<p><span id="p13-1-8"><strong>13.1.8.</strong></span> Өгсөн интеграл муруйнуудын бүлийн дифференциал тэгшитгэлийг зохио: <strong>а)</strong> <span class="math inline">\(y=\dfrac Cx\)</span>; <strong>б)</strong> <span class="math inline">\(x^3=C(x^2-y^2)\)</span>.</p>
+<p><span id="p13-1-7"><strong>13.1.7.</strong></span> Дифференциал тэгшитгэлийн интеграл муруйнуудын бүлийг дүрсэл: <strong>а)</strong> <span class="math inline">\(y'=3\)</span>; <strong>б)</strong> <span class="math inline">\(y'=\dfrac2x\)</span>. <a href="./ans-13.html#h13-1-7" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-8"><strong>13.1.8.</strong></span> Өгсөн интеграл муруйнуудын бүлийн дифференциал тэгшитгэлийг зохио: <strong>а)</strong> <span class="math inline">\(y=\dfrac Cx\)</span>; <strong>б)</strong> <span class="math inline">\(x^3=C(x^2-y^2)\)</span>. <a href="./ans-13.html#h13-1-8" class="ans-btn">Хариу</a></p>
 <div id="p13-1-9" class="book-example">
 <p><strong>13.1.9.</strong> Дифференциал тэгшитгэл зохио: <strong>а)</strong> температурын өөрчлөгдөх хурд нь биеийн ба орчны температурын ялгаварт пропорциональ бол <span class="math inline">\(t_0\)</span> температуртай орчин дахь биеийн температурын өөрчлөлтийн үйл явц; <strong>б)</strong> хүн амын өсөлтийн хурд нь тоондоо пропорциональ гэж үзвэл улсын хүн амын тооны өөрчлөлтийн үйл явц.</p>
 <p><strong>Бодолт.</strong> <strong>а)</strong> <span class="math inline">\(t\)</span> агшин дахь биеийн температурыг <span class="math inline">\(T(t)\)</span> гэж тэмдэглэе. Биеийн температурын өөрчлөгдөх хурд <span class="math inline">\(\dfrac{dT}{dt}\)</span>. Биеийн ба орчны температурын ялгавар <span class="math inline">\(T-t_0\)</span>. Тэгвэл бодлогын нөхцөл ёсоор үйл явцын дифференциал тэгшитгэл <span class="math inline">\(\dfrac{dT}{dt}=-k(T-t_0)\)</span>, энд <span class="math inline">\(k&gt;0\)</span> — пропорционалийн коэффициент. <span class="math inline">\(T-t_0&gt;0\)</span> бол температурын өөрчлөгдөх хурд сөрөг, өөрөөр хэлбэл биеийн температур буурна; <span class="math inline">\(T-t_0&lt;0\)</span> бол хурд эерэг — бие хална.</p>
 <p><strong>б)</strong> <span class="math inline">\(t\)</span> агшин дахь улсын хүн амын тоог <span class="math inline">\(N(t)\)</span> гэж тэмдэглэе. Тэгвэл хүн амын тооны өөрчлөлтийн үйл явцын дифференциал тэгшитгэл <span class="math inline">\(\dfrac{dN}{dt}=kN\)</span>, энд <span class="math inline">\(k&gt;0\)</span> — пропорционалийн коэффициент.</p>
 </div>
-<p><span id="p13-1-10"><strong>13.1.10.</strong></span> Хурдны квадратад пропорциональ (<span class="math inline">\(k\)</span> — пропорционалийн коэффициент) орчны эсэргүүцлийн хүчний үйлчлэлээр <span class="math inline">\(m_0\)</span> масстай бие шулуун замаар удаашран хөдлөх үеийн хурдны өөрчлөлтийн дифференциал тэгшитгэлийг зохио. Ньютоны хоёрдугаар хуулийг ашигла.</p>
-<p><span id="p13-1-11"><strong>13.1.11.</strong></span> Радийн задрах хурд нь агшин бүр дэх хэмжээтэйгээ шууд пропорциональ (коэффициент <span class="math inline">\(k&gt;0\)</span>) гэж үзэн радийн массын хугацаанаас хамаарах өөрчлөлтийн («цацраг идэвхт задрал») дифференциал тэгшитгэлийг зохио.</p>
+<p><span id="p13-1-10"><strong>13.1.10.</strong></span> Хурдны квадратад пропорциональ (<span class="math inline">\(k\)</span> — пропорционалийн коэффициент) орчны эсэргүүцлийн хүчний үйлчлэлээр <span class="math inline">\(m_0\)</span> масстай бие шулуун замаар удаашран хөдлөх үеийн хурдны өөрчлөлтийн дифференциал тэгшитгэлийг зохио. Ньютоны хоёрдугаар хуулийг ашигла. <a href="./ans-13.html#h13-1-10" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-11"><strong>13.1.11.</strong></span> Радийн задрах хурд нь агшин бүр дэх хэмжээтэйгээ шууд пропорциональ (коэффициент <span class="math inline">\(k&gt;0\)</span>) гэж үзэн радийн массын хугацаанаас хамаарах өөрчлөлтийн («цацраг идэвхт задрал») дифференциал тэгшитгэлийг зохио. <a href="./ans-13.html#h13-1-11" class="ans-btn">Хариу</a></p>
 <div id="p13-1-12" class="book-example">
 <p><strong>13.1.12.</strong> <span class="math inline">\(y'=x^2\)</span> дифференциал тэгшитгэл өгөгдөв. Чиглэлийн орныг байгуул. Изоклины аргаар интеграл муруйнуудын графикийг ойролцоогоор байгуул. Тэдгээрийг яг интеграл муруйнуудтай жиш.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(f(x,y)=x^2\)</span>, <span class="math inline">\(f'_y(x,y)=0\)</span>. Шийд оршин байх ба цор ганц байх теоремын нөхцөл <span class="math inline">\(Oxy\)</span> хавтгайн бүх цэгт биелнэ. Цэг бүрийг цор ганц интеграл муруй дайрах ба ялгаатай интеграл муруйнууд огтлолцохгүй.</p>
@@ -1419,12 +1424,12 @@ x(1-y^2)\,dx+y(1-x^2)\,dy=0.
 \]</span> (энд дурын тогтмолыг яг <span class="math inline">\(-\dfrac12\ln|C|\)</span> гэж бичих нь тохиромжтой), өөрөөр хэлбэл <span class="math inline">\((1-x^2)(1-y^2)=C\)</span>, энд <span class="math inline">\(C\ne0\)</span>; <span class="math inline">\(\ln|C|\)</span> дурын бодит утга авч чадах тул ингэж болно. Анхны тэгшитгэлийн ерөнхий интеграл гарлаа. <span class="math inline">\((1-y^2)(1-x^2)\)</span>-д хуваахдаа <span class="math inline">\(y=1\)</span>, <span class="math inline">\(y=-1\)</span>, <span class="math inline">\(x=1\)</span>, <span class="math inline">\(x=-1\)</span> шийдийг гээсэн байж болох боловч тэдгээр нь ерөнхий интегралд <span class="math inline">\(C=0\)</span> нэмэлт утгыг орлуулахад агуулагдана. Ийнхүү өгсөн тэгшитгэлд онцгой шийд байхгүй.</p>
 </div>
 <p><em>Дифференциал тэгшитгэлийг бод:</em></p>
-<p><span id="p13-1-16"><strong>13.1.16.</strong></span> <span class="math inline">\((1+y)\,dx-(1-x)\,dy=0\)</span>.</p>
-<p><span id="p13-1-17"><strong>13.1.17.</strong></span> <span class="math inline">\(\sqrt{1-y^2}\,dx+y\sqrt{1-x^2}\,dy=0\)</span>.</p>
-<p><span id="p13-1-18"><strong>13.1.18.</strong></span> <span class="math inline">\(xyy'=1-x^2\)</span>.</p>
-<p><span id="p13-1-19"><strong>13.1.19.</strong></span> <span class="math inline">\(y'(1+y)=xy\sin x\)</span>.</p>
-<p><span id="p13-1-20"><strong>13.1.20.</strong></span> <span class="math inline">\(e^y(1+y')=1\)</span>.</p>
-<p><span id="p13-1-21"><strong>13.1.21.</strong></span> <span class="math inline">\(y'-xy^2=0\)</span>.</p>
+<p><span id="p13-1-16"><strong>13.1.16.</strong></span> <span class="math inline">\((1+y)\,dx-(1-x)\,dy=0\)</span>. <a href="./ans-13.html#h13-1-16" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-17"><strong>13.1.17.</strong></span> <span class="math inline">\(\sqrt{1-y^2}\,dx+y\sqrt{1-x^2}\,dy=0\)</span>. <a href="./ans-13.html#h13-1-17" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-18"><strong>13.1.18.</strong></span> <span class="math inline">\(xyy'=1-x^2\)</span>. <a href="./ans-13.html#h13-1-18" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-19"><strong>13.1.19.</strong></span> <span class="math inline">\(y'(1+y)=xy\sin x\)</span>. <a href="./ans-13.html#h13-1-19" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-20"><strong>13.1.20.</strong></span> <span class="math inline">\(e^y(1+y')=1\)</span>. <a href="./ans-13.html#h13-1-20" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-21"><strong>13.1.21.</strong></span> <span class="math inline">\(y'-xy^2=0\)</span>. <a href="./ans-13.html#h13-1-21" class="ans-btn">Хариу</a></p>
 <div id="p13-1-22" class="book-example">
 <p><strong>13.1.22.</strong> Тэгшитгэлийн тухайн шийдийг ол: <span class="math display">\[
 y\,dx+\operatorname{ctg} x\,dy=0,\quad y\Big|_{x=\frac\pi3}=-1.
@@ -1438,34 +1443,34 @@ y\,dx+\operatorname{ctg} x\,dy=0,\quad y\Big|_{x=\frac\pi3}=-1.
 <p>Иймд олох тухайн шийд <span class="math inline">\(y=-2\cos x\)</span> хэлбэртэй.</p>
 </div>
 <p><em>Дифференциал тэгшитгэлийн тухайн шийдийг ол:</em></p>
-<p><span id="p13-1-23"><strong>13.1.23.</strong></span> <span class="math inline">\(2\sqrt y\,dx-dy=0\)</span>, <span class="math inline">\(y(0)=1\)</span>.</p>
-<p><span id="p13-1-24"><strong>13.1.24.</strong></span> <span class="math inline">\(y'=8\sqrt y\)</span>, <span class="math inline">\(y(0)=4\)</span>.</p>
-<p><span id="p13-1-25"><strong>13.1.25.</strong></span> <span class="math inline">\(y'\sin x-y\ln y=0\)</span>, <span class="math inline">\(y\left(\dfrac\pi2\right)=1\)</span>.</p>
-<p><span id="p13-1-26"><strong>13.1.26.</strong></span> <span class="math inline">\((1+y^2)\,dx+(1+x^2)\,dy=0\)</span>, <span class="math inline">\(y(1)=2\)</span>.</p>
+<p><span id="p13-1-23"><strong>13.1.23.</strong></span> <span class="math inline">\(2\sqrt y\,dx-dy=0\)</span>, <span class="math inline">\(y(0)=1\)</span>. <a href="./ans-13.html#h13-1-23" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-24"><strong>13.1.24.</strong></span> <span class="math inline">\(y'=8\sqrt y\)</span>, <span class="math inline">\(y(0)=4\)</span>. <a href="./ans-13.html#h13-1-24" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-25"><strong>13.1.25.</strong></span> <span class="math inline">\(y'\sin x-y\ln y=0\)</span>, <span class="math inline">\(y\left(\dfrac\pi2\right)=1\)</span>. <a href="./ans-13.html#h13-1-25" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-26"><strong>13.1.26.</strong></span> <span class="math inline">\((1+y^2)\,dx+(1+x^2)\,dy=0\)</span>, <span class="math inline">\(y(1)=2\)</span>. <a href="./ans-13.html#h13-1-26" class="ans-btn">Хариу</a></p>
 <div id="p13-1-27" class="book-example">
 <p><strong>13.1.27.</strong> Хүн амын өсөлтийн хурд нь бэлэн байгаа тоондоо пропорциональ гэж үзэн, 2000 онд Оросын хүн ам 145 сая байсан ба 2000 оны өсөлт <span class="math inline">\(\alpha\%\)</span> байсныг мэдэж, Оросын хүн амын тоог 20 жилийн дараа тодорхойл. (<span class="math inline">\(\alpha=2\%\)</span>, <span class="math inline">\(\alpha=-1\%\)</span> үед бод.)</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(t\)</span> агшин дахь Оросын хүн амын тоог <span class="math inline">\(N=N(t)\)</span> гэж тэмдэглэе. Судалж буй үйл явцын (хүн амын «өсөлтийн» хурдны) дифференциал тэгшитгэл <span class="math inline">\(\dfrac{dN}{dt}=kN\)</span> хэлбэртэй, энд <span class="math inline">\(k\)</span> — пропорционалийн коэффициент (<a href="#p13-1-9">13.1.9</a> бодлогыг үз).<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> Эндээс <span class="math inline">\(\dfrac{dN}N=k\,dt\)</span>, цаашилбал <span class="math inline">\(\ln|N|-\ln|C|=kt\)</span>, өөрөөр хэлбэл <span class="math inline">\(\ln\left|\dfrac NC\right|=kt\)</span>, <span class="math inline">\(N&gt;0\)</span>-ийг тооцвол <span class="math inline">\(N=Ce^{kt}\)</span> — тэгшитгэлийн ерөнхий шийд. Бодлогын нөхцөл ёсоор <span class="math inline">\(t=0\)</span> үед <span class="math inline">\(N=145\)</span>. Тухайн шийдийг олъё: <span class="math inline">\(145=Ce^0\)</span>, өөрөөр хэлбэл <span class="math inline">\(C=145\)</span>, <span class="math inline">\(N=145e^{kt}\)</span>. 2000 оны эцэст, өөрөөр хэлбэл <span class="math inline">\(t=1\)</span> үед Оросын хүн ам <span class="math inline">\(N=145+\dfrac\alpha{100}\cdot145\)</span> сая байсныг мэдэж <span class="math inline">\(k\)</span> коэффициентийн утгыг олъё: <span class="math inline">\(145+\dfrac\alpha{100}\cdot145=145e^k\)</span>. Эндээс <span class="math inline">\(e^k=1+\dfrac\alpha{100}\)</span>, өөрөөр хэлбэл <span class="math inline">\(k=\ln\left(1+\dfrac\alpha{100}\right)\)</span>. <span class="math inline">\(N=145e^{kt}\)</span> тэнцэтгэлийг одоо <span class="math inline">\(N=145\left(1+\dfrac\alpha{100}\right)^t\)</span> гэж дахин бичиж болно. Ийнхүү 20 жилийн дараа хүн амын тоо:</p>
 <p><span class="math inline">\(\alpha=2\%\)</span> үед <span class="math inline">\(N=145\cdot(1{,}02)^{20}\approx215\)</span> (сая хүн);</p>
 <p><span class="math inline">\(\alpha=-1\%\)</span> үед <span class="math inline">\(N=145\cdot(0{,}99)^{20}\approx119\)</span> (сая хүн).</p>
 </div>
-<p><span id="p13-1-28"><strong>13.1.28.</strong></span> Бие туулсан замдаа пропорциональ хурдтай хөдөлнө. Эхний 1 секундэд 8 м, 3 секундэд 40 м зам туулдаг бол бие хөдөлгөөн эхэлснээс хойш 5 секундэд ямар зам туулах вэ?</p>
-<p><span id="p13-1-29"><strong>13.1.29.</strong></span> Бие 15 минутын турш <span class="math inline">\(100^\circ\)</span>-аас <span class="math inline">\(80^\circ\)</span> хүртэл хөрдөг. Орчны температур <span class="math inline">\(10^\circ\)</span> бол биеийн температур хэдэн минутын дараа <span class="math inline">\(40^\circ\)</span> хүртэл буурах вэ? (Биеийн хөрөх хурд нь биеийн ба орчны температурын ялгаварт пропорциональ, <a href="#p13-1-9">13.1.9</a> бодлогыг үз.)</p>
+<p><span id="p13-1-28"><strong>13.1.28.</strong></span> Бие туулсан замдаа пропорциональ хурдтай хөдөлнө. Эхний 1 секундэд 8 м, 3 секундэд 40 м зам туулдаг бол бие хөдөлгөөн эхэлснээс хойш 5 секундэд ямар зам туулах вэ? <a href="./ans-13.html#h13-1-28" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-29"><strong>13.1.29.</strong></span> Бие 15 минутын турш <span class="math inline">\(100^\circ\)</span>-аас <span class="math inline">\(80^\circ\)</span> хүртэл хөрдөг. Орчны температур <span class="math inline">\(10^\circ\)</span> бол биеийн температур хэдэн минутын дараа <span class="math inline">\(40^\circ\)</span> хүртэл буурах вэ? (Биеийн хөрөх хурд нь биеийн ба орчны температурын ялгаварт пропорциональ, <a href="#p13-1-9">13.1.9</a> бодлогыг үз.) <a href="./ans-13.html#h13-1-29" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-13.html#ans-13-1">Хариу →</a></p>
 </div>
-<p><span id="p13-1-30"><strong>13.1.30.</strong></span> Өгсөн муруйнуудын бүлээс анхны нөхцөлийг хангах шугамыг ол: <strong>а)</strong> <span class="math inline">\(y(1-Cx)=1\)</span>, <span class="math inline">\(y(2)=\dfrac13\)</span>; <strong>б)</strong> <span class="math inline">\(y^2-x^2=C\)</span>, <span class="math inline">\(y(0)=1\)</span>.</p>
+<p><span id="p13-1-30"><strong>13.1.30.</strong></span> Өгсөн муруйнуудын бүлээс анхны нөхцөлийг хангах шугамыг ол: <strong>а)</strong> <span class="math inline">\(y(1-Cx)=1\)</span>, <span class="math inline">\(y(2)=\dfrac13\)</span>; <strong>б)</strong> <span class="math inline">\(y^2-x^2=C\)</span>, <span class="math inline">\(y(0)=1\)</span>. <a href="./ans-13.html#h13-1-30" class="ans-btn">Хариу</a></p>
 <p><span id="p13-1-31"><strong>13.1.31.</strong></span> Өгсөн функц харгалзах дифференциал тэгшитгэлийн шийд болохыг шалга: <strong>а)</strong> <span class="math inline">\(\displaystyle y=x+x\int\dfrac{e^x}xdx\)</span>, <span class="math inline">\(xy'-y=xe^x\)</span>; <strong>б)</strong> <span class="math inline">\(\ln(4x+8y+5)+8y-4x=C\)</span>, <span class="math inline">\((x+2y+1)\,dx-(2x+4y+3)\,dy=0\)</span>.</p>
-<p><span id="p13-1-32"><strong>13.1.32.</strong></span> Координатын тэнхлэгүүдийн хооронд орших дурын шүргэгчийн хэрчим нь шүргэлтийн цэгээр таллан хуваагддаг муруйнуудын бүлийн дифференциал тэгшитгэлийг зохио. (Уламжлалын геометр утгыг ашигла.)</p>
-<p><span id="p13-1-33"><strong>13.1.33.</strong></span> Дифференциал тэгшитгэлийг бод: <strong>а)</strong> <span class="math inline">\(\dfrac{dy}{dx}=2\cos x\)</span>; <strong>б)</strong> <span class="math inline">\(\sin y'=1\)</span>.</p>
-<p><span id="p13-1-34"><strong>13.1.34.</strong></span> <span class="math inline">\(C\)</span>-ийн ямар утгад өгсөн функц өгсөн тэгшитгэлийн шийд болох вэ: <strong>а)</strong> <span class="math inline">\(s=Ct+4\)</span>, <span class="math inline">\(s'=-1\)</span>; <strong>б)</strong> <span class="math inline">\(y=x^3\)</span>, <span class="math inline">\(y'=Cx^2\)</span>?</p>
-<p><span id="p13-1-35"><strong>13.1.35.</strong></span> <span class="math inline">\(y'=f(x,y)\)</span> тэгшитгэлийн шийдүүдийн максимум эсвэл минимумын цэг болох <span class="math inline">\((x,y)\)</span> цэгүүдийн геометр байрын тэгшитгэлийг бич.</p>
+<p><span id="p13-1-32"><strong>13.1.32.</strong></span> Координатын тэнхлэгүүдийн хооронд орших дурын шүргэгчийн хэрчим нь шүргэлтийн цэгээр таллан хуваагддаг муруйнуудын бүлийн дифференциал тэгшитгэлийг зохио. (Уламжлалын геометр утгыг ашигла.) <a href="./ans-13.html#h13-1-32" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-33"><strong>13.1.33.</strong></span> Дифференциал тэгшитгэлийг бод: <strong>а)</strong> <span class="math inline">\(\dfrac{dy}{dx}=2\cos x\)</span>; <strong>б)</strong> <span class="math inline">\(\sin y'=1\)</span>. <a href="./ans-13.html#h13-1-33" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-34"><strong>13.1.34.</strong></span> <span class="math inline">\(C\)</span>-ийн ямар утгад өгсөн функц өгсөн тэгшитгэлийн шийд болох вэ: <strong>а)</strong> <span class="math inline">\(s=Ct+4\)</span>, <span class="math inline">\(s'=-1\)</span>; <strong>б)</strong> <span class="math inline">\(y=x^3\)</span>, <span class="math inline">\(y'=Cx^2\)</span>? <a href="./ans-13.html#h13-1-34" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-35"><strong>13.1.35.</strong></span> <span class="math inline">\(y'=f(x,y)\)</span> тэгшитгэлийн шийдүүдийн максимум эсвэл минимумын цэг болох <span class="math inline">\((x,y)\)</span> цэгүүдийн геометр байрын тэгшитгэлийг бич. <a href="./ans-13.html#h13-1-35" class="ans-btn">Хариу</a></p>
 <p><span id="p13-1-36"><strong>13.1.36.</strong></span> <span class="math inline">\(xy+\ln\dfrac yx=C\)</span> нь <span class="math inline">\(x(1+xy)y'=y(1-xy)\)</span> тэгшитгэлийн ерөнхий интеграл болохыг хэрхэн батлах вэ?</p>
 <p><span id="p13-1-37"><strong>13.1.37.</strong></span> <span class="math inline">\(y=C\ln x\)</span> нь <span class="math display">\[
 xy'\ln x=y
-\]</span> тэгшитгэлийн ерөнхий шийд болохыг мэдэж, <span class="math inline">\(M(e,1)\)</span> цэгийг дайрсан интеграл муруйг ол.</p>
+\]</span> тэгшитгэлийн ерөнхий шийд болохыг мэдэж, <span class="math inline">\(M(e,1)\)</span> цэгийг дайрсан интеграл муруйг ол. <a href="./ans-13.html#h13-1-37" class="ans-btn">Хариу</a></p>
 <p><span id="p13-1-38"><strong>13.1.38.</strong></span> <span class="math display">\[
 y=e^x,\quad y=2,\quad y=\frac1{x+1},\quad y=\sqrt{\ln(x+1)}
 \]</span> функцүүдийн аль нь <span class="math display">\[
@@ -1474,55 +1479,56 @@ y\,dy=\frac{dx}{2(x+1)}
 <p><span id="p13-1-39"><strong>13.1.39.</strong></span> Тэгшитгэлийг бод: <strong>а)</strong> <span class="math inline">\(2y'=0\)</span>; <strong>б)</strong> <span class="math inline">\(y'=x\)</span>; <strong>в)</strong> <span class="math inline">\(y'=y\)</span>.</p>
 <p><span id="p13-1-40"><strong>13.1.40.</strong></span> Дараах тэгшитгэлүүдийн аль нь хувьсагч нь ялгагдах тэгшитгэл вэ: <strong>а)</strong> <span class="math inline">\(y'=3y-1\)</span>; <strong>б)</strong> <span class="math inline">\(x\,dy+y\,dx=y^2dx\)</span>; <strong>в)</strong> <span class="math inline">\((1-x^2)y'+xy=1\)</span>; <strong>г)</strong> <span class="math inline">\(xy'+y=\cos y\)</span>; <strong>д)</strong> <span class="math inline">\(y'=(x+y)^2\)</span>; <strong>е)</strong> <span class="math inline">\(y'+x^2y=e^x\)</span>; <strong>ж)</strong> <span class="math inline">\(y'-xy^2=2xy\)</span>; <strong>з)</strong> <span class="math inline">\(e^{-y}\left(1+\dfrac{dy}{dx}\right)=1\)</span>; <strong>и)</strong> <span class="math inline">\(x^2y'-1=\cos2y\)</span>; <strong>к)</strong> <span class="math inline">\(y=xe^{y'}\)</span>?</p>
 <p><em>Дифференциал тэгшитгэлийг бод:</em></p>
-<p><span id="p13-1-41"><strong>13.1.41.</strong></span> <span class="math inline">\((\sqrt{xy}+\sqrt x)y'-y=0\)</span>.</p>
-<p><span id="p13-1-42"><strong>13.1.42.</strong></span> <span class="math inline">\(y'=3^{x-y}\)</span>.</p>
-<p><span id="p13-1-43"><strong>13.1.43.</strong></span> <span class="math inline">\(y'=\dfrac{y+1}{x+1}\)</span>.</p>
-<p><span id="p13-1-44"><strong>13.1.44.</strong></span> <span class="math inline">\(ds+s\operatorname{tg} t\,dt=0\)</span>.</p>
-<p><span id="p13-1-45"><strong>13.1.45.</strong></span> <span class="math inline">\(\dfrac{yy'}x+e^y=0\)</span>.</p>
-<p><span id="p13-1-46"><strong>13.1.46.</strong></span> <span class="math inline">\(x+xy+y'(y+xy)=0\)</span>.</p>
-<p><span id="p13-1-47"><strong>13.1.47.</strong></span> <span class="math inline">\(y'+y=5\)</span>.</p>
-<p><span id="p13-1-48"><strong>13.1.48.</strong></span> <span class="math inline">\(v'-4tv=0\)</span>.</p>
-<p><span id="p13-1-49"><strong>13.1.49.</strong></span> <span class="math inline">\(dy-y\cos^2x\,dx=0\)</span>.</p>
-<p><span id="p13-1-50"><strong>13.1.50.</strong></span> <span class="math inline">\(y'=\sin\dfrac{x-y}2-\sin\dfrac{x+y}2\)</span>.</p>
-<p><span id="p13-1-51"><strong>13.1.51.</strong></span> <span class="math inline">\((e^x+1)e^yy'+e^x(1+e^y)=0\)</span>.</p>
-<p><span id="p13-1-52"><strong>13.1.52.</strong></span> <span class="math inline">\(y'+\dfrac{x\sin x}{y\cos y}=0\)</span>.</p>
-<p><span id="p13-1-53"><strong>13.1.53.</strong></span> <span class="math inline">\(y'=\cos(y-x)\)</span>. (<span class="math inline">\(y-x=t\)</span> гэж ав.)</p>
-<p><span id="p13-1-54"><strong>13.1.54.</strong></span> <span class="math inline">\((xy+x)\dfrac{dx}{dy}=1\)</span>.</p>
-<p><span id="p13-1-55"><strong>13.1.55.</strong></span> <span class="math inline">\(6x\,dx-6y\,dy-2x^2y\,dy+3xy^2\,dx=0\)</span>.</p>
-<p><span id="p13-1-56"><strong>13.1.56.</strong></span> <span class="math inline">\(x^2\,dy+(y-a)\,dx=0\)</span>.</p>
-<p><span id="p13-1-57"><strong>13.1.57.</strong></span> <span class="math inline">\(y'\operatorname{tg} x-y=a\)</span>.</p>
-<p><span id="p13-1-58"><strong>13.1.58.</strong></span> <span class="math inline">\(y'\cos x-(y+1)\sin x=0\)</span>.</p>
-<p><span id="p13-1-59"><strong>13.1.59.</strong></span> <span class="math inline">\(y'-2y\operatorname{ctg} x=\operatorname{ctg} x\)</span>.</p>
-<p><span id="p13-1-60"><strong>13.1.60.</strong></span> <span class="math inline">\(y-xy'=1+x^2y'\)</span>.</p>
-<p><span id="p13-1-61"><strong>13.1.61.</strong></span> <span class="math inline">\(\dfrac{dx}{x(y-1)}=\dfrac{dy}{y(x+2)}\)</span>.</p>
-<p><span id="p13-1-62"><strong>13.1.62.</strong></span> <span class="math inline">\(y'=\dfrac{y\ln^3y}{\sqrt{x+1}}\)</span>.</p>
-<p><span id="p13-1-63"><strong>13.1.63.</strong></span> <span class="math inline">\(2x+2xy^2+\sqrt{2-x^2}\,y'=0\)</span>.</p>
+<p><span id="p13-1-41"><strong>13.1.41.</strong></span> <span class="math inline">\((\sqrt{xy}+\sqrt x)y'-y=0\)</span>. <a href="./ans-13.html#h13-1-41" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-42"><strong>13.1.42.</strong></span> <span class="math inline">\(y'=3^{x-y}\)</span>. <a href="./ans-13.html#h13-1-42" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-43"><strong>13.1.43.</strong></span> <span class="math inline">\(y'=\dfrac{y+1}{x+1}\)</span>. <a href="./ans-13.html#h13-1-43" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-44"><strong>13.1.44.</strong></span> <span class="math inline">\(ds+s\operatorname{tg} t\,dt=0\)</span>. <a href="./ans-13.html#h13-1-44" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-45"><strong>13.1.45.</strong></span> <span class="math inline">\(\dfrac{yy'}x+e^y=0\)</span>. <a href="./ans-13.html#h13-1-45" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-46"><strong>13.1.46.</strong></span> <span class="math inline">\(x+xy+y'(y+xy)=0\)</span>. <a href="./ans-13.html#h13-1-46" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-47"><strong>13.1.47.</strong></span> <span class="math inline">\(y'+y=5\)</span>. <a href="./ans-13.html#h13-1-47" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-48"><strong>13.1.48.</strong></span> <span class="math inline">\(v'-4tv=0\)</span>. <a href="./ans-13.html#h13-1-48" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-49"><strong>13.1.49.</strong></span> <span class="math inline">\(dy-y\cos^2x\,dx=0\)</span>. <a href="./ans-13.html#h13-1-49" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-50"><strong>13.1.50.</strong></span> <span class="math inline">\(y'=\sin\dfrac{x-y}2-\sin\dfrac{x+y}2\)</span>. <a href="./ans-13.html#h13-1-50" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-51"><strong>13.1.51.</strong></span> <span class="math inline">\((e^x+1)e^yy'+e^x(1+e^y)=0\)</span>. <a href="./ans-13.html#h13-1-51" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-52"><strong>13.1.52.</strong></span> <span class="math inline">\(y'+\dfrac{x\sin x}{y\cos y}=0\)</span>. <a href="./ans-13.html#h13-1-52" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-53"><strong>13.1.53.</strong></span> <span class="math inline">\(y'=\cos(y-x)\)</span>. (<span class="math inline">\(y-x=t\)</span> гэж ав.) <a href="./ans-13.html#h13-1-53" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-54"><strong>13.1.54.</strong></span> <span class="math inline">\((xy+x)\dfrac{dx}{dy}=1\)</span>. <a href="./ans-13.html#h13-1-54" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-55"><strong>13.1.55.</strong></span> <span class="math inline">\(6x\,dx-6y\,dy-2x^2y\,dy+3xy^2\,dx=0\)</span>. <a href="./ans-13.html#h13-1-55" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-56"><strong>13.1.56.</strong></span> <span class="math inline">\(x^2\,dy+(y-a)\,dx=0\)</span>. <a href="./ans-13.html#h13-1-56" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-57"><strong>13.1.57.</strong></span> <span class="math inline">\(y'\operatorname{tg} x-y=a\)</span>. <a href="./ans-13.html#h13-1-57" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-58"><strong>13.1.58.</strong></span> <span class="math inline">\(y'\cos x-(y+1)\sin x=0\)</span>. <a href="./ans-13.html#h13-1-58" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-59"><strong>13.1.59.</strong></span> <span class="math inline">\(y'-2y\operatorname{ctg} x=\operatorname{ctg} x\)</span>. <a href="./ans-13.html#h13-1-59" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-60"><strong>13.1.60.</strong></span> <span class="math inline">\(y-xy'=1+x^2y'\)</span>. <a href="./ans-13.html#h13-1-60" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-61"><strong>13.1.61.</strong></span> <span class="math inline">\(\dfrac{dx}{x(y-1)}=\dfrac{dy}{y(x+2)}\)</span>. <a href="./ans-13.html#h13-1-61" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-62"><strong>13.1.62.</strong></span> <span class="math inline">\(y'=\dfrac{y\ln^3y}{\sqrt{x+1}}\)</span>. <a href="./ans-13.html#h13-1-62" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-63"><strong>13.1.63.</strong></span> <span class="math inline">\(2x+2xy^2+\sqrt{2-x^2}\,y'=0\)</span>. <a href="./ans-13.html#h13-1-63" class="ans-btn">Хариу</a></p>
 <p><em>Дифференциал тэгшитгэлийн тухайн шийдийг ол:</em></p>
-<p><span id="p13-1-64"><strong>13.1.64.</strong></span> <span class="math inline">\(x^2\,dy-y^2\,dx=0\)</span>, <span class="math inline">\(y\left(\dfrac12\right)=\dfrac13\)</span>.</p>
-<p><span id="p13-1-65"><strong>13.1.65.</strong></span> <span class="math inline">\(1+y^2=xyy'\)</span>, <span class="math inline">\(y(2)=1\)</span>.</p>
-<p><span id="p13-1-66"><strong>13.1.66.</strong></span> <span class="math inline">\((x+xy^2)\,dx+(x^2y-y)\,dy=0\)</span>, <span class="math inline">\(y(0)=1\)</span>.</p>
-<p><span id="p13-1-67"><strong>13.1.67.</strong></span> <span class="math inline">\(y'(x^2-2)=2xy\)</span>, <span class="math inline">\(y(2)=2\)</span>.</p>
-<p><span id="p13-1-68"><strong>13.1.68.</strong></span> <span class="math inline">\(\cos x\sin y\,dy=\cos y\sin x\,dx\)</span>, <span class="math inline">\(y(\pi)=\pi\)</span>.</p>
-<p><span id="p13-1-69"><strong>13.1.69.</strong></span> <span class="math inline">\(y'=1{,}5\sqrt[3]y\)</span>, <span class="math inline">\(y(-2)=1\)</span>.</p>
-<p><span id="p13-1-70"><strong>13.1.70.</strong></span> <span class="math inline">\(y'=2^{x+y}+2^{x-y}\)</span>, <span class="math inline">\(y(0)=0\)</span>.</p>
-<p><span id="p13-1-71"><strong>13.1.71.</strong></span> <span class="math inline">\(xy'-\dfrac y{\ln x}=0\)</span>, <span class="math inline">\(y(e)=1\)</span>.</p>
-<p><span id="p13-1-72"><strong>13.1.72.</strong></span> <span class="math inline">\(y'\sin x-(2y+1)\cos x=0\)</span>, <span class="math inline">\(y\left(\dfrac\pi3\right)=1\)</span>.</p>
-<p><span id="p13-1-73"><strong>13.1.73.</strong></span> <span class="math inline">\((e^x+8)\,dy-ye^x\,dx=0\)</span>, <span class="math inline">\(y(0)=1\)</span>.</p>
-<p><span id="p13-1-74"><strong>13.1.74.</strong></span> <span class="math inline">\(A(2,16)\)</span> цэгийг дайрсан, дурын цэг дээрх шүргэгчийн өнцгийн коэффициент нь: <strong>а)</strong> энэ цэгийг координатын эхтэй холбосон шулууны өнцгийн коэффициентээс гурав дахин их; <strong>б)</strong> энэ цэгийн ординатын квадраттай тэнцүү байх муруйг ол.</p>
-<p><span id="p13-1-75"><strong>13.1.75.</strong></span> <span class="math inline">\(A(4,1)\)</span> цэгийг дайрсан, дараах нөхцөлтэй муруйн тэгшитгэлийг ол: <strong>а)</strong> муруйн дурын шүргэгчийн координатын тэнхлэгүүдийн хооронд орших хэрчим шүргэлтийн цэгээр таллан хуваагдана; <strong>б)</strong> шүргэгчийн шүргэлтийн цэг ба абсцисс тэнхлэгийн хоорондох хэрчим ординат тэнхлэгтэй огтлолцох цэгээр таллан хуваагдана.</p>
+<p><span id="p13-1-64"><strong>13.1.64.</strong></span> <span class="math inline">\(x^2\,dy-y^2\,dx=0\)</span>, <span class="math inline">\(y\left(\dfrac12\right)=\dfrac13\)</span>. <a href="./ans-13.html#h13-1-64" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-65"><strong>13.1.65.</strong></span> <span class="math inline">\(1+y^2=xyy'\)</span>, <span class="math inline">\(y(2)=1\)</span>. <a href="./ans-13.html#h13-1-65" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-66"><strong>13.1.66.</strong></span> <span class="math inline">\((x+xy^2)\,dx+(x^2y-y)\,dy=0\)</span>, <span class="math inline">\(y(0)=1\)</span>. <a href="./ans-13.html#h13-1-66" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-67"><strong>13.1.67.</strong></span> <span class="math inline">\(y'(x^2-2)=2xy\)</span>, <span class="math inline">\(y(2)=2\)</span>. <a href="./ans-13.html#h13-1-67" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-68"><strong>13.1.68.</strong></span> <span class="math inline">\(\cos x\sin y\,dy=\cos y\sin x\,dx\)</span>, <span class="math inline">\(y(\pi)=\pi\)</span>. <a href="./ans-13.html#h13-1-68" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-69"><strong>13.1.69.</strong></span> <span class="math inline">\(y'=1{,}5\sqrt[3]y\)</span>, <span class="math inline">\(y(-2)=1\)</span>. <a href="./ans-13.html#h13-1-69" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-70"><strong>13.1.70.</strong></span> <span class="math inline">\(y'=2^{x+y}+2^{x-y}\)</span>, <span class="math inline">\(y(0)=0\)</span>. <a href="./ans-13.html#h13-1-70" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-71"><strong>13.1.71.</strong></span> <span class="math inline">\(xy'-\dfrac y{\ln x}=0\)</span>, <span class="math inline">\(y(e)=1\)</span>. <a href="./ans-13.html#h13-1-71" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-72"><strong>13.1.72.</strong></span> <span class="math inline">\(y'\sin x-(2y+1)\cos x=0\)</span>, <span class="math inline">\(y\left(\dfrac\pi3\right)=1\)</span>. <a href="./ans-13.html#h13-1-72" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-73"><strong>13.1.73.</strong></span> <span class="math inline">\((e^x+8)\,dy-ye^x\,dx=0\)</span>, <span class="math inline">\(y(0)=1\)</span>. <a href="./ans-13.html#h13-1-73" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-74"><strong>13.1.74.</strong></span> <span class="math inline">\(A(2,16)\)</span> цэгийг дайрсан, дурын цэг дээрх шүргэгчийн өнцгийн коэффициент нь: <strong>а)</strong> энэ цэгийг координатын эхтэй холбосон шулууны өнцгийн коэффициентээс гурав дахин их; <strong>б)</strong> энэ цэгийн ординатын квадраттай тэнцүү байх муруйг ол. <a href="./ans-13.html#h13-1-74" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-75"><strong>13.1.75.</strong></span> <span class="math inline">\(A(4,1)\)</span> цэгийг дайрсан, дараах нөхцөлтэй муруйн тэгшитгэлийг ол: <strong>а)</strong> муруйн дурын шүргэгчийн координатын тэнхлэгүүдийн хооронд орших хэрчим шүргэлтийн цэгээр таллан хуваагдана; <strong>б)</strong> шүргэгчийн шүргэлтийн цэг ба абсцисс тэнхлэгийн хоорондох хэрчим ординат тэнхлэгтэй огтлолцох цэгээр таллан хуваагдана. <a href="./ans-13.html#h13-1-75" class="ans-btn">Хариу</a></p>
 <p><span id="p13-1-76"><strong>13.1.76.</strong></span> <span class="math inline">\(y=f(x)\)</span> муруйн <span class="math inline">\(M\)</span> цэг дээрх <em>доод шүргэгч</em> гэж энэ муруйн шүргэгчийн <span class="math inline">\(AM\)</span> хэрчмийн <span class="math inline">\(Ox\)</span> тэнхлэг дээрх <span class="math inline">\(AP\)</span> проекцыг хэлнэ, энд <span class="math inline">\(A\)</span> — шүргэгчийн <span class="math inline">\(Ox\)</span> тэнхлэгтэй огтлолцох цэг (зураг 139). Доод шүргэгч нь 2-той тэнцүү урттай муруйнуудын бүлийг ол.</p>
 <div class="book-figure">
 <p><img src="images/13-1-139.png" class="img-fluid"></p>
 <p>Зураг 139</p>
 </div>
-<p><span id="p13-1-77"><strong>13.1.77.</strong></span> <span class="math inline">\(A(1,1)\)</span> цэгийг дайрсан, шүргэгч, шүргэлтийн цэгийн ординат ба абсцисс тэнхлэгээс үүссэн гурвалжны талбай нь 1-тэй тэнцүү байх муруйг ол.</p>
-<p><span id="p13-1-78"><strong>13.1.78.</strong></span> Дурын цэг дээрх шүргэгчийн урт (нарийвчилбал шүргэлтийн цэгээс абсцисс тэнхлэгтэй огтлолцох цэг хүртэлх хэрчмийн урт) ба доод шүргэгчийн уртын нийлбэр нь шүргэлтийн цэгийн координатуудын үржвэртэй тэнцүү байх муруйг ол.</p>
-<p><span id="p13-1-79"><strong>13.1.79.</strong></span> Радийн задрах хурд бэлэн байгаа масстайгаа пропорциональ. Радийн хагас задралын үе (радийн масс хоёр дахин багасах хугацаа) 1590 жил бол 1 кг радиас 0,7 кг нь хэдэн жилийн дараа үлдэхийг тодорхойл.</p>
-<p><span id="p13-1-80"><strong>13.1.80.</strong></span> Зарим бактерийн үржих хурд нь авч үзэж буй <span class="math inline">\(t\)</span> агшинд байгаа бактерийн тоонд пропорциональ. Бактерийн тоо 4 цагт гурав дахин нэмэгдсэн. <span class="math inline">\(t=0\)</span> үед <span class="math inline">\(a\)</span> бактери байсан бол бактерийн тооны хугацаанаас хамаарах хамаарлыг ол.</p>
-<p><span id="p13-1-81"><strong>13.1.81.</strong></span> Моторт завь тогтуун усанд 20 км/цаг хурдтай хөдөлж байв. Хөдөлгүүрийг унтраасны дараа нэг минутын дараа хурд нь 2 км/цаг болтол буурав. Усны эсэргүүцэл завины хурдад пропорциональ гэж үзэн, хөдөлгүүр зогссоноос хойш хоёр минутын дараах завины хурдыг тодорхойл.</p>
-<p><span id="p13-1-82"><strong>13.1.82.</strong></span> <span class="math inline">\(420^\circ\)</span>C хүртэл халаасан металл бэлдэц <span class="math inline">\(20^\circ\)</span>C температуртай агаарт хөрнө. Хөрч эхэлснээс хойш 15 минутын дараа бэлдцийн температур <span class="math inline">\(120^\circ\)</span>C хүртэл буурав. Хөрөх хурд нь биеийн ба агаарын температурын ялгаварт пропорциональ гэж үзэн, 30 минут хөрсний дараах бэлдцийн температурыг тодорхойл.</p>
-<p><span id="p13-1-83"><strong>13.1.83.</strong></span> Исэлдэх үед үйлчилж буй ферментийн өсөлтийн хурд хэмжээндээ пропорциональ. Исэлт эхэлснээс хойш <span class="math inline">\(t_1\)</span> цагийн дараа ферментийн масс <span class="math inline">\(m_1\)</span> г, <span class="math inline">\(t_2\)</span> цагийн дараа (<span class="math inline">\(t_2&gt;t_1\)</span>) <span class="math inline">\(m_2\)</span> г (<span class="math inline">\(m_2&gt;m_1\)</span>) болов. Ферментийн анхны масс ямар байсан бэ?</p>
-<p><span id="p13-1-84"><strong>13.1.84.</strong></span> Шингэнд эргэж буй диск <span class="math inline">\(w\)</span> өнцөг хурдад пропорциональ үрэлтийн хүчний үйлчлэлээр хөдөлгөөнөө удаашруулна. 18 эрг/с хурдтай эргэж эхэлсэн диск 45 с-ийн дараа 6 эрг/с хурдтай эргэдэг. Удаашрал эхэлснээс хойш 90 с-ийн дараа диск ямар өнцөг хурдтай эргэх вэ? Ямар агшинд <span class="math inline">\(w\)</span> нь 1 эрг/с-тэй тэнцүү болох вэ?</p>
+<p><a href="./ans-13.html#h13-1-76" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-77"><strong>13.1.77.</strong></span> <span class="math inline">\(A(1,1)\)</span> цэгийг дайрсан, шүргэгч, шүргэлтийн цэгийн ординат ба абсцисс тэнхлэгээс үүссэн гурвалжны талбай нь 1-тэй тэнцүү байх муруйг ол. <a href="./ans-13.html#h13-1-77" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-78"><strong>13.1.78.</strong></span> Дурын цэг дээрх шүргэгчийн урт (нарийвчилбал шүргэлтийн цэгээс абсцисс тэнхлэгтэй огтлолцох цэг хүртэлх хэрчмийн урт) ба доод шүргэгчийн уртын нийлбэр нь шүргэлтийн цэгийн координатуудын үржвэртэй тэнцүү байх муруйг ол. <a href="./ans-13.html#h13-1-78" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-79"><strong>13.1.79.</strong></span> Радийн задрах хурд бэлэн байгаа масстайгаа пропорциональ. Радийн хагас задралын үе (радийн масс хоёр дахин багасах хугацаа) 1590 жил бол 1 кг радиас 0,7 кг нь хэдэн жилийн дараа үлдэхийг тодорхойл. <a href="./ans-13.html#h13-1-79" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-80"><strong>13.1.80.</strong></span> Зарим бактерийн үржих хурд нь авч үзэж буй <span class="math inline">\(t\)</span> агшинд байгаа бактерийн тоонд пропорциональ. Бактерийн тоо 4 цагт гурав дахин нэмэгдсэн. <span class="math inline">\(t=0\)</span> үед <span class="math inline">\(a\)</span> бактери байсан бол бактерийн тооны хугацаанаас хамаарах хамаарлыг ол. <a href="./ans-13.html#h13-1-80" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-81"><strong>13.1.81.</strong></span> Моторт завь тогтуун усанд 20 км/цаг хурдтай хөдөлж байв. Хөдөлгүүрийг унтраасны дараа нэг минутын дараа хурд нь 2 км/цаг болтол буурав. Усны эсэргүүцэл завины хурдад пропорциональ гэж үзэн, хөдөлгүүр зогссоноос хойш хоёр минутын дараах завины хурдыг тодорхойл. <a href="./ans-13.html#h13-1-81" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-82"><strong>13.1.82.</strong></span> <span class="math inline">\(420^\circ\)</span>C хүртэл халаасан металл бэлдэц <span class="math inline">\(20^\circ\)</span>C температуртай агаарт хөрнө. Хөрч эхэлснээс хойш 15 минутын дараа бэлдцийн температур <span class="math inline">\(120^\circ\)</span>C хүртэл буурав. Хөрөх хурд нь биеийн ба агаарын температурын ялгаварт пропорциональ гэж үзэн, 30 минут хөрсний дараах бэлдцийн температурыг тодорхойл. <a href="./ans-13.html#h13-1-82" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-83"><strong>13.1.83.</strong></span> Исэлдэх үед үйлчилж буй ферментийн өсөлтийн хурд хэмжээндээ пропорциональ. Исэлт эхэлснээс хойш <span class="math inline">\(t_1\)</span> цагийн дараа ферментийн масс <span class="math inline">\(m_1\)</span> г, <span class="math inline">\(t_2\)</span> цагийн дараа (<span class="math inline">\(t_2&gt;t_1\)</span>) <span class="math inline">\(m_2\)</span> г (<span class="math inline">\(m_2&gt;m_1\)</span>) болов. Ферментийн анхны масс ямар байсан бэ? <a href="./ans-13.html#h13-1-83" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-84"><strong>13.1.84.</strong></span> Шингэнд эргэж буй диск <span class="math inline">\(w\)</span> өнцөг хурдад пропорциональ үрэлтийн хүчний үйлчлэлээр хөдөлгөөнөө удаашруулна. 18 эрг/с хурдтай эргэж эхэлсэн диск 45 с-ийн дараа 6 эрг/с хурдтай эргэдэг. Удаашрал эхэлснээс хойш 90 с-ийн дараа диск ямар өнцөг хурдтай эргэх вэ? Ямар агшинд <span class="math inline">\(w\)</span> нь 1 эрг/с-тэй тэнцүү болох вэ? <a href="./ans-13.html#h13-1-84" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1531,12 +1537,12 @@ y\,dy=\frac{dx}{2(x+1)}
 </div>
 <p><span id="p13-1-85"><strong>13.1.85.</strong></span> <span class="math inline">\(y'=f(x)\)</span> дифференциал тэгшитгэлийн интеграл муруйнууд огтлолцож болох уу?</p>
 <p><span id="p13-1-86"><strong>13.1.86.</strong></span> <span class="math inline">\(y'=y\)</span> тэгшитгэлийн бүх шийдийн олонлогийг дараах хэлбэрээр илэрхийлж болох уу: <strong>а)</strong> <span class="math inline">\(y=Ce^x\)</span>; <strong>б)</strong> <span class="math inline">\(y=C_1e^x+C_2\)</span>; <strong>в)</strong> <span class="math inline">\(y=\sqrt Ce^x\)</span>; <strong>г)</strong> <span class="math inline">\(y=\sin C\cdot e^x\)</span>; <strong>д)</strong> <span class="math inline">\(y=e^{x+C}\)</span>; <strong>е)</strong> <span class="math inline">\(y=\dfrac1Ce^x\)</span>?</p>
-<p><span id="p13-1-87"><strong>13.1.87.</strong></span> Саванд 8 кг давс агуулсан 80 л уусмал байна. Минут тутамд түүнд 4 л ус орж, 4 л уусмал гарах ба давсны концентраци (холих замаар) жигд хадгалагдана. 40 минутын дараа саванд хэдэн кг давс үлдэх вэ?</p>
-<p><span id="p13-1-88"><strong>13.1.88.</strong></span> Савнаас бага нүхээр ус урсан гарах хурд <span class="math inline">\(v=0{,}6\sqrt{2gh}\)</span> томьёогоор тодорхойлогдоно, энд <span class="math inline">\(h\)</span> — нүхнээс дээших шингэний баганын өндөр, <span class="math inline">\(g\)</span> — чөлөөт уналтын хурдатгал (<span class="math inline">\(g\approx10\)</span> м/с²). Дараах савнаас бүх ус хэдий хугацаанд урсан гарах вэ: <strong>а)</strong> 2 м диаметртэй дүүрэн хагас бөмбөрцөг тогооны ёроол дахь 0,1 м радиустай<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> дугуй нүхээр; <strong>б)</strong> <span class="math inline">\(R=0{,}5\)</span> м радиустай, <span class="math inline">\(H=2\)</span> м өндөртэй цилиндр савны ёроол дахь <span class="math inline">\(r=0{,}02\)</span> м радиустай дугуй нүхээр?</p>
-<p><span id="p13-1-89"><strong>13.1.89.</strong></span> Бие туулсан замдаа урвуу пропорциональ хурдтай шулуунаар хөдөлнө. Анхны агшинд бие <span class="math inline">\(v_0=15\)</span> м/с хурдтай, замын тооллын эхээс 4 м зайд байв. Хөдөлгөөн эхэлснээс хойш 8 с-ийн дараах биеийн хурдыг тодорхойл.</p>
-<p><span id="p13-1-90"><strong>13.1.90.</strong></span> 10 000 тонн ус шахалттай хөлөг онгоц 10 м/с хурдтай шулуун замаар хөдөлж байна. Усны эсэргүүцэл онгоцны хурдны квадратад пропорциональ бөгөөд 1 м/с хурдтай үед 20 000 Н-тэй тэнцүү. Хөдөлгүүрийг унтраасны дараа хурд нь 2 м/с болтол буурахаас өмнө онгоц ямар зай туулах вэ?</p>
-<p><span id="p13-1-91"><strong>13.1.91.</strong></span> <span class="math inline">\(2\operatorname{ch} y\,dx=(\sqrt{x+1}+\sqrt{x-1})\,dy\)</span> тэгшитгэлийг бод.</p>
-<p><span id="p13-1-92"><strong>13.1.92.</strong></span> Тэгшитгэлийг бод: <strong>а)</strong> <span class="math inline">\(y'=y\sin x^2\)</span>; <strong>б)</strong> <span class="math inline">\((2x-y)\,dx+(4x-2y+3)\,dy=0\)</span> (<span class="math inline">\(2x-y=t\)</span> гэж ав); <strong>в)</strong> <span class="math inline">\(y'=\dfrac{\cos y-\sin y-1}{\cos x-\sin x+1}\)</span>; <strong>г)</strong> <span class="math inline">\(\sqrt{1-y^2}\,dx+\sqrt{1-x^2}\,dy=0\)</span>, <span class="math inline">\(y(0)=1\)</span>; <strong>д)</strong> <span class="math inline">\(y'=3x-2y+1\)</span> (<span class="math inline">\(3x-2y+1=t\)</span> гэж ав);<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> <strong>е)</strong> <span class="math inline">\(y'=\cos(y-x)\)</span>.</p>
+<p><span id="p13-1-87"><strong>13.1.87.</strong></span> Саванд 8 кг давс агуулсан 80 л уусмал байна. Минут тутамд түүнд 4 л ус орж, 4 л уусмал гарах ба давсны концентраци (холих замаар) жигд хадгалагдана. 40 минутын дараа саванд хэдэн кг давс үлдэх вэ? <a href="./ans-13.html#h13-1-87" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-88"><strong>13.1.88.</strong></span> Савнаас бага нүхээр ус урсан гарах хурд <span class="math inline">\(v=0{,}6\sqrt{2gh}\)</span> томьёогоор тодорхойлогдоно, энд <span class="math inline">\(h\)</span> — нүхнээс дээших шингэний баганын өндөр, <span class="math inline">\(g\)</span> — чөлөөт уналтын хурдатгал (<span class="math inline">\(g\approx10\)</span> м/с²). Дараах савнаас бүх ус хэдий хугацаанд урсан гарах вэ: <strong>а)</strong> 2 м диаметртэй дүүрэн хагас бөмбөрцөг тогооны ёроол дахь 0,1 м радиустай<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> дугуй нүхээр; <strong>б)</strong> <span class="math inline">\(R=0{,}5\)</span> м радиустай, <span class="math inline">\(H=2\)</span> м өндөртэй цилиндр савны ёроол дахь <span class="math inline">\(r=0{,}02\)</span> м радиустай дугуй нүхээр? <a href="./ans-13.html#h13-1-88" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-89"><strong>13.1.89.</strong></span> Бие туулсан замдаа урвуу пропорциональ хурдтай шулуунаар хөдөлнө. Анхны агшинд бие <span class="math inline">\(v_0=15\)</span> м/с хурдтай, замын тооллын эхээс 4 м зайд байв. Хөдөлгөөн эхэлснээс хойш 8 с-ийн дараах биеийн хурдыг тодорхойл. <a href="./ans-13.html#h13-1-89" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-90"><strong>13.1.90.</strong></span> 10 000 тонн ус шахалттай хөлөг онгоц 10 м/с хурдтай шулуун замаар хөдөлж байна. Усны эсэргүүцэл онгоцны хурдны квадратад пропорциональ бөгөөд 1 м/с хурдтай үед 20 000 Н-тэй тэнцүү. Хөдөлгүүрийг унтраасны дараа хурд нь 2 м/с болтол буурахаас өмнө онгоц ямар зай туулах вэ? <a href="./ans-13.html#h13-1-90" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-91"><strong>13.1.91.</strong></span> <span class="math inline">\(2\operatorname{ch} y\,dx=(\sqrt{x+1}+\sqrt{x-1})\,dy\)</span> тэгшитгэлийг бод. <a href="./ans-13.html#h13-1-91" class="ans-btn">Хариу</a></p>
+<p><span id="p13-1-92"><strong>13.1.92.</strong></span> Тэгшитгэлийг бод: <strong>а)</strong> <span class="math inline">\(y'=y\sin x^2\)</span>; <strong>б)</strong> <span class="math inline">\((2x-y)\,dx+(4x-2y+3)\,dy=0\)</span> (<span class="math inline">\(2x-y=t\)</span> гэж ав); <strong>в)</strong> <span class="math inline">\(y'=\dfrac{\cos y-\sin y-1}{\cos x-\sin x+1}\)</span>; <strong>г)</strong> <span class="math inline">\(\sqrt{1-y^2}\,dx+\sqrt{1-x^2}\,dy=0\)</span>, <span class="math inline">\(y(0)=1\)</span>; <strong>д)</strong> <span class="math inline">\(y'=3x-2y+1\)</span> (<span class="math inline">\(3x-2y+1=t\)</span> гэж ав);<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> <strong>е)</strong> <span class="math inline">\(y'=\cos(y-x)\)</span>. <a href="./ans-13.html#h13-1-92" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1568,7 +1574,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1584,13 +1590,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1603,9 +1609,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1617,12 +1637,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1632,7 +1653,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1642,8 +1663,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1651,6 +1677,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

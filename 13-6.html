@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1400,10 +1405,10 @@ y&amp;=\int\left(\operatorname{arctg} x+\frac{x^2}2+\cos x+C_1\right)dx=\\
 \]</span></p>
 </div>
 <p><em>Дифференциал тэгшитгэлийн ерөнхий шийдийг ол:</em></p>
-<p><span id="p13-6-2"><strong>13.6.2.</strong></span> <span class="math inline">\(y''=\sin4x+2x-3\)</span>.</p>
-<p><span id="p13-6-3"><strong>13.6.3.</strong></span> <span class="math inline">\(y''=e^{5x}+\cos x-2x^3\)</span>.</p>
-<p><span id="p13-6-4"><strong>13.6.4.</strong></span> <span class="math inline">\(y''=xe^{x^2}+3^{-x}\)</span>.</p>
-<p><span id="p13-6-5"><strong>13.6.5.</strong></span> <span class="math inline">\(y''=4\cos^4x+2\sin^2\dfrac x2+\sqrt{x+2}\)</span>.</p>
+<p><span id="p13-6-2"><strong>13.6.2.</strong></span> <span class="math inline">\(y''=\sin4x+2x-3\)</span>. <a href="./ans-13.html#h13-6-2" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-3"><strong>13.6.3.</strong></span> <span class="math inline">\(y''=e^{5x}+\cos x-2x^3\)</span>. <a href="./ans-13.html#h13-6-3" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-4"><strong>13.6.4.</strong></span> <span class="math inline">\(y''=xe^{x^2}+3^{-x}\)</span>. <a href="./ans-13.html#h13-6-4" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-5"><strong>13.6.5.</strong></span> <span class="math inline">\(y''=4\cos^4x+2\sin^2\dfrac x2+\sqrt{x+2}\)</span>. <a href="./ans-13.html#h13-6-5" class="ans-btn">Хариу</a></p>
 <div id="p13-6-6" class="book-example">
 <p><strong>13.6.6.</strong> Өгсөн анхны нөхцөлийг хангах дифференциал тэгшитгэлийн тухайн шийдийг ол: <span class="math inline">\(y''=(e^{2x}+\sin3x)x\)</span>, <span class="math inline">\(y(0)=1\)</span>, <span class="math inline">\(y'(0)=1\)</span>.</p>
 <p><strong>Бодолт.</strong> Эхлээд ерөнхий шийдийг олъё. Хэсэгчлэн интегралчилбал (<span class="math inline">\(x=u\)</span>, <span class="math inline">\(du=dx\)</span>, <span class="math inline">\((e^{2x}+\sin3x)\,dx=dv\)</span>, <span class="math inline">\(v=\dfrac12e^{2x}-\dfrac13\cos3x\)</span>)</p>
@@ -1421,10 +1426,10 @@ y_{\text{т}}=x\left(\frac14e^{2x}-\frac19\sin3x\right)-\frac14e^{2x}-\frac2{27}
 \]</span></p>
 </div>
 <p><em>Өгсөн анхны нөхцөлийг хангах дифференциал тэгшитгэлийн тухайн шийдийг ол:</em></p>
-<p><span id="p13-6-7"><strong>13.6.7.</strong></span> <span class="math inline">\(y''=(x^2+7x+9)e^x\)</span>, <span class="math inline">\(y(0)=1\)</span>, <span class="math inline">\(y'(0)=4\)</span>.</p>
-<p><span id="p13-6-8"><strong>13.6.8.</strong></span> <span class="math inline">\(y''=-2(2x^2+2x-5)\cos2x-4(2x+1)\sin2x\)</span>, <span class="math inline">\(y(0)=0\)</span>, <span class="math inline">\(y'(0)=0\)</span>.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
-<p><span id="p13-6-9"><strong>13.6.9.</strong></span> <span class="math inline">\(y''=\dfrac1x-\dfrac3{x^2}+2\cos x-x\sin x\)</span>, <span class="math inline">\(y(1)=1\)</span>, <span class="math inline">\(y'(1)=0\)</span>.</p>
-<p><span id="p13-6-10"><strong>13.6.10.</strong></span> <span class="math inline">\(y''=(4x^3+10x^2+2x+2)e^{2x}+6\sin3x+9x\cos3x\)</span>, <span class="math inline">\(y(0)=1\)</span>, <span class="math inline">\(y'(0)=1\)</span>.</p>
+<p><span id="p13-6-7"><strong>13.6.7.</strong></span> <span class="math inline">\(y''=(x^2+7x+9)e^x\)</span>, <span class="math inline">\(y(0)=1\)</span>, <span class="math inline">\(y'(0)=4\)</span>. <a href="./ans-13.html#h13-6-7" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-8"><strong>13.6.8.</strong></span> <span class="math inline">\(y''=-2(2x^2+2x-5)\cos2x-4(2x+1)\sin2x\)</span>, <span class="math inline">\(y(0)=0\)</span>, <span class="math inline">\(y'(0)=0\)</span>.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> <a href="./ans-13.html#h13-6-8" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-9"><strong>13.6.9.</strong></span> <span class="math inline">\(y''=\dfrac1x-\dfrac3{x^2}+2\cos x-x\sin x\)</span>, <span class="math inline">\(y(1)=1\)</span>, <span class="math inline">\(y'(1)=0\)</span>. <a href="./ans-13.html#h13-6-9" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-10"><strong>13.6.10.</strong></span> <span class="math inline">\(y''=(4x^3+10x^2+2x+2)e^{2x}+6\sin3x+9x\cos3x\)</span>, <span class="math inline">\(y(0)=1\)</span>, <span class="math inline">\(y'(0)=1\)</span>. <a href="./ans-13.html#h13-6-10" class="ans-btn">Хариу</a></p>
 <div id="p13-6-11" class="book-example">
 <p><strong>13.6.11.</strong> <span class="math inline">\(y''-y'\operatorname{ctg} x=2x\sin x\)</span> дифференциал тэгшитгэлийг бод. Мөн <span class="math inline">\(x=\dfrac\pi4\)</span> үед <span class="math inline">\(y=1\)</span>, <span class="math inline">\(y'=0\)</span> байх тухайн шийдийг ол.</p>
 <p><strong>Бодолт.</strong> Хоёрдугаар эрэмбийн энэ дифференциал тэгшитгэл олох <span class="math inline">\(y\)</span> функцийг илээр агуулаагүй, өөрөөр хэлбэл <span class="math inline">\(F(x,y',y'')=0\)</span> хэлбэртэй. <span class="math inline">\(y'=p\)</span> гэвэл <span class="math inline">\(y''=p'\)</span>. Үл мэдэгдэх <span class="math inline">\(p=p(x)\)</span> функцийн хувьд шугаман, нэгдүгээр эрэмбийн <span class="math inline">\(p'-p\operatorname{ctg} x=2x\sin x\)</span> дифференциал тэгшитгэл гарна. Энэ тэгшитгэлийн ерөнхий шийдийг <span class="math inline">\(p=u\cdot v\)</span>, <span class="math inline">\(p'=u'v+uv'\)</span> орлуулгаар олъё: <span class="math display">\[
@@ -1441,15 +1446,15 @@ y_{\text{т}}=2x\sin x+1-\frac{\pi+4}4\sqrt2-\left(x^2-\frac{\pi^2}{16}-2\right)
 \]</span></p>
 </div>
 <p><em>Дараах дифференциал тэгшитгэлүүдийг <span class="math inline">\(y'=p\)</span> орлуулгаар бод:</em></p>
-<p><span id="p13-6-12"><strong>13.6.12.</strong></span> <span class="math inline">\(y''-\dfrac2xy'=2x^3\)</span>.</p>
-<p><span id="p13-6-13"><strong>13.6.13.</strong></span> <span class="math inline">\((x+1)y''=y'-1\)</span>.</p>
-<p><span id="p13-6-14"><strong>13.6.14.</strong></span> <span class="math inline">\(x^3y''+x^2y'-1=0\)</span>.</p>
-<p><span id="p13-6-15"><strong>13.6.15.</strong></span> <span class="math inline">\(y''+y'\operatorname{tg} x-\sin2x=0\)</span>.</p>
-<p><span id="p13-6-16"><strong>13.6.16.</strong></span> <span class="math inline">\(xy''-y'=x^2e^x\)</span>.</p>
-<p><span id="p13-6-17"><strong>13.6.17.</strong></span> <span class="math inline">\(xy''\ln x=y'\)</span>.</p>
-<p><span id="p13-6-18"><strong>13.6.18.</strong></span> <span class="math inline">\(y''\operatorname{tg} x-y'-1=0\)</span>.</p>
-<p><span id="p13-6-19"><strong>13.6.19.</strong></span> <span class="math inline">\(xy''+y'+x=0\)</span>.</p>
-<p><span id="p13-6-20"><strong>13.6.20.</strong></span> <span class="math inline">\((1+x^2)y''+2xy'-x^3=0\)</span>.</p>
+<p><span id="p13-6-12"><strong>13.6.12.</strong></span> <span class="math inline">\(y''-\dfrac2xy'=2x^3\)</span>. <a href="./ans-13.html#h13-6-12" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-13"><strong>13.6.13.</strong></span> <span class="math inline">\((x+1)y''=y'-1\)</span>. <a href="./ans-13.html#h13-6-13" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-14"><strong>13.6.14.</strong></span> <span class="math inline">\(x^3y''+x^2y'-1=0\)</span>. <a href="./ans-13.html#h13-6-14" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-15"><strong>13.6.15.</strong></span> <span class="math inline">\(y''+y'\operatorname{tg} x-\sin2x=0\)</span>. <a href="./ans-13.html#h13-6-15" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-16"><strong>13.6.16.</strong></span> <span class="math inline">\(xy''-y'=x^2e^x\)</span>. <a href="./ans-13.html#h13-6-16" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-17"><strong>13.6.17.</strong></span> <span class="math inline">\(xy''\ln x=y'\)</span>. <a href="./ans-13.html#h13-6-17" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-18"><strong>13.6.18.</strong></span> <span class="math inline">\(y''\operatorname{tg} x-y'-1=0\)</span>. <a href="./ans-13.html#h13-6-18" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-19"><strong>13.6.19.</strong></span> <span class="math inline">\(xy''+y'+x=0\)</span>. <a href="./ans-13.html#h13-6-19" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-20"><strong>13.6.20.</strong></span> <span class="math inline">\((1+x^2)y''+2xy'-x^3=0\)</span>. <a href="./ans-13.html#h13-6-20" class="ans-btn">Хариу</a></p>
 <div id="p13-6-21" class="book-example">
 <p><strong>13.6.21.</strong> <span class="math inline">\(y''\operatorname{tg} y=2(y')^2\)</span> дифференциал тэгшитгэлийн ерөнхий шийдийг ол. Мөн <span class="math inline">\(y(1)=\dfrac\pi4\)</span>, <span class="math inline">\(y'(1)=-2\)</span> анхны нөхцөлийг хангах тухайн шийдийг ол.</p>
 <p><strong>Бодолт.</strong> Энэ дифференциал тэгшитгэл <span class="math inline">\(x\)</span> аргументыг илээр агуулаагүй, өөрөөр хэлбэл <span class="math inline">\(F(y,y',y'')=0\)</span> хэлбэртэй. <span class="math inline">\(y\)</span>-ийг үл хамаарах хувьсагч болгон авч <span class="math inline">\(y'=p=p(y)\)</span> орлуулга хийе. Тэгвэл <span class="math inline">\(y''=p\cdot p'\)</span> бөгөөд анхны тэгшитгэл <span class="math inline">\(p\cdot p'\operatorname{tg} y=2p^2\)</span> хэлбэртэй болно. Хэрэв <span class="math inline">\(p=0\)</span> бол <span class="math inline">\(y'=0\)</span>, өөрөөр хэлбэл <span class="math inline">\(y=C\)</span>. <span class="math inline">\(p\ne0\)</span>-д хураасны дараа нэгдүгээр эрэмбийн <span class="math inline">\(p'\operatorname{tg} y=2p\)</span> дифференциал тэгшитгэлийг бодъё. Энэ нь хувьсагч нь ялгагдах тэгшитгэл юм. Стандарт аргаар бодвол <span class="math display">\[
@@ -1467,15 +1472,15 @@ y=\sqrt{1+(y')^2}\left(\frac{y'}{\sqrt{1+(y')^2}}+C_1\right)
 \]</span> тэнцэтгэлд хүрэх ба түүнээс <span class="math inline">\(C_1=0\)</span>. Ингэснээр бидэнд <span class="math inline">\(y=y'\)</span> тэгшитгэлийг бодоход хангалттай, эндээс <span class="math inline">\(y=Ce^x\)</span>. Энд <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=1\)</span> гэвэл <span class="math inline">\(C=1\)</span> олдоно. Ийнхүү <span class="math inline">\(y_{\text{т}}=e^x\)</span> — олох тухайн шийд.</p>
 </div>
 <p><em>Дараах дифференциал тэгшитгэлийн ерөнхий шийдийг, анхны нөхцөл өгсөн бол харгалзах тухайн шийдийг ол:</em></p>
-<p><span id="p13-6-23"><strong>13.6.23.</strong></span> <span class="math inline">\(y''y^3=1\)</span>.</p>
-<p><span id="p13-6-24"><strong>13.6.24.</strong></span> <span class="math inline">\(yy''-(y')^2-1=0\)</span>.</p>
-<p><span id="p13-6-25"><strong>13.6.25.</strong></span> <span class="math inline">\(1+(y')^2-2yy''=0\)</span>.</p>
-<p><span id="p13-6-26"><strong>13.6.26.</strong></span> <span class="math inline">\(2yy''-3(y')^2=4y^2\)</span>.</p>
-<p><span id="p13-6-27"><strong>13.6.27.</strong></span> <span class="math inline">\(y''=y'(1+(y')^2)\)</span>.</p>
-<p><span id="p13-6-28"><strong>13.6.28.</strong></span> <span class="math inline">\(y''=y'\ln y'\)</span>, <span class="math inline">\(y(0)=0\)</span>, <span class="math inline">\(y'(0)=1\)</span>.</p>
-<p><span id="p13-6-29"><strong>13.6.29.</strong></span> <span class="math inline">\(y''+y'\sqrt{(y')^2-1}=0\)</span>, <span class="math inline">\(y(\pi)=0\)</span>, <span class="math inline">\(y'(\pi)=-1\)</span>.</p>
-<p><span id="p13-6-30"><strong>13.6.30.</strong></span> <span class="math inline">\(3y'y''=2y\)</span>, <span class="math inline">\(y(0)=y'(0)=1\)</span>.</p>
-<p><span id="p13-6-31"><strong>13.6.31.</strong></span> <span class="math inline">\(y''=2y^3\)</span>, <span class="math inline">\(y(0)=1\)</span>, <span class="math inline">\(y'(0)=1\)</span>.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
+<p><span id="p13-6-23"><strong>13.6.23.</strong></span> <span class="math inline">\(y''y^3=1\)</span>. <a href="./ans-13.html#h13-6-23" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-24"><strong>13.6.24.</strong></span> <span class="math inline">\(yy''-(y')^2-1=0\)</span>. <a href="./ans-13.html#h13-6-24" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-25"><strong>13.6.25.</strong></span> <span class="math inline">\(1+(y')^2-2yy''=0\)</span>. <a href="./ans-13.html#h13-6-25" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-26"><strong>13.6.26.</strong></span> <span class="math inline">\(2yy''-3(y')^2=4y^2\)</span>. <a href="./ans-13.html#h13-6-26" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-27"><strong>13.6.27.</strong></span> <span class="math inline">\(y''=y'(1+(y')^2)\)</span>. <a href="./ans-13.html#h13-6-27" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-28"><strong>13.6.28.</strong></span> <span class="math inline">\(y''=y'\ln y'\)</span>, <span class="math inline">\(y(0)=0\)</span>, <span class="math inline">\(y'(0)=1\)</span>. <a href="./ans-13.html#h13-6-28" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-29"><strong>13.6.29.</strong></span> <span class="math inline">\(y''+y'\sqrt{(y')^2-1}=0\)</span>, <span class="math inline">\(y(\pi)=0\)</span>, <span class="math inline">\(y'(\pi)=-1\)</span>. <a href="./ans-13.html#h13-6-29" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-30"><strong>13.6.30.</strong></span> <span class="math inline">\(3y'y''=2y\)</span>, <span class="math inline">\(y(0)=y'(0)=1\)</span>. <a href="./ans-13.html#h13-6-30" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-31"><strong>13.6.31.</strong></span> <span class="math inline">\(y''=2y^3\)</span>, <span class="math inline">\(y(0)=1\)</span>, <span class="math inline">\(y'(0)=1\)</span>.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> <a href="./ans-13.html#h13-6-31" class="ans-btn">Хариу</a></p>
 <div id="p13-6-32" class="book-example">
 <p><strong>13.6.32.</strong> Хоёрдугаар эрэмбийн <span class="math inline">\(xy'(yy''-(y')^2)=y(y')^2+x^4y^3\)</span> дифференциал тэгшитгэлийг интегралчил.</p>
 <p><strong>Бодолт.</strong> Тэгшитгэлийг <span class="math display">\[
@@ -1496,8 +1501,8 @@ y=e^{\frac13\sqrt{(x^2+C_1)^3}+C_2}\quad\text{буюу}\quad y=C_3\cdot e^{\frac
 \]</span> хэлбэртэй болно. <span class="math inline">\(C_3=0\)</span> үед чухам алдагдсан <span class="math inline">\(y=0\)</span> тухайн шийд гардгийг тооцвол эцсийн хариу: <span class="math inline">\(y=C_3\cdot e^{\frac13\sqrt{(x^2+C_1)^3}}\)</span>, <span class="math inline">\(C_3\ge0\)</span>.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
 </div>
 <p><em>Дифференциал тэгшитгэлийг бод:</em></p>
-<p><span id="p13-6-33"><strong>13.6.33.</strong></span> <span class="math inline">\(x^2yy''=(y-xy')^2\)</span>.</p>
-<p><span id="p13-6-34"><strong>13.6.34.</strong></span> <span class="math inline">\(2yy''-3(y')^2=4y^2\)</span>.</p>
+<p><span id="p13-6-33"><strong>13.6.33.</strong></span> <span class="math inline">\(x^2yy''=(y-xy')^2\)</span>. <a href="./ans-13.html#h13-6-33" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-34"><strong>13.6.34.</strong></span> <span class="math inline">\(2yy''-3(y')^2=4y^2\)</span>. <a href="./ans-13.html#h13-6-34" class="ans-btn">Хариу</a></p>
 <div id="p13-6-35" class="book-example">
 <p><strong>13.6.35.</strong> Гуравдугаар эрэмбийн <span class="math inline">\(y'''=16\cos^32x+e^x-1\)</span> дифференциал тэгшитгэлийн <span class="math inline">\(y(0)=-1\)</span>, <span class="math inline">\(y'(0)=-\dfrac19\)</span>, <span class="math inline">\(y''(0)=3\)</span> анхны нөхцөлийг хангах тухайн шийдийг ол.</p>
 <p><strong>Бодолт.</strong> Энэ хамгийн энгийн дифференциал тэгшитгэлийг баруун талыг нь гурван удаа интегралчилж бодно. Эхлээд косинусын зэргийг бууруулъя: <span class="math display">\[
@@ -1523,14 +1528,14 @@ y_{\text{т}}=-\frac32\sin2x-\frac1{54}\sin6x+e^x-\frac{x^3}6+x^2+2x-2.
 </div>
 <p><em>Тэмдэглэл.</em> Дурын тогтмолыг тодорхой тоогоор үржүүлсэн үржвэрийг мөн дурын тогтмол гэж үзэж болно. Жишээ нь <a href="#e13-6-8">(6.8)</a>-д <span class="math inline">\(\dfrac{C_1x^2}2\)</span>-ын оронд <span class="math inline">\(\overline C_1x^2\)</span> гэж бичиж болно.</p>
 <p><em>Дараах дээд эрэмбийн дифференциал тэгшитгэлийг бод, анхны нөхцөлтэй бол харгалзах тухайн шийдийг ол:</em></p>
-<p><span id="p13-6-36"><strong>13.6.36.</strong></span> <span class="math inline">\(y^{IV}=\cos2x\)</span>.</p>
-<p><span id="p13-6-37"><strong>13.6.37.</strong></span> <span class="math inline">\(y^{(9)}=e^{bx}\)</span>.</p>
-<p><span id="p13-6-38"><strong>13.6.38.</strong></span> <span class="math inline">\(y'''=6x^2\)</span>.</p>
-<p><span id="p13-6-39"><strong>13.6.39.</strong></span> <span class="math inline">\(y'''=4\cos^3x-x\)</span>.</p>
-<p><span id="p13-6-40"><strong>13.6.40.</strong></span> <span class="math inline">\(y'''=\cos x\cos2x\cos5x\)</span>.</p>
-<p><span id="p13-6-41"><strong>13.6.41.</strong></span> <span class="math inline">\(y'''=x^2+3x-1\)</span>, <span class="math inline">\(y(0)=1\)</span>, <span class="math inline">\(y'(0)=2\)</span>, <span class="math inline">\(y''(0)=3\)</span>.</p>
-<p><span id="p13-6-42"><strong>13.6.42.</strong></span> <span class="math inline">\(y^{V}=\sin\dfrac x2\)</span>, <span class="math inline">\(y(0)=y'(0)=1\)</span>, <span class="math inline">\(y''(0)=8\)</span>, <span class="math inline">\(y'''(0)=6\)</span>, <span class="math inline">\(y^{IV}(0)=-2\)</span>.</p>
-<p><span id="p13-6-43"><strong>13.6.43.</strong></span> <span class="math inline">\(y'''=\dfrac{24}{(x+2)^5}\)</span>, <span class="math inline">\(y(0)=0\)</span>, <span class="math inline">\(y'(0)=2\)</span>, <span class="math inline">\(y''(0)=-\dfrac58\)</span>.</p>
+<p><span id="p13-6-36"><strong>13.6.36.</strong></span> <span class="math inline">\(y^{IV}=\cos2x\)</span>. <a href="./ans-13.html#h13-6-36" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-37"><strong>13.6.37.</strong></span> <span class="math inline">\(y^{(9)}=e^{bx}\)</span>. <a href="./ans-13.html#h13-6-37" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-38"><strong>13.6.38.</strong></span> <span class="math inline">\(y'''=6x^2\)</span>. <a href="./ans-13.html#h13-6-38" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-39"><strong>13.6.39.</strong></span> <span class="math inline">\(y'''=4\cos^3x-x\)</span>. <a href="./ans-13.html#h13-6-39" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-40"><strong>13.6.40.</strong></span> <span class="math inline">\(y'''=\cos x\cos2x\cos5x\)</span>. <a href="./ans-13.html#h13-6-40" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-41"><strong>13.6.41.</strong></span> <span class="math inline">\(y'''=x^2+3x-1\)</span>, <span class="math inline">\(y(0)=1\)</span>, <span class="math inline">\(y'(0)=2\)</span>, <span class="math inline">\(y''(0)=3\)</span>. <a href="./ans-13.html#h13-6-41" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-42"><strong>13.6.42.</strong></span> <span class="math inline">\(y^{V}=\sin\dfrac x2\)</span>, <span class="math inline">\(y(0)=y'(0)=1\)</span>, <span class="math inline">\(y''(0)=8\)</span>, <span class="math inline">\(y'''(0)=6\)</span>, <span class="math inline">\(y^{IV}(0)=-2\)</span>. <a href="./ans-13.html#h13-6-42" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-43"><strong>13.6.43.</strong></span> <span class="math inline">\(y'''=\dfrac{24}{(x+2)^5}\)</span>, <span class="math inline">\(y(0)=0\)</span>, <span class="math inline">\(y'(0)=2\)</span>, <span class="math inline">\(y''(0)=-\dfrac58\)</span>. <a href="./ans-13.html#h13-6-43" class="ans-btn">Хариу</a></p>
 <div id="p13-6-44" class="book-example">
 <p><strong>13.6.44.</strong> Дөрөвдүгээр эрэмбийн <span class="math inline">\(2y^{IV}=3\sqrt[3]{y'''}\)</span> дифференциал тэгшитгэлийг бод.</p>
 <p><strong>Бодолт.</strong> Энэ тэгшитгэл <span class="math inline">\(F(x,y''',y^{IV})=0\)</span> хэлбэртэй тул <span class="math inline">\(y'''=p\)</span>, <span class="math inline">\(y^{IV}=p'\)</span> орлуулгын тусламжтайгаар эрэмбийг нь гурваар бууруулж болно. <span class="math inline">\(2p'=3\sqrt[3]p\)</span> тэгшитгэлд хүрнэ. Хоёр тохиолдлыг авч үзье: 1) хэрэв <span class="math inline">\(p=0\)</span>, өөрөөр хэлбэл <span class="math inline">\(y'''=0\)</span> бол <span class="math inline">\(y=C_1x^2+C_2x+C_3\)</span> — ерөнхий биш шийд; 2) хэрэв <span class="math inline">\(p\ne0\)</span> бол <span class="math inline">\(\dfrac23\cdot\dfrac{dp}{\sqrt[3]p}=dx\)</span>. Эндээс <span class="math inline">\(p^{\frac23}=x+C_1\)</span> буюу <span class="math inline">\(y'''=\pm(x+C_1)^{\frac32}\)</span>. Дараалан интегралчилбал <span class="math display">\[
@@ -1544,12 +1549,12 @@ y=\pm\frac8{315}\sqrt{(x+C_1)^9}+C_2x^2+C_3x+C_4
 \]</span> хэлбэртэй бөгөөд түүнд өмнө гарсан ерөнхий биш <span class="math inline">\(y=C_1x^2+C_2x+C_3\)</span> шийдийг нэмнэ.</p>
 </div>
 <p><em>Дээд эрэмбийн дифференциал тэгшитгэлийг бод:</em></p>
-<p><span id="p13-6-45"><strong>13.6.45.</strong></span> <span class="math inline">\((1+x^2)y'''+2xy''=x^3\)</span>.</p>
-<p><span id="p13-6-46"><strong>13.6.46.</strong></span> <span class="math inline">\(x^4y'''+2x^3y''=1\)</span>.</p>
-<p><span id="p13-6-47"><strong>13.6.47.</strong></span> <span class="math inline">\(x^4y^{IV}+2x^3y'''=1\)</span>.</p>
-<p><span id="p13-6-48"><strong>13.6.48.</strong></span> <span class="math inline">\(y'''+y''\operatorname{tg} x=\sin2x\)</span>.</p>
-<p><span id="p13-6-49"><strong>13.6.49.</strong></span> <span class="math inline">\(xy'''-y''=x^2e^x\)</span>.</p>
-<p><span id="p13-6-50"><strong>13.6.50.</strong></span> <span class="math inline">\(y^{IV}-2(y'''-1)\operatorname{ctg} x=0\)</span>.</p>
+<p><span id="p13-6-45"><strong>13.6.45.</strong></span> <span class="math inline">\((1+x^2)y'''+2xy''=x^3\)</span>. <a href="./ans-13.html#h13-6-45" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-46"><strong>13.6.46.</strong></span> <span class="math inline">\(x^4y'''+2x^3y''=1\)</span>. <a href="./ans-13.html#h13-6-46" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-47"><strong>13.6.47.</strong></span> <span class="math inline">\(x^4y^{IV}+2x^3y'''=1\)</span>. <a href="./ans-13.html#h13-6-47" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-48"><strong>13.6.48.</strong></span> <span class="math inline">\(y'''+y''\operatorname{tg} x=\sin2x\)</span>. <a href="./ans-13.html#h13-6-48" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-49"><strong>13.6.49.</strong></span> <span class="math inline">\(xy'''-y''=x^2e^x\)</span>. <a href="./ans-13.html#h13-6-49" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-50"><strong>13.6.50.</strong></span> <span class="math inline">\(y^{IV}-2(y'''-1)\operatorname{ctg} x=0\)</span>. <a href="./ans-13.html#h13-6-50" class="ans-btn">Хариу</a></p>
 <div id="p13-6-51" class="book-example">
 <p><strong>13.6.51.</strong> <span class="math inline">\(xy'''-y''+x^2-2=0\)</span> дифференциал тэгшитгэлийн <span class="math inline">\(y(1)=2\)</span>, <span class="math inline">\(y'(1)=-\dfrac13\)</span>, <span class="math inline">\(y''(1)=-3\)</span> анхны нөхцөлийг хангах тухайн шийдийг ол.</p>
 <p><strong>Бодолт.</strong> Энэ тэгшитгэл <span class="math inline">\(F(x,y'',y''')=0\)</span> хэлбэртэй, өөрөөр хэлбэл <span class="math inline">\(y\)</span> ба <span class="math inline">\(y'\)</span>-ийг илээр агуулаагүй. Иймд <span class="math inline">\(y''=p\)</span>, <span class="math inline">\(y'''=p'\)</span> гэе. Үл мэдэгдэх <span class="math inline">\(p=p(x)\)</span> функцийн хувьд шугаман <span class="math display">\[
@@ -1566,14 +1571,14 @@ p'-\frac px=\frac2x-x
 \]</span> — өгсөн тэгшитгэлийн параметрт хэлбэртэй ерөнхий шийд.</p>
 </div>
 <p><em>Дифференциал тэгшитгэлийг бод:</em></p>
-<p><span id="p13-6-53"><strong>13.6.53.</strong></span> <span class="math inline">\((y'')^2+(y''')^2=1\)</span>.</p>
-<p><span id="p13-6-54"><strong>13.6.54.</strong></span> <span class="math inline">\(y'y'''=3(y'')^2\)</span>.</p>
-<p><span id="p13-6-55"><strong>13.6.55.</strong></span> <span class="math inline">\(xy'''+y''=x+1\)</span>.</p>
-<p><span id="p13-6-56"><strong>13.6.56.</strong></span> <span class="math inline">\((y'')^2-2y'y''+3=0\)</span>.</p>
-<p><span id="p13-6-57"><strong>13.6.57.</strong></span> <span class="math inline">\((y'')^2-y'y'''=\left(\dfrac{y'}x\right)^2\)</span>.</p>
-<p><span id="p13-6-58"><strong>13.6.58.</strong></span> <span class="math inline">\(y'''=3yy'\)</span>, <span class="math inline">\(y(0)=y'(0)=1\)</span>, <span class="math inline">\(y''(0)=\dfrac32\)</span>.</p>
-<p><span id="p13-6-59"><strong>13.6.59.</strong></span> <span class="math inline">\(y''+2y''\ln y'=1\)</span>, <span class="math inline">\(y(0)=1\)</span>, <span class="math inline">\(y'(0)=1\)</span>.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
-<p><span id="p13-6-60"><strong>13.6.60.</strong></span> <span class="math inline">\(y'''y^2-3yy'y''+2(y')^3+\dfrac yx(yy''-(y')^2)=\dfrac{y^3}{x^2}\)</span>.</p>
+<p><span id="p13-6-53"><strong>13.6.53.</strong></span> <span class="math inline">\((y'')^2+(y''')^2=1\)</span>. <a href="./ans-13.html#h13-6-53" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-54"><strong>13.6.54.</strong></span> <span class="math inline">\(y'y'''=3(y'')^2\)</span>. <a href="./ans-13.html#h13-6-54" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-55"><strong>13.6.55.</strong></span> <span class="math inline">\(xy'''+y''=x+1\)</span>. <a href="./ans-13.html#h13-6-55" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-56"><strong>13.6.56.</strong></span> <span class="math inline">\((y'')^2-2y'y''+3=0\)</span>. <a href="./ans-13.html#h13-6-56" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-57"><strong>13.6.57.</strong></span> <span class="math inline">\((y'')^2-y'y'''=\left(\dfrac{y'}x\right)^2\)</span>. <a href="./ans-13.html#h13-6-57" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-58"><strong>13.6.58.</strong></span> <span class="math inline">\(y'''=3yy'\)</span>, <span class="math inline">\(y(0)=y'(0)=1\)</span>, <span class="math inline">\(y''(0)=\dfrac32\)</span>. <a href="./ans-13.html#h13-6-58" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-59"><strong>13.6.59.</strong></span> <span class="math inline">\(y''+2y''\ln y'=1\)</span>, <span class="math inline">\(y(0)=1\)</span>, <span class="math inline">\(y'(0)=1\)</span>.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> <a href="./ans-13.html#h13-6-59" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-60"><strong>13.6.60.</strong></span> <span class="math inline">\(y'''y^2-3yy'y''+2(y')^3+\dfrac yx(yy''-(y')^2)=\dfrac{y^3}{x^2}\)</span>. <a href="./ans-13.html#h13-6-60" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1581,19 +1586,19 @@ p'-\frac px=\frac2x-x
 <p><a href="./ans-13.html#ans-13-6">Хариу →</a></p>
 </div>
 <p><em>Дифференциал тэгшитгэлийг бод:</em></p>
-<p><span id="p13-6-61"><strong>13.6.61.</strong></span> <span class="math inline">\((1+x^2)y''+(y')^2+1=0\)</span>.</p>
-<p><span id="p13-6-62"><strong>13.6.62.</strong></span> <span class="math inline">\(xy''=y'\ln\dfrac{y'}x\)</span>.</p>
-<p><span id="p13-6-63"><strong>13.6.63.</strong></span> <span class="math inline">\(xy'''+y''=1+x\)</span>.</p>
-<p><span id="p13-6-64"><strong>13.6.64.</strong></span> <span class="math inline">\((1+x^2)y''-2xy'=0\)</span>, <span class="math inline">\(y(0)=0\)</span>, <span class="math inline">\(y'(0)=3\)</span>.</p>
-<p><span id="p13-6-65"><strong>13.6.65.</strong></span> <span class="math inline">\(y''(1+\ln x)+\dfrac{y'}x=2+\ln x\)</span>, <span class="math inline">\(y(1)=\dfrac12\)</span>, <span class="math inline">\(y'(1)=1\)</span>.</p>
-<p><span id="p13-6-66"><strong>13.6.66.</strong></span> <span class="math inline">\(y''=\dfrac{y'}x\left(1+\ln\dfrac{y'}x\right)\)</span>, <span class="math inline">\(y(1)=\dfrac12\)</span>, <span class="math inline">\(y'(1)=1\)</span>.</p>
-<p><span id="p13-6-67"><strong>13.6.67.</strong></span> <span class="math inline">\(yy''+(y')^2-(y')^3\ln y=0\)</span>.</p>
-<p><span id="p13-6-68"><strong>13.6.68.</strong></span> <span class="math inline">\(y'''=(y'')^3\)</span>.</p>
-<p><span id="p13-6-69"><strong>13.6.69.</strong></span> <span class="math inline">\((x+1)y''-(x+2)y'+x+2=0\)</span>.</p>
-<p><span id="p13-6-70"><strong>13.6.70.</strong></span> <span class="math inline">\(3y'y''=y+(y')^3+1\)</span>, <span class="math inline">\(y(0)=-2\)</span>, <span class="math inline">\(y'(0)=0\)</span>.</p>
-<p><span id="p13-6-71"><strong>13.6.71.</strong></span> <span class="math inline">\(y^2+(y')^2-2yy''=0\)</span>, <span class="math inline">\(y(0)=y'(0)=1\)</span>.</p>
-<p><span id="p13-6-72"><strong>13.6.72.</strong></span> <span class="math inline">\(2yy''-3(y')^2=4y^2\)</span>, <span class="math inline">\(y(0)=1\)</span>, <span class="math inline">\(y'(0)=0\)</span>.</p>
-<p><span id="p13-6-73"><strong>13.6.73.</strong></span> <span class="math inline">\(y'=x(y'')^2+(y'')^2\)</span>.</p>
+<p><span id="p13-6-61"><strong>13.6.61.</strong></span> <span class="math inline">\((1+x^2)y''+(y')^2+1=0\)</span>. <a href="./ans-13.html#h13-6-61" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-62"><strong>13.6.62.</strong></span> <span class="math inline">\(xy''=y'\ln\dfrac{y'}x\)</span>. <a href="./ans-13.html#h13-6-62" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-63"><strong>13.6.63.</strong></span> <span class="math inline">\(xy'''+y''=1+x\)</span>. <a href="./ans-13.html#h13-6-63" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-64"><strong>13.6.64.</strong></span> <span class="math inline">\((1+x^2)y''-2xy'=0\)</span>, <span class="math inline">\(y(0)=0\)</span>, <span class="math inline">\(y'(0)=3\)</span>. <a href="./ans-13.html#h13-6-64" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-65"><strong>13.6.65.</strong></span> <span class="math inline">\(y''(1+\ln x)+\dfrac{y'}x=2+\ln x\)</span>, <span class="math inline">\(y(1)=\dfrac12\)</span>, <span class="math inline">\(y'(1)=1\)</span>. <a href="./ans-13.html#h13-6-65" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-66"><strong>13.6.66.</strong></span> <span class="math inline">\(y''=\dfrac{y'}x\left(1+\ln\dfrac{y'}x\right)\)</span>, <span class="math inline">\(y(1)=\dfrac12\)</span>, <span class="math inline">\(y'(1)=1\)</span>. <a href="./ans-13.html#h13-6-66" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-67"><strong>13.6.67.</strong></span> <span class="math inline">\(yy''+(y')^2-(y')^3\ln y=0\)</span>. <a href="./ans-13.html#h13-6-67" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-68"><strong>13.6.68.</strong></span> <span class="math inline">\(y'''=(y'')^3\)</span>. <a href="./ans-13.html#h13-6-68" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-69"><strong>13.6.69.</strong></span> <span class="math inline">\((x+1)y''-(x+2)y'+x+2=0\)</span>. <a href="./ans-13.html#h13-6-69" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-70"><strong>13.6.70.</strong></span> <span class="math inline">\(3y'y''=y+(y')^3+1\)</span>, <span class="math inline">\(y(0)=-2\)</span>, <span class="math inline">\(y'(0)=0\)</span>. <a href="./ans-13.html#h13-6-70" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-71"><strong>13.6.71.</strong></span> <span class="math inline">\(y^2+(y')^2-2yy''=0\)</span>, <span class="math inline">\(y(0)=y'(0)=1\)</span>. <a href="./ans-13.html#h13-6-71" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-72"><strong>13.6.72.</strong></span> <span class="math inline">\(2yy''-3(y')^2=4y^2\)</span>, <span class="math inline">\(y(0)=1\)</span>, <span class="math inline">\(y'(0)=0\)</span>. <a href="./ans-13.html#h13-6-72" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-73"><strong>13.6.73.</strong></span> <span class="math inline">\(y'=x(y'')^2+(y'')^2\)</span>. <a href="./ans-13.html#h13-6-73" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1603,15 +1608,15 @@ p'-\frac px=\frac2x-x
 <p><span id="p13-6-74"><strong>13.6.74.</strong></span> Хоёрдугаар эрэмбийн дифференциал тэгшитгэлийн ерөнхий шийд яагаад яг хоёр тогтмол агуулдаг вэ? Тэдгээр нь ерөнхий шийдийн бүтцэд ямар үүрэгтэй вэ?</p>
 <p><span id="p13-6-75"><strong>13.6.75.</strong></span> <span class="math inline">\(Oxy\)</span> хавтгайн <span class="math inline">\((x_0,y_0)\)</span> цэгээр гуравдугаар эрэмбийн дифференциал тэгшитгэлийн таван ялгаатай тухайн шийд дайрч болох уу? Хоёрдугаар эрэмбийн тэгшитгэлийнх бол?</p>
 <p><em>Дифференциал тэгшитгэлийг бод:</em></p>
-<p><span id="p13-6-76"><strong>13.6.76.</strong></span> <span class="math inline">\(y'''(1+(y')^2)-3y'(y'')^2=0\)</span>.</p>
-<p><span id="p13-6-77"><strong>13.6.77.</strong></span> <span class="math inline">\(2yy''+(y')^2+(y')^4=0\)</span>.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a></p>
-<p><span id="p13-6-78"><strong>13.6.78.</strong></span> <span class="math inline">\(yy''-(y')^2=y^2\ln y\)</span>.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a></p>
-<p><span id="p13-6-79"><strong>13.6.79.</strong></span> <span class="math inline">\(yy''=(y')^2+y'\sqrt{y^2+(y')^2}\)</span>.</p>
-<p><span id="p13-6-80"><strong>13.6.80.</strong></span> <span class="math inline">\(1+(y')^2=2yy''\)</span>, <span class="math inline">\(y(1)=y'(1)=1\)</span>.</p>
-<p><span id="p13-6-81"><strong>13.6.81.</strong></span> <span class="math inline">\(y'=xy''+y''-(y'')^2\)</span>.</p>
-<p><span id="p13-6-82"><strong>13.6.82.</strong></span> <span class="math inline">\((x-1)y'''+2y''=\dfrac{x+1}{2x^2}\)</span>.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a></p>
-<p><span id="p13-6-83"><strong>13.6.83.</strong></span> <span class="math inline">\(x(y')^2y''=(y')^3+\dfrac13x^4\)</span>.<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a></p>
-<p><span id="p13-6-84"><strong>13.6.84.</strong></span> <span class="math inline">\(\sqrt{1-x^2}\,y''+\sqrt{1-(y')^2}=0\)</span>.</p>
+<p><span id="p13-6-76"><strong>13.6.76.</strong></span> <span class="math inline">\(y'''(1+(y')^2)-3y'(y'')^2=0\)</span>. <a href="./ans-13.html#h13-6-76" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-77"><strong>13.6.77.</strong></span> <span class="math inline">\(2yy''+(y')^2+(y')^4=0\)</span>.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> <a href="./ans-13.html#h13-6-77" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-78"><strong>13.6.78.</strong></span> <span class="math inline">\(yy''-(y')^2=y^2\ln y\)</span>.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> <a href="./ans-13.html#h13-6-78" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-79"><strong>13.6.79.</strong></span> <span class="math inline">\(yy''=(y')^2+y'\sqrt{y^2+(y')^2}\)</span>. <a href="./ans-13.html#h13-6-79" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-80"><strong>13.6.80.</strong></span> <span class="math inline">\(1+(y')^2=2yy''\)</span>, <span class="math inline">\(y(1)=y'(1)=1\)</span>. <a href="./ans-13.html#h13-6-80" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-81"><strong>13.6.81.</strong></span> <span class="math inline">\(y'=xy''+y''-(y'')^2\)</span>. <a href="./ans-13.html#h13-6-81" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-82"><strong>13.6.82.</strong></span> <span class="math inline">\((x-1)y'''+2y''=\dfrac{x+1}{2x^2}\)</span>.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a> <a href="./ans-13.html#h13-6-82" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-83"><strong>13.6.83.</strong></span> <span class="math inline">\(x(y')^2y''=(y')^3+\dfrac13x^4\)</span>.<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a> <a href="./ans-13.html#h13-6-83" class="ans-btn">Хариу</a></p>
+<p><span id="p13-6-84"><strong>13.6.84.</strong></span> <span class="math inline">\(\sqrt{1-x^2}\,y''+\sqrt{1-(y')^2}=0\)</span>. <a href="./ans-13.html#h13-6-84" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1649,7 +1654,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1665,13 +1670,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1684,9 +1689,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1698,12 +1717,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1713,7 +1733,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1723,8 +1743,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1732,6 +1757,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1352,7 +1357,7 @@ x^2-4x+4-4+y^2+8y+16-16-16=0,
 <li>Тэгшитгэлийг <a href="#e4-3-2">(3.2)</a> хэлбэрт хувиргая: хоёр талыг 9-д хуваавал <span class="math inline">\(x^2+y^2+\frac{14}{3}x-6y-\frac{95}{9}=0\)</span>. Цаашилбал <span class="math inline">\(x^2+\frac{14}{3}x+\left(\frac73\right)^2+y^2-6y+9-\frac{49}{9}-9-\frac{95}{9}=0\)</span>, өөрөөр хэлбэл <span class="math inline">\(\left(x+\frac73\right)^2+(y-3)^2=25\)</span>. Ингээд <span class="math inline">\(R=5\)</span>, тойргийн төв нь <span class="math inline">\(\left(-\frac73;3\right)\)</span> цэг.</li>
 </ol>
 </div>
-<p><span id="p4-3-2"><strong>4.3.2.</strong></span> Тойргийн төвийн координат ба радиусыг ол: <strong>а)</strong> <span class="math inline">\(x^2+y^2-4x+6y-3=0\)</span>; <strong>б)</strong> <span class="math inline">\(3x^2+3y^2+6x-4y-2=0\)</span>.</p>
+<p><span id="p4-3-2"><strong>4.3.2.</strong></span> Тойргийн төвийн координат ба радиусыг ол: <strong>а)</strong> <span class="math inline">\(x^2+y^2-4x+6y-3=0\)</span>; <strong>б)</strong> <span class="math inline">\(3x^2+3y^2+6x-4y-2=0\)</span>. <a href="./ans-4.html#h4-3-2" class="ans-btn">Хариу</a></p>
 <div id="p4-3-3" class="book-example">
 <p><strong>4.3.3.</strong> <span class="math inline">\(x^2+y^2-6x+4y-12=0\)</span> тойрогт <span class="math inline">\(M(0;3)\)</span> цэгээс татсан шүргэгчүүдийн тэгшитгэлийг бич.</p>
 <p><strong>Бодолт.</strong> Шүргэгчийн тэгшитгэлийг шулууны өнцгийн коэффициенттэй <span class="math inline">\(y=kx+3\)</span> хэлбэрээр хайя. Тойргийн тэгшитгэлийг <a href="#e4-3-2">(3.2)</a> каноник хэлбэрт шилжүүлье: <span class="math inline">\((x-3)^2+(y+2)^2-9-4-12=0\)</span>, өөрөөр хэлбэл <span class="math inline">\((x-3)^2+(y+2)^2=25\)</span>. Шулуун ба тойргийн ерөнхий цэгийг олохын тулд дараах системийг бодно: <span class="math display">\[
@@ -1360,9 +1365,9 @@ x^2-4x+4-4+y^2+8y+16-16-16=0,
 \]</span></p>
 <p><span class="math inline">\((x-3)^2+(kx+3+2)^2=25\)</span>, өөрөөр хэлбэл <span class="math inline">\(x^2-6x+9+k^2x^2+10kx+25=25\)</span> тул <span class="math inline">\((k^2+1)x^2+(10k-6)x+9=0\)</span>. Шулуун тойргийг шүргэх учир энэ тэгшитгэл цор ганц шийдтэй. Иймд дискриминант нь тэгтэй тэнцүү, өөрөөр хэлбэл <span class="math inline">\((5k-3)^2-9(k^2+1)=0\)</span> буюу <span class="math inline">\(16k^2-30k=0\)</span>, эндээс <span class="math inline">\(k_1=0\)</span>, <span class="math inline">\(k_2=\frac{15}{8}\)</span>. Иймд <span class="math inline">\(y=3\)</span> ба <span class="math inline">\(y=\frac{15}{8}x+3\)</span> нь хайж буй тэгшитгэлүүд.</p>
 </div>
-<p><span id="p4-3-4"><strong>4.3.4.</strong></span> Координатын тэнхлэгүүдийг шүргэсэн, <span class="math inline">\((4;-2)\)</span> цэгийг дайрсан тойргийн тэгшитгэлийг ол.</p>
-<p><span id="p4-3-5"><strong>4.3.5.</strong></span> Координатын эхээс <span class="math inline">\((x-4)^2+(y-2)^2=4\)</span> тойрогт татсан шүргэгчүүдийн тэгшитгэлийг ол.</p>
-<p><span id="p4-3-6"><strong>4.3.6.</strong></span> <span class="math inline">\(3x+4y-12=0\)</span>, <span class="math inline">\(4x-3y+12=0\)</span>, <span class="math inline">\(y=0\)</span> талуудтай гурвалжинд багтсан тойргийн төв ба радиусыг ол. <em>Заавар.</em> Тойргийн төв гурвалжны талуудаас ижил зайд байна.</p>
+<p><span id="p4-3-4"><strong>4.3.4.</strong></span> Координатын тэнхлэгүүдийг шүргэсэн, <span class="math inline">\((4;-2)\)</span> цэгийг дайрсан тойргийн тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-4" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-5"><strong>4.3.5.</strong></span> Координатын эхээс <span class="math inline">\((x-4)^2+(y-2)^2=4\)</span> тойрогт татсан шүргэгчүүдийн тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-5" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-6"><strong>4.3.6.</strong></span> <span class="math inline">\(3x+4y-12=0\)</span>, <span class="math inline">\(4x-3y+12=0\)</span>, <span class="math inline">\(y=0\)</span> талуудтай гурвалжинд багтсан тойргийн төв ба радиусыг ол. <em>Заавар.</em> Тойргийн төв гурвалжны талуудаас ижил зайд байна. <a href="./ans-4.html#h4-3-6" class="ans-btn">Хариу</a></p>
 <div id="p4-3-7" class="book-example">
 <p><strong>4.3.7.</strong> <span class="math inline">\((-1;3)\)</span>, <span class="math inline">\((0;2)\)</span>, <span class="math inline">\((1;-1)\)</span> цэгүүдийг дайрсан тойргийн тэгшитгэлийг бич.</p>
 <p><strong>Бодолт.</strong> Тойргийн тэгшитгэлийг <a href="#e4-3-2">(3.2)</a> хэлбэрээр хайя: <span class="math display">\[
@@ -1380,37 +1385,37 @@ x^2-4x+4-4+y^2+8y+16-16-16=0,
 \]</span></p>
 <p>Системийг бодож <span class="math inline">\(D=4\)</span>, <span class="math inline">\(E=1\)</span>, <span class="math inline">\(F=-8\)</span> ба хайж буй тойргийн <span class="math inline">\(x^2+y^2+8x+2y-8=0\)</span> тэгшитгэлийг олно.</p>
 </div>
-<p><span id="p4-3-8"><strong>4.3.8.</strong></span> Дараах нөхцөлийг хангах тойргийн тэгшитгэлийг бич: <strong>а)</strong> төв нь <span class="math inline">\(C(-2;0)\)</span> цэгт байх ба радиус нь <span class="math inline">\(R=2\)</span>; <strong>б)</strong> төв нь <span class="math inline">\(C(-4;5)\)</span> цэгт орших ба <span class="math inline">\(M(-1;1)\)</span> цэгийг дайрна; <strong>в)</strong> нэг диаметрийнх нь төгсгөлүүд <span class="math inline">\((0;4)\)</span> ба <span class="math inline">\((6;0)\)</span> координаттай.</p>
-<p><span id="p4-3-9"><strong>4.3.9.</strong></span> <span class="math inline">\(A(3;5)\)</span>, <span class="math inline">\(B(5;-1)\)</span> цэгийг дайрсан тойргийн төв <span class="math inline">\(x-y-2=0\)</span> шулуун дээр оршино. Тэгшитгэлийг нь зохио.</p>
+<p><span id="p4-3-8"><strong>4.3.8.</strong></span> Дараах нөхцөлийг хангах тойргийн тэгшитгэлийг бич: <strong>а)</strong> төв нь <span class="math inline">\(C(-2;0)\)</span> цэгт байх ба радиус нь <span class="math inline">\(R=2\)</span>; <strong>б)</strong> төв нь <span class="math inline">\(C(-4;5)\)</span> цэгт орших ба <span class="math inline">\(M(-1;1)\)</span> цэгийг дайрна; <strong>в)</strong> нэг диаметрийнх нь төгсгөлүүд <span class="math inline">\((0;4)\)</span> ба <span class="math inline">\((6;0)\)</span> координаттай. <a href="./ans-4.html#h4-3-8" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-9"><strong>4.3.9.</strong></span> <span class="math inline">\(A(3;5)\)</span>, <span class="math inline">\(B(5;-1)\)</span> цэгийг дайрсан тойргийн төв <span class="math inline">\(x-y-2=0\)</span> шулуун дээр оршино. Тэгшитгэлийг нь зохио. <a href="./ans-4.html#h4-3-9" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-4.html#ans-4-3">Хариу →</a></p>
 </div>
-<p><span id="p4-3-10"><strong>4.3.10.</strong></span> <span class="math inline">\(x^2+y^2=9\)</span> ба <span class="math inline">\(x^2+y^2-8x+12=0\)</span> тойргийн төвүүдийн хоорондох зайг ол.</p>
-<p><span id="p4-3-11"><strong>4.3.11.</strong></span> <span class="math inline">\(x^2+y^2-6x-8y+16=0\)</span> ба <span class="math inline">\(x^2+y^2+10x+4y+13=0\)</span> тойргийн төвүүдийг дайрсан шулууны тэгшитгэлийг ол.</p>
-<p><span id="p4-3-12"><strong>4.3.12.</strong></span> <span class="math inline">\((x-2)^2+(y+3)^2=20\)</span> тойрог ба <span class="math inline">\(y=x-3\)</span> шулууны огтлолцлын цэгүүдийг ол.</p>
-<p><span id="p4-3-13"><strong>4.3.13.</strong></span> <span class="math inline">\((x-1)^2+(y-3)^2=4\)</span>, <span class="math inline">\(x^2+y^2-6x-10y+30=0\)</span> тойргийн ерөнхий хөвчийн тэгшитгэлийг ол.</p>
-<p><span id="p4-3-14"><strong>4.3.14.</strong></span> <span class="math inline">\(A(0;2)\)</span>, <span class="math inline">\(B(1;1)\)</span>, <span class="math inline">\(C(2;-2)\)</span> оройтой гурвалжныг багтаасан тойргийн төв ба радиусыг ол.</p>
-<p><span id="p4-3-15"><strong>4.3.15.</strong></span> <span class="math inline">\(2x+y-5=0\)</span> ба <span class="math inline">\(2x+y+15=0\)</span> шулууныг шүргэсэн, тэгэхдээ нэгийг нь <span class="math inline">\(A(2;1)\)</span> цэгт шүргэсэн тойргийн тэгшитгэлийг зохио.</p>
-<p><span id="p4-3-16"><strong>4.3.16.</strong></span> <span class="math inline">\((x-4)^2+(y+3)^2-25=0\)</span> тойргийн <span class="math inline">\(Ox\)</span> тэнхлэгтэй огтлолцох цэгүүдэд татсан радиусуудын хоорондох өнцгийг ол.</p>
-<p><span id="p4-3-17"><strong>4.3.17.</strong></span> <span class="math inline">\(k\)</span>-гийн ямар утганд <span class="math inline">\(y=kx\)</span> шулуун <span class="math inline">\(x^2+y^2-8x-2y+16=0\)</span> тойргийг огтлох; энэ тойргийг шүргэхийг ол.</p>
-<p><span id="p4-3-18"><strong>4.3.18.</strong></span> <span class="math inline">\(x^2+y^2=5\)</span> тойргийн <span class="math inline">\(y=2x+1\)</span> шулуунтай параллель шүргэгчүүдийн тэгшитгэлийг ол.</p>
+<p><span id="p4-3-10"><strong>4.3.10.</strong></span> <span class="math inline">\(x^2+y^2=9\)</span> ба <span class="math inline">\(x^2+y^2-8x+12=0\)</span> тойргийн төвүүдийн хоорондох зайг ол. <a href="./ans-4.html#h4-3-10" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-11"><strong>4.3.11.</strong></span> <span class="math inline">\(x^2+y^2-6x-8y+16=0\)</span> ба <span class="math inline">\(x^2+y^2+10x+4y+13=0\)</span> тойргийн төвүүдийг дайрсан шулууны тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-11" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-12"><strong>4.3.12.</strong></span> <span class="math inline">\((x-2)^2+(y+3)^2=20\)</span> тойрог ба <span class="math inline">\(y=x-3\)</span> шулууны огтлолцлын цэгүүдийг ол. <a href="./ans-4.html#h4-3-12" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-13"><strong>4.3.13.</strong></span> <span class="math inline">\((x-1)^2+(y-3)^2=4\)</span>, <span class="math inline">\(x^2+y^2-6x-10y+30=0\)</span> тойргийн ерөнхий хөвчийн тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-13" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-14"><strong>4.3.14.</strong></span> <span class="math inline">\(A(0;2)\)</span>, <span class="math inline">\(B(1;1)\)</span>, <span class="math inline">\(C(2;-2)\)</span> оройтой гурвалжныг багтаасан тойргийн төв ба радиусыг ол. <a href="./ans-4.html#h4-3-14" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-15"><strong>4.3.15.</strong></span> <span class="math inline">\(2x+y-5=0\)</span> ба <span class="math inline">\(2x+y+15=0\)</span> шулууныг шүргэсэн, тэгэхдээ нэгийг нь <span class="math inline">\(A(2;1)\)</span> цэгт шүргэсэн тойргийн тэгшитгэлийг зохио. <a href="./ans-4.html#h4-3-15" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-16"><strong>4.3.16.</strong></span> <span class="math inline">\((x-4)^2+(y+3)^2-25=0\)</span> тойргийн <span class="math inline">\(Ox\)</span> тэнхлэгтэй огтлолцох цэгүүдэд татсан радиусуудын хоорондох өнцгийг ол. <a href="./ans-4.html#h4-3-16" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-17"><strong>4.3.17.</strong></span> <span class="math inline">\(k\)</span>-гийн ямар утганд <span class="math inline">\(y=kx\)</span> шулуун <span class="math inline">\(x^2+y^2-8x-2y+16=0\)</span> тойргийг огтлох; энэ тойргийг шүргэхийг ол. <a href="./ans-4.html#h4-3-17" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-18"><strong>4.3.18.</strong></span> <span class="math inline">\(x^2+y^2=5\)</span> тойргийн <span class="math inline">\(y=2x+1\)</span> шулуунтай параллель шүргэгчүүдийн тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-18" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-4.html#ans-4-3">Хариу →</a></p>
 </div>
-<p><span id="p4-3-19"><strong>4.3.19*.</strong></span> <span class="math inline">\(x^2+y^2=R^2\)</span> тойргийн <span class="math inline">\((x_0;y_0)\)</span> цэг дээрх шүргэгчийн тэгшитгэлийг ол.</p>
-<p><span id="p4-3-20"><strong>4.3.20*.</strong></span> <span class="math inline">\(A(6;3)\)</span> цэгээс <span class="math inline">\((x-1)^2+(y+2)^2=1\)</span> тойрогт татсан шүргэгчүүдийн энэ цэгээс шүргэлтийн цэг хүртэлх хэрчмийн уртыг ол.</p>
-<p><span id="p4-3-21"><strong>4.3.21*.</strong></span> <span class="math inline">\(x^2-2x+y^2+4y+4=0\)</span> тойрогтой <span class="math inline">\(x+y-5=0\)</span> шулууны хувьд тэгш хэмтэй тойргийн тэгшитгэлийг ол.</p>
-<p><span id="p4-3-22"><strong>4.3.22.</strong></span> <span class="math inline">\((1;-2)\)</span>, <span class="math inline">\((5;2)\)</span>, <span class="math inline">\((5;-6)\)</span>, <span class="math inline">\((7;1)\)</span> дөрвөн цэгийг дайруулан тойрог татаж болох уу?</p>
-<p><span id="p4-3-23"><strong>4.3.23.</strong></span> <span class="math inline">\((-3;4)\)</span> цэгт төвтэй, <span class="math inline">\(R=5\)</span> радиустай тойрог координатын эхийг дайрах уу?</p>
-<p><span id="p4-3-24"><strong>4.3.24.</strong></span> <span class="math inline">\(A(-2;7)\)</span>, <span class="math inline">\(B(1;5)\)</span>, <span class="math inline">\(C(2;3{,}9)\)</span> цэгийн аль нь <span class="math inline">\((x+2)^2+(y-1)^2=25\)</span> тойргоор хязгаарлагдсан дугуйн дотор орших вэ?</p>
-<p><span id="p4-3-25"><strong>4.3.25*.</strong></span> <span class="math inline">\(x^2+y^2+10x-6y+25=0\)</span> тойргийг <span class="math inline">\(Ox\)</span> тэнхлэгийн дагуу параллель зөөхөд үүсэх тойргуудын олонлогийн тэгшитгэлийг бич.</p>
-<p><span id="p4-3-26"><strong>4.3.26.</strong></span> Нэг төвтэй тойргуудын <span class="math inline">\(x^2+y^2+12y+C=0\)</span> олонлог өгөгдөв. Радиус нь 10-тай тэнцүү тойргийн тэгшитгэлийг ол.</p>
+<p><span id="p4-3-19"><strong>4.3.19*.</strong></span> <span class="math inline">\(x^2+y^2=R^2\)</span> тойргийн <span class="math inline">\((x_0;y_0)\)</span> цэг дээрх шүргэгчийн тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-19" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-20"><strong>4.3.20*.</strong></span> <span class="math inline">\(A(6;3)\)</span> цэгээс <span class="math inline">\((x-1)^2+(y+2)^2=1\)</span> тойрогт татсан шүргэгчүүдийн энэ цэгээс шүргэлтийн цэг хүртэлх хэрчмийн уртыг ол. <a href="./ans-4.html#h4-3-20" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-21"><strong>4.3.21*.</strong></span> <span class="math inline">\(x^2-2x+y^2+4y+4=0\)</span> тойрогтой <span class="math inline">\(x+y-5=0\)</span> шулууны хувьд тэгш хэмтэй тойргийн тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-21" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-22"><strong>4.3.22.</strong></span> <span class="math inline">\((1;-2)\)</span>, <span class="math inline">\((5;2)\)</span>, <span class="math inline">\((5;-6)\)</span>, <span class="math inline">\((7;1)\)</span> дөрвөн цэгийг дайруулан тойрог татаж болох уу? <a href="./ans-4.html#h4-3-22" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-23"><strong>4.3.23.</strong></span> <span class="math inline">\((-3;4)\)</span> цэгт төвтэй, <span class="math inline">\(R=5\)</span> радиустай тойрог координатын эхийг дайрах уу? <a href="./ans-4.html#h4-3-23" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-24"><strong>4.3.24.</strong></span> <span class="math inline">\(A(-2;7)\)</span>, <span class="math inline">\(B(1;5)\)</span>, <span class="math inline">\(C(2;3{,}9)\)</span> цэгийн аль нь <span class="math inline">\((x+2)^2+(y-1)^2=25\)</span> тойргоор хязгаарлагдсан дугуйн дотор орших вэ? <a href="./ans-4.html#h4-3-24" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-25"><strong>4.3.25*.</strong></span> <span class="math inline">\(x^2+y^2+10x-6y+25=0\)</span> тойргийг <span class="math inline">\(Ox\)</span> тэнхлэгийн дагуу параллель зөөхөд үүсэх тойргуудын олонлогийн тэгшитгэлийг бич. <a href="./ans-4.html#h4-3-25" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-26"><strong>4.3.26.</strong></span> Нэг төвтэй тойргуудын <span class="math inline">\(x^2+y^2+12y+C=0\)</span> олонлог өгөгдөв. Радиус нь 10-тай тэнцүү тойргийн тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-26" class="ans-btn">Хариу</a></p>
 </section>
 <section id="эллипс" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="эллипс">Эллипс</h2>
@@ -1503,8 +1508,8 @@ b&gt;a,\quad c^2=b^2-a^2, \tag{3.9}
 <li><p><span class="math inline">\(F_1\)</span> цэг хүртэлх зай нь 12-той тэнцүү цэгүүдийн абсциссыг <span class="math inline">\(r_1=a+\varepsilon x\)</span> томьёогоор олъё: <span class="math inline">\(12=7+\frac57x\)</span>, өөрөөр хэлбэл <span class="math inline">\(x=7\)</span>. <span class="math inline">\(x\)</span>-ийн утгыг эллипсийн тэгшитгэлд орлуулж эдгээр цэгийн ординатыг олно: <span class="math inline">\(24\cdot49+49y^2=1176\)</span>, <span class="math inline">\(49y^2=0\)</span>, <span class="math inline">\(y=0\)</span>. Бодлогын нөхцөлийг <span class="math inline">\(A(7;0)\)</span> цэг хангана.</p></li>
 </ol>
 </div>
-<p><span id="p4-3-29"><strong>4.3.29.</strong></span> <span class="math inline">\(16x^2+25y^2-400=0\)</span> эллипсийн хагас тэнхлэгүүд, фокусуудын координат, эксцентриситет ба директрисүүдийн тэгшитгэлийг ол.</p>
-<p><span id="p4-3-30"><strong>4.3.30.</strong></span> Дараах нөхцөлөөр эллипсийн тэгшитгэлийг зохио: <strong>1)</strong> их хагас тэнхлэг нь 10, фокусууд нь <span class="math inline">\(F_1(-6;0)\)</span>, <span class="math inline">\(F_2(10;0)\)</span>; <strong>2)</strong> <span class="math inline">\(a=5\)</span>, <span class="math inline">\(F_1(-3;5)\)</span>, <span class="math inline">\(F_2(3;5)\)</span>.</p>
+<p><span id="p4-3-29"><strong>4.3.29.</strong></span> <span class="math inline">\(16x^2+25y^2-400=0\)</span> эллипсийн хагас тэнхлэгүүд, фокусуудын координат, эксцентриситет ба директрисүүдийн тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-29" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-30"><strong>4.3.30.</strong></span> Дараах нөхцөлөөр эллипсийн тэгшитгэлийг зохио: <strong>1)</strong> их хагас тэнхлэг нь 10, фокусууд нь <span class="math inline">\(F_1(-6;0)\)</span>, <span class="math inline">\(F_2(10;0)\)</span>; <strong>2)</strong> <span class="math inline">\(a=5\)</span>, <span class="math inline">\(F_1(-3;5)\)</span>, <span class="math inline">\(F_2(3;5)\)</span>. <a href="./ans-4.html#h4-3-30" class="ans-btn">Хариу</a></p>
 <div id="p4-3-31" class="book-example">
 <p><strong>4.3.31.</strong> <span class="math inline">\(M_1(2;-4\sqrt3)\)</span> ба <span class="math inline">\(M_2(-1;2\sqrt{15})\)</span> цэгийг дайрсан эллипсийн тэгшитгэлийг зохио.</p>
 <p><strong>Бодолт.</strong> Эллипсийн тэгшитгэлийг <a href="#e4-3-4">(3.4)</a> хэлбэрээр хайя: <span class="math display">\[
@@ -1512,8 +1517,8 @@ b&gt;a,\quad c^2=b^2-a^2, \tag{3.9}
 \]</span></p>
 <p>Эллипс <span class="math inline">\(M_1\)</span> ба <span class="math inline">\(M_2\)</span> цэгийг дайрах тул тэдгээрийн координат эллипсийн тэгшитгэлийг хангана: <span class="math inline">\(\dfrac{4}{a^2}+\dfrac{48}{b^2}=1\)</span> ба <span class="math inline">\(\dfrac{1}{a^2}+\dfrac{60}{b^2}=1\)</span>. Хоёрдугаар тэнцлийг <span class="math inline">\((-4)\)</span>-өөр үржүүлж эхнийхтэй нэмбэл <span class="math inline">\(-\dfrac{192}{b^2}=-3\)</span>, өөрөөр хэлбэл <span class="math inline">\(b^2=64\)</span>. <span class="math inline">\(b^2\)</span>-ын олсон утгыг эхний тэгшитгэлд орлуулбал <span class="math inline">\(\dfrac{4}{a^2}+\dfrac{48}{64}=1\)</span>, эндээс <span class="math inline">\(a^2=16\)</span>. Ийнхүү хайж буй эллипсийн тэгшитгэл <span class="math inline">\(\dfrac{x^2}{16}+\dfrac{y^2}{64}=1\)</span>.</p>
 </div>
-<p><span id="p4-3-32"><strong>4.3.32.</strong></span> Фокусууд нь <span class="math inline">\(Ox\)</span> тэнхлэг дээр, координатын эхийн хувьд тэгш хэмтэй орших эллипсийн каноник тэгшитгэлийг зохио, хэрэв: <strong>1)</strong> эллипсийн <span class="math inline">\(M_1(2\sqrt3;1)\)</span> цэг өгөгдсөн, бага хагас тэнхлэг нь 2-той тэнцүү; <strong>2)</strong> эллипсийн <span class="math inline">\(M_1(0;7)\)</span> ба <span class="math inline">\(M_2(8;0)\)</span> хоёр цэг өгөгдсөн; <strong>3)</strong> фокусуудын хоорондох зай 24, их тэнхлэг нь 26-тай тэнцүү; <strong>4)</strong> эксцентриситет нь <span class="math inline">\(\varepsilon=\frac{7}{25}\)</span> ба <span class="math inline">\((\pm7;0)\)</span> фокусууд өгөгдсөн.</p>
-<p><span id="p4-3-33"><strong>4.3.33.</strong></span> Фокусууд нь <span class="math inline">\(Ox\)</span> тэнхлэг дээр, координатын эхийн хувьд тэгш хэмтэй орших эллипсийн тэгшитгэлийг дараахыг мэдээд зохио: <strong>1)</strong> <span class="math inline">\(M_1(2\sqrt3;0{,}4\sqrt{10})\)</span> ба <span class="math inline">\(M_2\left(-\frac52;\frac{\sqrt{11}}{2}\right)\)</span> нь эллипсийн цэгүүд; <strong>2)</strong> <span class="math inline">\(M(3;-2\sqrt3)\)</span> цэг эллипс дээр оршино, <span class="math inline">\(\varepsilon=\frac{\sqrt5}{3}\)</span>; <strong>3)</strong> <span class="math inline">\(2a=20\)</span>, <span class="math inline">\(\varepsilon=\frac35\)</span>; <strong>4)</strong> фокусуудын хоорондох зай 4, директрисүүдийн хоорондох зай 5.</p>
+<p><span id="p4-3-32"><strong>4.3.32.</strong></span> Фокусууд нь <span class="math inline">\(Ox\)</span> тэнхлэг дээр, координатын эхийн хувьд тэгш хэмтэй орших эллипсийн каноник тэгшитгэлийг зохио, хэрэв: <strong>1)</strong> эллипсийн <span class="math inline">\(M_1(2\sqrt3;1)\)</span> цэг өгөгдсөн, бага хагас тэнхлэг нь 2-той тэнцүү; <strong>2)</strong> эллипсийн <span class="math inline">\(M_1(0;7)\)</span> ба <span class="math inline">\(M_2(8;0)\)</span> хоёр цэг өгөгдсөн; <strong>3)</strong> фокусуудын хоорондох зай 24, их тэнхлэг нь 26-тай тэнцүү; <strong>4)</strong> эксцентриситет нь <span class="math inline">\(\varepsilon=\frac{7}{25}\)</span> ба <span class="math inline">\((\pm7;0)\)</span> фокусууд өгөгдсөн. <a href="./ans-4.html#h4-3-32" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-33"><strong>4.3.33.</strong></span> Фокусууд нь <span class="math inline">\(Ox\)</span> тэнхлэг дээр, координатын эхийн хувьд тэгш хэмтэй орших эллипсийн тэгшитгэлийг дараахыг мэдээд зохио: <strong>1)</strong> <span class="math inline">\(M_1(2\sqrt3;0{,}4\sqrt{10})\)</span> ба <span class="math inline">\(M_2\left(-\frac52;\frac{\sqrt{11}}{2}\right)\)</span> нь эллипсийн цэгүүд; <strong>2)</strong> <span class="math inline">\(M(3;-2\sqrt3)\)</span> цэг эллипс дээр оршино, <span class="math inline">\(\varepsilon=\frac{\sqrt5}{3}\)</span>; <strong>3)</strong> <span class="math inline">\(2a=20\)</span>, <span class="math inline">\(\varepsilon=\frac35\)</span>; <strong>4)</strong> фокусуудын хоорондох зай 4, директрисүүдийн хоорондох зай 5. <a href="./ans-4.html#h4-3-33" class="ans-btn">Хариу</a></p>
 <div id="p4-3-34" class="book-example">
 <p><strong>4.3.34.</strong> <span class="math inline">\(\dfrac{x^2}{20}+\dfrac{y^2}{5}=1\)</span> эллипсийн <span class="math inline">\(x-y+50=0\)</span> шулуунд перпендикуляр шүргэгчийн тэгшитгэлийг ол.</p>
 <p><strong>Бодолт.</strong> Шүргэгчийн тэгшитгэлийг <span class="math inline">\(y=kx+c\)</span> хэлбэрээр хайя. <span class="math inline">\(k\)</span> өнцгийн коэффициентийг шулуунууд перпендикуляр байх <span class="math inline">\(k\cdot k_1=-1\)</span> нөхцөлөөс олно; энд <span class="math inline">\(k_1\)</span> нь <span class="math inline">\(x-y+50=0\)</span> шулууны өнцгийн коэффициент. <span class="math inline">\(k_1=1\)</span> тул <span class="math inline">\(k=-1\)</span>, эллипсийн шүргэгчийн тэгшитгэл <span class="math inline">\(y=-x+c\)</span> хэлбэртэй. Шулуун ба эллипсийн ерөнхий цэгийг дараах системээс олно: <span class="math display">\[
@@ -1524,46 +1529,46 @@ b&gt;a,\quad c^2=b^2-a^2, \tag{3.9}
 \]</span></p>
 <p>буюу <span class="math inline">\(4c^2-5(c^2-5)=0\)</span> үед цор ганц шийдтэй (шулуун эллипсийг шүргэнэ, өөрөөр хэлбэл түүнтэй цор ганц ерөнхий цэгтэй). Иймд хоёр шийдтэй: <span class="math inline">\(c_1=5\)</span> ба <span class="math inline">\(c_2=-5\)</span>. Бодлогын нөхцөлийг хоёр шүргэгч хангана: <span class="math inline">\(y=-x+5\)</span> ба <span class="math inline">\(y=-x-5\)</span>.</p>
 </div>
-<p><span id="p4-3-35"><strong>4.3.35.</strong></span> <span class="math inline">\(\alpha\)</span>-гийн ямар утганд <span class="math inline">\(y=x-\alpha\)</span> шулуун <span class="math inline">\(x^2+2y^2-4=0\)</span> эллипсийг огтлох вэ? Шүргэх вэ?</p>
-<p><span id="p4-3-36"><strong>4.3.36.</strong></span> Эллипс <span class="math inline">\(Oy\)</span> тэнхлэгийг <span class="math inline">\(A(0;2)\)</span> цэгт шүргэж, <span class="math inline">\(Ox\)</span> тэнхлэгийг <span class="math inline">\(B(4;0)\)</span> ба <span class="math inline">\(C(10;0)\)</span> цэгт огтолно. Тэнхлэгүүд нь координатын тэнхлэгүүдтэй параллель бол эллипсийн тэгшитгэлийг зохио.</p>
+<p><span id="p4-3-35"><strong>4.3.35.</strong></span> <span class="math inline">\(\alpha\)</span>-гийн ямар утганд <span class="math inline">\(y=x-\alpha\)</span> шулуун <span class="math inline">\(x^2+2y^2-4=0\)</span> эллипсийг огтлох вэ? Шүргэх вэ? <a href="./ans-4.html#h4-3-35" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-36"><strong>4.3.36.</strong></span> Эллипс <span class="math inline">\(Oy\)</span> тэнхлэгийг <span class="math inline">\(A(0;2)\)</span> цэгт шүргэж, <span class="math inline">\(Ox\)</span> тэнхлэгийг <span class="math inline">\(B(4;0)\)</span> ба <span class="math inline">\(C(10;0)\)</span> цэгт огтолно. Тэнхлэгүүд нь координатын тэнхлэгүүдтэй параллель бол эллипсийн тэгшитгэлийг зохио. <a href="./ans-4.html#h4-3-36" class="ans-btn">Хариу</a></p>
 <div id="p4-3-37" class="book-example">
 <p><strong>4.3.37.</strong> Фокусууд нь <span class="math inline">\(Oy\)</span> тэнхлэг дээр орших, бага тэнхлэг нь <span class="math inline">\(2\sqrt3\)</span>-тай тэнцүү эллипсийн тэгшитгэлийг зохио. Фокус бүр эллипсийн төв ба фокусын тэнхлэгийн ойрын төгсгөлөөс ижил зайд байна.</p>
 <p><strong>Бодолт.</strong> Эллипсийн тэгшитгэл <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span>, <span class="math inline">\(b&gt;a\)</span> хэлбэртэй. Бодлогын нөхцөлөөр <span class="math inline">\(2a=2\sqrt3\)</span>, өөрөөр хэлбэл <span class="math inline">\(a=\sqrt3\)</span>, мөн <span class="math inline">\(c=\dfrac b2\)</span>. <span class="math inline">\(c^2=b^2-a^2\)</span> (<a href="#e4-3-9">(3.9)</a>) тул <span class="math inline">\(\dfrac{b^2}{4}=b^2-3\)</span>, өөрөөр хэлбэл <span class="math inline">\(b^2=4\)</span> гарна. Ийнхүү эллипсийн тэгшитгэл <span class="math inline">\(\dfrac{x^2}{3}+\dfrac{y^2}{4}=1\)</span>.</p>
 </div>
-<p><span id="p4-3-38"><strong>4.3.38.</strong></span> Фокусууд нь <span class="math inline">\(Oy\)</span> тэнхлэг дээр, координатын эхийн хувьд тэгш хэмтэй орших эллипсийн тэгшитгэлийг зохио, хэрэв: <strong>1)</strong> хагас тэнхлэгүүд нь 5 ба 8-тай тэнцүү; <strong>2)</strong> <span class="math inline">\(2c=24\)</span>, <span class="math inline">\(\varepsilon=\frac{12}{13}\)</span>.</p>
+<p><span id="p4-3-38"><strong>4.3.38.</strong></span> Фокусууд нь <span class="math inline">\(Oy\)</span> тэнхлэг дээр, координатын эхийн хувьд тэгш хэмтэй орших эллипсийн тэгшитгэлийг зохио, хэрэв: <strong>1)</strong> хагас тэнхлэгүүд нь 5 ба 8-тай тэнцүү; <strong>2)</strong> <span class="math inline">\(2c=24\)</span>, <span class="math inline">\(\varepsilon=\frac{12}{13}\)</span>. <a href="./ans-4.html#h4-3-38" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого-1" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого-1">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-4.html#ans-4-3">Хариу →</a></p>
 </div>
-<p><span id="p4-3-39"><strong>4.3.39.</strong></span> <span class="math inline">\(3x^2+8y^2=22\)</span> эллипсийн координатын тэнхлэгүүдийн хоорондох өнцгийг таллан хуваах диаметрийн (төвийг дайрсан хөвч) уртыг ол.</p>
-<p><span id="p4-3-40"><strong>4.3.40.</strong></span> <span class="math inline">\(16x^2+25y^2-400=0\)</span> эллипсийн зүүн фокус хүртэлх зай нь баруун фокус хүртэлх зайнаасаа хоёр дахин их цэгүүдийн координатыг ол.</p>
-<p><span id="p4-3-41"><strong>4.3.41.</strong></span> <span class="math inline">\(x^2+10y^2-10=0\)</span> эллипсийн фокусыг дайрсан, бага тэнхлэгтэй параллель хөвчийн уртыг ол.</p>
-<p><span id="p4-3-42"><strong>4.3.42.</strong></span> <span class="math inline">\(\dfrac{x^2}{100}+\dfrac{y^2}{44}=1\)</span> эллипсийн тэнхлэгүүд дээр байгуулсан тэгш өнцөгтийн диагоналийн дагуу чиглэсэн хөвчийн уртыг ол.</p>
-<p><span id="p4-3-43"><strong>4.3.43.</strong></span> <span class="math inline">\(\dfrac{x^2}{16}+\dfrac{y^2}{4}=1\)</span> эллипсийн фокал радиусууд нь перпендикуляр байх цэгүүдийн координатыг ол.</p>
-<p><span id="p4-3-44"><strong>4.3.44.</strong></span> <span class="math inline">\(A(2;0)\)</span> цэг ба <span class="math inline">\(x^2+y^2=16\)</span> тойргоос үргэлж ижил зайтай байхаар хөдлөх <span class="math inline">\(M\)</span> цэгийн траекторыг тодорхойл.</p>
-<p><span id="p4-3-45"><strong>4.3.45.</strong></span> <span class="math inline">\(A(-1;0)\)</span> цэгт <span class="math inline">\(x-8=0\)</span> шулуунаас үргэлж хоёр дахин ойр байхаар хөдлөх <span class="math inline">\(M\)</span> цэгийн траекторыг тодорхойл.</p>
-<p><span id="p4-3-46"><strong>4.3.46.</strong></span> <span class="math inline">\(x^2+\dfrac{y^2}{4}=1\)</span> эллипсэд нэг орой нь эллипсийн баруун оройтой давхцах зөв гурвалжин багтаав. Гурвалжны нөгөө хоёр оройн координатыг ол.</p>
-<p><span id="p4-3-47"><strong>4.3.47.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипсэд талууд нь эллипсийн тэнхлэгүүдтэй параллель квадрат багтаав. Квадратын талбайг ол.</p>
-<p><span id="p4-3-48"><strong>4.3.48.</strong></span> <span class="math inline">\(x^2+2y^2=3\)</span> эллипсийн <span class="math inline">\(x-2y+1=0\)</span> шулуунтай параллель шүргэгчүүдийн тэгшитгэлийг ол.</p>
-<p><span id="p4-3-49"><strong>4.3.49.</strong></span> <span class="math inline">\(4x^2+9y^2-72=0\)</span> эллипсийн <span class="math inline">\(2x-3y-1=0\)</span> шулуунаас хамгийн хол цэгийн координатыг олж, энэ цэгээс өгөгдсөн шулуун хүртэлх зайг бод.</p>
-<p><span id="p4-3-50"><strong>4.3.50.</strong></span> <span class="math inline">\(9x^2+25y^2=450\)</span> эллипсийн баруун фокус хүртэлх зай нь зүүн фокус хүртэлх зайнаасаа 4 дахин их цэгийн координатыг ол.</p>
+<p><span id="p4-3-39"><strong>4.3.39.</strong></span> <span class="math inline">\(3x^2+8y^2=22\)</span> эллипсийн координатын тэнхлэгүүдийн хоорондох өнцгийг таллан хуваах диаметрийн (төвийг дайрсан хөвч) уртыг ол. <a href="./ans-4.html#h4-3-39" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-40"><strong>4.3.40.</strong></span> <span class="math inline">\(16x^2+25y^2-400=0\)</span> эллипсийн зүүн фокус хүртэлх зай нь баруун фокус хүртэлх зайнаасаа хоёр дахин их цэгүүдийн координатыг ол. <a href="./ans-4.html#h4-3-40" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-41"><strong>4.3.41.</strong></span> <span class="math inline">\(x^2+10y^2-10=0\)</span> эллипсийн фокусыг дайрсан, бага тэнхлэгтэй параллель хөвчийн уртыг ол. <a href="./ans-4.html#h4-3-41" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-42"><strong>4.3.42.</strong></span> <span class="math inline">\(\dfrac{x^2}{100}+\dfrac{y^2}{44}=1\)</span> эллипсийн тэнхлэгүүд дээр байгуулсан тэгш өнцөгтийн диагоналийн дагуу чиглэсэн хөвчийн уртыг ол. <a href="./ans-4.html#h4-3-42" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-43"><strong>4.3.43.</strong></span> <span class="math inline">\(\dfrac{x^2}{16}+\dfrac{y^2}{4}=1\)</span> эллипсийн фокал радиусууд нь перпендикуляр байх цэгүүдийн координатыг ол. <a href="./ans-4.html#h4-3-43" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-44"><strong>4.3.44.</strong></span> <span class="math inline">\(A(2;0)\)</span> цэг ба <span class="math inline">\(x^2+y^2=16\)</span> тойргоос үргэлж ижил зайтай байхаар хөдлөх <span class="math inline">\(M\)</span> цэгийн траекторыг тодорхойл. <a href="./ans-4.html#h4-3-44" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-45"><strong>4.3.45.</strong></span> <span class="math inline">\(A(-1;0)\)</span> цэгт <span class="math inline">\(x-8=0\)</span> шулуунаас үргэлж хоёр дахин ойр байхаар хөдлөх <span class="math inline">\(M\)</span> цэгийн траекторыг тодорхойл. <a href="./ans-4.html#h4-3-45" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-46"><strong>4.3.46.</strong></span> <span class="math inline">\(x^2+\dfrac{y^2}{4}=1\)</span> эллипсэд нэг орой нь эллипсийн баруун оройтой давхцах зөв гурвалжин багтаав. Гурвалжны нөгөө хоёр оройн координатыг ол. <a href="./ans-4.html#h4-3-46" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-47"><strong>4.3.47.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипсэд талууд нь эллипсийн тэнхлэгүүдтэй параллель квадрат багтаав. Квадратын талбайг ол. <a href="./ans-4.html#h4-3-47" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-48"><strong>4.3.48.</strong></span> <span class="math inline">\(x^2+2y^2=3\)</span> эллипсийн <span class="math inline">\(x-2y+1=0\)</span> шулуунтай параллель шүргэгчүүдийн тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-48" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-49"><strong>4.3.49.</strong></span> <span class="math inline">\(4x^2+9y^2-72=0\)</span> эллипсийн <span class="math inline">\(2x-3y-1=0\)</span> шулуунаас хамгийн хол цэгийн координатыг олж, энэ цэгээс өгөгдсөн шулуун хүртэлх зайг бод. <a href="./ans-4.html#h4-3-49" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-50"><strong>4.3.50.</strong></span> <span class="math inline">\(9x^2+25y^2=450\)</span> эллипсийн баруун фокус хүртэлх зай нь зүүн фокус хүртэлх зайнаасаа 4 дахин их цэгийн координатыг ол. <a href="./ans-4.html#h4-3-50" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-1" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-1">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-4.html#ans-4-3">Хариу →</a></p>
 </div>
-<p><span id="p4-3-51"><strong>4.3.51.</strong></span> <span class="math inline">\(Ax+By+C=0\)</span> шулуун <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипсийг шүргэх нөхцөлийг гарга.</p>
+<p><span id="p4-3-51"><strong>4.3.51.</strong></span> <span class="math inline">\(Ax+By+C=0\)</span> шулуун <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипсийг шүргэх нөхцөлийг гарга. <a href="./ans-4.html#h4-3-51" class="ans-btn">Хариу</a></p>
 <p><span id="p4-3-52"><strong>4.3.52.</strong></span> Эллипсийн оптик чанарыг батал: эллипсийн нэг фокусаас гарсан гэрлийн цацраг эллипсээс ойгоод нөгөө фокусыг дайрна. <em>Заавар.</em> Эллипсийн шүргэгч нь шүргэлтийн цэгийн фокал радиусуудтай тэнцүү өнцөг үүсгэхийг харуул.</p>
-<p><span id="p4-3-53"><strong>4.3.53.</strong></span> Тэгш өнцөгт координатын системийн тэнхлэгүүдийн хувьд тэгш хэмтэй эллипс <span class="math inline">\(x+2y-\sqrt{39}=0\)</span> ба <span class="math inline">\(x-3y+7=0\)</span> хоёр шулууныг шүргэнэ. Тэгшитгэлийг нь ол.</p>
-<p><span id="p4-3-54"><strong>4.3.54.</strong></span> Тогтмол урттай хэрчмийн төгсгөлүүд тэгш өнцгийн талуудаар гулсана. Энэ хэрчмийн бэхлэгдсэн <span class="math inline">\(M\)</span> цэгийн зурах муруйн тэгшитгэлийг ол.</p>
+<p><span id="p4-3-53"><strong>4.3.53.</strong></span> Тэгш өнцөгт координатын системийн тэнхлэгүүдийн хувьд тэгш хэмтэй эллипс <span class="math inline">\(x+2y-\sqrt{39}=0\)</span> ба <span class="math inline">\(x-3y+7=0\)</span> хоёр шулууныг шүргэнэ. Тэгшитгэлийг нь ол. <a href="./ans-4.html#h4-3-53" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-54"><strong>4.3.54.</strong></span> Тогтмол урттай хэрчмийн төгсгөлүүд тэгш өнцгийн талуудаар гулсана. Энэ хэрчмийн бэхлэгдсэн <span class="math inline">\(M\)</span> цэгийн зурах муруйн тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-54" class="ans-btn">Хариу</a></p>
 <p><span id="p4-3-55"><strong>4.3.55.</strong></span> Эллипсийн дурын цэгээс фокус ба харгалзах директрис хүртэлх зайн харьцаа <span class="math inline">\(\varepsilon\)</span>-той тэнцүү тогтмол болохыг батал.</p>
-<p><span id="p4-3-56"><strong>4.3.56.</strong></span> Тэнхлэгүүдийн харьцаа нь <span class="math inline">\(\frac{299}{300}\)</span> эллипс хэлбэртэй дэлхийн меридианы эксцентриситет хэдтэй тэнцүү вэ?</p>
-<p><span id="p4-3-57"><strong>4.3.57.</strong></span> <span class="math inline">\(4x^2+5y^2-80=0\)</span> эллипсэд <span class="math inline">\(M_1(0;4)\)</span>, <span class="math inline">\(M_2(1;2)\)</span>, <span class="math inline">\(M_3(5;3)\)</span> цэгээс хэдэн шүргэгч татаж болох вэ?</p>
-<p><span id="p4-3-58"><strong>4.3.58.</strong></span> Бага тэнхлэг нь фокусуудын хоорондох зайтай тэнцүү эллипсийн эксцентриситет хэдтэй тэнцүү вэ?</p>
-<p><span id="p4-3-59"><strong>4.3.59.</strong></span> Оройнууд нь <span class="math inline">\(\dfrac{x^2}{16}+\dfrac{y^2}{9}=1\)</span> эллипсийн оройнуудтай давхцах дөрвөн өнцөгтийн периметр хэдтэй тэнцүү вэ?</p>
+<p><span id="p4-3-56"><strong>4.3.56.</strong></span> Тэнхлэгүүдийн харьцаа нь <span class="math inline">\(\frac{299}{300}\)</span> эллипс хэлбэртэй дэлхийн меридианы эксцентриситет хэдтэй тэнцүү вэ? <a href="./ans-4.html#h4-3-56" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-57"><strong>4.3.57.</strong></span> <span class="math inline">\(4x^2+5y^2-80=0\)</span> эллипсэд <span class="math inline">\(M_1(0;4)\)</span>, <span class="math inline">\(M_2(1;2)\)</span>, <span class="math inline">\(M_3(5;3)\)</span> цэгээс хэдэн шүргэгч татаж болох вэ? <a href="./ans-4.html#h4-3-57" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-58"><strong>4.3.58.</strong></span> Бага тэнхлэг нь фокусуудын хоорондох зайтай тэнцүү эллипсийн эксцентриситет хэдтэй тэнцүү вэ? <a href="./ans-4.html#h4-3-58" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-59"><strong>4.3.59.</strong></span> Оройнууд нь <span class="math inline">\(\dfrac{x^2}{16}+\dfrac{y^2}{9}=1\)</span> эллипсийн оройнуудтай давхцах дөрвөн өнцөгтийн периметр хэдтэй тэнцүү вэ? <a href="./ans-4.html#h4-3-59" class="ans-btn">Хариу</a></p>
 </section>
 <section id="гипербол" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="гипербол">Гипербол</h2>
@@ -1659,19 +1664,19 @@ x^2-y^2=a^2. \tag{3.19}
 <p><strong>4.3.61.</strong> Фокусууд нь <span class="math inline">\(Oy\)</span> тэнхлэг дээр орших, хоорондох зай нь 10, бодит тэнхлэгийн урт нь 8-тай тэнцүү гиперболын тэгшитгэлийг зохио.</p>
 <p><strong>Бодолт.</strong> Хайж буй гиперболын тэгшитгэл <a href="#e4-3-20">(3.20)</a> хэлбэртэй. Нөхцөлөөр <span class="math inline">\(2c=10\)</span>, <span class="math inline">\(c=5\)</span>; <span class="math inline">\(2b=8\)</span>, <span class="math inline">\(b=4\)</span>. <a href="#e4-3-13">(3.13)</a> харьцаанаас <span class="math inline">\(a\)</span> хуурмаг хагас тэнхлэгийг олъё: <span class="math inline">\(25=a^2+16\)</span>, <span class="math inline">\(a^2=9\)</span>, <span class="math inline">\(a=3\)</span>. <span class="math inline">\(\dfrac{y^2}{16}-\dfrac{x^2}{9}=1\)</span> гиперболын тэгшитгэл гарлаа.</p>
 </div>
-<p><span id="p4-3-62"><strong>4.3.62.</strong></span> Гиперболын каноник тэгшитгэлийг зохио, хэрэв: <strong>1)</strong> <span class="math inline">\(2c=10\)</span>, <span class="math inline">\(a=3\)</span>; <strong>2)</strong> <span class="math inline">\(c=3\)</span>, <span class="math inline">\(\varepsilon=1{,}5\)</span>; <strong>3)</strong> <span class="math inline">\(b=6\)</span>, асимптотуудын тэгшитгэл <span class="math inline">\(y=\pm\frac53x\)</span>.</p>
-<p><span id="p4-3-63"><strong>4.3.63.</strong></span> Гиперболын каноник тэгшитгэлийг бич, хэрэв: <strong>1)</strong> <span class="math inline">\(c=10\)</span>, асимптотуудын тэгшитгэл <span class="math inline">\(y=\pm\frac43x\)</span>; <strong>2)</strong> <span class="math inline">\(\varepsilon=\frac32\)</span>, директрисүүдийн хоорондох зай <span class="math inline">\(\frac83\)</span>-тай тэнцүү; <strong>3)</strong> <span class="math inline">\(\varepsilon=\sqrt2\)</span> ба <span class="math inline">\(M(\sqrt3;\sqrt2)\)</span> цэг гипербол дээр оршино.</p>
+<p><span id="p4-3-62"><strong>4.3.62.</strong></span> Гиперболын каноник тэгшитгэлийг зохио, хэрэв: <strong>1)</strong> <span class="math inline">\(2c=10\)</span>, <span class="math inline">\(a=3\)</span>; <strong>2)</strong> <span class="math inline">\(c=3\)</span>, <span class="math inline">\(\varepsilon=1{,}5\)</span>; <strong>3)</strong> <span class="math inline">\(b=6\)</span>, асимптотуудын тэгшитгэл <span class="math inline">\(y=\pm\frac53x\)</span>. <a href="./ans-4.html#h4-3-62" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-63"><strong>4.3.63.</strong></span> Гиперболын каноник тэгшитгэлийг бич, хэрэв: <strong>1)</strong> <span class="math inline">\(c=10\)</span>, асимптотуудын тэгшитгэл <span class="math inline">\(y=\pm\frac43x\)</span>; <strong>2)</strong> <span class="math inline">\(\varepsilon=\frac32\)</span>, директрисүүдийн хоорондох зай <span class="math inline">\(\frac83\)</span>-тай тэнцүү; <strong>3)</strong> <span class="math inline">\(\varepsilon=\sqrt2\)</span> ба <span class="math inline">\(M(\sqrt3;\sqrt2)\)</span> цэг гипербол дээр оршино. <a href="./ans-4.html#h4-3-63" class="ans-btn">Хариу</a></p>
 <div id="p4-3-64" class="book-example">
 <p><strong>4.3.64.</strong> Фокусууд нь <span class="math inline">\(F_1(-2;4)\)</span> ба <span class="math inline">\(F_2(12;4)\)</span> цэгт байрлах, хуурмаг тэнхлэгийн урт нь 6-тай тэнцүү гиперболын тэгшитгэлийг ол.</p>
 <p><strong>Бодолт.</strong> Гиперболын төв <span class="math inline">\(Ox\)</span> тэнхлэгтэй параллель <span class="math inline">\(y=4\)</span> шулуун дээр оршино. Гиперболын тэгшитгэл <a href="#e4-3-21">(3.21)</a> хэлбэртэй. Нөхцөлөөр <span class="math inline">\(2b=6\)</span>, <span class="math inline">\(b=3\)</span>. Фокусуудын хоорондох зай 14, өөрөөр хэлбэл <span class="math inline">\(2c=14\)</span>, <span class="math inline">\(c=7\)</span>. <span class="math inline">\(c^2=a^2+b^2\)</span> харьцааг ашиглан <span class="math inline">\(a\)</span>-г олъё: <span class="math inline">\(49=a^2+9\)</span>, <span class="math inline">\(a=2\sqrt{10}\)</span>. Гиперболын төв фокусуудын хоорондох зайг таллан хуваана. Иймд <span class="math inline">\(x_0=\frac{-2+12}{2}=5\)</span>, <span class="math inline">\(y_0=\frac{4+4}{2}=4\)</span>. Гиперболын тэгшитгэлийг бичвэл <span class="math inline">\(\dfrac{(x-5)^2}{40}-\dfrac{(y-4)^2}{9}=1\)</span>.</p>
 </div>
-<p><span id="p4-3-65"><strong>4.3.65.</strong></span> Фокусууд нь <span class="math inline">\(Ox\)</span> тэнхлэг дээр орших, <span class="math inline">\(M_1(6;-1)\)</span> ба <span class="math inline">\(M_2(-8;-2\sqrt2)\)</span> цэгийг дайрсан гиперболын каноник тэгшитгэлийг ол.</p>
-<p><span id="p4-3-66"><strong>4.3.66.</strong></span> Координатын тэнхлэгүүдийн хувьд тэгш хэмтэй гиперболын хуурмаг хагас тэнхлэг нь 2-той тэнцүү бөгөөд <span class="math inline">\(M\left(4;-\frac{2\sqrt3}{3}\right)\)</span> цэгийг дайрдаг бол тэгшитгэлийг нь ол. <span class="math inline">\(M\)</span> цэгээс баруун фокус хүртэлх зайг ол.</p>
+<p><span id="p4-3-65"><strong>4.3.65.</strong></span> Фокусууд нь <span class="math inline">\(Ox\)</span> тэнхлэг дээр орших, <span class="math inline">\(M_1(6;-1)\)</span> ба <span class="math inline">\(M_2(-8;-2\sqrt2)\)</span> цэгийг дайрсан гиперболын каноник тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-65" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-66"><strong>4.3.66.</strong></span> Координатын тэнхлэгүүдийн хувьд тэгш хэмтэй гиперболын хуурмаг хагас тэнхлэг нь 2-той тэнцүү бөгөөд <span class="math inline">\(M\left(4;-\frac{2\sqrt3}{3}\right)\)</span> цэгийг дайрдаг бол тэгшитгэлийг нь ол. <span class="math inline">\(M\)</span> цэгээс баруун фокус хүртэлх зайг ол. <a href="./ans-4.html#h4-3-66" class="ans-btn">Хариу</a></p>
 <div id="p4-3-67" class="book-example">
 <p><strong>4.3.67.</strong> Эксцентриситет нь 2-той тэнцүү гиперболын асимптотуудын хоорондох өнцгийг ол.</p>
 <p><strong>Бодолт.</strong> Гиперболын асимптотуудын тэгшитгэл <span class="math inline">\(y=\pm\frac bax\)</span> хэлбэртэй. <a href="#e4-3-13">(3.13)</a>, <a href="#e4-3-14">(3.14)</a> томьёо ба <span class="math inline">\(\varepsilon=2\)</span> нөхцөлийг ашиглан <span class="math inline">\(\frac ba\)</span> харьцааг олъё: <span class="math inline">\(\varepsilon=\dfrac ca=\dfrac{\sqrt{a^2+b^2}}{a}=\sqrt{1+\left(\dfrac ba\right)^2}\)</span>. Эндээс <span class="math inline">\(\left(\dfrac ba\right)^2=\varepsilon^2-1\)</span>, өөрөөр хэлбэл <span class="math inline">\(\dfrac ba=\sqrt{\varepsilon^2-1}\)</span>. Тэгэхээр <span class="math inline">\(\dfrac ba=\sqrt{4-1}=\sqrt3\)</span>. Иймд гиперболын асимптотуудын тэгшитгэл <span class="math inline">\(y=\sqrt3x\)</span> ба <span class="math inline">\(y=-\sqrt3x\)</span>. Асимптотуудын хоорондох <span class="math inline">\(\varphi\)</span> өнцгийг дараах томьёогоор олно: <span class="math inline">\(\operatorname{tg}\varphi=\left|\dfrac{k_2-k_1}{1+k_1k_2}\right|=\left|\dfrac{\sqrt3+\sqrt3}{1-3}\right|=\sqrt3\)</span>, <span class="math inline">\(\varphi=60^\circ\)</span>.</p>
 </div>
-<p><span id="p4-3-68"><strong>4.3.68.</strong></span> <span class="math inline">\(\dfrac{(y+3)^2}{9}-\dfrac{(x-2)^2}{16}=1\)</span> гиперболын асимптотуудын тэгшитгэлийг зохиож, гиперболыг байгуул.</p>
+<p><span id="p4-3-68"><strong>4.3.68.</strong></span> <span class="math inline">\(\dfrac{(y+3)^2}{9}-\dfrac{(x-2)^2}{16}=1\)</span> гиперболын асимптотуудын тэгшитгэлийг зохиож, гиперболыг байгуул. <a href="./ans-4.html#h4-3-68" class="ans-btn">Хариу</a></p>
 <div id="p4-3-69" class="book-example">
 <p><strong>4.3.69.</strong> <span class="math inline">\(5x^2+8y^2=40\)</span> эллипс өгөгдөв. Оройнууд нь өгөгдсөн эллипсийн фокусуудад, фокусууд нь оройнуудад нь байрлах гиперболын тэгшитгэлийг ол.</p>
 <div class="book-figure">
@@ -1680,53 +1685,53 @@ x^2-y^2=a^2. \tag{3.19}
 </div>
 <p><strong>Бодолт.</strong> Эллипсийн тэгшитгэлийг каноник <span class="math inline">\(\dfrac{x^2}{8}+\dfrac{y^2}{5}=1\)</span> хэлбэрт бичиж, <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> орой, фокусуудын координатыг олъё. <span class="math inline">\(a^2=8\)</span>, <span class="math inline">\(a=2\sqrt2\)</span>; <span class="math inline">\(b^2=5\)</span>, <span class="math inline">\(b=\sqrt5\)</span>. <span class="math inline">\(c^2=a^2-b^2\)</span> харьцаанаас <span class="math inline">\(c\)</span>-г олбол <span class="math inline">\(c^2=8-5\)</span>, <span class="math inline">\(c=\sqrt3\)</span>. Ингээд <span class="math inline">\(A(2\sqrt2;0)\)</span>, <span class="math inline">\(B(-2\sqrt2;0)\)</span>, <span class="math inline">\(F_1(-\sqrt3;0)\)</span>, <span class="math inline">\(F_2(\sqrt3;0)\)</span> (зураг 38). Гиперболын хагас тэнхлэгүүд ба фокусуудынх нь хоорондох зайн хагасыг харгалзан <span class="math inline">\(a_{\text г}\)</span>, <span class="math inline">\(b_{\text г}\)</span>, <span class="math inline">\(c_{\text г}\)</span>-ээр тэмдэглэе. Тэгвэл бодлогын нөхцөлөөр <span class="math inline">\(a_{\text г}=OF_2\)</span>, өөрөөр хэлбэл <span class="math inline">\(a_{\text г}=\sqrt3\)</span>, мөн <span class="math inline">\(c_{\text г}=OA\)</span>, өөрөөр хэлбэл <span class="math inline">\(c_{\text г}=2\sqrt2\)</span>. <span class="math inline">\(c_{\text г}^2=a_{\text г}^2+b_{\text г}^2\)</span> харьцаанаас <span class="math inline">\(8=3+b_{\text г}^2\)</span>, тиймээс <span class="math inline">\(b_{\text г}^2=5\)</span>, <span class="math inline">\(b_{\text г}=\sqrt5\)</span>. <span class="math inline">\(a_{\text г}\)</span> ба <span class="math inline">\(b_{\text г}\)</span>-гийн олсон утгыг <a href="#e4-3-12">(3.12)</a> тэгшитгэлд орлуулбал хайж буй гиперболын тэгшитгэл <span class="math inline">\(\dfrac{x^2}{3}-\dfrac{y^2}{5}=1\)</span> гарна.</p>
 </div>
-<p><span id="p4-3-70"><strong>4.3.70.</strong></span> <span class="math inline">\(\dfrac{x^2}{13}-\dfrac{y^2}{3}=1\)</span> гипербол өгөгдөв. Түүнтэй ерөнхий фокустай, <span class="math inline">\(M\left(4;-\frac95\right)\)</span> цэгийг дайрсан эллипсийг ол.</p>
+<p><span id="p4-3-70"><strong>4.3.70.</strong></span> <span class="math inline">\(\dfrac{x^2}{13}-\dfrac{y^2}{3}=1\)</span> гипербол өгөгдөв. Түүнтэй ерөнхий фокустай, <span class="math inline">\(M\left(4;-\frac95\right)\)</span> цэгийг дайрсан эллипсийг ол. <a href="./ans-4.html#h4-3-70" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого-2" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого-2">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-4.html#ans-4-3">Хариу →</a></p>
 </div>
-<p><span id="p4-3-71"><strong>4.3.71.</strong></span> Фокусуудын хоорондох зай нь директрисүүдийнх нь хоорондох зайнаас 4 дахин их гиперболын эксцентриситетийг ол.</p>
-<p><span id="p4-3-72"><strong>4.3.72.</strong></span> <span class="math inline">\(9x^2-16y^2=144\)</span> гипербол дээрх зүүн фокус хүртэлх зай нь баруун фокус хүртэлхээсээ 3 дахин их цэгийг ол.</p>
-<p><span id="p4-3-73"><strong>4.3.73.</strong></span> <span class="math inline">\(9x^2-8y^2=72\)</span> гиперболын <span class="math inline">\(C(2;0)\)</span> цэгээс татсан шүргэгчүүдийн тэгшитгэлийг ол.</p>
-<p><span id="p4-3-74"><strong>4.3.74.</strong></span> <span class="math inline">\(\dfrac{x^2}{5}-\dfrac{y^2}{4}=1\)</span> гиперболын <span class="math inline">\(x+y-4=0\)</span> шулуунтай параллель шүргэгчүүдийн тэгшитгэлийг ол.</p>
-<p><span id="p4-3-75"><strong>4.3.75.</strong></span> Муруйг байгуул: <strong>а)</strong> <span class="math inline">\(9x^2-16y^2-36x-32y-124=0\)</span>; <strong>б)</strong> <span class="math inline">\(\begin{cases}x=\frac12(e^t+e^{-t}),\\ y=\frac12(e^t-e^{-t}).\end{cases}\)</span></p>
+<p><span id="p4-3-71"><strong>4.3.71.</strong></span> Фокусуудын хоорондох зай нь директрисүүдийнх нь хоорондох зайнаас 4 дахин их гиперболын эксцентриситетийг ол. <a href="./ans-4.html#h4-3-71" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-72"><strong>4.3.72.</strong></span> <span class="math inline">\(9x^2-16y^2=144\)</span> гипербол дээрх зүүн фокус хүртэлх зай нь баруун фокус хүртэлхээсээ 3 дахин их цэгийг ол. <a href="./ans-4.html#h4-3-72" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-73"><strong>4.3.73.</strong></span> <span class="math inline">\(9x^2-8y^2=72\)</span> гиперболын <span class="math inline">\(C(2;0)\)</span> цэгээс татсан шүргэгчүүдийн тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-73" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-74"><strong>4.3.74.</strong></span> <span class="math inline">\(\dfrac{x^2}{5}-\dfrac{y^2}{4}=1\)</span> гиперболын <span class="math inline">\(x+y-4=0\)</span> шулуунтай параллель шүргэгчүүдийн тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-74" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-75"><strong>4.3.75.</strong></span> Муруйг байгуул: <strong>а)</strong> <span class="math inline">\(9x^2-16y^2-36x-32y-124=0\)</span>; <strong>б)</strong> <span class="math inline">\(\begin{cases}x=\frac12(e^t+e^{-t}),\\ y=\frac12(e^t-e^{-t}).\end{cases}\)</span> <a href="./ans-4.html#h4-3-75" class="ans-btn">Хариу</a></p>
 <p><span id="p4-3-76"><strong>4.3.76.</strong></span> Фокусаас гиперболын нэг асимптотод буулгасан перпендикулярын урт хуурмаг хагас тэнхлэгтэй тэнцүү болохыг батал.</p>
 <p><span id="p4-3-77"><strong>4.3.77.</strong></span> <span class="math inline">\(x^2-y^2=4\)</span> гиперболын дурын цэгээс түүний хоёр асимптот хүртэлх зайн үржвэр 2-той тэнцүү тогтмол болохыг батал.</p>
-<p><span id="p4-3-78"><strong>4.3.78.</strong></span> <span class="math inline">\(9x^2-4y^2=36\)</span> гиперболын асимптотууд ба <span class="math inline">\(9x+2y-12=0\)</span> шулуунаар үүсэх гурвалжны талбайг ол.</p>
-<p><span id="p4-3-79"><strong>4.3.79.</strong></span> Квадратын оройнууд <span class="math inline">\(9x^2-4y^2=125\)</span> гипербол дээр оршино. Талбайг нь ол.</p>
-<p><span id="p4-3-80"><strong>4.3.80.</strong></span> Асимптот нь бодит тэнхлэгтэй <span class="math inline">\(\alpha\)</span> өнцөг үүсгэх гиперболын эксцентриситетийг ол.</p>
-<p><span id="p4-3-81"><strong>4.3.81.</strong></span> <span class="math inline">\(9x^2-16y^2=144\)</span> гиперболын асимптотууд нь гиперболын баруун фокуст төвтэй, координатын эхийг дайрсан тойрогтой огтлолцох цэгүүдийн хоорондох зайг ол.</p>
-<p><span id="p4-3-82"><strong>4.3.82.</strong></span> <span class="math inline">\(x-2=0\)</span> шулуунд <span class="math inline">\(A(8;0)\)</span> цэгээс үргэлж хоёр дахин ойр байхаар хөдлөх <span class="math inline">\(M\)</span> цэгийн траекторыг ол.</p>
-<p><span id="p4-3-83"><strong>4.3.83.</strong></span> <span class="math inline">\(x^2-y^2=1\)</span> гипербол дээрх фокал радиусууд нь перпендикуляр цэгийг ол.</p>
-<p><span id="p4-3-84"><strong>4.3.84.</strong></span> <span class="math inline">\(\dfrac{x^2}{9}-\dfrac{y^2}{16}=1\)</span> гиперболын <span class="math inline">\(F_1\)</span> зүүн фокус ба түүний хосмог гиперболын <span class="math inline">\(F_2\)</span> баруун фокусын хоорондох зайг ол.</p>
-<p><span id="p4-3-85"><strong>4.3.85.</strong></span> <span class="math inline">\(\dfrac{x^2}{10}-\dfrac{y^2}{6}=1\)</span> гипербол дээр орших <span class="math inline">\(M(10;3\sqrt6)\)</span> цэгийн фокал радиусыг ол. <span class="math inline">\(M\)</span> цэгээс директрисүүд хүртэлх зайг ол.</p>
-<p><span id="p4-3-86"><strong>4.3.86.</strong></span> <span class="math inline">\(\dfrac{x^2}{4}-y^2=1\)</span> гипербол дээрх <span class="math inline">\(2x+y-2=0\)</span> шулуунд хамгийн ойр <span class="math inline">\(M\)</span> цэгийг олж, энэ цэгээс шулуун хүртэлх зайг бод.</p>
-<p><span id="p4-3-87"><strong>4.3.87.</strong></span> <span class="math inline">\(x^2-y^2=8\)</span> гиперболын зүүн фокусыг дайруулан оройнуудыг агуулсан тэнхлэгт нь перпендикуляр татъя. Фокусуудаас энэ перпендикулярын гиперболтой огтлолцох цэгүүд хүртэлх зайг ол.</p>
-<p><span id="p4-3-88"><strong>4.3.88.</strong></span> <span class="math inline">\(\alpha\)</span>-гийн ямар утганд <span class="math inline">\(y=2x+\alpha\)</span> шулуун <span class="math inline">\(\dfrac{x^2}{7}-\dfrac{y^2}{18}=1\)</span> гиперболыг огтлох вэ? Шүргэх вэ?</p>
-<p><span id="p4-3-89"><strong>4.3.89.</strong></span> Эксцентриситет <span class="math inline">\(\varepsilon=\frac54\)</span>, фокус <span class="math inline">\(F_2(5;0)\)</span> бол гиперболын тэгшитгэлийг зохио.</p>
-<p><span id="p4-3-90"><strong>4.3.90.</strong></span> <span class="math inline">\(F_1(-8;2)\)</span>, <span class="math inline">\(F_2(12;2)\)</span> фокустай, оройнуудын хоорондох зай нь 16-тай тэнцүү гиперболын тэгшитгэлийг зохио.</p>
-<p><span id="p4-3-91"><strong>4.3.91.</strong></span> <span class="math inline">\(\dfrac{x^2}{14}+\dfrac{y^2}{5}=1\)</span> эллипс өгөгдөв. Түүнтэй ерөнхий фокустай адил талт гиперболын тэгшитгэлийг ол.</p>
-<p><span id="p4-3-92"><strong>4.3.92.</strong></span> Гиперболын фокусууд <span class="math inline">\(9x^2+25y^2=225\)</span> эллипсийн фокусуудтай давхцана. Эксцентриситет нь 2-той тэнцүү бол гиперболын тэгшитгэлийг ол.</p>
+<p><span id="p4-3-78"><strong>4.3.78.</strong></span> <span class="math inline">\(9x^2-4y^2=36\)</span> гиперболын асимптотууд ба <span class="math inline">\(9x+2y-12=0\)</span> шулуунаар үүсэх гурвалжны талбайг ол. <a href="./ans-4.html#h4-3-78" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-79"><strong>4.3.79.</strong></span> Квадратын оройнууд <span class="math inline">\(9x^2-4y^2=125\)</span> гипербол дээр оршино. Талбайг нь ол. <a href="./ans-4.html#h4-3-79" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-80"><strong>4.3.80.</strong></span> Асимптот нь бодит тэнхлэгтэй <span class="math inline">\(\alpha\)</span> өнцөг үүсгэх гиперболын эксцентриситетийг ол. <a href="./ans-4.html#h4-3-80" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-81"><strong>4.3.81.</strong></span> <span class="math inline">\(9x^2-16y^2=144\)</span> гиперболын асимптотууд нь гиперболын баруун фокуст төвтэй, координатын эхийг дайрсан тойрогтой огтлолцох цэгүүдийн хоорондох зайг ол. <a href="./ans-4.html#h4-3-81" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-82"><strong>4.3.82.</strong></span> <span class="math inline">\(x-2=0\)</span> шулуунд <span class="math inline">\(A(8;0)\)</span> цэгээс үргэлж хоёр дахин ойр байхаар хөдлөх <span class="math inline">\(M\)</span> цэгийн траекторыг ол. <a href="./ans-4.html#h4-3-82" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-83"><strong>4.3.83.</strong></span> <span class="math inline">\(x^2-y^2=1\)</span> гипербол дээрх фокал радиусууд нь перпендикуляр цэгийг ол. <a href="./ans-4.html#h4-3-83" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-84"><strong>4.3.84.</strong></span> <span class="math inline">\(\dfrac{x^2}{9}-\dfrac{y^2}{16}=1\)</span> гиперболын <span class="math inline">\(F_1\)</span> зүүн фокус ба түүний хосмог гиперболын <span class="math inline">\(F_2\)</span> баруун фокусын хоорондох зайг ол. <a href="./ans-4.html#h4-3-84" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-85"><strong>4.3.85.</strong></span> <span class="math inline">\(\dfrac{x^2}{10}-\dfrac{y^2}{6}=1\)</span> гипербол дээр орших <span class="math inline">\(M(10;3\sqrt6)\)</span> цэгийн фокал радиусыг ол. <span class="math inline">\(M\)</span> цэгээс директрисүүд хүртэлх зайг ол. <a href="./ans-4.html#h4-3-85" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-86"><strong>4.3.86.</strong></span> <span class="math inline">\(\dfrac{x^2}{4}-y^2=1\)</span> гипербол дээрх <span class="math inline">\(2x+y-2=0\)</span> шулуунд хамгийн ойр <span class="math inline">\(M\)</span> цэгийг олж, энэ цэгээс шулуун хүртэлх зайг бод. <a href="./ans-4.html#h4-3-86" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-87"><strong>4.3.87.</strong></span> <span class="math inline">\(x^2-y^2=8\)</span> гиперболын зүүн фокусыг дайруулан оройнуудыг агуулсан тэнхлэгт нь перпендикуляр татъя. Фокусуудаас энэ перпендикулярын гиперболтой огтлолцох цэгүүд хүртэлх зайг ол. <a href="./ans-4.html#h4-3-87" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-88"><strong>4.3.88.</strong></span> <span class="math inline">\(\alpha\)</span>-гийн ямар утганд <span class="math inline">\(y=2x+\alpha\)</span> шулуун <span class="math inline">\(\dfrac{x^2}{7}-\dfrac{y^2}{18}=1\)</span> гиперболыг огтлох вэ? Шүргэх вэ? <a href="./ans-4.html#h4-3-88" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-89"><strong>4.3.89.</strong></span> Эксцентриситет <span class="math inline">\(\varepsilon=\frac54\)</span>, фокус <span class="math inline">\(F_2(5;0)\)</span> бол гиперболын тэгшитгэлийг зохио. <a href="./ans-4.html#h4-3-89" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-90"><strong>4.3.90.</strong></span> <span class="math inline">\(F_1(-8;2)\)</span>, <span class="math inline">\(F_2(12;2)\)</span> фокустай, оройнуудын хоорондох зай нь 16-тай тэнцүү гиперболын тэгшитгэлийг зохио. <a href="./ans-4.html#h4-3-90" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-91"><strong>4.3.91.</strong></span> <span class="math inline">\(\dfrac{x^2}{14}+\dfrac{y^2}{5}=1\)</span> эллипс өгөгдөв. Түүнтэй ерөнхий фокустай адил талт гиперболын тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-91" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-92"><strong>4.3.92.</strong></span> Гиперболын фокусууд <span class="math inline">\(9x^2+25y^2=225\)</span> эллипсийн фокусуудтай давхцана. Эксцентриситет нь 2-той тэнцүү бол гиперболын тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-92" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-2" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-2">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-4.html#ans-4-3">Хариу →</a></p>
 </div>
-<p><span id="p4-3-93"><strong>4.3.93.</strong></span> <span class="math inline">\(Ax+By+C=0\)</span> шулуун <span class="math inline">\(\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\)</span> гиперболыг шүргэх нөхцөлийг гарга.</p>
-<p><span id="p4-3-94"><strong>4.3.94.</strong></span> Координатын тэнхлэгүүдийн хувьд тэгш хэмтэй, <span class="math inline">\(x-y-2=0\)</span> шулууныг <span class="math inline">\(M(4;2)\)</span> цэгт шүргэх гиперболын тэгшитгэлийг ол.</p>
-<p><span id="p4-3-95"><strong>4.3.95.</strong></span> <span class="math inline">\(A(-1;0)\)</span> ба <span class="math inline">\(B(2;0)\)</span> цэг өгөгдөв. <span class="math inline">\(AMB\)</span> гурвалжны <span class="math inline">\(B\)</span> өнцөг <span class="math inline">\(A\)</span> өнцгөөсөө үргэлж хоёр дахин их байхаар <span class="math inline">\(M(x;y)\)</span> цэг хөдөлнө. <span class="math inline">\(M\)</span> цэгийн хөдөлгөөний траекторын тэгшитгэлийг ол.</p>
+<p><span id="p4-3-93"><strong>4.3.93.</strong></span> <span class="math inline">\(Ax+By+C=0\)</span> шулуун <span class="math inline">\(\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\)</span> гиперболыг шүргэх нөхцөлийг гарга. <a href="./ans-4.html#h4-3-93" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-94"><strong>4.3.94.</strong></span> Координатын тэнхлэгүүдийн хувьд тэгш хэмтэй, <span class="math inline">\(x-y-2=0\)</span> шулууныг <span class="math inline">\(M(4;2)\)</span> цэгт шүргэх гиперболын тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-94" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-95"><strong>4.3.95.</strong></span> <span class="math inline">\(A(-1;0)\)</span> ба <span class="math inline">\(B(2;0)\)</span> цэг өгөгдөв. <span class="math inline">\(AMB\)</span> гурвалжны <span class="math inline">\(B\)</span> өнцөг <span class="math inline">\(A\)</span> өнцгөөсөө үргэлж хоёр дахин их байхаар <span class="math inline">\(M(x;y)\)</span> цэг хөдөлнө. <span class="math inline">\(M\)</span> цэгийн хөдөлгөөний траекторын тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-95" class="ans-btn">Хариу</a></p>
 <p><span id="p4-3-96"><strong>4.3.96.</strong></span> Гиперболын дурын цэгээс фокус ба харгалзах директрис хүртэлх зайн харьцаа <span class="math inline">\(\varepsilon\)</span>-той тэнцүү тогтмол болохыг батал.</p>
-<p><span id="p4-3-97"><strong>4.3.97.</strong></span> Гиперболын эксцентриситет 3, <span class="math inline">\(M\)</span> цэгийнх нь аль нэг фокусаас татсан фокал радиус 12-той тэнцүү. <span class="math inline">\(M\)</span> цэгээс энэ фокустай нэг талд орших директрис хүртэлх зайг ол.</p>
+<p><span id="p4-3-97"><strong>4.3.97.</strong></span> Гиперболын эксцентриситет 3, <span class="math inline">\(M\)</span> цэгийнх нь аль нэг фокусаас татсан фокал радиус 12-той тэнцүү. <span class="math inline">\(M\)</span> цэгээс энэ фокустай нэг талд орших директрис хүртэлх зайг ол. <a href="./ans-4.html#h4-3-97" class="ans-btn">Хариу</a></p>
 <p><span id="p4-3-98"><strong>4.3.98.</strong></span> Гиперболын дурын <span class="math inline">\(M\)</span> цэг дээрх шүргэгч энэ цэгийн фокал радиусуудтай тэнцүү өнцөг үүсгэхийг батал.</p>
-<p><span id="p4-3-99"><strong>4.3.99.</strong></span> Гиперболын оптик чанарыг батал: гиперболын нэг фокусаас гарсан гэрлийн цацраг гиперболоос ойгоод ойлтын цэгийг нөгөө фокустай холбосон шулууны дагуу явна.</p>
-<p><span id="p4-3-100"><strong>4.3.100.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\)</span> гиперболд дурын чиглэлтэй шүргэгч татаж болох уу? Энэ гиперболын шүргэгчийн өнцгийн коэффициентэд ямар хязгаарлалт тавигдах вэ?</p>
-<p><span id="p4-3-101"><strong>4.3.101.</strong></span> Дараах тэгшитгэлүүд ямар муруй тодорхойлох вэ: <strong>1)</strong> <span class="math inline">\(y=-2\sqrt{x^2+1}\)</span>; <strong>2)</strong> <span class="math inline">\(x=-\sqrt{y^2+4}\)</span>?</p>
-<p><span id="p4-3-102"><strong>4.3.102.</strong></span> <span class="math inline">\(y^2=100+x^2\)</span> гиперболын асимптотуудын хоорондох өнцөг хэдтэй тэнцүү вэ?</p>
-<p><span id="p4-3-103"><strong>4.3.103.</strong></span> <span class="math inline">\(x^2-y^2=1\)</span> гиперболын асимптотууд ба <span class="math inline">\(x=2\)</span> шулуунаар үүсэх гурвалжны талбай хэдтэй тэнцүү вэ?</p>
-<p><span id="p4-3-104"><strong>4.3.104.</strong></span> <span class="math inline">\(\dfrac{x^2}{20}-\dfrac{y^2}{2}=1\)</span> гипербол <span class="math inline">\(O(2;0)\)</span>, <span class="math inline">\(A(-2\sqrt{10};2)\)</span>, <span class="math inline">\(B\left(6;\frac25\sqrt{10}\right)\)</span> цэгийг дайрах уу?</p>
+<p><span id="p4-3-99"><strong>4.3.99.</strong></span> Гиперболын оптик чанарыг батал: гиперболын нэг фокусаас гарсан гэрлийн цацраг гиперболоос ойгоод ойлтын цэгийг нөгөө фокустай холбосон шулууны дагуу явна. <a href="./ans-4.html#h4-3-99" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-100"><strong>4.3.100.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\)</span> гиперболд дурын чиглэлтэй шүргэгч татаж болох уу? Энэ гиперболын шүргэгчийн өнцгийн коэффициентэд ямар хязгаарлалт тавигдах вэ? <a href="./ans-4.html#h4-3-100" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-101"><strong>4.3.101.</strong></span> Дараах тэгшитгэлүүд ямар муруй тодорхойлох вэ: <strong>1)</strong> <span class="math inline">\(y=-2\sqrt{x^2+1}\)</span>; <strong>2)</strong> <span class="math inline">\(x=-\sqrt{y^2+4}\)</span>? <a href="./ans-4.html#h4-3-101" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-102"><strong>4.3.102.</strong></span> <span class="math inline">\(y^2=100+x^2\)</span> гиперболын асимптотуудын хоорондох өнцөг хэдтэй тэнцүү вэ? <a href="./ans-4.html#h4-3-102" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-103"><strong>4.3.103.</strong></span> <span class="math inline">\(x^2-y^2=1\)</span> гиперболын асимптотууд ба <span class="math inline">\(x=2\)</span> шулуунаар үүсэх гурвалжны талбай хэдтэй тэнцүү вэ? <a href="./ans-4.html#h4-3-103" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-104"><strong>4.3.104.</strong></span> <span class="math inline">\(\dfrac{x^2}{20}-\dfrac{y^2}{2}=1\)</span> гипербол <span class="math inline">\(O(2;0)\)</span>, <span class="math inline">\(A(-2\sqrt{10};2)\)</span>, <span class="math inline">\(B\left(6;\frac25\sqrt{10}\right)\)</span> цэгийг дайрах уу? <a href="./ans-4.html#h4-3-104" class="ans-btn">Хариу</a></p>
 </section>
 <section id="парабол" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="парабол">Парабол</h2>
@@ -1822,8 +1827,8 @@ r=y+\frac p2. \tag{3.28}
 <p>Зураг 47</p>
 </div>
 </div>
-<p><span id="p4-3-107"><strong>4.3.107.</strong></span> Парабол <span class="math inline">\(Ox\)</span> тэнхлэгийн хувьд тэгш хэмтэй, орой нь координатын эхэд байрлана. <span class="math inline">\(A(-3;-3)\)</span> цэгийг дайрдаг бол параболын тэгшитгэлийг зохио.</p>
-<p><span id="p4-3-108"><strong>4.3.108.</strong></span> <span class="math inline">\(x^2=-48y\)</span> тэгшитгэлтэй парабол хэлбэртэй, 24 м урт гүүрийн нуман хаалганы өндрийг ол.</p>
+<p><span id="p4-3-107"><strong>4.3.107.</strong></span> Парабол <span class="math inline">\(Ox\)</span> тэнхлэгийн хувьд тэгш хэмтэй, орой нь координатын эхэд байрлана. <span class="math inline">\(A(-3;-3)\)</span> цэгийг дайрдаг бол параболын тэгшитгэлийг зохио. <a href="./ans-4.html#h4-3-107" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-108"><strong>4.3.108.</strong></span> <span class="math inline">\(x^2=-48y\)</span> тэгшитгэлтэй парабол хэлбэртэй, 24 м урт гүүрийн нуман хаалганы өндрийг ол. <a href="./ans-4.html#h4-3-108" class="ans-btn">Хариу</a></p>
 <div id="p4-3-109" class="book-example">
 <p><strong>4.3.109.</strong> <span class="math inline">\(y^2=4x\)</span> параболын <span class="math inline">\(A(-2;-1)\)</span> цэгээс татсан шүргэгчийн тэгшитгэлийг ол.</p>
 <p><strong>Бодолт.</strong> Шулууны тэгшитгэлийг дараах хэлбэрээр хайя:</p>
@@ -1849,32 +1854,32 @@ y=kx+b. \tag{3.29}
 \]</span></p>
 <p>Иймд бодлогын нөхцөлийг хоёр шулуун хангана. Тэдгээрийн тэгшитгэл: <span class="math inline">\(y=x+1\)</span> ба <span class="math inline">\(y=-\frac x2-2\)</span>.</p>
 </div>
-<p><span id="p4-3-110"><strong>4.3.110.</strong></span> <span class="math inline">\(y^2=4x\)</span> параболд <span class="math inline">\(2x-y+7=0\)</span> шулуунтай параллель шүргэгч татав. Энэ шүргэгчийн тэгшитгэлийг ол.</p>
-<p><span id="p4-3-111"><strong>4.3.111.</strong></span> <span class="math inline">\(k\)</span>-гийн ямар утганд <span class="math inline">\(y=kx-1\)</span> шулуун <span class="math inline">\(y^2=-5x\)</span> параболыг огтлох вэ? Шүргэх вэ?</p>
+<p><span id="p4-3-110"><strong>4.3.110.</strong></span> <span class="math inline">\(y^2=4x\)</span> параболд <span class="math inline">\(2x-y+7=0\)</span> шулуунтай параллель шүргэгч татав. Энэ шүргэгчийн тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-110" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-111"><strong>4.3.111.</strong></span> <span class="math inline">\(k\)</span>-гийн ямар утганд <span class="math inline">\(y=kx-1\)</span> шулуун <span class="math inline">\(y^2=-5x\)</span> параболыг огтлох вэ? Шүргэх вэ? <a href="./ans-4.html#h4-3-111" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого-3" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого-3">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-4.html#ans-4-3">Хариу →</a></p>
 </div>
-<p><span id="p4-3-112"><strong>4.3.112.</strong></span> <span class="math inline">\(Oy\)</span> тэнхлэгийн хувьд тэгш хэмтэй, орой нь координатын эхэд байрлах, <span class="math inline">\(A(-2;4)\)</span> цэгийг дайрсан параболын тэгшитгэлийг зохио.</p>
-<p><span id="p4-3-113"><strong>4.3.113.</strong></span> <span class="math inline">\(y^2=6x\)</span> параболын директрисээс 3,5 зайд байрлах цэгийн координатыг ол.</p>
-<p><span id="p4-3-114"><strong>4.3.114.</strong></span> <span class="math inline">\(y^2=12x\)</span> параболын фокусыг дайруулан тэнхлэгт нь перпендикуляр хөвч татав. Хөвчийн уртыг ол.</p>
-<p><span id="p4-3-115"><strong>4.3.115.</strong></span> <span class="math inline">\(y^2=2px\)</span> параболд нэг орой нь параболын оройтой давхцах адил талт гурвалжин багтаав. Гурвалжны талын уртыг ол.</p>
-<p><span id="p4-3-116"><strong>4.3.116.</strong></span> Координатын эхэд ерөнхий оройтой, фокусууд нь <span class="math inline">\((2;0)\)</span> ба <span class="math inline">\((0;2)\)</span> цэгт байрлах хоёр параболын огтлолцлын цэгүүдийг холбосон хөвчийн уртыг ол.</p>
-<p><span id="p4-3-117"><strong>4.3.117.</strong></span> Хоёр үзүүрээсээ ижил өндөрт дүүжилсэн трос параболын нумын хэлбэртэй байна. Бэхэлгээний цэгүүдийн хоорондох зай 24 м. Бэхэлгээний цэгээс 3 м зайд тросын хотойлтын гүн 70 см. Бэхэлгээнүүдийн голд тросын хотойлтын гүнийг тодорхойл.</p>
-<p><span id="p4-3-118"><strong>4.3.118.</strong></span> Хэвтээ чиглэлд өнцөг үүсгэн шидсэн чулуу 16 м хамгийн их өндөрт хүрэв. Чулуу парабол траектор зурж, шидсэн цэгээс 48 м зайд унав. Шидсэн цэгээс хэвтээ чиглэлд 6 м зайд чулуу ямар өндөрт байсан бэ?</p>
-<p><span id="p4-3-119"><strong>4.3.119.</strong></span> <span class="math inline">\(y^2=-4x\)</span> парабол дээрх <span class="math inline">\(y=1+3\sqrt2-x\)</span> шулуун хүртэлх зай нь 3-тай тэнцүү цэгийн координатыг ол.</p>
-<p><span id="p4-3-120"><strong>4.3.120.</strong></span> <span class="math inline">\(y^2=x\)</span> парабол координатын эхийг дайрсан шулуунаас <span class="math inline">\(\sqrt2\)</span> урттай хөвч таслана. Энэ шулууны тэгшитгэлийг зохио.</p>
-<p><span id="p4-3-121"><strong>4.3.121.</strong></span> Орой нь координатын эхэд орших, фокус нь <span class="math inline">\(5x-3y+12=0\)</span> шулууны ордината тэнхлэгтэй; абсцисс тэнхлэгтэй огтлолцох цэгт байрлах параболын тэгшитгэлийг зохио.</p>
-<p><span id="p4-3-122"><strong>4.3.122.</strong></span> <span class="math inline">\(Oy\)</span> тэнхлэгийн хувьд тэгш хэмтэй, <span class="math inline">\(y-x=0\)</span> шулуун ба <span class="math inline">\(x^2+y^2-4y=0\)</span> тойргийн огтлолцлын цэгийг дайрсан параболын тэгшитгэлийг зохио.</p>
-<p><span id="p4-3-123"><strong>4.3.123.</strong></span> <span class="math inline">\(x^2=8y\)</span> парабол өгөгдөв. <span class="math inline">\(A(1;1)\)</span> цэгийг <span class="math inline">\(2x-y+3=0\)</span> шулуунд перпендикуляраар дайрсан хөвчийн уртыг ол.</p>
+<p><span id="p4-3-112"><strong>4.3.112.</strong></span> <span class="math inline">\(Oy\)</span> тэнхлэгийн хувьд тэгш хэмтэй, орой нь координатын эхэд байрлах, <span class="math inline">\(A(-2;4)\)</span> цэгийг дайрсан параболын тэгшитгэлийг зохио. <a href="./ans-4.html#h4-3-112" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-113"><strong>4.3.113.</strong></span> <span class="math inline">\(y^2=6x\)</span> параболын директрисээс 3,5 зайд байрлах цэгийн координатыг ол. <a href="./ans-4.html#h4-3-113" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-114"><strong>4.3.114.</strong></span> <span class="math inline">\(y^2=12x\)</span> параболын фокусыг дайруулан тэнхлэгт нь перпендикуляр хөвч татав. Хөвчийн уртыг ол. <a href="./ans-4.html#h4-3-114" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-115"><strong>4.3.115.</strong></span> <span class="math inline">\(y^2=2px\)</span> параболд нэг орой нь параболын оройтой давхцах адил талт гурвалжин багтаав. Гурвалжны талын уртыг ол. <a href="./ans-4.html#h4-3-115" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-116"><strong>4.3.116.</strong></span> Координатын эхэд ерөнхий оройтой, фокусууд нь <span class="math inline">\((2;0)\)</span> ба <span class="math inline">\((0;2)\)</span> цэгт байрлах хоёр параболын огтлолцлын цэгүүдийг холбосон хөвчийн уртыг ол. <a href="./ans-4.html#h4-3-116" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-117"><strong>4.3.117.</strong></span> Хоёр үзүүрээсээ ижил өндөрт дүүжилсэн трос параболын нумын хэлбэртэй байна. Бэхэлгээний цэгүүдийн хоорондох зай 24 м. Бэхэлгээний цэгээс 3 м зайд тросын хотойлтын гүн 70 см. Бэхэлгээнүүдийн голд тросын хотойлтын гүнийг тодорхойл. <a href="./ans-4.html#h4-3-117" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-118"><strong>4.3.118.</strong></span> Хэвтээ чиглэлд өнцөг үүсгэн шидсэн чулуу 16 м хамгийн их өндөрт хүрэв. Чулуу парабол траектор зурж, шидсэн цэгээс 48 м зайд унав. Шидсэн цэгээс хэвтээ чиглэлд 6 м зайд чулуу ямар өндөрт байсан бэ? <a href="./ans-4.html#h4-3-118" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-119"><strong>4.3.119.</strong></span> <span class="math inline">\(y^2=-4x\)</span> парабол дээрх <span class="math inline">\(y=1+3\sqrt2-x\)</span> шулуун хүртэлх зай нь 3-тай тэнцүү цэгийн координатыг ол. <a href="./ans-4.html#h4-3-119" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-120"><strong>4.3.120.</strong></span> <span class="math inline">\(y^2=x\)</span> парабол координатын эхийг дайрсан шулуунаас <span class="math inline">\(\sqrt2\)</span> урттай хөвч таслана. Энэ шулууны тэгшитгэлийг зохио. <a href="./ans-4.html#h4-3-120" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-121"><strong>4.3.121.</strong></span> Орой нь координатын эхэд орших, фокус нь <span class="math inline">\(5x-3y+12=0\)</span> шулууны ордината тэнхлэгтэй; абсцисс тэнхлэгтэй огтлолцох цэгт байрлах параболын тэгшитгэлийг зохио. <a href="./ans-4.html#h4-3-121" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-122"><strong>4.3.122.</strong></span> <span class="math inline">\(Oy\)</span> тэнхлэгийн хувьд тэгш хэмтэй, <span class="math inline">\(y-x=0\)</span> шулуун ба <span class="math inline">\(x^2+y^2-4y=0\)</span> тойргийн огтлолцлын цэгийг дайрсан параболын тэгшитгэлийг зохио. <a href="./ans-4.html#h4-3-122" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-123"><strong>4.3.123.</strong></span> <span class="math inline">\(x^2=8y\)</span> парабол өгөгдөв. <span class="math inline">\(A(1;1)\)</span> цэгийг <span class="math inline">\(2x-y+3=0\)</span> шулуунд перпендикуляраар дайрсан хөвчийн уртыг ол. <a href="./ans-4.html#h4-3-123" class="ans-btn">Хариу</a></p>
 <p><span id="p4-3-124"><strong>4.3.124.</strong></span> Муруйн тэгшитгэлийг каноник хэлбэрт шилжүүлж, муруйг байгуул: <strong>а)</strong> <span class="math inline">\(y=4x^2+8x+7\)</span>; <strong>б)</strong> <span class="math inline">\(x=5y^2-10y+6\)</span>; <strong>в)</strong> <span class="math inline">\(y=x^2-4x+5\)</span>; <strong>г)</strong> <span class="math inline">\(x=y^2+3y\)</span>.</p>
-<p><span id="p4-3-125"><strong>4.3.125.</strong></span> Бүх цэг нь <span class="math inline">\(O(0;0)\)</span> цэг ба <span class="math inline">\(x+4=0\)</span> шулуунаас ижил зайд орших муруйн тэгшитгэлийг ол.</p>
-<p><span id="p4-3-126"><strong>4.3.126.</strong></span> <span class="math inline">\(y=-2x^2-6x-4\)</span> параболын оройг дайрсан, <span class="math inline">\(2x-y+3=0\)</span> шулуунтай параллель шулууны тэгшитгэлийг ол.</p>
-<p><span id="p4-3-127"><strong>4.3.127.</strong></span> <span class="math inline">\(y^2=12x\)</span> парабол өгөгдөв. <span class="math inline">\(A(8;0)\)</span> цэгийг дайрсан, <span class="math inline">\(Ox\)</span> тэнхлэгт <span class="math inline">\(60^\circ\)</span> өнцгөөр налсан хөвчийн уртыг ол.</p>
-<p><span id="p4-3-128"><strong>4.3.128.</strong></span> <span class="math inline">\(y^2=36x\)</span> параболын <span class="math inline">\(A(1;10)\)</span> цэгээс татсан шүргэгчийн тэгшитгэлийг зохио.</p>
-<p><span id="p4-3-129"><strong>4.3.129.</strong></span> <span class="math inline">\(y^2=36x\)</span> параболд <span class="math inline">\(A(1;10)\)</span> цэгээс хоёр шүргэгч татав. Шүргэлтийн цэгүүдийг холбосон хөвчийн тэгшитгэлийг зохио.</p>
+<p><span id="p4-3-125"><strong>4.3.125.</strong></span> Бүх цэг нь <span class="math inline">\(O(0;0)\)</span> цэг ба <span class="math inline">\(x+4=0\)</span> шулуунаас ижил зайд орших муруйн тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-125" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-126"><strong>4.3.126.</strong></span> <span class="math inline">\(y=-2x^2-6x-4\)</span> параболын оройг дайрсан, <span class="math inline">\(2x-y+3=0\)</span> шулуунтай параллель шулууны тэгшитгэлийг ол. <a href="./ans-4.html#h4-3-126" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-127"><strong>4.3.127.</strong></span> <span class="math inline">\(y^2=12x\)</span> парабол өгөгдөв. <span class="math inline">\(A(8;0)\)</span> цэгийг дайрсан, <span class="math inline">\(Ox\)</span> тэнхлэгт <span class="math inline">\(60^\circ\)</span> өнцгөөр налсан хөвчийн уртыг ол. <a href="./ans-4.html#h4-3-127" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-128"><strong>4.3.128.</strong></span> <span class="math inline">\(y^2=36x\)</span> параболын <span class="math inline">\(A(1;10)\)</span> цэгээс татсан шүргэгчийн тэгшитгэлийг зохио. <a href="./ans-4.html#h4-3-128" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-129"><strong>4.3.129.</strong></span> <span class="math inline">\(y^2=36x\)</span> параболд <span class="math inline">\(A(1;10)\)</span> цэгээс хоёр шүргэгч татав. Шүргэлтийн цэгүүдийг холбосон хөвчийн тэгшитгэлийг зохио. <a href="./ans-4.html#h4-3-129" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-3" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-3">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1883,14 +1888,14 @@ y=kx+b. \tag{3.29}
 </div>
 <p><span id="p4-3-130"><strong>4.3.130.</strong></span> Параболын оптик чанарыг батал: параболын фокусаас гарсан гэрлийн цацраг параболоос ойгоод түүний тэнхлэгтэй параллель шулууны дагуу явна.</p>
 <p><span id="p4-3-131"><strong>4.3.131.</strong></span> Параболын дурын <span class="math inline">\(M\)</span> цэг дээрх шүргэгч <span class="math inline">\(M\)</span> цэгийн фокал радиус ба <span class="math inline">\(M\)</span> цэгээс гарсан, параболын тэнхлэгтэй ижил чиглэсэн цацрагтай тэнцүү өнцөг үүсгэхийг батал.</p>
-<p><span id="p4-3-132"><strong>4.3.132.</strong></span> <span class="math inline">\(y^2=12x\)</span> параболын фокусаас <span class="math inline">\(Ox\)</span> тэнхлэгт <span class="math inline">\(\alpha\)</span> хурц өнцгөөр гэрлийн цацраг чиглүүлэв. <span class="math inline">\(\operatorname{tg}\alpha=\frac34\)</span> гэж мэдэгдэж байна. Цацраг параболд хүрээд түүнээс ойв. Ойсон цацрагийг агуулсан шулууны тэгшитгэлийг зохио.</p>
-<p><span id="p4-3-133"><strong>4.3.133.</strong></span> <span class="math inline">\(y^2=4x\)</span> парабол өгөгдөв. <span class="math inline">\(\left(\frac52;1\right)\)</span> цэгийг дайруулан энэ цэгээр таллан хуваагдах хөвч тат. Энэ хөвчийн тэгшитгэлийг зохио.</p>
+<p><span id="p4-3-132"><strong>4.3.132.</strong></span> <span class="math inline">\(y^2=12x\)</span> параболын фокусаас <span class="math inline">\(Ox\)</span> тэнхлэгт <span class="math inline">\(\alpha\)</span> хурц өнцгөөр гэрлийн цацраг чиглүүлэв. <span class="math inline">\(\operatorname{tg}\alpha=\frac34\)</span> гэж мэдэгдэж байна. Цацраг параболд хүрээд түүнээс ойв. Ойсон цацрагийг агуулсан шулууны тэгшитгэлийг зохио. <a href="./ans-4.html#h4-3-132" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-133"><strong>4.3.133.</strong></span> <span class="math inline">\(y^2=4x\)</span> парабол өгөгдөв. <span class="math inline">\(\left(\frac52;1\right)\)</span> цэгийг дайруулан энэ цэгээр таллан хуваагдах хөвч тат. Энэ хөвчийн тэгшитгэлийг зохио. <a href="./ans-4.html#h4-3-133" class="ans-btn">Хариу</a></p>
 <p><span id="p4-3-134"><strong>4.3.134.</strong></span> Параболын фокус ба директрисийн дурын цэгээс параболд татсан хоёр шүргэгчийн шүргэлтийн цэгүүд нэг шулуун дээр оршихыг харуул.</p>
-<p><span id="p4-3-135"><strong>4.3.135.</strong></span> <span class="math inline">\(y^2=4x\)</span> параболын тэгш хэмийн тэнхлэгийг <span class="math inline">\(90^\circ\)</span> эргүүлбэл параболын тэгшитгэл ямар болох вэ? <span class="math inline">\(180^\circ\)</span>? <span class="math inline">\(-90^\circ\)</span>?</p>
-<p><span id="p4-3-136"><strong>4.3.136.</strong></span> Директрис нь <span class="math inline">\(2y+7=0\)</span> тэгшитгэлтэй, орой нь <span class="math inline">\((0;0)\)</span> цэгт байрлах параболын тэгшитгэл ямар вэ?</p>
-<p><span id="p4-3-137"><strong>4.3.137.</strong></span> Параметрт хэлбэрээр өгөгдсөн <span class="math inline">\(\begin{cases}x=\dfrac{2}{t^2},\\ y=\dfrac3t\end{cases}\)</span> муруйн фокус ба директрисийг ол.</p>
+<p><span id="p4-3-135"><strong>4.3.135.</strong></span> <span class="math inline">\(y^2=4x\)</span> параболын тэгш хэмийн тэнхлэгийг <span class="math inline">\(90^\circ\)</span> эргүүлбэл параболын тэгшитгэл ямар болох вэ? <span class="math inline">\(180^\circ\)</span>? <span class="math inline">\(-90^\circ\)</span>? <a href="./ans-4.html#h4-3-135" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-136"><strong>4.3.136.</strong></span> Директрис нь <span class="math inline">\(2y+7=0\)</span> тэгшитгэлтэй, орой нь <span class="math inline">\((0;0)\)</span> цэгт байрлах параболын тэгшитгэл ямар вэ? <a href="./ans-4.html#h4-3-136" class="ans-btn">Хариу</a></p>
+<p><span id="p4-3-137"><strong>4.3.137.</strong></span> Параметрт хэлбэрээр өгөгдсөн <span class="math inline">\(\begin{cases}x=\dfrac{2}{t^2},\\ y=\dfrac3t\end{cases}\)</span> муруйн фокус ба директрисийг ол. <a href="./ans-4.html#h4-3-137" class="ans-btn">Хариу</a></p>
 <p><span id="p4-3-138"><strong>4.3.138.</strong></span> <span class="math inline">\(\begin{cases}x^2+y=4,\\ x+y^2=9\end{cases}\)</span> тэгшитгэлийн системийг график аргаар бод.</p>
-<p><span id="p4-3-139"><strong>4.3.139.</strong></span> <span class="math inline">\(x^2=8y\)</span> параболын фокусыг дайрсан, тэгш хэмийн тэнхлэгт нь перпендикуляр хөвчийн урт хэдтэй тэнцүү вэ?</p>
+<p><span id="p4-3-139"><strong>4.3.139.</strong></span> <span class="math inline">\(x^2=8y\)</span> параболын фокусыг дайрсан, тэгш хэмийн тэнхлэгт нь перпендикуляр хөвчийн урт хэдтэй тэнцүү вэ? <a href="./ans-4.html#h4-3-139" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1913,7 +1918,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1929,13 +1934,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1948,9 +1953,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1962,12 +1981,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1977,7 +1997,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1987,8 +2007,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1996,6 +2021,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

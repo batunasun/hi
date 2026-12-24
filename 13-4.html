@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1351,8 +1356,8 @@ U(x,y)=\int_1^x\frac yx\,dx+\int_0^y(3y^2+\ln1)\,dy,
 \]</span> эндээс <span class="math inline">\(U(x,y)=y\ln x+y^3\)</span>. Иймд <span class="math inline">\(y\ln x+y^3=C\)</span> — тэгшитгэлийн ерөнхий интеграл.</p>
 </div>
 <p><em>Тэгшитгэлийг бод:</em></p>
-<p><span id="p13-4-3"><strong>13.4.3.</strong></span> <span class="math inline">\((2x-y)\,dx-x\,dy=0\)</span>.</p>
-<p><span id="p13-4-4"><strong>13.4.4.</strong></span> <span class="math inline">\(e^{-y}\,dx+(2-xe^{-y})\,dy=0\)</span>.</p>
+<p><span id="p13-4-3"><strong>13.4.3.</strong></span> <span class="math inline">\((2x-y)\,dx-x\,dy=0\)</span>. <a href="./ans-13.html#h13-4-3" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-4"><strong>13.4.4.</strong></span> <span class="math inline">\(e^{-y}\,dx+(2-xe^{-y})\,dy=0\)</span>. <a href="./ans-13.html#h13-4-4" class="ans-btn">Хариу</a></p>
 <div id="p13-4-5" class="book-example">
 <p><strong>13.4.5.</strong> Интегралчлагч үржигдэхүүнийг олж, <span class="math inline">\((e^y+\sin x)\,dx+\cos x\,dy=0\)</span> тэгшитгэлийг бод.</p>
 <p><strong>Бодолт.</strong> Энд <span class="math inline">\(\dfrac{\partial P}{\partial y}=e^y\)</span>, <span class="math inline">\(\dfrac{\partial Q}{\partial x}=-\sin x\)</span>, өөрөөр хэлбэл <span class="math inline">\(\dfrac{\partial P}{\partial y}\ne\dfrac{\partial Q}{\partial x}\)</span>, иймд тэгшитгэл бүтэн дифференциалт тэгшитгэл биш. <span class="math display">\[
@@ -1369,27 +1374,27 @@ t(y)=e^{\int(-1)\,dy}=e^{-y}.
 <p>в) <span class="math inline">\(\dfrac{\partial U}{\partial y}=e^{-y}\cos x+\varphi'(y)\)</span>, эндээс <span class="math inline">\(e^{-y}\cos x+\varphi'(y)=e^{-y}\cos x\)</span>, өөрөөр хэлбэл <span class="math inline">\(\varphi'(y)=0\)</span>, <span class="math inline">\(\varphi(y)=C_1\)</span>;</p>
 <p>г) <span class="math inline">\(U(x,y)=x-e^{-y}\cos x+C_1\)</span>. Ийнхүү <span class="math inline">\(x-e^{-y}\cos x=C\)</span> — тэгшитгэлийн ерөнхий интеграл.</p>
 </div>
-<p><span id="p13-4-6"><strong>13.4.6.</strong></span> Интегралчлагч үржигдэхүүнийг олж, <span class="math inline">\((x^2-\sin^2y)\,dx+x\sin2y\,dy=0\)</span> тэгшитгэлийг бод.</p>
+<p><span id="p13-4-6"><strong>13.4.6.</strong></span> Интегралчлагч үржигдэхүүнийг олж, <span class="math inline">\((x^2-\sin^2y)\,dx+x\sin2y\,dy=0\)</span> тэгшитгэлийг бод. <a href="./ans-13.html#h13-4-6" class="ans-btn">Хариу</a></p>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-13.html#ans-13-4">Хариу →</a></p>
 </div>
 <p><em>Тэгшитгэлийг бод:</em></p>
-<p><span id="p13-4-7"><strong>13.4.7.</strong></span> <span class="math inline">\((3x-5x^2y^2)\,dx+\left(3y^2-\dfrac{10}3x^3y\right)dy=0\)</span>.</p>
-<p><span id="p13-4-8"><strong>13.4.8.</strong></span> <span class="math inline">\((x\cos2y-3)\,dx-x^2\sin2y\,dy=0\)</span>.</p>
-<p><span id="p13-4-9"><strong>13.4.9.</strong></span> <span class="math inline">\((2x+ye^{xy})\,dx+(1+xe^{xy})\,dy=0\)</span>, <span class="math inline">\(y(0)=1\)</span>.</p>
-<p><span id="p13-4-10"><strong>13.4.10.</strong></span> <span class="math inline">\(\left(\dfrac x{\sqrt{x^2+y^2}}+y\right)dx+\left(x+\dfrac y{\sqrt{x^2+y^2}}\right)dy=0\)</span>, <span class="math inline">\(y(\sqrt2)=\sqrt2\)</span>.</p>
-<p><span id="p13-4-11"><strong>13.4.11.</strong></span> <span class="math inline">\((x^2+2xy+1)\,dx+(x^2+y^2-1)\,dy=0\)</span>.</p>
-<p><span id="p13-4-12"><strong>13.4.12.</strong></span> <span class="math inline">\(\sin(x+y)\,dx+x\cos(x+y)\,(dx+dy)=0\)</span>.</p>
-<p><span id="p13-4-13"><strong>13.4.13.</strong></span> <span class="math inline">\((3x^2+3x^2\ln y)\,dx-\left(2y-\dfrac{x^3}y\right)dy=0\)</span>.</p>
-<p><span id="p13-4-14"><strong>13.4.14.</strong></span> <span class="math inline">\(3x^2y+\sin x=(\cos y-x^3)y'\)</span>.</p>
-<p><span id="p13-4-15"><strong>13.4.15.</strong></span> <span class="math inline">\((3x^2+y^2+y)\,dx+(2xy+x+e^y)\,dy=0\)</span>, <span class="math inline">\(y(0)=0\)</span>.</p>
-<p><span id="p13-4-16"><strong>13.4.16.</strong></span> <span class="math inline">\((x^2+2xy)\,dx+(x^2-y^2)\,dy=0\)</span>, <span class="math inline">\(y(1)=-1\)</span>.</p>
-<p><span id="p13-4-17"><strong>13.4.17.</strong></span> <span class="math inline">\(\dfrac{(x-y)\,dx+(x+y)\,dy}{x^2+y^2}=0\)</span>.</p>
-<p><span id="p13-4-18"><strong>13.4.18.</strong></span> <span class="math inline">\(\left(2x-1-\dfrac y{x^2}\right)dx-\left(2y-\dfrac1x\right)dy=0\)</span>.</p>
-<p><span id="p13-4-19"><strong>13.4.19.</strong></span> <span class="math inline">\(\left(2x+e^{\frac xy}\right)dx+\left(1-\dfrac xy\right)e^{\frac xy}\,dy=0\)</span>.</p>
-<p><span id="p13-4-20"><strong>13.4.20.</strong></span> <span class="math inline">\(\left(\dfrac1y\sin\dfrac xy-\dfrac y{x^2}\cos\dfrac yx+1\right)dx+\left(\dfrac1x\cos\dfrac yx-\dfrac x{y^2}\sin\dfrac xy+\dfrac1{y^2}\right)dy=0\)</span>.</p>
+<p><span id="p13-4-7"><strong>13.4.7.</strong></span> <span class="math inline">\((3x-5x^2y^2)\,dx+\left(3y^2-\dfrac{10}3x^3y\right)dy=0\)</span>. <a href="./ans-13.html#h13-4-7" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-8"><strong>13.4.8.</strong></span> <span class="math inline">\((x\cos2y-3)\,dx-x^2\sin2y\,dy=0\)</span>. <a href="./ans-13.html#h13-4-8" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-9"><strong>13.4.9.</strong></span> <span class="math inline">\((2x+ye^{xy})\,dx+(1+xe^{xy})\,dy=0\)</span>, <span class="math inline">\(y(0)=1\)</span>. <a href="./ans-13.html#h13-4-9" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-10"><strong>13.4.10.</strong></span> <span class="math inline">\(\left(\dfrac x{\sqrt{x^2+y^2}}+y\right)dx+\left(x+\dfrac y{\sqrt{x^2+y^2}}\right)dy=0\)</span>, <span class="math inline">\(y(\sqrt2)=\sqrt2\)</span>. <a href="./ans-13.html#h13-4-10" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-11"><strong>13.4.11.</strong></span> <span class="math inline">\((x^2+2xy+1)\,dx+(x^2+y^2-1)\,dy=0\)</span>. <a href="./ans-13.html#h13-4-11" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-12"><strong>13.4.12.</strong></span> <span class="math inline">\(\sin(x+y)\,dx+x\cos(x+y)\,(dx+dy)=0\)</span>. <a href="./ans-13.html#h13-4-12" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-13"><strong>13.4.13.</strong></span> <span class="math inline">\((3x^2+3x^2\ln y)\,dx-\left(2y-\dfrac{x^3}y\right)dy=0\)</span>. <a href="./ans-13.html#h13-4-13" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-14"><strong>13.4.14.</strong></span> <span class="math inline">\(3x^2y+\sin x=(\cos y-x^3)y'\)</span>. <a href="./ans-13.html#h13-4-14" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-15"><strong>13.4.15.</strong></span> <span class="math inline">\((3x^2+y^2+y)\,dx+(2xy+x+e^y)\,dy=0\)</span>, <span class="math inline">\(y(0)=0\)</span>. <a href="./ans-13.html#h13-4-15" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-16"><strong>13.4.16.</strong></span> <span class="math inline">\((x^2+2xy)\,dx+(x^2-y^2)\,dy=0\)</span>, <span class="math inline">\(y(1)=-1\)</span>. <a href="./ans-13.html#h13-4-16" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-17"><strong>13.4.17.</strong></span> <span class="math inline">\(\dfrac{(x-y)\,dx+(x+y)\,dy}{x^2+y^2}=0\)</span>. <a href="./ans-13.html#h13-4-17" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-18"><strong>13.4.18.</strong></span> <span class="math inline">\(\left(2x-1-\dfrac y{x^2}\right)dx-\left(2y-\dfrac1x\right)dy=0\)</span>. <a href="./ans-13.html#h13-4-18" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-19"><strong>13.4.19.</strong></span> <span class="math inline">\(\left(2x+e^{\frac xy}\right)dx+\left(1-\dfrac xy\right)e^{\frac xy}\,dy=0\)</span>. <a href="./ans-13.html#h13-4-19" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-20"><strong>13.4.20.</strong></span> <span class="math inline">\(\left(\dfrac1y\sin\dfrac xy-\dfrac y{x^2}\cos\dfrac yx+1\right)dx+\left(\dfrac1x\cos\dfrac yx-\dfrac x{y^2}\sin\dfrac xy+\dfrac1{y^2}\right)dy=0\)</span>. <a href="./ans-13.html#h13-4-20" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1397,14 +1402,14 @@ t(y)=e^{\int(-1)\,dy}=e^{-y}.
 <p><a href="./ans-13.html#ans-13-4">Хариу →</a></p>
 </div>
 <p><em>Тэгшитгэлийг бод:</em></p>
-<p><span id="p13-4-21"><strong>13.4.21.</strong></span> <span class="math inline">\(\left(\sin y+y\sin x+\dfrac1x\right)dx+\left(x\cos y-\cos x+\dfrac1y\right)dy=0\)</span>.</p>
-<p><span id="p13-4-22"><strong>13.4.22.</strong></span> <span class="math inline">\(xe^{y^2}\,dx+(x^2ye^{y^2}+\operatorname{tg}^2y)\,dy=0\)</span>.</p>
-<p><span id="p13-4-23"><strong>13.4.23.</strong></span> <span class="math inline">\((x\operatorname{ch} y+\operatorname{sh} x)\,dy+(y\operatorname{ch} x+\operatorname{sh} y)\,dx=0\)</span>.</p>
+<p><span id="p13-4-21"><strong>13.4.21.</strong></span> <span class="math inline">\(\left(\sin y+y\sin x+\dfrac1x\right)dx+\left(x\cos y-\cos x+\dfrac1y\right)dy=0\)</span>. <a href="./ans-13.html#h13-4-21" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-22"><strong>13.4.22.</strong></span> <span class="math inline">\(xe^{y^2}\,dx+(x^2ye^{y^2}+\operatorname{tg}^2y)\,dy=0\)</span>. <a href="./ans-13.html#h13-4-22" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-23"><strong>13.4.23.</strong></span> <span class="math inline">\((x\operatorname{ch} y+\operatorname{sh} x)\,dy+(y\operatorname{ch} x+\operatorname{sh} y)\,dx=0\)</span>. <a href="./ans-13.html#h13-4-23" class="ans-btn">Хариу</a></p>
 <p><em><span class="math inline">\(t=t(x)\)</span> эсвэл <span class="math inline">\(t=t(y)\)</span> хэлбэрийн интегралчлагч үржигдэхүүнтэй тэгшитгэлийг бод:</em></p>
-<p><span id="p13-4-24"><strong>13.4.24.</strong></span> <span class="math inline">\(y^2\,dx+xy\,dy-dy=0\)</span>.</p>
-<p><span id="p13-4-25"><strong>13.4.25.</strong></span> <span class="math inline">\((1+3x^2\sin y)\,dx-x\operatorname{ctg} y\,dy=0\)</span>.</p>
-<p><span id="p13-4-26"><strong>13.4.26.</strong></span> <span class="math inline">\(P(x,y)\,dx+Q(x,y)\,dy=0\)</span> тэгшитгэл <span class="math inline">\(t=f(x+y)\)</span> хэлбэрийн интегралчлагч үржигдэхүүнтэй байх нөхцөлийг ол.</p>
-<p><span id="p13-4-27"><strong>13.4.27.</strong></span> Дифференциал тэгшитгэлийн ерөнхий интегралыг ол: <strong>а)</strong> <span class="math inline">\(x\,dx+y\,dy=0\)</span>; <strong>б)</strong> <span class="math inline">\(x\,dy+y\,dx=0\)</span>.</p>
+<p><span id="p13-4-24"><strong>13.4.24.</strong></span> <span class="math inline">\(y^2\,dx+xy\,dy-dy=0\)</span>. <a href="./ans-13.html#h13-4-24" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-25"><strong>13.4.25.</strong></span> <span class="math inline">\((1+3x^2\sin y)\,dx-x\operatorname{ctg} y\,dy=0\)</span>. <a href="./ans-13.html#h13-4-25" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-26"><strong>13.4.26.</strong></span> <span class="math inline">\(P(x,y)\,dx+Q(x,y)\,dy=0\)</span> тэгшитгэл <span class="math inline">\(t=f(x+y)\)</span> хэлбэрийн интегралчлагч үржигдэхүүнтэй байх нөхцөлийг ол. <a href="./ans-13.html#h13-4-26" class="ans-btn">Хариу</a></p>
+<p><span id="p13-4-27"><strong>13.4.27.</strong></span> Дифференциал тэгшитгэлийн ерөнхий интегралыг ол: <strong>а)</strong> <span class="math inline">\(x\,dx+y\,dy=0\)</span>; <strong>б)</strong> <span class="math inline">\(x\,dy+y\,dx=0\)</span>. <a href="./ans-13.html#h13-4-27" class="ans-btn">Хариу</a></p>
 <p><span id="p13-4-28"><strong>13.4.28.</strong></span> Дифференциал тэгшитгэлийн төрлийг тодорхойл: <strong>а)</strong> <span class="math inline">\((1-x^2)y'+xy-3=0\)</span>; <strong>б)</strong> <span class="math inline">\((y+xy^2)\,dx-x\,dy=0\)</span>; <strong>в)</strong> <span class="math inline">\((x+y-1)\,dx+(x+e^y)\,dy=0\)</span>;<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> <strong>г)</strong> <span class="math inline">\(3y'-2y=\dfrac{x^3}{y^2}\)</span>; <strong>д)</strong> <span class="math inline">\(y=xy'+y'\ln y\)</span>; <strong>е)</strong> <span class="math inline">\(2x^2\,dx-(x^2+y^2)\,dy=0\)</span>; <strong>ж)</strong> <span class="math inline">\(y'(x^2-4)=3\)</span>; <strong>з)</strong> <span class="math inline">\(2x+3x^2y+(x^3-3y^2)y'=0\)</span>; <strong>и)</strong> <span class="math inline">\(x\,dx+(x+y)\,dy=0\)</span>; <strong>к)</strong> <span class="math inline">\(y(x-y)\,dx=x^2\,dy\)</span>; <strong>л)</strong> <span class="math inline">\(y^2\,dx-(2xy+3)\,dy=0\)</span>; <strong>м)</strong> <span class="math inline">\(\sqrt{17-4x-2x^2}\,dy-dx=0\)</span>; <strong>н)</strong> <span class="math inline">\(y'=\dfrac{2xy}{x^2-y^2}\)</span>; <strong>о)</strong> <span class="math inline">\((x^3+y)x'+x-y=0\)</span>; <strong>п)</strong> <span class="math inline">\(y'-2\sqrt y\ln x=0\)</span>; <strong>р)</strong> <span class="math inline">\(x(y'-y)=e^x\)</span>; <strong>с)</strong> <span class="math inline">\(xy'-3y+x^4y^2=0\)</span>; <strong>т)</strong> <span class="math inline">\(xy'=2(y-\sqrt{xy})\)</span>; <strong>у)</strong> <span class="math inline">\(y'=7^{x-y}\)</span>; <strong>ф)</strong> <span class="math inline">\((y^2+2y+x^2)y'+2x=0\)</span>; <strong>х)</strong> <span class="math inline">\(\dfrac{dy}{dx}=\dfrac yx+x\)</span>; <strong>ц)</strong> <span class="math inline">\(y'=\dfrac yx-1\)</span>; <strong>ч)</strong> <span class="math inline">\(y'\operatorname{tg} y=y\)</span>; <strong>ш)</strong> <span class="math inline">\(\dfrac{2x}{y^3}\,dx+\dfrac{y^2-3x^2}{y^4}\,dy=0\)</span>; <strong>э)</strong> <span class="math inline">\((x+y-2)\,dx+(x-y+4)\,dy=0\)</span>; <strong>ю)</strong> <span class="math inline">\(x\,dy-y\,dx-\sqrt{x^2+y^2}\,dx=0\)</span>; <strong>я)</strong> <span class="math inline">\(dx=(\sin y+3\cos y+3x)\,dy\)</span>.</p>
 
 
@@ -1435,7 +1440,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1451,13 +1456,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1470,9 +1475,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1484,12 +1503,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1499,7 +1519,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1509,8 +1529,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1518,6 +1543,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

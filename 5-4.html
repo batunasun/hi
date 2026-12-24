@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1343,7 +1348,7 @@ x_N=\frac{x_{M_1}+x_{M_2}}{2},\quad y_N=\frac{y_{M_1}+y_{M_2}}{2},\quad z_N=\fra
 \]</span></p>
 <p><span class="math inline">\(x_{M_2}=5\)</span>, <span class="math inline">\(y_{M_2}=0\)</span>, <span class="math inline">\(z_{M_2}=7\)</span>, өөрөөр хэлбэл <span class="math inline">\(M_2\)</span> цэг <span class="math inline">\((5;0;7)\)</span> координаттай.</p>
 </div>
-<p><span id="p5-4-2"><strong>5.4.2.</strong></span> <span class="math inline">\(M(2;8;0)\)</span> цэгтэй <span class="math inline">\(\dfrac{x-1}{-3}=\dfrac{y+3}{1}=\dfrac{z-3}{-1}\)</span> шулууны хувьд тэгш хэмтэй цэгийн координатыг ол.</p>
+<p><span id="p5-4-2"><strong>5.4.2.</strong></span> <span class="math inline">\(M(2;8;0)\)</span> цэгтэй <span class="math inline">\(\dfrac{x-1}{-3}=\dfrac{y+3}{1}=\dfrac{z-3}{-1}\)</span> шулууны хувьд тэгш хэмтэй цэгийн координатыг ол. <a href="./ans-5.html#h5-4-2" class="ans-btn">Хариу</a></p>
 <div id="p5-4-3" class="book-example">
 <p><strong>5.4.3.</strong> <span class="math inline">\(M(2;-3;0)\)</span> цэг ба <span class="math inline">\(\begin{cases}2x+y-6z+3=0,\\ x-y+2z-6=0\end{cases}\)</span> шулууныг дайрсан хавтгайн тэгшитгэлийг зохио.</p>
 <p><strong>Бодолт.</strong> Энэ бодлогыг бодох нэг аргыг бид өмнө үзүүлсэн (<a href="./5-2.html#p5-2-12">5.2.12</a>-ыг үз). Бодолтын өөр аргыг авч үзье.</p>
@@ -1355,8 +1360,8 @@ x_N=\frac{x_{M_1}+x_{M_2}}{2},\quad y_N=\frac{y_{M_1}+y_{M_2}}{2},\quad z_N=\fra
 \]</span></p>
 <p>өөрөөр хэлбэл <span class="math inline">\(6x-3y+2z-21=0\)</span>.</p>
 </div>
-<p><span id="p5-4-4"><strong>5.4.4.</strong></span> <span class="math inline">\(\begin{cases}x-3y+5=0,\\ 2x+y+z-2=0\end{cases}\)</span> шулуун ба <span class="math inline">\(M(0;1;2)\)</span> цэгийг дайрсан хавтгайн тэгшитгэлийг зохио.</p>
-<p><span id="p5-4-5"><strong>5.4.5.</strong></span> <span class="math inline">\(M(4;-3;6)\)</span> цэгийг дайрсан, <span class="math inline">\(\dfrac{x-3}{2}=\dfrac{y-1}{1}=\dfrac{z+5}{-2}\)</span> шулуунд перпендикуляр хавтгайн тэгшитгэлийг зохио.</p>
+<p><span id="p5-4-4"><strong>5.4.4.</strong></span> <span class="math inline">\(\begin{cases}x-3y+5=0,\\ 2x+y+z-2=0\end{cases}\)</span> шулуун ба <span class="math inline">\(M(0;1;2)\)</span> цэгийг дайрсан хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-4-4" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-5"><strong>5.4.5.</strong></span> <span class="math inline">\(M(4;-3;6)\)</span> цэгийг дайрсан, <span class="math inline">\(\dfrac{x-3}{2}=\dfrac{y-1}{1}=\dfrac{z+5}{-2}\)</span> шулуунд перпендикуляр хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-4-5" class="ans-btn">Хариу</a></p>
 <div id="p5-4-6" class="book-example">
 <p><strong>5.4.6.</strong> <span class="math inline">\(\dfrac{x-3}{1}=\dfrac{y-6}{1}=\dfrac{z+7}{-2}\)</span> шулуун ба <span class="math inline">\(4x-2y-2z-3=0\)</span> хавтгайн хоорондох өнцгийн хэмжээг ол.</p>
 <p><strong>Бодолт.</strong> <a href="#e5-4-1">(4.1)</a> томьёог хэрэглэвэл <span class="math display">\[
@@ -1364,7 +1369,7 @@ x_N=\frac{x_{M_1}+x_{M_2}}{2},\quad y_N=\frac{y_{M_1}+y_{M_2}}{2},\quad z_N=\fra
 \]</span></p>
 <p>Иймд <span class="math inline">\(\varphi=\frac\pi6\)</span>.</p>
 </div>
-<p><span id="p5-4-7"><strong>5.4.7.</strong></span> <span class="math inline">\(\begin{cases}x-y+z=0,\\ 2x+y-z-3=0\end{cases}\)</span> шулуун ба <span class="math inline">\(2x+y+2z-5=0\)</span> хавтгайн хоорондох хурц өнцгийн хэмжээг ол.</p>
+<p><span id="p5-4-7"><strong>5.4.7.</strong></span> <span class="math inline">\(\begin{cases}x-y+z=0,\\ 2x+y-z-3=0\end{cases}\)</span> шулуун ба <span class="math inline">\(2x+y+2z-5=0\)</span> хавтгайн хоорондох хурц өнцгийн хэмжээг ол. <a href="./ans-5.html#h5-4-7" class="ans-btn">Хариу</a></p>
 <div id="p5-4-8" class="book-example">
 <p><strong>5.4.8.</strong> Шулуун ба хавтгайн харилцан байршлыг тогтоо: <strong>1)</strong> <span class="math inline">\(\begin{cases}x=2-4t,\\ y=t,\\ z=-3+2t\end{cases}\)</span> ба <span class="math inline">\(5x-6y+2z-10=0\)</span>; <strong>2)</strong> <span class="math inline">\(\dfrac{x+1}{3}=\dfrac{y-2}{-1}=\dfrac{z+4}{2}\)</span> ба <span class="math inline">\(3x+y-4z-15=0\)</span>.</p>
 <p><strong>Бодолт.</strong> 1) <span class="math inline">\(\bar s=(-4;1;2)\)</span>, <span class="math inline">\(\bar n=(5;-6;2)\)</span>. Шулууны <span class="math inline">\(\bar s\)</span> чиглүүлэгч вектор ба хавтгайн <span class="math inline">\(\bar n\)</span> нормал векторын координат пропорционал биш нь харагдаж байна: шулуун хавтгайд перпендикуляр биш (<a href="#e5-4-3">(4.3)</a>-ыг үз). <span class="math inline">\(Am+Bn+Cp\)</span> илэрхийллийн утгыг олъё: <span class="math display">\[
@@ -1378,45 +1383,45 @@ Ax_0+By_0+Cz_0+D=3\cdot(-1)+1\cdot2-4\cdot(-4)-15=0.
 </ol>
 <p><a href="#e5-4-5">(4.5)</a> нөхцөл биелж байгаа тул шулуун <em>хавтгайд оршино</em>.</p>
 </div>
-<p><span id="p5-4-9"><strong>5.4.9.</strong></span> <span class="math inline">\(L\)</span> шулуун ба <span class="math inline">\(Q\)</span> хавтгайн харилцан байршлыг тогтоо: <strong>1)</strong> <span class="math inline">\(\begin{cases}x-y+4z-6=0,\\ 2x+y-z+3=0\end{cases}\)</span> <span class="math inline">\((L)\)</span> ба <span class="math inline">\(3x-y+6z-12=0\)</span> <span class="math inline">\((Q)\)</span>; <strong>2)</strong> <span class="math inline">\(\dfrac x2=\dfrac{y+13}{17}=\dfrac{z+7}{13}\)</span> <span class="math inline">\((L)\)</span> ба <span class="math inline">\(5x-z=4\)</span> <span class="math inline">\((Q)\)</span>.</p>
+<p><span id="p5-4-9"><strong>5.4.9.</strong></span> <span class="math inline">\(L\)</span> шулуун ба <span class="math inline">\(Q\)</span> хавтгайн харилцан байршлыг тогтоо: <strong>1)</strong> <span class="math inline">\(\begin{cases}x-y+4z-6=0,\\ 2x+y-z+3=0\end{cases}\)</span> <span class="math inline">\((L)\)</span> ба <span class="math inline">\(3x-y+6z-12=0\)</span> <span class="math inline">\((Q)\)</span>; <strong>2)</strong> <span class="math inline">\(\dfrac x2=\dfrac{y+13}{17}=\dfrac{z+7}{13}\)</span> <span class="math inline">\((L)\)</span> ба <span class="math inline">\(5x-z=4\)</span> <span class="math inline">\((Q)\)</span>. <a href="./ans-5.html#h5-4-9" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-5.html#ans-5-4">Хариу →</a></p>
 </div>
-<p><span id="p5-4-10"><strong>5.4.10.</strong></span> <span class="math inline">\(\dfrac{x-0{,}5}{-2}=\dfrac{y+3}{1}=\dfrac{z+2{,}5}{3}\)</span> шулууныг дайрсан, <span class="math inline">\(3x+4y-5z-6=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг бич.</p>
-<p><span id="p5-4-11"><strong>5.4.11.</strong></span> <span class="math inline">\(\dfrac{x+1}{-2}=\dfrac{y-1}{3}=\dfrac{z+2}{-1}\)</span> ба <span class="math inline">\(\dfrac{x-2}{-2}=\dfrac{y+3}{3}=\dfrac{z}{-1}\)</span> параллель шулуунуудыг дайрсан хавтгайн тэгшитгэлийг бич.</p>
-<p><span id="p5-4-12"><strong>5.4.12.</strong></span> <span class="math inline">\(\dfrac{x-1}{2}=\dfrac{y+2}{1}=\dfrac{z-2}{1}\)</span> шулуун <span class="math inline">\(3x-y+2z+5=0\)</span> хавтгайтай огтлолцох цэгийн координатыг ол.</p>
-<p><span id="p5-4-13"><strong>5.4.13.</strong></span> <span class="math inline">\(M(2;2;-2)\)</span> цэгийн <span class="math inline">\(3x-y+z-13=0\)</span> хавтгай дээрх проекцын координатыг ол.</p>
-<p><span id="p5-4-14"><strong>5.4.14.</strong></span> <span class="math inline">\(M(-3;0;2)\)</span> цэгийн <span class="math inline">\(\begin{cases}x=5-t,\\ y=2t,\\ z=3t\end{cases}\)</span> шулуун дээрх проекцын координатыг ол.</p>
-<p><span id="p5-4-15"><strong>5.4.15.</strong></span> <span class="math inline">\(m\)</span>-ийн ямар утганд <span class="math inline">\(\dfrac{x+10}{m}=\dfrac{y-7}{2}=\dfrac{z+2}{-6}\)</span> шулуун <span class="math inline">\(5x-3y+4z-1=0\)</span> хавтгайтай параллель байх вэ?</p>
-<p><span id="p5-4-16"><strong>5.4.16.</strong></span> <span class="math inline">\(C\)</span> ба <span class="math inline">\(D\)</span>-ийн ямар утганд <span class="math inline">\(\dfrac{x-3}{2}=\dfrac{y-3}{-3}=\dfrac z7\)</span> шулуун <span class="math inline">\(2x-y+Cz+D=0\)</span> хавтгайд орших вэ?</p>
-<p><span id="p5-4-17"><strong>5.4.17.</strong></span> <span class="math inline">\(M(1;1;6)\)</span> цэгээс <span class="math inline">\(\begin{cases}x=-1+3t,\\ y=2t,\\ z=t\end{cases}\)</span> шулуунд буулгасан перпендикулярын тэгшитгэлийг бич.</p>
-<p><span id="p5-4-18"><strong>5.4.18.</strong></span> <span class="math inline">\(\begin{cases}x+2y-z+2=0,\\ 3x-y+z-5=0\end{cases}\)</span> шулууныг дайрсан, <span class="math inline">\(\begin{cases}x=1-t,\\ y=-2+2t,\\ z=1+2t\end{cases}\)</span> шулуунтай параллель хавтгайн тэгшитгэлийг зохио.</p>
-<p><span id="p5-4-19"><strong>5.4.19.</strong></span> <span class="math inline">\(M(3;5;5)\)</span> цэгээс <span class="math inline">\(\dfrac{x-1}{-2}=\dfrac y4=\dfrac z1\)</span> шулуун хүртэлх зайг ол.</p>
-<p><span id="p5-4-20"><strong>5.4.20.</strong></span> <span class="math inline">\(L\)</span> шулуун <span class="math inline">\(M(3;-4;0)\)</span> цэг ба <span class="math inline">\(\dfrac x2=\dfrac{y-1}{-3}=\dfrac{z+1}{1}\)</span> шулууны <span class="math inline">\(x+y-z+2=0\)</span> хавтгайтай огтлолцох цэгийг дайрна. <span class="math inline">\(L\)</span> шулууны <span class="math inline">\(2x+y+2z-5=0\)</span> хавтгайтай үүсгэх өнцгийн хэмжээг ол.</p>
-<p><span id="p5-4-21"><strong>5.4.21.</strong></span> <span class="math inline">\(Ox\)</span> тэнхлэгийг дайрсан, <span class="math inline">\(\sqrt2x+y-z+2=0\)</span> хавтгайтай <span class="math inline">\(\frac\pi4\)</span>-тэй тэнцүү өнцөг үүсгэх хавтгайн тэгшитгэлийг ол.</p>
-<p><span id="p5-4-22"><strong>5.4.22.</strong></span> <span class="math inline">\(\begin{cases}2x-y+z-3=0,\\ x+y-3z-1=0\end{cases}\)</span> шулууныг дайрсан, <span class="math inline">\(Oy\)</span> тэнхлэгээс 3-тай тэнцүү хэрчим таслах хавтгайн тэгшитгэлийг ол.</p>
-<p><span id="p5-4-23"><strong>5.4.23.</strong></span> Параллель шулуунуудын хоорондох <span class="math inline">\(d\)</span> зайг ол: <strong>1)</strong> <span class="math inline">\(\begin{cases}x+z=1,\\ y+2z=0\end{cases}\)</span> ба <span class="math inline">\(\begin{cases}x+z=1,\\ y+2z=1;\end{cases}\)</span> <strong>2)</strong> <span class="math inline">\(\dfrac x1=\dfrac{y-5}{-2}=\dfrac{z-1}{-3}\)</span> ба <span class="math inline">\(\dfrac{x-2}{4}=\dfrac{y+3}{-8}=\dfrac{z+1}{-12}\)</span>.</p>
-<p><span id="p5-4-24"><strong>5.4.24.</strong></span> <span class="math inline">\(\alpha\)</span> хавтгай <span class="math inline">\(M_1(-6;1;-5)\)</span>, <span class="math inline">\(M_2(7;-2;-1)\)</span>, <span class="math inline">\(M_3(10;-7;1)\)</span> цэгийг дайрна. <span class="math inline">\((3;-4;-6)\)</span> цэгтэй <span class="math inline">\(\alpha\)</span> хавтгайн хувьд тэгш хэмтэй цэгийг ол.</p>
-<p><span id="p5-4-25"><strong>5.4.25.</strong></span> <span class="math inline">\(\dfrac{x-9}{-6}=\dfrac y2=\dfrac{z-2}{1}\)</span> ба <span class="math inline">\(\dfrac{x+5}{3}=\dfrac{y+5}{2}=\dfrac{z-1}{-2}\)</span> шулууны хоорондох зайг ол.</p>
+<p><span id="p5-4-10"><strong>5.4.10.</strong></span> <span class="math inline">\(\dfrac{x-0{,}5}{-2}=\dfrac{y+3}{1}=\dfrac{z+2{,}5}{3}\)</span> шулууныг дайрсан, <span class="math inline">\(3x+4y-5z-6=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг бич. <a href="./ans-5.html#h5-4-10" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-11"><strong>5.4.11.</strong></span> <span class="math inline">\(\dfrac{x+1}{-2}=\dfrac{y-1}{3}=\dfrac{z+2}{-1}\)</span> ба <span class="math inline">\(\dfrac{x-2}{-2}=\dfrac{y+3}{3}=\dfrac{z}{-1}\)</span> параллель шулуунуудыг дайрсан хавтгайн тэгшитгэлийг бич. <a href="./ans-5.html#h5-4-11" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-12"><strong>5.4.12.</strong></span> <span class="math inline">\(\dfrac{x-1}{2}=\dfrac{y+2}{1}=\dfrac{z-2}{1}\)</span> шулуун <span class="math inline">\(3x-y+2z+5=0\)</span> хавтгайтай огтлолцох цэгийн координатыг ол. <a href="./ans-5.html#h5-4-12" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-13"><strong>5.4.13.</strong></span> <span class="math inline">\(M(2;2;-2)\)</span> цэгийн <span class="math inline">\(3x-y+z-13=0\)</span> хавтгай дээрх проекцын координатыг ол. <a href="./ans-5.html#h5-4-13" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-14"><strong>5.4.14.</strong></span> <span class="math inline">\(M(-3;0;2)\)</span> цэгийн <span class="math inline">\(\begin{cases}x=5-t,\\ y=2t,\\ z=3t\end{cases}\)</span> шулуун дээрх проекцын координатыг ол. <a href="./ans-5.html#h5-4-14" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-15"><strong>5.4.15.</strong></span> <span class="math inline">\(m\)</span>-ийн ямар утганд <span class="math inline">\(\dfrac{x+10}{m}=\dfrac{y-7}{2}=\dfrac{z+2}{-6}\)</span> шулуун <span class="math inline">\(5x-3y+4z-1=0\)</span> хавтгайтай параллель байх вэ? <a href="./ans-5.html#h5-4-15" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-16"><strong>5.4.16.</strong></span> <span class="math inline">\(C\)</span> ба <span class="math inline">\(D\)</span>-ийн ямар утганд <span class="math inline">\(\dfrac{x-3}{2}=\dfrac{y-3}{-3}=\dfrac z7\)</span> шулуун <span class="math inline">\(2x-y+Cz+D=0\)</span> хавтгайд орших вэ? <a href="./ans-5.html#h5-4-16" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-17"><strong>5.4.17.</strong></span> <span class="math inline">\(M(1;1;6)\)</span> цэгээс <span class="math inline">\(\begin{cases}x=-1+3t,\\ y=2t,\\ z=t\end{cases}\)</span> шулуунд буулгасан перпендикулярын тэгшитгэлийг бич. <a href="./ans-5.html#h5-4-17" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-18"><strong>5.4.18.</strong></span> <span class="math inline">\(\begin{cases}x+2y-z+2=0,\\ 3x-y+z-5=0\end{cases}\)</span> шулууныг дайрсан, <span class="math inline">\(\begin{cases}x=1-t,\\ y=-2+2t,\\ z=1+2t\end{cases}\)</span> шулуунтай параллель хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-4-18" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-19"><strong>5.4.19.</strong></span> <span class="math inline">\(M(3;5;5)\)</span> цэгээс <span class="math inline">\(\dfrac{x-1}{-2}=\dfrac y4=\dfrac z1\)</span> шулуун хүртэлх зайг ол. <a href="./ans-5.html#h5-4-19" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-20"><strong>5.4.20.</strong></span> <span class="math inline">\(L\)</span> шулуун <span class="math inline">\(M(3;-4;0)\)</span> цэг ба <span class="math inline">\(\dfrac x2=\dfrac{y-1}{-3}=\dfrac{z+1}{1}\)</span> шулууны <span class="math inline">\(x+y-z+2=0\)</span> хавтгайтай огтлолцох цэгийг дайрна. <span class="math inline">\(L\)</span> шулууны <span class="math inline">\(2x+y+2z-5=0\)</span> хавтгайтай үүсгэх өнцгийн хэмжээг ол. <a href="./ans-5.html#h5-4-20" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-21"><strong>5.4.21.</strong></span> <span class="math inline">\(Ox\)</span> тэнхлэгийг дайрсан, <span class="math inline">\(\sqrt2x+y-z+2=0\)</span> хавтгайтай <span class="math inline">\(\frac\pi4\)</span>-тэй тэнцүү өнцөг үүсгэх хавтгайн тэгшитгэлийг ол. <a href="./ans-5.html#h5-4-21" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-22"><strong>5.4.22.</strong></span> <span class="math inline">\(\begin{cases}2x-y+z-3=0,\\ x+y-3z-1=0\end{cases}\)</span> шулууныг дайрсан, <span class="math inline">\(Oy\)</span> тэнхлэгээс 3-тай тэнцүү хэрчим таслах хавтгайн тэгшитгэлийг ол. <a href="./ans-5.html#h5-4-22" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-23"><strong>5.4.23.</strong></span> Параллель шулуунуудын хоорондох <span class="math inline">\(d\)</span> зайг ол: <strong>1)</strong> <span class="math inline">\(\begin{cases}x+z=1,\\ y+2z=0\end{cases}\)</span> ба <span class="math inline">\(\begin{cases}x+z=1,\\ y+2z=1;\end{cases}\)</span> <strong>2)</strong> <span class="math inline">\(\dfrac x1=\dfrac{y-5}{-2}=\dfrac{z-1}{-3}\)</span> ба <span class="math inline">\(\dfrac{x-2}{4}=\dfrac{y+3}{-8}=\dfrac{z+1}{-12}\)</span>. <a href="./ans-5.html#h5-4-23" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-24"><strong>5.4.24.</strong></span> <span class="math inline">\(\alpha\)</span> хавтгай <span class="math inline">\(M_1(-6;1;-5)\)</span>, <span class="math inline">\(M_2(7;-2;-1)\)</span>, <span class="math inline">\(M_3(10;-7;1)\)</span> цэгийг дайрна. <span class="math inline">\((3;-4;-6)\)</span> цэгтэй <span class="math inline">\(\alpha\)</span> хавтгайн хувьд тэгш хэмтэй цэгийг ол. <a href="./ans-5.html#h5-4-24" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-25"><strong>5.4.25.</strong></span> <span class="math inline">\(\dfrac{x-9}{-6}=\dfrac y2=\dfrac{z-2}{1}\)</span> ба <span class="math inline">\(\dfrac{x+5}{3}=\dfrac{y+5}{2}=\dfrac{z-1}{-2}\)</span> шулууны хоорондох зайг ол. <a href="./ans-5.html#h5-4-25" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-5.html#ans-5-4">Хариу →</a></p>
 </div>
-<p><span id="p5-4-26"><strong>5.4.26.</strong></span> <span class="math inline">\(\dfrac x5=\dfrac{y+1}{-2}=\dfrac{z+1}{-3}\)</span> шулууны <span class="math inline">\(2x-3y+z-4=0\)</span> тэгшитгэлээр өгөгдсөн хавтгай дээрх проекцын тэгшитгэлийг ол.</p>
-<p><span id="p5-4-27"><strong>5.4.27.</strong></span> Өгөгдсөн цэгийг дайрсан, өгөгдсөн хоёр шулуунтай параллель хавтгайн тэгшитгэлийг бич.</p>
-<p><span id="p5-4-28"><strong>5.4.28.</strong></span> <span class="math inline">\(x-2y+4z-28=0\)</span> хавтгай дээр <span class="math inline">\(M_1(4;2;1)\)</span> ба <span class="math inline">\(M_2(-1;1;1)\)</span> цэг хүртэлх зайн нийлбэр нь хамгийн бага байх <span class="math inline">\(M_0\)</span> цэгийг ол.</p>
-<p><span id="p5-4-29"><strong>5.4.29.</strong></span> <span class="math inline">\(\begin{cases}x+5y+z=0,\\ x-z+4=0\end{cases}\)</span> хавтгайнуудын<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> огтлолцлын шугамыг дайрсан, <span class="math inline">\(x-4y-8z+12=0\)</span> хавтгайтай <span class="math inline">\(\varphi=\frac\pi4\)</span> өнцөг үүсгэх хавтгайн тэгшитгэлийг ол.</p>
+<p><span id="p5-4-26"><strong>5.4.26.</strong></span> <span class="math inline">\(\dfrac x5=\dfrac{y+1}{-2}=\dfrac{z+1}{-3}\)</span> шулууны <span class="math inline">\(2x-3y+z-4=0\)</span> тэгшитгэлээр өгөгдсөн хавтгай дээрх проекцын тэгшитгэлийг ол. <a href="./ans-5.html#h5-4-26" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-27"><strong>5.4.27.</strong></span> Өгөгдсөн цэгийг дайрсан, өгөгдсөн хоёр шулуунтай параллель хавтгайн тэгшитгэлийг бич. <a href="./ans-5.html#h5-4-27" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-28"><strong>5.4.28.</strong></span> <span class="math inline">\(x-2y+4z-28=0\)</span> хавтгай дээр <span class="math inline">\(M_1(4;2;1)\)</span> ба <span class="math inline">\(M_2(-1;1;1)\)</span> цэг хүртэлх зайн нийлбэр нь хамгийн бага байх <span class="math inline">\(M_0\)</span> цэгийг ол. <a href="./ans-5.html#h5-4-28" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-29"><strong>5.4.29.</strong></span> <span class="math inline">\(\begin{cases}x+5y+z=0,\\ x-z+4=0\end{cases}\)</span> хавтгайнуудын<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> огтлолцлын шугамыг дайрсан, <span class="math inline">\(x-4y-8z+12=0\)</span> хавтгайтай <span class="math inline">\(\varphi=\frac\pi4\)</span> өнцөг үүсгэх хавтгайн тэгшитгэлийг ол. <a href="./ans-5.html#h5-4-29" class="ans-btn">Хариу</a></p>
 <p><span id="p5-4-30"><strong>5.4.30*.</strong></span> <span class="math inline">\(\bar r=\bar r_1+\bar s_1t\)</span> ба <span class="math inline">\(\bar r=\bar r_2+\bar s_2t\)</span> шулууны хоорондох хамгийн богино зайг <span class="math inline">\(d=\dfrac{|(\bar r_2-\bar r_1)\bar s_1\bar s_2|}{|\bar s_1\times\bar s_2|}\)</span> томьёогоор бодож болохыг батал.</p>
-<p><span id="p5-4-31"><strong>5.4.31.</strong></span> <span class="math inline">\(\dfrac{x+2}{3}=\dfrac{y-6}{2}=\dfrac{z+1}{-3}\)</span> шулууныг дайруулан <span class="math inline">\(12x-y+10z-3=0\)</span> хавтгайтай параллель хавтгай татаж болох уу?</p>
-<p><span id="p5-4-32"><strong>5.4.32.</strong></span> <span class="math inline">\(O(0;0;0)\)</span> цэгийг дайрсан, <span class="math inline">\(x+y+z+1=0\)</span> хавтгайд перпендикуляр шулууны тэгшитгэл ямар вэ?</p>
-<p><span id="p5-4-33"><strong>5.4.33.</strong></span> <span class="math inline">\(\dfrac x1=\dfrac y2=\dfrac{z}{-7}\)</span> шулуун <span class="math inline">\(3x+2y+z=0\)</span> хавтгайд орших уу? <span class="math inline">\(3x+2y+z-1=0\)</span> хавтгайд уу?</p>
-<p><span id="p5-4-34"><strong>5.4.34.</strong></span> <span class="math inline">\(p\)</span> ба <span class="math inline">\(B\)</span>-гийн ямар утганд <span class="math inline">\(\dfrac{x-1}{3}=\dfrac{y+2}{-4}=\dfrac{z-3}{p}\)</span> шулуун <span class="math inline">\(6x+By-3z+1=0\)</span> хавтгайд перпендикуляр байх вэ?</p>
-<p><span id="p5-4-35"><strong>5.4.35.</strong></span> <span class="math inline">\(A\)</span>-гийн ямар утганд <span class="math inline">\(Ax-2y+4z+5=0\)</span> хавтгай <span class="math inline">\(\begin{cases}y-z=0,\\ x+y=0\end{cases}\)</span> шулуунтай параллель байх вэ?</p>
+<p><span id="p5-4-31"><strong>5.4.31.</strong></span> <span class="math inline">\(\dfrac{x+2}{3}=\dfrac{y-6}{2}=\dfrac{z+1}{-3}\)</span> шулууныг дайруулан <span class="math inline">\(12x-y+10z-3=0\)</span> хавтгайтай параллель хавтгай татаж болох уу? <a href="./ans-5.html#h5-4-31" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-32"><strong>5.4.32.</strong></span> <span class="math inline">\(O(0;0;0)\)</span> цэгийг дайрсан, <span class="math inline">\(x+y+z+1=0\)</span> хавтгайд перпендикуляр шулууны тэгшитгэл ямар вэ? <a href="./ans-5.html#h5-4-32" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-33"><strong>5.4.33.</strong></span> <span class="math inline">\(\dfrac x1=\dfrac y2=\dfrac{z}{-7}\)</span> шулуун <span class="math inline">\(3x+2y+z=0\)</span> хавтгайд орших уу? <span class="math inline">\(3x+2y+z-1=0\)</span> хавтгайд уу? <a href="./ans-5.html#h5-4-33" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-34"><strong>5.4.34.</strong></span> <span class="math inline">\(p\)</span> ба <span class="math inline">\(B\)</span>-гийн ямар утганд <span class="math inline">\(\dfrac{x-1}{3}=\dfrac{y+2}{-4}=\dfrac{z-3}{p}\)</span> шулуун <span class="math inline">\(6x+By-3z+1=0\)</span> хавтгайд перпендикуляр байх вэ? <a href="./ans-5.html#h5-4-34" class="ans-btn">Хариу</a></p>
+<p><span id="p5-4-35"><strong>5.4.35.</strong></span> <span class="math inline">\(A\)</span>-гийн ямар утганд <span class="math inline">\(Ax-2y+4z+5=0\)</span> хавтгай <span class="math inline">\(\begin{cases}y-z=0,\\ x+y=0\end{cases}\)</span> шулуунтай параллель байх вэ? <a href="./ans-5.html#h5-4-35" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1445,7 +1450,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1461,13 +1466,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1480,9 +1485,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1494,12 +1513,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1509,7 +1529,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1519,8 +1539,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1528,6 +1553,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

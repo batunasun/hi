@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1452,19 +1457,19 @@ f'(t)\mathrel{\dot{\to}} pF(p),\quad f''(t)\mathrel{\dot{\to}} p^2F(p),\quad\ldo
 <p>г) 1-р нөхцөл илт биелнэ. <span class="math inline">\(t\ge0\)</span> үед функц нэгдүгээр төрлийн тасралттай <span class="math inline">\(t=2\)</span> цэгээс<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> бусад бүх цэгт тасралтгүй. Иймд <span class="math inline">\(f(t)\)</span> дурын <span class="math inline">\([0,a]\)</span> хэрчимд интегралчлагдана. <span class="math inline">\(|f(t)|\le e^t\)</span> тул 3-р нөхцөл бас биелнэ. Иймд <span class="math inline">\(f(t)\)</span> нь оригинал.</p>
 </div>
 <p><em>Дараах функцүүд оригинал мөн эсэхийг шалга:</em></p>
-<p><span id="p19-1-2"><strong>19.1.2.</strong></span> <span class="math inline">\(f(t)=3^t\cdot\chi(t)\)</span>.</p>
-<p><span id="p19-1-3"><strong>19.1.3.</strong></span> <span class="math inline">\(f(t)=t^3\cdot\chi(t)\)</span>.</p>
-<p><span id="p19-1-4"><strong>19.1.4.</strong></span> <span class="math inline">\(f(t)=e^{it}\cdot\chi(t)\)</span>.</p>
-<p><span id="p19-1-5"><strong>19.1.5.</strong></span> <span class="math inline">\(f(t)=e^{-t^2}\cdot\chi(t)\)</span>.</p>
-<p><span id="p19-1-6"><strong>19.1.6.</strong></span> <span class="math inline">\(f(t)=\dfrac1{(t-1)^2}\cdot\chi(t)\)</span>.</p>
-<p><span id="p19-1-7"><strong>19.1.7.</strong></span> <span class="math inline">\(f(t)=\ln t\cdot\chi(t)\)</span>.</p>
-<p><span id="p19-1-8"><strong>19.1.8.</strong></span> <span class="math inline">\(f(t)=\operatorname{tg} t\cdot\chi(t)\)</span>.</p>
-<p><span id="p19-1-9"><strong>19.1.9.</strong></span> <span class="math inline">\(f(t)=e^{(2+i)t}\cdot\chi(t-1)\)</span>.</p>
-<p><span id="p19-1-10"><strong>19.1.10.</strong></span> <span class="math inline">\(f(t)=\sin t\cdot\chi(t+1)\)</span>.</p>
-<p><span id="p19-1-11"><strong>19.1.11.</strong></span> <span class="math inline">\(f(t)=\dfrac1t\cdot\chi(t-1)\)</span>.</p>
-<p><span id="p19-1-12"><strong>19.1.12.</strong></span> <span class="math inline">\(f(t)=e^{it^2}\cdot\chi(t)\)</span>.</p>
+<p><span id="p19-1-2"><strong>19.1.2.</strong></span> <span class="math inline">\(f(t)=3^t\cdot\chi(t)\)</span>. <a href="./ans-19.html#h19-1-2" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-3"><strong>19.1.3.</strong></span> <span class="math inline">\(f(t)=t^3\cdot\chi(t)\)</span>. <a href="./ans-19.html#h19-1-3" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-4"><strong>19.1.4.</strong></span> <span class="math inline">\(f(t)=e^{it}\cdot\chi(t)\)</span>. <a href="./ans-19.html#h19-1-4" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-5"><strong>19.1.5.</strong></span> <span class="math inline">\(f(t)=e^{-t^2}\cdot\chi(t)\)</span>. <a href="./ans-19.html#h19-1-5" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-6"><strong>19.1.6.</strong></span> <span class="math inline">\(f(t)=\dfrac1{(t-1)^2}\cdot\chi(t)\)</span>. <a href="./ans-19.html#h19-1-6" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-7"><strong>19.1.7.</strong></span> <span class="math inline">\(f(t)=\ln t\cdot\chi(t)\)</span>. <a href="./ans-19.html#h19-1-7" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-8"><strong>19.1.8.</strong></span> <span class="math inline">\(f(t)=\operatorname{tg} t\cdot\chi(t)\)</span>. <a href="./ans-19.html#h19-1-8" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-9"><strong>19.1.9.</strong></span> <span class="math inline">\(f(t)=e^{(2+i)t}\cdot\chi(t-1)\)</span>. <a href="./ans-19.html#h19-1-9" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-10"><strong>19.1.10.</strong></span> <span class="math inline">\(f(t)=\sin t\cdot\chi(t+1)\)</span>. <a href="./ans-19.html#h19-1-10" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-11"><strong>19.1.11.</strong></span> <span class="math inline">\(f(t)=\dfrac1t\cdot\chi(t-1)\)</span>. <a href="./ans-19.html#h19-1-11" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-12"><strong>19.1.12.</strong></span> <span class="math inline">\(f(t)=e^{it^2}\cdot\chi(t)\)</span>. <a href="./ans-19.html#h19-1-12" class="ans-btn">Хариу</a></p>
 <p><span id="p19-1-13"><strong>19.1.13.</strong></span> <span class="math inline">\(f(t)=2^{\sqrt[3]{t+t^4}}\cdot\chi(t)\)</span>.</p>
-<p>Цаашид бид ихэвчлэн <span class="math inline">\(f(t)\cdot\chi(t)\)</span>-ийн оронд зүгээр л <span class="math inline">\(f(t)\)</span> гэж бичнэ.</p>
+<p>Цаашид бид ихэвчлэн <span class="math inline">\(f(t)\cdot\chi(t)\)</span>-ийн оронд зүгээр л <span class="math inline">\(f(t)\)</span> гэж бичнэ. <a href="./ans-19.html#h19-1-13" class="ans-btn">Хариу</a></p>
 <div id="p19-1-14" class="book-example">
 <p><strong>19.1.14.</strong> Лапласын хувиргалтыг ашиглан <span class="math inline">\(f(t)=e^{(3+i)t}\)</span> функцийн дүрийг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(f(t)\)</span> нь оригинал. <span class="math inline">\(M&gt;1\)</span> үед <span class="math inline">\(\left|e^{(3+i)t}\right|&lt;Me^{3t}\)</span> тул энэ функцийн <span class="math inline">\(F(p)\)</span> дүр <span class="math inline">\(\operatorname{Re}p&gt;3\)</span> хагас хавтгайд тодорхойлогдсон бөгөөд аналитик байна. Цаашилбал<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> <span class="math display">\[
@@ -1475,13 +1480,13 @@ f(t)\mathrel{\dot{\to}} F(p)&amp;=\int\limits_{0}^{\infty} e^{(3+i)t}e^{-pt}\,dt
 \]</span></p>
 </div>
 <p><em>Лапласын хувиргалтыг шууд ашиглан дараах оригиналуудын дүрийг ол:</em></p>
-<p><span id="p19-1-15"><strong>19.1.15.</strong></span> <span class="math inline">\(f(t)=2\)</span>.</p>
-<p><span id="p19-1-16"><strong>19.1.16.</strong></span> <span class="math inline">\(f(t)=e^{2t}\)</span>.</p>
-<p><span id="p19-1-17"><strong>19.1.17.</strong></span> <span class="math inline">\(f(t)=\cos4t\)</span>.</p>
-<p><span id="p19-1-18"><strong>19.1.18.</strong></span> <span class="math inline">\(f(t)=t\)</span>.</p>
-<p><span id="p19-1-19"><strong>19.1.19.</strong></span> <span class="math inline">\(f(t)=\begin{cases}1,&amp;t\in[0,1],\\ 0,&amp;t\notin[0,1].\end{cases}\)</span></p>
-<p><span id="p19-1-20"><strong>19.1.20.</strong></span> <span class="math inline">\(f(t)=\begin{cases}t,&amp;t\in[0,1],\\ 1,&amp;t\in(1,2],\\ 0,&amp;t\notin[0,2].\end{cases}\)</span></p>
-<p><span id="p19-1-21"><strong>19.1.21.</strong></span> <span class="math inline">\(f(t)=e^t\cdot\chi(t-1)\)</span>.</p>
+<p><span id="p19-1-15"><strong>19.1.15.</strong></span> <span class="math inline">\(f(t)=2\)</span>. <a href="./ans-19.html#h19-1-15" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-16"><strong>19.1.16.</strong></span> <span class="math inline">\(f(t)=e^{2t}\)</span>. <a href="./ans-19.html#h19-1-16" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-17"><strong>19.1.17.</strong></span> <span class="math inline">\(f(t)=\cos4t\)</span>. <a href="./ans-19.html#h19-1-17" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-18"><strong>19.1.18.</strong></span> <span class="math inline">\(f(t)=t\)</span>. <a href="./ans-19.html#h19-1-18" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-19"><strong>19.1.19.</strong></span> <span class="math inline">\(f(t)=\begin{cases}1,&amp;t\in[0,1],\\ 0,&amp;t\notin[0,1].\end{cases}\)</span> <a href="./ans-19.html#h19-1-19" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-20"><strong>19.1.20.</strong></span> <span class="math inline">\(f(t)=\begin{cases}t,&amp;t\in[0,1],\\ 1,&amp;t\in(1,2],\\ 0,&amp;t\notin[0,2].\end{cases}\)</span> <a href="./ans-19.html#h19-1-20" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-21"><strong>19.1.21.</strong></span> <span class="math inline">\(f(t)=e^t\cdot\chi(t-1)\)</span>. <a href="./ans-19.html#h19-1-21" class="ans-btn">Хариу</a></p>
 <div id="p19-1-22" class="book-example">
 <p><strong>19.1.22.</strong> Дүрийн хүснэгт ба Лапласын хувиргалтын шугаман чанарыг ашиглан дараах оригиналуудын дүрийг ол: а) <span class="math inline">\(f(t)=2+t^3+t\cos2t\)</span>; б) <span class="math inline">\(f(t)=3^t\)</span>; в) <span class="math inline">\(f(t)=\cos^2t\)</span>; г) <span class="math inline">\(f(t)=\sin2t\cos3t\)</span>; д) <span class="math inline">\(f(t)=e^{t+5}\)</span>.</p>
 <p><strong>Бодолт.</strong> а) Хүснэгтээс <span class="math display">\[
@@ -1497,15 +1502,15 @@ f(t)\mathrel{\dot{\to}} F(p)&amp;=\int\limits_{0}^{\infty} e^{(3+i)t}e^{-pt}\,dt
 <p>д) <span class="math inline">\(e^{t+5}=e^5e^t\)</span> ба <span class="math inline">\(e^t\mathrel{\dot{\to}}\dfrac1{p-1}\)</span> (II) тул <span class="math inline">\(e^{t+5}\mathrel{\dot{\to}} e^5\dfrac1{p-1}\)</span>.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
 </div>
 <p><em>Дүрийн хүснэгт ашиглан оригиналуудын дүрийг ол:</em></p>
-<p><span id="p19-1-23"><strong>19.1.23.</strong></span> <span class="math inline">\(f(t)=3e^{-t}+e^t\cos3t\)</span>.</p>
-<p><span id="p19-1-24"><strong>19.1.24.</strong></span> <span class="math inline">\(f(t)=4\operatorname{sh}2t-t^2\)</span>.</p>
-<p><span id="p19-1-25"><strong>19.1.25.</strong></span> <span class="math inline">\(f(t)=te^{2t}-\sin3t\)</span>.</p>
-<p><span id="p19-1-26"><strong>19.1.26.</strong></span> <span class="math inline">\(f(t)=\dfrac1{2^t}+1\)</span>.</p>
-<p><span id="p19-1-27"><strong>19.1.27.</strong></span> <span class="math inline">\(f(t)=te^{t-1}+t^2e^{t-2}\)</span>.</p>
-<p><span id="p19-1-28"><strong>19.1.28.</strong></span> <span class="math inline">\(f(t)=\sin^3t\)</span>.</p>
-<p><span id="p19-1-29"><strong>19.1.29.</strong></span> <span class="math inline">\(f(t)=\cos t\cos3t\)</span>.</p>
-<p><span id="p19-1-30"><strong>19.1.30.</strong></span> <span class="math inline">\(f(t)=\sin4t\sin2t-t\sin t\)</span>.</p>
-<p><span id="p19-1-31"><strong>19.1.31.</strong></span> <span class="math inline">\(f(t)=e^t\cos^2t\)</span>.</p>
+<p><span id="p19-1-23"><strong>19.1.23.</strong></span> <span class="math inline">\(f(t)=3e^{-t}+e^t\cos3t\)</span>. <a href="./ans-19.html#h19-1-23" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-24"><strong>19.1.24.</strong></span> <span class="math inline">\(f(t)=4\operatorname{sh}2t-t^2\)</span>. <a href="./ans-19.html#h19-1-24" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-25"><strong>19.1.25.</strong></span> <span class="math inline">\(f(t)=te^{2t}-\sin3t\)</span>. <a href="./ans-19.html#h19-1-25" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-26"><strong>19.1.26.</strong></span> <span class="math inline">\(f(t)=\dfrac1{2^t}+1\)</span>. <a href="./ans-19.html#h19-1-26" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-27"><strong>19.1.27.</strong></span> <span class="math inline">\(f(t)=te^{t-1}+t^2e^{t-2}\)</span>. <a href="./ans-19.html#h19-1-27" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-28"><strong>19.1.28.</strong></span> <span class="math inline">\(f(t)=\sin^3t\)</span>. <a href="./ans-19.html#h19-1-28" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-29"><strong>19.1.29.</strong></span> <span class="math inline">\(f(t)=\cos t\cos3t\)</span>. <a href="./ans-19.html#h19-1-29" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-30"><strong>19.1.30.</strong></span> <span class="math inline">\(f(t)=\sin4t\sin2t-t\sin t\)</span>. <a href="./ans-19.html#h19-1-30" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-31"><strong>19.1.31.</strong></span> <span class="math inline">\(f(t)=e^t\cos^2t\)</span>. <a href="./ans-19.html#h19-1-31" class="ans-btn">Хариу</a></p>
 <div id="p19-1-32" class="book-example">
 <p><strong>19.1.32.</strong> Шилжилтийн теоремыг ашиглан<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> <span class="math inline">\(f(t)=e^{3t}\operatorname{ch} t\)</span> оригиналын дүрийг ол.</p>
 <p><strong>Бодолт.</strong> Дүрийн хүснэгтийн XII томьёогоор <span class="math inline">\(\operatorname{ch} t\mathrel{\dot{\to}}\dfrac p{p^2-1}\)</span>. Эндээс шилжилтийн теоремоор (<span class="math inline">\(p_0=3\)</span>) <span class="math display">\[
@@ -1513,10 +1518,10 @@ e^{3t}\operatorname{ch} t\mathrel{\dot{\to}}\frac{p-3}{(p-3)^2-1}.
 \]</span></p>
 </div>
 <p><em>Шилжилтийн теоремыг ашиглан оригиналуудын дүрийг ол:</em></p>
-<p><span id="p19-1-33"><strong>19.1.33.</strong></span> <span class="math inline">\(f(t)=te^{2t}\cos3t\)</span>.</p>
-<p><span id="p19-1-34"><strong>19.1.34.</strong></span> <span class="math inline">\(f(t)=e^t\operatorname{sh}2t\)</span>.</p>
-<p><span id="p19-1-35"><strong>19.1.35.</strong></span> <span class="math inline">\(f(t)=e^{4t}\cos^2t\)</span>.</p>
-<p><span id="p19-1-36"><strong>19.1.36.</strong></span> <span class="math inline">\(f(t)=te^{-t}\sin2t\)</span>.</p>
+<p><span id="p19-1-33"><strong>19.1.33.</strong></span> <span class="math inline">\(f(t)=te^{2t}\cos3t\)</span>. <a href="./ans-19.html#h19-1-33" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-34"><strong>19.1.34.</strong></span> <span class="math inline">\(f(t)=e^t\operatorname{sh}2t\)</span>. <a href="./ans-19.html#h19-1-34" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-35"><strong>19.1.35.</strong></span> <span class="math inline">\(f(t)=e^{4t}\cos^2t\)</span>. <a href="./ans-19.html#h19-1-35" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-36"><strong>19.1.36.</strong></span> <span class="math inline">\(f(t)=te^{-t}\sin2t\)</span>. <a href="./ans-19.html#h19-1-36" class="ans-btn">Хариу</a></p>
 <div id="p19-1-37" class="book-example">
 <p><strong>19.1.37.</strong> <span class="math inline">\(g(t)=\cos(t-2)\chi(t-2)\)</span> функцийн дүрийг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(f(t)=\cos t\cdot\chi(t)\)</span> функцийг авч үзье. Тэгвэл <span class="math display">\[
@@ -1524,10 +1529,10 @@ g(t)=f(t-2)=\cos(t-2)\cdot\chi(t-2).
 \]</span> <span class="math inline">\(f(t)\)</span> оригиналын хувьд <span class="math inline">\(f(t)\mathrel{\dot{\to}}\dfrac p{p^2+1}\)</span> (VI). Тэгвэл оригиналын хожимдлын теоремоор <span class="math inline">\(g(t)=f(t-2)\mathrel{\dot{\to}} e^{-2p}\cdot\dfrac p{p^2+1}\)</span>.</p>
 </div>
 <p><em>Дараах функцүүдийн дүрийг ол:</em></p>
-<p><span id="p19-1-38"><strong>19.1.38.</strong></span> <span class="math inline">\((t-3)^3\cdot\chi(t-3)\)</span>.</p>
-<p><span id="p19-1-39"><strong>19.1.39.</strong></span> <span class="math inline">\(e^{2t-4}\cdot\chi(t-2)\)</span>.</p>
-<p><span id="p19-1-40"><strong>19.1.40.</strong></span> <span class="math inline">\(\operatorname{ch}(2t-1)\cdot\chi\left(t-\dfrac12\right)\)</span>.</p>
-<p><span id="p19-1-41"><strong>19.1.41.</strong></span> <span class="math inline">\(\left(t-\dfrac\pi3\right)\sin(3t-\pi)\cdot\chi\left(t-\dfrac\pi3\right)\)</span>.</p>
+<p><span id="p19-1-38"><strong>19.1.38.</strong></span> <span class="math inline">\((t-3)^3\cdot\chi(t-3)\)</span>. <a href="./ans-19.html#h19-1-38" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-39"><strong>19.1.39.</strong></span> <span class="math inline">\(e^{2t-4}\cdot\chi(t-2)\)</span>. <a href="./ans-19.html#h19-1-39" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-40"><strong>19.1.40.</strong></span> <span class="math inline">\(\operatorname{ch}(2t-1)\cdot\chi\left(t-\dfrac12\right)\)</span>. <a href="./ans-19.html#h19-1-40" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-41"><strong>19.1.41.</strong></span> <span class="math inline">\(\left(t-\dfrac\pi3\right)\sin(3t-\pi)\cdot\chi\left(t-\dfrac\pi3\right)\)</span>. <a href="./ans-19.html#h19-1-41" class="ans-btn">Хариу</a></p>
 <div id="p19-1-42" class="book-example">
 <p><strong>19.1.42.</strong> Графикаар өгөгдсөн функцүүдийн дүрийг ол: а) <span class="math inline">\(f(t)\)</span> функцийн графикийг Зураг 242-т өгөв; б) <span class="math inline">\(f(t)\)</span> функцийн графикийг Зураг 243-т өгөв.</p>
 <div class="book-figure">
@@ -1551,22 +1556,26 @@ g(t-1)=(t-1)\cdot\chi(t-1)\mathrel{\dot{\to}}\frac{e^{-p}}{p^2}\quad\text{ба}\
 <p><img src="images/19-1-244.png" class="img-fluid"></p>
 <p>Зураг 244</p>
 </div>
+<p><a href="./ans-19.html#h19-1-43" class="ans-btn">Хариу</a></p>
 <p><span id="p19-1-44"><strong>19.1.44.</strong></span> <span class="math inline">\(f(t)\)</span> функцийн графикийг Зураг 245-д өгөв.</p>
 <div class="book-figure">
 <p><img src="images/19-1-245.png" class="img-fluid"></p>
 <p>Зураг 245</p>
 </div>
+<p><a href="./ans-19.html#h19-1-44" class="ans-btn">Хариу</a></p>
 <p><span id="p19-1-45"><strong>19.1.45.</strong></span> <span class="math inline">\(f(t)=\begin{cases}\sin t,&amp;t\in[0,\pi],\\ 0,&amp;t\notin[0,\pi].\end{cases}\)</span> <span class="math inline">\(f(t)\)</span> функцийн графикийг Зураг 246-д өгөв.</p>
 <div class="book-figure">
 <p><img src="images/19-1-246.png" class="img-fluid"></p>
 <p>Зураг 246</p>
 </div>
+<p><a href="./ans-19.html#h19-1-45" class="ans-btn">Хариу</a></p>
 <p><span id="p19-1-46"><strong>19.1.46.</strong></span> <span class="math inline">\(f(t)\)</span> функцийн графикийг Зураг 247-д өгөв.</p>
 <div class="book-figure">
 <p><img src="images/19-1-247.png" class="img-fluid"></p>
 <p>Зураг 247</p>
 </div>
-<p><span id="p19-1-47"><strong>19.1.47.</strong></span> <span class="math inline">\(\sum\limits_{n=0}^{\infty}\chi(t-n)\)</span> цуваагаар өгөгдсөн функцийн дүрийг ол.</p>
+<p><a href="./ans-19.html#h19-1-46" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-47"><strong>19.1.47.</strong></span> <span class="math inline">\(\sum\limits_{n=0}^{\infty}\chi(t-n)\)</span> цуваагаар өгөгдсөн функцийн дүрийг ол. <a href="./ans-19.html#h19-1-47" class="ans-btn">Хариу</a></p>
 <div id="p19-1-48" class="book-example">
 <p><strong>19.1.48.</strong> <span class="math inline">\(f(t)=\{t\}\)</span> үет функцийн дүрийг ол (энд <span class="math inline">\(\{t\}\)</span> — <span class="math inline">\(t\)</span> тооны бутархай хэсэг).</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(f(t)\)</span> функц <span class="math inline">\(T=1\)</span> үетэй. <span class="math inline">\([0,1)\)</span> завсарт түүнийг <span class="math inline">\(f(t)=t\)</span> тэнцэтгэлээр өгнө.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> <span class="math display">\[
@@ -1581,17 +1590,19 @@ F(p)&amp;=\Phi(p)(1+e^{-p}+e^{-2p}+\ldots)=\frac{\Phi(p)}{1-e^{-p}}=\frac1{1-e^{
 \]</span></p>
 </div>
 <p><em>Үет функцүүдийн дүрийг ол:</em></p>
-<p><span id="p19-1-49"><strong>19.1.49.</strong></span> <span class="math inline">\(f(t)=|\sin t|\)</span>.</p>
+<p><span id="p19-1-49"><strong>19.1.49.</strong></span> <span class="math inline">\(f(t)=|\sin t|\)</span>. <a href="./ans-19.html#h19-1-49" class="ans-btn">Хариу</a></p>
 <p><span id="p19-1-50"><strong>19.1.50.</strong></span> <span class="math inline">\(f(t)\)</span> функцийг Зураг 248-д өгсөн графикаар өгөв.</p>
 <div class="book-figure">
 <p><img src="images/19-1-248.png" class="img-fluid"></p>
 <p>Зураг 248</p>
 </div>
+<p><a href="./ans-19.html#h19-1-50" class="ans-btn">Хариу</a></p>
 <p><span id="p19-1-51"><strong>19.1.51.</strong></span> <span class="math inline">\(f(t)\)</span> функцийг Зураг 249-д өгсөн графикаар өгөв.</p>
 <div class="book-figure">
 <p><img src="images/19-1-249.png" class="img-fluid"></p>
 <p>Зураг 249</p>
 </div>
+<p><a href="./ans-19.html#h19-1-51" class="ans-btn">Хариу</a></p>
 <div id="p19-1-52" class="book-example">
 <p><strong>19.1.52.</strong> <span class="math inline">\(f(t)=t^2\sin t\)</span> функцийн дүрийг ол.</p>
 <p><strong>Бодолт.</strong> Дүрийн хүснэгтээс <span class="math display">\[
@@ -1603,11 +1614,11 @@ t^2\sin t\mathrel{\dot{\to}}\left(\frac1{p^2+1}\right)''.
 \]</span> Эцэст нь <span class="math inline">\(t^2\cdot\sin t\mathrel{\dot{\to}}\dfrac{6p^2-2}{(p^2+1)^3}\)</span>.</p>
 </div>
 <p><em>Дүрийг дифференциалчлах тухай теоремыг ашиглан функцүүдийн дүрийг ол:</em></p>
-<p><span id="p19-1-53"><strong>19.1.53.</strong></span> <span class="math inline">\(f(t)=t^2\cos2t\)</span>.</p>
-<p><span id="p19-1-54"><strong>19.1.54.</strong></span> <span class="math inline">\(f(t)=t^3\sin t\)</span>.</p>
-<p><span id="p19-1-55"><strong>19.1.55.</strong></span> <span class="math inline">\(f(t)=t\operatorname{sh}3t\)</span>.</p>
-<p><span id="p19-1-56"><strong>19.1.56.</strong></span> <span class="math inline">\(f(t)=t\operatorname{ch}2t\)</span>.</p>
-<p><span id="p19-1-57"><strong>19.1.57.</strong></span> <span class="math inline">\(f(t)=te^t\sin t\)</span>.</p>
+<p><span id="p19-1-53"><strong>19.1.53.</strong></span> <span class="math inline">\(f(t)=t^2\cos2t\)</span>. <a href="./ans-19.html#h19-1-53" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-54"><strong>19.1.54.</strong></span> <span class="math inline">\(f(t)=t^3\sin t\)</span>. <a href="./ans-19.html#h19-1-54" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-55"><strong>19.1.55.</strong></span> <span class="math inline">\(f(t)=t\operatorname{sh}3t\)</span>. <a href="./ans-19.html#h19-1-55" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-56"><strong>19.1.56.</strong></span> <span class="math inline">\(f(t)=t\operatorname{ch}2t\)</span>. <a href="./ans-19.html#h19-1-56" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-57"><strong>19.1.57.</strong></span> <span class="math inline">\(f(t)=te^t\sin t\)</span>. <a href="./ans-19.html#h19-1-57" class="ans-btn">Хариу</a></p>
 <div id="p19-1-58" class="book-example">
 <p><strong>19.1.58.</strong> <span class="math inline">\(f(t)=\dfrac{1-e^t}t\)</span> функцийн дүрийг ол.</p>
 <p><strong>Бодолт.</strong> Дүрийн хүснэгтээс дараах функцийн дүрийг олъё: <span class="math display">\[
@@ -1620,10 +1631,10 @@ f(t)=\frac{1-e^t}t&amp;\mathrel{\dot{\to}}\int\limits_{p}^{\infty}\left(\frac1p-
 \]</span></p>
 </div>
 <p><em>Дараах оригиналуудын дүрийг ол:</em></p>
-<p><span id="p19-1-59"><strong>19.1.59.</strong></span> <span class="math inline">\(f(t)=\dfrac{\sin t}t\)</span>.</p>
-<p><span id="p19-1-60"><strong>19.1.60.</strong></span> <span class="math inline">\(f(t)=\dfrac{1-\cos t}t\)</span>.</p>
-<p><span id="p19-1-61"><strong>19.1.61.</strong></span> <span class="math inline">\(f(t)=\dfrac{e^{2t}-1}t\)</span>.</p>
-<p><span id="p19-1-62"><strong>19.1.62.</strong></span> <span class="math inline">\(f(t)=\dfrac{\cos3t-\cos t}t\)</span>.</p>
+<p><span id="p19-1-59"><strong>19.1.59.</strong></span> <span class="math inline">\(f(t)=\dfrac{\sin t}t\)</span>. <a href="./ans-19.html#h19-1-59" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-60"><strong>19.1.60.</strong></span> <span class="math inline">\(f(t)=\dfrac{1-\cos t}t\)</span>. <a href="./ans-19.html#h19-1-60" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-61"><strong>19.1.61.</strong></span> <span class="math inline">\(f(t)=\dfrac{e^{2t}-1}t\)</span>. <a href="./ans-19.html#h19-1-61" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-62"><strong>19.1.62.</strong></span> <span class="math inline">\(f(t)=\dfrac{\cos3t-\cos t}t\)</span>. <a href="./ans-19.html#h19-1-62" class="ans-btn">Хариу</a></p>
 <div id="p19-1-63" class="book-example">
 <p><strong>19.1.63.</strong> <span class="math inline">\(\displaystyle f(t)=\int\limits_{0}^{t}\tau e^\tau\,d\tau\)</span> функцийн дүрийг ол.</p>
 <p><strong>Бодолт.</strong> Интегралыг бодоод дүрийн хүснэгтээс дүрийг нь олж болно. Гэвч энэ тохиолдолд оригиналыг интегралчлах тухай теоремыг ашиглах нь хялбар. Үнэхээр <span class="math inline">\(te^t\mathrel{\dot{\to}}\dfrac1{(p-1)^2}\)</span>. Тэгвэл оригиналыг интегралчлах тухай теоремоор <span class="math display">\[
@@ -1631,11 +1642,11 @@ f(t)=\frac{1-e^t}t&amp;\mathrel{\dot{\to}}\int\limits_{p}^{\infty}\left(\frac1p-
 \]</span></p>
 </div>
 <p><em>Интегралыг бодохгүйгээр дараах функцүүдийн дүрийг ол:</em></p>
-<p><span id="p19-1-64"><strong>19.1.64.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\tau\sin2\tau\,d\tau\)</span>.</p>
-<p><span id="p19-1-65"><strong>19.1.65.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\tau\cos3\tau\,d\tau\)</span>.</p>
-<p><span id="p19-1-66"><strong>19.1.66.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\tau^2e^{2\tau}\,d\tau\)</span>.</p>
-<p><span id="p19-1-67"><strong>19.1.67.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\tau\cos^2\tau\,d\tau\)</span>.</p>
-<p><span id="p19-1-68"><strong>19.1.68.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\tau e^\tau\sin2\tau\,d\tau\)</span>.</p>
+<p><span id="p19-1-64"><strong>19.1.64.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\tau\sin2\tau\,d\tau\)</span>. <a href="./ans-19.html#h19-1-64" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-65"><strong>19.1.65.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\tau\cos3\tau\,d\tau\)</span>. <a href="./ans-19.html#h19-1-65" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-66"><strong>19.1.66.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\tau^2e^{2\tau}\,d\tau\)</span>. <a href="./ans-19.html#h19-1-66" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-67"><strong>19.1.67.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\tau\cos^2\tau\,d\tau\)</span>. <a href="./ans-19.html#h19-1-67" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-68"><strong>19.1.68.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\tau e^\tau\sin2\tau\,d\tau\)</span>. <a href="./ans-19.html#h19-1-68" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1643,35 +1654,35 @@ f(t)=\frac{1-e^t}t&amp;\mathrel{\dot{\to}}\int\limits_{p}^{\infty}\left(\frac1p-
 <p><a href="./ans-19.html#ans-19-1">Хариу →</a></p>
 </div>
 <p><em>Дараах бодлогуудад оригиналын дүрийг ол:</em></p>
-<p><span id="p19-1-69"><strong>19.1.69.</strong></span> <span class="math inline">\(f(t)=\dfrac3{5^t}-\dfrac{2t}{3^t}\)</span>.</p>
-<p><span id="p19-1-70"><strong>19.1.70.</strong></span> <span class="math inline">\(f(t)=e^t\sin2t\cos4t\)</span>.</p>
-<p><span id="p19-1-71"><strong>19.1.71.</strong></span> <span class="math inline">\(f(t)=te^{2t}\cos3t\)</span>.</p>
-<p><span id="p19-1-72"><strong>19.1.72.</strong></span> <span class="math inline">\(f(t)=e^{-t}\sin^2t\)</span>.</p>
-<p><span id="p19-1-73"><strong>19.1.73.</strong></span> <span class="math inline">\(f(t)=t\chi(t-1)\)</span>.</p>
-<p><span id="p19-1-74"><strong>19.1.74.</strong></span> <span class="math inline">\(f(t)=\sin(2t-4)\chi(t-2)\)</span>.</p>
-<p><span id="p19-1-75"><strong>19.1.75.</strong></span> <span class="math inline">\(f(t)=t^2\cos t\)</span>.</p>
-<p><span id="p19-1-76"><strong>19.1.76.</strong></span> <span class="math inline">\(f(t)=t^2\operatorname{sh}2t\)</span>.</p>
-<p><span id="p19-1-77"><strong>19.1.77.</strong></span> <span class="math inline">\(f(t)=t^34^t\)</span>.</p>
-<p><span id="p19-1-78"><strong>19.1.78.</strong></span> <span class="math inline">\(f(t)=\dfrac{\sin3t-\sin t}t\)</span>.</p>
-<p><span id="p19-1-79"><strong>19.1.79.</strong></span> <span class="math inline">\(f(t)=\dfrac{e^t-e^{2t}}t\)</span>.</p>
-<p><span id="p19-1-80"><strong>19.1.80.</strong></span> <span class="math inline">\(\displaystyle f(t)=\int\limits_{0}^{t}\tau\sin^22\tau\,d\tau\)</span>.</p>
-<p><span id="p19-1-81"><strong>19.1.81.</strong></span> <span class="math inline">\(\displaystyle f(t)=\int\limits_{0}^{t}\tau^3e^\tau\,d\tau\)</span>.</p>
-<p><span id="p19-1-82"><strong>19.1.82.</strong></span> <span class="math inline">\(\displaystyle f(t)=\int\limits_{0}^{t}\tau e^{3\tau}\cos4\tau\,d\tau\)</span>.</p>
-<p><span id="p19-1-83"><strong>19.1.83.</strong></span> <span class="math inline">\(f(t)=\begin{cases}1,&amp;t\in[0,1],\\ 2-t,&amp;t\in(1,2],\\ 0,&amp;t\notin[0,2].\end{cases}\)</span></p>
+<p><span id="p19-1-69"><strong>19.1.69.</strong></span> <span class="math inline">\(f(t)=\dfrac3{5^t}-\dfrac{2t}{3^t}\)</span>. <a href="./ans-19.html#h19-1-69" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-70"><strong>19.1.70.</strong></span> <span class="math inline">\(f(t)=e^t\sin2t\cos4t\)</span>. <a href="./ans-19.html#h19-1-70" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-71"><strong>19.1.71.</strong></span> <span class="math inline">\(f(t)=te^{2t}\cos3t\)</span>. <a href="./ans-19.html#h19-1-71" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-72"><strong>19.1.72.</strong></span> <span class="math inline">\(f(t)=e^{-t}\sin^2t\)</span>. <a href="./ans-19.html#h19-1-72" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-73"><strong>19.1.73.</strong></span> <span class="math inline">\(f(t)=t\chi(t-1)\)</span>. <a href="./ans-19.html#h19-1-73" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-74"><strong>19.1.74.</strong></span> <span class="math inline">\(f(t)=\sin(2t-4)\chi(t-2)\)</span>. <a href="./ans-19.html#h19-1-74" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-75"><strong>19.1.75.</strong></span> <span class="math inline">\(f(t)=t^2\cos t\)</span>. <a href="./ans-19.html#h19-1-75" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-76"><strong>19.1.76.</strong></span> <span class="math inline">\(f(t)=t^2\operatorname{sh}2t\)</span>. <a href="./ans-19.html#h19-1-76" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-77"><strong>19.1.77.</strong></span> <span class="math inline">\(f(t)=t^34^t\)</span>. <a href="./ans-19.html#h19-1-77" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-78"><strong>19.1.78.</strong></span> <span class="math inline">\(f(t)=\dfrac{\sin3t-\sin t}t\)</span>. <a href="./ans-19.html#h19-1-78" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-79"><strong>19.1.79.</strong></span> <span class="math inline">\(f(t)=\dfrac{e^t-e^{2t}}t\)</span>. <a href="./ans-19.html#h19-1-79" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-80"><strong>19.1.80.</strong></span> <span class="math inline">\(\displaystyle f(t)=\int\limits_{0}^{t}\tau\sin^22\tau\,d\tau\)</span>. <a href="./ans-19.html#h19-1-80" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-81"><strong>19.1.81.</strong></span> <span class="math inline">\(\displaystyle f(t)=\int\limits_{0}^{t}\tau^3e^\tau\,d\tau\)</span>. <a href="./ans-19.html#h19-1-81" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-82"><strong>19.1.82.</strong></span> <span class="math inline">\(\displaystyle f(t)=\int\limits_{0}^{t}\tau e^{3\tau}\cos4\tau\,d\tau\)</span>. <a href="./ans-19.html#h19-1-82" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-83"><strong>19.1.83.</strong></span> <span class="math inline">\(f(t)=\begin{cases}1,&amp;t\in[0,1],\\ 2-t,&amp;t\in(1,2],\\ 0,&amp;t\notin[0,2].\end{cases}\)</span> <a href="./ans-19.html#h19-1-83" class="ans-btn">Хариу</a></p>
 <p><em>Үет функцүүдийн дүрийг ол:</em></p>
-<p><span id="p19-1-84"><strong>19.1.84.</strong></span> <span class="math inline">\(f(t)=|\cos t|\)</span>.</p>
-<p><span id="p19-1-85"><strong>19.1.85.</strong></span> <span class="math inline">\(f(t)=\arcsin(\sin t)\)</span>.</p>
-<p><span id="p19-1-86"><strong>19.1.86.</strong></span> <span class="math inline">\(f(t)=\sum\limits_{n=0}^{\infty}(-1)^n\cdot\chi(t-n)\)</span>.</p>
-<p><span id="p19-1-87"><strong>19.1.87.</strong></span> <span class="math inline">\(f(t)\)</span> нь <span class="math inline">\(T=1\)</span> үетэй, <span class="math inline">\([0,1)\)</span> завсарт <span class="math inline">\(f(t)=t^2\)</span> тэнцэтгэлээр өгөгдсөн үет функц.</p>
+<p><span id="p19-1-84"><strong>19.1.84.</strong></span> <span class="math inline">\(f(t)=|\cos t|\)</span>. <a href="./ans-19.html#h19-1-84" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-85"><strong>19.1.85.</strong></span> <span class="math inline">\(f(t)=\arcsin(\sin t)\)</span>. <a href="./ans-19.html#h19-1-85" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-86"><strong>19.1.86.</strong></span> <span class="math inline">\(f(t)=\sum\limits_{n=0}^{\infty}(-1)^n\cdot\chi(t-n)\)</span>. <a href="./ans-19.html#h19-1-86" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-87"><strong>19.1.87.</strong></span> <span class="math inline">\(f(t)\)</span> нь <span class="math inline">\(T=1\)</span> үетэй, <span class="math inline">\([0,1)\)</span> завсарт <span class="math inline">\(f(t)=t^2\)</span> тэнцэтгэлээр өгөгдсөн үет функц. <a href="./ans-19.html#h19-1-87" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хүндэвтэр-бодлого">Хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-19.html#ans-19-1">Хариу →</a></p>
 </div>
-<p><span id="p19-1-88"><strong>19.1.88.</strong></span> <span class="math inline">\(F(p)=\dfrac1{\sin p}\)</span> функц ямар нэгэн оригиналын дүр байж чадах уу?</p>
-<p><span id="p19-1-89"><strong>19.1.89.</strong></span> <span class="math inline">\(f(t)\)</span> оригинал бол дараах функц оригинал байх уу: 1) <span class="math inline">\(\displaystyle \int\limits_{0}^{t}f(t)\,dt\)</span>; 2) <span class="math inline">\(f'(t)\)</span>?</p>
-<p><span id="p19-1-90"><strong>19.1.90.</strong></span> <span class="math inline">\(f(t)\)</span> ба <span class="math inline">\(g(t)\)</span> оригинал бол <span class="math inline">\(f(t)g(t)\)</span> функц оригинал байх уу?</p>
+<p><span id="p19-1-88"><strong>19.1.88.</strong></span> <span class="math inline">\(F(p)=\dfrac1{\sin p}\)</span> функц ямар нэгэн оригиналын дүр байж чадах уу? <a href="./ans-19.html#h19-1-88" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-89"><strong>19.1.89.</strong></span> <span class="math inline">\(f(t)\)</span> оригинал бол дараах функц оригинал байх уу: 1) <span class="math inline">\(\displaystyle \int\limits_{0}^{t}f(t)\,dt\)</span>; 2) <span class="math inline">\(f'(t)\)</span>? <a href="./ans-19.html#h19-1-89" class="ans-btn">Хариу</a></p>
+<p><span id="p19-1-90"><strong>19.1.90.</strong></span> <span class="math inline">\(f(t)\)</span> ба <span class="math inline">\(g(t)\)</span> оригинал бол <span class="math inline">\(f(t)g(t)\)</span> функц оригинал байх уу? <a href="./ans-19.html#h19-1-90" class="ans-btn">Хариу</a></p>
 <p><span id="p19-1-91"><strong>19.1.91.</strong></span> <span class="math inline">\(f(t)\)</span> нь оригинал болох үет функц бол түүний <span class="math inline">\(F(p)\)</span> дүр <span class="math inline">\(\operatorname{Re}p&gt;0\)</span> хагас хавтгайд тодорхойлогдохыг харуул.</p>
 <p><span id="p19-1-92"><strong>19.1.92.</strong></span> <span class="math inline">\(f(t)\mathrel{\dot{\to}} F(p)\)</span> бол <span class="math display">\[
 f(t)\chi(t-s)\mathrel{\dot{\to}} F(p)-\int\limits_{0}^{s}f(t)e^{-pt}\,dt
@@ -1711,7 +1722,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1727,13 +1738,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1746,9 +1757,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1760,12 +1785,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1775,7 +1801,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1785,8 +1811,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1794,6 +1825,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

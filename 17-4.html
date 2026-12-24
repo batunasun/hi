@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1367,10 +1372,10 @@ B=\{(1,1),(1,2),(2,1),(1,3),(3,1),(1,4),(4,1),(2,2),(2,3),(3,2)\}
 P(A\mid B)=\frac{P(AB)}{P(B)}=\frac{\frac3{36}}{\frac{10}{36}}=\frac3{10}.
 \]</span></p>
 </div>
-<p><span id="p17-4-2"><strong>17.4.2.</strong></span> Даалууны стандарт багцаас (<span class="math inline">\(28\)</span> ширхэг) санамсаргүйгээр нэг яс авна. Онооны нийлбэр нь тэгш тоо гэдэг нь мэдэгдэж байвал энэ яс хошуу (өөрөөр хэлбэл 1–1, 4–4 гэх мэт хэлбэртэй) байх магадлал ямар байх вэ?</p>
-<p><span id="p17-4-3"><strong>17.4.3.</strong></span> Гурван шоо хаяхад бүх шоо сондгой оноогоор буусан гэсэн нөхцөлд ядаж нэг нь <span class="math inline">\(5\)</span> оноогоор буусан байх магадлалыг ол. Бүгд тэгш оноогоор буусан бол?</p>
-<p><span id="p17-4-4"><strong>17.4.4.</strong></span> Байг онох магадлал <span class="math inline">\(0{,}3\)</span>, түүнийг устгах магадлал <span class="math inline">\(0{,}05\)</span>. Байг оносон үед тэр устах магадлалыг ол.</p>
-<p><span id="p17-4-5"><strong>17.4.5.</strong></span> <span class="math inline">\(2\)</span> И, <span class="math inline">\(2\)</span> С үсгийг дурын дарааллаар бичнэ. Сүүлчийн үсэг нь И гэсэн нөхцөлд хоёр С үсэг зэрэгцэн байх магадлалыг ол.</p>
+<p><span id="p17-4-2"><strong>17.4.2.</strong></span> Даалууны стандарт багцаас (<span class="math inline">\(28\)</span> ширхэг) санамсаргүйгээр нэг яс авна. Онооны нийлбэр нь тэгш тоо гэдэг нь мэдэгдэж байвал энэ яс хошуу (өөрөөр хэлбэл 1–1, 4–4 гэх мэт хэлбэртэй) байх магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-2" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-3"><strong>17.4.3.</strong></span> Гурван шоо хаяхад бүх шоо сондгой оноогоор буусан гэсэн нөхцөлд ядаж нэг нь <span class="math inline">\(5\)</span> оноогоор буусан байх магадлалыг ол. Бүгд тэгш оноогоор буусан бол? <a href="./ans-17.html#h17-4-3" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-4"><strong>17.4.4.</strong></span> Байг онох магадлал <span class="math inline">\(0{,}3\)</span>, түүнийг устгах магадлал <span class="math inline">\(0{,}05\)</span>. Байг оносон үед тэр устах магадлалыг ол. <a href="./ans-17.html#h17-4-4" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-5"><strong>17.4.5.</strong></span> <span class="math inline">\(2\)</span> И, <span class="math inline">\(2\)</span> С үсгийг дурын дарааллаар бичнэ. Сүүлчийн үсэг нь И гэсэн нөхцөлд хоёр С үсэг зэрэгцэн байх магадлалыг ол. <a href="./ans-17.html#h17-4-5" class="ans-btn">Хариу</a></p>
 <div id="p17-4-6" class="book-example">
 <p><strong>17.4.6.</strong> <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> үзэгдэл хамааралгүй нь мэдэгдэж байна. <span class="math inline">\(\overline A\)</span> ба <span class="math inline">\(B\)</span> үзэгдэл мөн хамааралгүй болохыг батал.</p>
 <p><strong>Бодолт.</strong> Нөхцөлөөр <span class="math inline">\(P(A\mid B)=P(A)\)</span>. <span class="math inline">\(P(A\mid B)+P(\overline A\mid B)=1\)</span> тул <span class="math inline">\(P(\overline A\mid B)=1-P(A\mid B)=1-P(A)=P(\overline A)\)</span>. Иймд <span class="math inline">\(P(\overline A\mid B)=P(\overline A)\)</span>, өөрөөр хэлбэл <span class="math inline">\(\overline A\)</span> ба <span class="math inline">\(B\)</span> үзэгдэл хамааралгүй.</p>
@@ -1381,10 +1386,10 @@ P(A\mid B)=\frac{P(AB)}{P(B)}=\frac{\frac3{36}}{\frac{10}{36}}=\frac3{10}.
 <p><span class="math inline">\(P(\text У)=\dfrac24=P(\text К)=P(\text Х)=\dfrac12\)</span> нь илэрхий.</p>
 <p><span class="math inline">\(\text У\cdot\text К\)</span>, <span class="math inline">\(\text У\cdot\text Х\)</span>, <span class="math inline">\(\text К\cdot\text Х\)</span> үзэгдлүүдийг зөвхөн нэг үр дүн — УКХ бөмбөг (<span class="math inline">\(3\)</span> өнгө бүгдийг агуулсан) ивээнэ. Иймд <span class="math inline">\(P(\text У\cdot\text К)=\dfrac14=P(\text У)\cdot P(\text К)\)</span>, <span class="math inline">\(P(\text У\cdot\text Х)=\dfrac14=\dfrac12\cdot\dfrac12=P(\text У)\cdot P(\text Х)\)</span> ба <span class="math inline">\(P(\text К\cdot\text Х)=\dfrac14=P(\text К)\cdot P(\text Х)\)</span>. Ингэхлээр У ба К, У ба Х, К ба Х үзэгдэл хамааралгүй. Гэсэн ч У, К, Х үзэгдлүүд бүлээрээ хамааралгүй биш. Үнэхээр <span class="math inline">\(P(\text У\cdot\text К\cdot\text Х)=\dfrac14\)</span>, харин <span class="math inline">\(P(\text У)\cdot P(\text К)\cdot P(\text Х)=\dfrac12\cdot\dfrac12\cdot\dfrac12=\dfrac18\)</span>, өөрөөр хэлбэл <span class="math inline">\(P(\text У\cdot\text К\cdot\text Х)\ne P(\text У)\cdot P(\text К)\cdot P(\text Х)\)</span>.</p>
 </div>
-<p><span id="p17-4-8"><strong>17.4.8.</strong></span> Гурван шоо хаяв. <span class="math inline">\(A\)</span> = {<span class="math inline">\(1\)</span> ба <span class="math inline">\(2\)</span>-р шоо ижил оноогоор буусан}, <span class="math inline">\(B\)</span> = {<span class="math inline">\(2\)</span> ба <span class="math inline">\(3\)</span>-р шоо ижил оноогоор буусан}, <span class="math inline">\(C\)</span> = {<span class="math inline">\(1\)</span> ба <span class="math inline">\(3\)</span>-р шоо ижил оноогоор буусан}. <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> үзэгдлүүд а) хос хосоороо хамааралгүй юу; б) бүлээрээ хамааралгүй юу?</p>
-<p><span id="p17-4-9"><strong>17.4.9.</strong></span> <span class="math inline">\(36\)</span> хөзрийн багцаас санамсаргүйгээр нэгийг сугална. <span class="math inline">\(A\)</span> = {боол сугалсан} ба <span class="math inline">\(B\)</span> = {хар өнгийн хөзөр сугалсан} үзэгдэл хамааралтай юу?</p>
-<p><span id="p17-4-10"><strong>17.4.10.</strong></span> <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> үзэгдэл хамааралгүй бол <span class="math inline">\(\overline B\)</span> ба <span class="math inline">\(A\)</span>, мөн <span class="math inline">\(\overline A\)</span> ба <span class="math inline">\(\overline B\)</span> үзэгдэл хамааралгүй болохыг батал.</p>
-<p><span id="p17-4-11"><strong>17.4.11.</strong></span> Саванд <span class="math inline">\(a\)</span> цагаан, <span class="math inline">\(b\)</span> хар бөмбөг бий, <span class="math inline">\(a&gt;2\)</span>, <span class="math inline">\(b&gt;2\)</span>. Түүнээс буцаалттай сонгох схемээр хоёр бөмбөг авна. <span class="math inline">\(A_1\)</span> = {эхний бөмбөг цагаан}, <span class="math inline">\(A_2\)</span> = {хоёр дахь бөмбөг цагаан} үзэгдэл байг. <span class="math inline">\(P(A_1)\)</span>, <span class="math inline">\(P(A_2)\)</span>, <span class="math inline">\(P(A_1\cdot A_2)\)</span>, <span class="math inline">\(P(A_1\mid A_2)\)</span>, <span class="math inline">\(P(A_2\mid A_1)\)</span>-ийг ол. <span class="math inline">\(A_1\)</span> ба <span class="math inline">\(A_2\)</span> үзэгдэл хамааралгүй юу, нийцтэй юу гэдгийг тогтоо.</p>
+<p><span id="p17-4-8"><strong>17.4.8.</strong></span> Гурван шоо хаяв. <span class="math inline">\(A\)</span> = {<span class="math inline">\(1\)</span> ба <span class="math inline">\(2\)</span>-р шоо ижил оноогоор буусан}, <span class="math inline">\(B\)</span> = {<span class="math inline">\(2\)</span> ба <span class="math inline">\(3\)</span>-р шоо ижил оноогоор буусан}, <span class="math inline">\(C\)</span> = {<span class="math inline">\(1\)</span> ба <span class="math inline">\(3\)</span>-р шоо ижил оноогоор буусан}. <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> үзэгдлүүд а) хос хосоороо хамааралгүй юу; б) бүлээрээ хамааралгүй юу? <a href="./ans-17.html#h17-4-8" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-9"><strong>17.4.9.</strong></span> <span class="math inline">\(36\)</span> хөзрийн багцаас санамсаргүйгээр нэгийг сугална. <span class="math inline">\(A\)</span> = {боол сугалсан} ба <span class="math inline">\(B\)</span> = {хар өнгийн хөзөр сугалсан} үзэгдэл хамааралтай юу? <a href="./ans-17.html#h17-4-9" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-10"><strong>17.4.10.</strong></span> <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> үзэгдэл хамааралгүй бол <span class="math inline">\(\overline B\)</span> ба <span class="math inline">\(A\)</span>, мөн <span class="math inline">\(\overline A\)</span> ба <span class="math inline">\(\overline B\)</span> үзэгдэл хамааралгүй болохыг батал. <a href="./ans-17.html#h17-4-10" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-11"><strong>17.4.11.</strong></span> Саванд <span class="math inline">\(a\)</span> цагаан, <span class="math inline">\(b\)</span> хар бөмбөг бий, <span class="math inline">\(a&gt;2\)</span>, <span class="math inline">\(b&gt;2\)</span>. Түүнээс буцаалттай сонгох схемээр хоёр бөмбөг авна. <span class="math inline">\(A_1\)</span> = {эхний бөмбөг цагаан}, <span class="math inline">\(A_2\)</span> = {хоёр дахь бөмбөг цагаан} үзэгдэл байг. <span class="math inline">\(P(A_1)\)</span>, <span class="math inline">\(P(A_2)\)</span>, <span class="math inline">\(P(A_1\cdot A_2)\)</span>, <span class="math inline">\(P(A_1\mid A_2)\)</span>, <span class="math inline">\(P(A_2\mid A_1)\)</span>-ийг ол. <span class="math inline">\(A_1\)</span> ба <span class="math inline">\(A_2\)</span> үзэгдэл хамааралгүй юу, нийцтэй юу гэдгийг тогтоо. <a href="./ans-17.html#h17-4-11" class="ans-btn">Хариу</a></p>
 <div id="p17-4-12" class="book-example">
 <p><strong>17.4.12.</strong> Саванд <span class="math inline">\(4\)</span> цагаан, <span class="math inline">\(3\)</span> хар бөмбөг бий. Түүнээс <span class="math inline">\(2\)</span> бөмбөг авна. Хоёр бөмбөг хоёулаа цагаан байх магадлалыг ол. Түүврийн дараах тохиолдлыг авч үз: а) буцаалтгүй; б) буцаалттай.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(A_1\)</span> = {эхний бөмбөг цагаан}, <span class="math inline">\(A_2\)</span> = {хоёр дахь бөмбөг цагаан} үзэгдэл байг. Тэгвэл <span class="math inline">\(A_1\)</span> ба <span class="math inline">\(A_2\)</span> үзэгдэл хоёулаа явагдвал <span class="math inline">\(A\)</span> = {хоёр бөмбөг хоёулаа цагаан} үзэгдэл явагдана, өөрөөр хэлбэл <span class="math inline">\(A=A_1\cdot A_2\)</span>.</p>
@@ -1405,10 +1410,10 @@ P(A)&amp;=P(A_1\cdot A_2\cdot A_3\cdot A_4\cdot A_5\cdot A_6)=P(A_1)\cdot P(A_2\
 \end{aligned}
 \]</span></p>
 </div>
-<p><span id="p17-4-14"><strong>17.4.14.</strong></span> <span class="math inline">\(36\)</span> хөзрийн багцаас санамсаргүйгээр гурван хөзөр (буцаалтгүй) сугална. Тэдгээрийн дунд нэг ч зургаат байхгүй магадлал ямар байх вэ?</p>
-<p><span id="p17-4-15"><strong>17.4.15.</strong></span> <span class="math inline">\(100\)</span> сугалааны тасалбарын <span class="math inline">\(10\)</span> нь хонжвортой. Санамсаргүй сонгосон <span class="math inline">\(2\)</span> тасалбар хонжвортой байх магадлал ямар байх вэ?</p>
-<p><span id="p17-4-16"><strong>17.4.16.</strong></span> <span class="math inline">\(9\)</span> түлхүүрийн зөвхөн нэг нь өгсөн цоожинд таарна. Цоож онгойлгохын тулд яг <span class="math inline">\(5\)</span> түлхүүр турших магадлал ямар байх вэ?</p>
-<p><span id="p17-4-17"><strong>17.4.17.</strong></span> Радиочин сурвалжлагчийг гурван удаа дууддаг. Эхний дуудлагыг хүлээн авах магадлал <span class="math inline">\(0{,}3\)</span>, хоёр дахийг <span class="math inline">\(0{,}4\)</span>, гурав дахийг <span class="math inline">\(0{,}5\)</span>. Хүлээн авах нөхцөлөөр тухайн дуудлагыг сонсох үзэгдлүүд хамааралгүй. Сурвалжлагч дуудлагыг ерөөс сонсох магадлалыг ол.</p>
+<p><span id="p17-4-14"><strong>17.4.14.</strong></span> <span class="math inline">\(36\)</span> хөзрийн багцаас санамсаргүйгээр гурван хөзөр (буцаалтгүй) сугална. Тэдгээрийн дунд нэг ч зургаат байхгүй магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-14" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-15"><strong>17.4.15.</strong></span> <span class="math inline">\(100\)</span> сугалааны тасалбарын <span class="math inline">\(10\)</span> нь хонжвортой. Санамсаргүй сонгосон <span class="math inline">\(2\)</span> тасалбар хонжвортой байх магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-15" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-16"><strong>17.4.16.</strong></span> <span class="math inline">\(9\)</span> түлхүүрийн зөвхөн нэг нь өгсөн цоожинд таарна. Цоож онгойлгохын тулд яг <span class="math inline">\(5\)</span> түлхүүр турших магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-16" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-17"><strong>17.4.17.</strong></span> Радиочин сурвалжлагчийг гурван удаа дууддаг. Эхний дуудлагыг хүлээн авах магадлал <span class="math inline">\(0{,}3\)</span>, хоёр дахийг <span class="math inline">\(0{,}4\)</span>, гурав дахийг <span class="math inline">\(0{,}5\)</span>. Хүлээн авах нөхцөлөөр тухайн дуудлагыг сонсох үзэгдлүүд хамааралгүй. Сурвалжлагч дуудлагыг ерөөс сонсох магадлалыг ол. <a href="./ans-17.html#h17-4-17" class="ans-btn">Хариу</a></p>
 <div id="p17-4-18" class="book-example">
 <p><strong>17.4.18.</strong> Хайрцагт <span class="math inline">\(9\)</span> цагаан, <span class="math inline">\(6\)</span> хар, <span class="math inline">\(5\)</span> ногоон бөмбөг бий. Санамсаргүйгээр нэг бөмбөг авна. Тэр нь хар эсвэл ногоон байх магадлалыг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(A\)</span> = {авсан бөмбөг хар}, <span class="math inline">\(B\)</span> = {авсан бөмбөг ногоон} үзэгдэл байг. Тэгвэл <span class="math inline">\(C\)</span> = {авсан бөмбөг хар эсвэл ногоон} үзэгдэл нь нийцгүй <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> үзэгдлийн нийлбэр болно, өөрөөр хэлбэл <span class="math inline">\(C=A+B\)</span>. Иймд <span class="math display">\[
@@ -1444,48 +1449,49 @@ P(A_1)=\frac{C_{10}^1\cdot C_{90}^6}{C_{100}^7},\quad P(A_2)=\frac{C_{10}^2\cdot
 \]</span> Ингэхлээр <span class="math inline">\(P(A)=\dfrac{C_{10}^0\cdot C_{90}^7}{C_{100}^7}+\dfrac{C_{10}^1\cdot C_{90}^6}{C_{100}^7}+\dfrac{C_{10}^2\cdot C_{90}^5}{C_{100}^7}\approx0{,}98\)</span>.</p>
 <p>Иймд багц гологдох магадлал <span class="math inline">\(P(\overline A)=1-P(A)=1-0{,}98=0{,}02\)</span>.</p>
 </div>
-<p><span id="p17-4-21"><strong>17.4.21.</strong></span> Нэг оюутан хөтөлбөрийн <span class="math inline">\(25\)</span> асуултаас <span class="math inline">\(20\)</span>-ыг, хоёр дахь нь зөвхөн <span class="math inline">\(15\)</span>-ыг сурчээ. Тэд тус бүрд нэг асуулт тавина. Дараах магадлалыг ол: а) хоёр оюутан хоёулаа зөв хариулах; б) зөвхөн эхний оюутан зөв хариулах; в) тэдний зөвхөн нэг нь зөв хариулах; г) ядаж нэг оюутан зөв хариулах.</p>
-<p><span id="p17-4-22"><strong>17.4.22.</strong></span> Нэг өрөөнд <span class="math inline">\(4\)</span> охин, <span class="math inline">\(7\)</span> хөвгүүн, нөгөөд <span class="math inline">\(10\)</span> охин, <span class="math inline">\(5\)</span> хөвгүүн байв. Өрөө бүрээс санамсаргүйгээр нэг нэг хүн сонгоно. Хоёулаа хөвгүүн эсвэл хоёулаа охин байх магадлалыг ол.</p>
-<p><span id="p17-4-23"><strong>17.4.23.</strong></span> Зоосыг анх сүлд буух хүртэл хаяна. Тэгш тооны удаа хаях шаардлага гарах магадлал ямар байх вэ?</p>
-<p><span id="p17-4-24"><strong>17.4.24.</strong></span> Асаалтыг залгахад хөдөлгүүр <span class="math inline">\(0{,}9\)</span> магадлалтай ажиллаж эхэлнэ. Хөдөлгүүр асаахын тулд асаалтыг гурваас олонгүй удаа залгах магадлал ямар байх вэ?</p>
+<p><span id="p17-4-21"><strong>17.4.21.</strong></span> Нэг оюутан хөтөлбөрийн <span class="math inline">\(25\)</span> асуултаас <span class="math inline">\(20\)</span>-ыг, хоёр дахь нь зөвхөн <span class="math inline">\(15\)</span>-ыг сурчээ. Тэд тус бүрд нэг асуулт тавина. Дараах магадлалыг ол: а) хоёр оюутан хоёулаа зөв хариулах; б) зөвхөн эхний оюутан зөв хариулах; в) тэдний зөвхөн нэг нь зөв хариулах; г) ядаж нэг оюутан зөв хариулах. <a href="./ans-17.html#h17-4-21" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-22"><strong>17.4.22.</strong></span> Нэг өрөөнд <span class="math inline">\(4\)</span> охин, <span class="math inline">\(7\)</span> хөвгүүн, нөгөөд <span class="math inline">\(10\)</span> охин, <span class="math inline">\(5\)</span> хөвгүүн байв. Өрөө бүрээс санамсаргүйгээр нэг нэг хүн сонгоно. Хоёулаа хөвгүүн эсвэл хоёулаа охин байх магадлалыг ол. <a href="./ans-17.html#h17-4-22" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-23"><strong>17.4.23.</strong></span> Зоосыг анх сүлд буух хүртэл хаяна. Тэгш тооны удаа хаях шаардлага гарах магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-23" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-24"><strong>17.4.24.</strong></span> Асаалтыг залгахад хөдөлгүүр <span class="math inline">\(0{,}9\)</span> магадлалтай ажиллаж эхэлнэ. Хөдөлгүүр асаахын тулд асаалтыг гурваас олонгүй удаа залгах магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-24" class="ans-btn">Хариу</a></p>
 <p><span id="p17-4-25"><strong>17.4.25.</strong></span> Цахилгаан хэлхээг 202-р зурагт үзүүлсэн схемээр угсарчээ. <span class="math inline">\(1\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(3\)</span> дугаартай элементүүд бие биеэсээ үл хамааран харгалзан <span class="math inline">\(0{,}10\)</span>; <span class="math inline">\(0{,}15\)</span>; <span class="math inline">\(0{,}20\)</span> магадлалтай эвдэрч болно. Хэлхээ тасрах магадлал ямар байх вэ?</p>
 <div class="book-figure">
 <p><img src="images/17-4-202.png" class="img-fluid"></p>
 <p>Зураг 202</p>
 </div>
-<p><span id="p17-4-26"><strong>17.4.26.</strong></span> Төхөөрөмж а) цуваа холбосон таван элементээс; б) зэрэгцээ холбосон таван элементээс тогтоно. Элемент бүрийн сааталгүй ажиллах магадлал <span class="math inline">\(0{,}80\)</span>. Тус тусын элементийн саатал хамааралгүй гэж үзээд төхөөрөмж бүхэлдээ сааталгүй ажиллах магадлалыг тодорхойл.</p>
-<p><span id="p17-4-27"><strong>17.4.27.</strong></span> Санамсаргүй бичсэн <span class="math inline">\(\dfrac mn\)</span> бутархайг, <span class="math inline">\(m,n\in\{1,2,3,\ldots,100\}\)</span>, а) <span class="math inline">\(2\)</span>-оор хураах боломжтой; б) <span class="math inline">\(6\)</span>-аар хураах боломжгүй байх магадлал ямар байх вэ?</p>
-<p><span id="p17-4-28"><strong>17.4.28.</strong></span> Буудагч гурван буудалтаар байг ядаж нэг удаа онох магадлал <span class="math inline">\(0{,}875\)</span>. Нэг буудалтаар онох магадлал ямар байх вэ?</p>
+<p><a href="./ans-17.html#h17-4-25" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-26"><strong>17.4.26.</strong></span> Төхөөрөмж а) цуваа холбосон таван элементээс; б) зэрэгцээ холбосон таван элементээс тогтоно. Элемент бүрийн сааталгүй ажиллах магадлал <span class="math inline">\(0{,}80\)</span>. Тус тусын элементийн саатал хамааралгүй гэж үзээд төхөөрөмж бүхэлдээ сааталгүй ажиллах магадлалыг тодорхойл. <a href="./ans-17.html#h17-4-26" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-27"><strong>17.4.27.</strong></span> Санамсаргүй бичсэн <span class="math inline">\(\dfrac mn\)</span> бутархайг, <span class="math inline">\(m,n\in\{1,2,3,\ldots,100\}\)</span>, а) <span class="math inline">\(2\)</span>-оор хураах боломжтой; б) <span class="math inline">\(6\)</span>-аар хураах боломжгүй байх магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-27" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-28"><strong>17.4.28.</strong></span> Буудагч гурван буудалтаар байг ядаж нэг удаа онох магадлал <span class="math inline">\(0{,}875\)</span>. Нэг буудалтаар онох магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-28" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-17.html#ans-17-4">Хариу →</a></p>
 </div>
-<p><span id="p17-4-29"><strong>17.4.29.</strong></span> Саванд <span class="math inline">\(3\)</span> цагаан, <span class="math inline">\(4\)</span> хар бөмбөг бий. Түүнээс дараалан хоёр бөмбөг авна. <span class="math inline">\(A_1\)</span> = {эхний бөмбөг цагаан}, <span class="math inline">\(A_2\)</span> = {хоёр дахь бөмбөг цагаан}, <span class="math inline">\(B\)</span> = {авсан бөмбөгүүдийн ядаж нэг нь цагаан} гэж тэмдэглээд <span class="math inline">\(P(A_1\mid A_2)\)</span>, <span class="math inline">\(P(A_1\mid B)\)</span> нөхцөлт магадлалыг бод.</p>
-<p><span id="p17-4-30"><strong>17.4.30.</strong></span> Хоёр шоо хаяна. Онооны нийлбэр <span class="math inline">\(7\)</span>-той тэнцүү буусан нь мэдэгдэж байв. <span class="math inline">\(1\)</span> ба <span class="math inline">\(6\)</span> буусан байх магадлал ямар байх вэ?</p>
-<p><span id="p17-4-31"><strong>17.4.31.</strong></span> <span class="math inline">\(P(A\mid B)&gt;P(B\mid A)\)</span>, <span class="math inline">\(P(A)\ne0\)</span>, <span class="math inline">\(P(B)\ne0\)</span> байг. <span class="math inline">\(P(A)&gt;P(B)\)</span> гэдэг үнэн үү?</p>
-<p><span id="p17-4-32"><strong>17.4.32.</strong></span> Шоог нэг удаа хаяна. <span class="math inline">\(A\)</span> = {сондгой оноо буух}, <span class="math inline">\(B\)</span> = {тэгш оноо буух}, <span class="math inline">\(C\)</span> = {<span class="math inline">\(4\)</span>-өөс бага оноо буух} үзэгдэл. <span class="math inline">\(P(A\mid B)\)</span>, <span class="math inline">\(P(A\mid C)\)</span> магадлалыг бод.</p>
-<p><span id="p17-4-33"><strong>17.4.33.</strong></span> <span class="math inline">\(2\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(5\)</span>, <span class="math inline">\(5\)</span> цифрийн байрыг сольж таван оронтой тоо үүсгэв. Бүх байрлал ижил боломжтой. Гарсан тоо тэгш гэсэн нөхцөлд хоёр <span class="math inline">\(5\)</span> зэрэгцэн байх магадлалыг ол.</p>
-<p><span id="p17-4-34"><strong>17.4.34.</strong></span> Шалгалтын хорин таван билет тус бүр давтагддаггүй хоёр асуулттай. Шалгуулагч зөвхөн <span class="math inline">\(45\)</span> асуултад хариулж чадна. Шалгалтад тэнцэхийн тулд нэг билетийн хоёр асуултад, эсвэл эхний билетийн нэг асуулт ба өөр билетийн заасан нэмэлт асуултад хариулахад хангалттай бол тэнцэх магадлалыг ол.</p>
-<p><span id="p17-4-35"><strong>17.4.35.</strong></span> Бүлэгт зөвхөн германаар ярьдаг <span class="math inline">\(8\)</span> хүн, зөвхөн финляндаар ярьдаг <span class="math inline">\(6\)</span> хүн бий. Санамсаргүй сонгосон хоёр хүн хоёулаа нэг хэлээр ярих магадлал ямар байх вэ?</p>
-<p><span id="p17-4-36"><strong>17.4.36.</strong></span> Саванд <span class="math inline">\(3\)</span> цагаан, <span class="math inline">\(4\)</span> шар, <span class="math inline">\(2\)</span> хар бөмбөг бий. Түүнээс санамсаргүйгээр (буцаалтгүй) нэг нэгээр нь бөмбөг авна. Цагаан бөмбөг шараас түрүүлж гарах магадлал ямар байх вэ?</p>
-<p><span id="p17-4-37"><strong>17.4.37.</strong></span> Ажилчин бие биеэсээ үл хамааран ажилладаг <span class="math inline">\(3\)</span> суурь машиныг хариуцдаг. Ээлжийн турш эхний машин ажилчны анхаарал шаардахгүй магадлал <span class="math inline">\(0{,}9\)</span>, хоёр дахийнх <span class="math inline">\(0{,}8\)</span>, гурав дахийнх <span class="math inline">\(0{,}75\)</span>. Ээлжийн турш а) зөвхөн нэг машин анхаарал шаардах; б) ядаж нэг машин анхаарал шаардах; в) зөвхөн гурав дахь машин ажилчны анхаарал шаардах магадлалыг ол.</p>
-<p><span id="p17-4-38"><strong>17.4.38.</strong></span> Бэлэн бүтээгдэхүүний багцыг хүлээж авахдаа түүвэр хяналт хэрэглэнэ. Үүний тулд санамсаргүйгээр <span class="math inline">\(3\)</span> бүтээгдэхүүн авна. Тэдгээрийн дунд а) ядаж нэг гологдол; б) нэгээс олон гологдол байвал бүх багц гологдоно. <span class="math inline">\(46\)</span> стандарт, <span class="math inline">\(4\)</span> гологдол бүтээгдэхүүнтэй багц ийм хяналтаар хүлээн авагдах магадлалыг хоёр тохиолдолд бод.</p>
-<p><span id="p17-4-39"><strong>17.4.39.</strong></span> Оюутан хөтөлбөрийн <span class="math inline">\(40\)</span> асуултаас <span class="math inline">\(30\)</span>-ыг мэднэ. Шалгагч оюутны мэдлэгийн цоорхойг илрүүлэх хүртлээ асуулт тавина. а) хоёр асуулт; б) хоёроос олон асуулт; в) таваас цөөн асуулт тавих магадлалыг ол.</p>
-<p><span id="p17-4-40"><strong>17.4.40.</strong></span> Цахилгаан хэлхээ (196-р зургийн <span class="math inline">\(a\)</span>) <span class="math inline">\(4\)</span> элементээс тогтох ба өгсөн хугацаанд элементүүд эвдрэх нь <span class="math inline">\(q_1=0{,}1\)</span>; <span class="math inline">\(q_2=0{,}2\)</span>; <span class="math inline">\(q_3=0{,}3\)</span>; <span class="math inline">\(q_4=0{,}4\)</span> магадлалтай хамааралгүй үзэгдлүүд. Хэлхээ тасрах магадлалыг ол.</p>
-<p><span id="p17-4-41"><strong>17.4.41.</strong></span> Цахилгаан хэлхээ <span class="math inline">\(5\)</span> элементээс тогтоно: а) Зураг 197; б) Зураг 198. Тус тусын элементийн саатал хамааралгүй гэж үзэн хэлхээ тасрах магадлалыг ол. Элементүүдийн саатах магадлал харгалзан <span class="math inline">\(q_1=0{,}1\)</span>; <span class="math inline">\(q_2=0{,}15\)</span>; <span class="math inline">\(q_3=0{,}15\)</span>; <span class="math inline">\(q_4=0{,}15\)</span>; <span class="math inline">\(q_5=0{,}2\)</span>.</p>
-<p><span id="p17-4-42"><strong>17.4.42.</strong></span> Хоёр тоглогч ээлжлэн а) зоос; б) шоо хаяна. Түрүүлж сүлд (а тохиолдолд), зургаа (б тохиолдолд) буулгасан нь хожно. Эхний тоглогч хожих магадлалыг ол.</p>
-<p><span id="p17-4-43"><strong>17.4.43.</strong></span> <span class="math inline">\(10\)</span> ижил картонд нэг нэгээр нь бичсэн <span class="math inline">\(0\)</span>-ээс <span class="math inline">\(9\)</span> хүртэлх цифрүүдээс нэг нэгээр нь <span class="math inline">\(4\)</span> цифр авч эгнүүлэн тавина. Гарсан тоо а) <span class="math inline">\(1957\)</span>; б) <span class="math inline">\(2003\)</span> байх магадлал ямар байх вэ? Буцаалтгүй ба буцаалттай сонгох хоёр тохиолдлыг авч үз.</p>
-<p><span id="p17-4-44"><strong>17.4.44.</strong></span> Хоёр буугаар зэрэг буудахад байг яг нэг нь онох магадлал <span class="math inline">\(0{,}35\)</span>. Хоёр дахь бууны нэг буудалтаар онох магадлал <span class="math inline">\(0{,}75\)</span> бол эхний бууны нэг буудалтаар онох магадлалыг ол.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
-<p><span id="p17-4-45"><strong>17.4.45.</strong></span> Нэг төхөөрөмжийн ажиллагаа дөрвөн блокийн нэг нь эвдэрснээс зогсов. Төхөөрөмж ажиллаж эхлэх хүртэл санамсаргүй авсан блокийг дараалан шинээр солино (шинэ блокийг солихгүй). а) нэг блок; б) хоёр блок; в) дөрвөн блок солих шаардлага гарах магадлал ямар байх вэ?</p>
-<p><span id="p17-4-46"><strong>17.4.46.</strong></span> Боолтыг автоматаар үйлдвэрлэхэд дунджаар <span class="math inline">\(3\%\)</span> гологдол гарна. Хяналтад авсан <span class="math inline">\(5\)</span> боолтын дунд а) нэг ч гологдол байхгүй; б) яг нэг гологдол байх магадлал ямар байх вэ?</p>
-<p><span id="p17-4-47"><strong>17.4.47.</strong></span> Сугалааны тасалбарын дөрөвний нэг нь хонжвортой. <span class="math inline">\(0{,}9\)</span>-өөс багагүй магадлалтайгаар ядаж нэг тасалбар хожно гэдэгт итгэлтэй байхын тулд хэдэн тасалбар авах хэрэгтэй вэ?</p>
-<p><span id="p17-4-48"><strong>17.4.48.</strong></span> Буудагч анх онох хүртлээ бай руу буудна. Нэг буудалтаар онох магадлал <span class="math inline">\(0{,}5\)</span>. а) <span class="math inline">\(7\)</span> удаа; б) <span class="math inline">\(7\)</span>-оос олонгүй удаа буудах магадлал ямар байх вэ?</p>
-<p><span id="p17-4-49"><strong>17.4.49.</strong></span> А, А, И, Л, М, Н үсэгтэй картуудаас санамсаргүйгээр нэг нэгээр нь авч эгнүүлэн тавина. а) МИНА; б) НАЛИМ; в) МАЛИНА гэсэн үг гарах магадлалыг ол.</p>
-<p><span id="p17-4-50"><strong>17.4.50.</strong></span> Худалдан авагч гурван дэлгүүр хэсэж хэрэгтэй зүйлээ хайна. Дэлгүүр бүрд тэр зүйл байх магадлал <span class="math inline">\(0{,}2\)</span>. Хайсан зүйлээ олох, олохгүйн аль нь илүү магадлалтай вэ?</p>
-<p><span id="p17-4-51"><strong>17.4.51.</strong></span> Захиалсан хот хоорондын яриа (өгсөн хугацаанд) болохгүй байх магадлалыг ол; энэ хугацаанд холбооны бүх суваг завгүй байх магадлал <span class="math inline">\(0{,}7\)</span>, дуудаж буй хүн байхгүй байх магадлал <span class="math inline">\(0{,}4\)</span>.</p>
-<p><span id="p17-4-52"><strong>17.4.52.</strong></span> Оюутан хүрээлэндээ <span class="math inline">\(20\)</span> минут тутам явдаг автобусаар эсвэл <span class="math inline">\(10\)</span> минут тутам явдаг троллейбусаар хүрч болно. Буудал дээр ирсэн оюутан ойрын <span class="math inline">\(5\)</span> минутад явах магадлалыг ол.</p>
+<p><span id="p17-4-29"><strong>17.4.29.</strong></span> Саванд <span class="math inline">\(3\)</span> цагаан, <span class="math inline">\(4\)</span> хар бөмбөг бий. Түүнээс дараалан хоёр бөмбөг авна. <span class="math inline">\(A_1\)</span> = {эхний бөмбөг цагаан}, <span class="math inline">\(A_2\)</span> = {хоёр дахь бөмбөг цагаан}, <span class="math inline">\(B\)</span> = {авсан бөмбөгүүдийн ядаж нэг нь цагаан} гэж тэмдэглээд <span class="math inline">\(P(A_1\mid A_2)\)</span>, <span class="math inline">\(P(A_1\mid B)\)</span> нөхцөлт магадлалыг бод. <a href="./ans-17.html#h17-4-29" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-30"><strong>17.4.30.</strong></span> Хоёр шоо хаяна. Онооны нийлбэр <span class="math inline">\(7\)</span>-той тэнцүү буусан нь мэдэгдэж байв. <span class="math inline">\(1\)</span> ба <span class="math inline">\(6\)</span> буусан байх магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-30" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-31"><strong>17.4.31.</strong></span> <span class="math inline">\(P(A\mid B)&gt;P(B\mid A)\)</span>, <span class="math inline">\(P(A)\ne0\)</span>, <span class="math inline">\(P(B)\ne0\)</span> байг. <span class="math inline">\(P(A)&gt;P(B)\)</span> гэдэг үнэн үү? <a href="./ans-17.html#h17-4-31" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-32"><strong>17.4.32.</strong></span> Шоог нэг удаа хаяна. <span class="math inline">\(A\)</span> = {сондгой оноо буух}, <span class="math inline">\(B\)</span> = {тэгш оноо буух}, <span class="math inline">\(C\)</span> = {<span class="math inline">\(4\)</span>-өөс бага оноо буух} үзэгдэл. <span class="math inline">\(P(A\mid B)\)</span>, <span class="math inline">\(P(A\mid C)\)</span> магадлалыг бод. <a href="./ans-17.html#h17-4-32" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-33"><strong>17.4.33.</strong></span> <span class="math inline">\(2\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(5\)</span>, <span class="math inline">\(5\)</span> цифрийн байрыг сольж таван оронтой тоо үүсгэв. Бүх байрлал ижил боломжтой. Гарсан тоо тэгш гэсэн нөхцөлд хоёр <span class="math inline">\(5\)</span> зэрэгцэн байх магадлалыг ол. <a href="./ans-17.html#h17-4-33" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-34"><strong>17.4.34.</strong></span> Шалгалтын хорин таван билет тус бүр давтагддаггүй хоёр асуулттай. Шалгуулагч зөвхөн <span class="math inline">\(45\)</span> асуултад хариулж чадна. Шалгалтад тэнцэхийн тулд нэг билетийн хоёр асуултад, эсвэл эхний билетийн нэг асуулт ба өөр билетийн заасан нэмэлт асуултад хариулахад хангалттай бол тэнцэх магадлалыг ол. <a href="./ans-17.html#h17-4-34" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-35"><strong>17.4.35.</strong></span> Бүлэгт зөвхөн германаар ярьдаг <span class="math inline">\(8\)</span> хүн, зөвхөн финляндаар ярьдаг <span class="math inline">\(6\)</span> хүн бий. Санамсаргүй сонгосон хоёр хүн хоёулаа нэг хэлээр ярих магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-35" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-36"><strong>17.4.36.</strong></span> Саванд <span class="math inline">\(3\)</span> цагаан, <span class="math inline">\(4\)</span> шар, <span class="math inline">\(2\)</span> хар бөмбөг бий. Түүнээс санамсаргүйгээр (буцаалтгүй) нэг нэгээр нь бөмбөг авна. Цагаан бөмбөг шараас түрүүлж гарах магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-36" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-37"><strong>17.4.37.</strong></span> Ажилчин бие биеэсээ үл хамааран ажилладаг <span class="math inline">\(3\)</span> суурь машиныг хариуцдаг. Ээлжийн турш эхний машин ажилчны анхаарал шаардахгүй магадлал <span class="math inline">\(0{,}9\)</span>, хоёр дахийнх <span class="math inline">\(0{,}8\)</span>, гурав дахийнх <span class="math inline">\(0{,}75\)</span>. Ээлжийн турш а) зөвхөн нэг машин анхаарал шаардах; б) ядаж нэг машин анхаарал шаардах; в) зөвхөн гурав дахь машин ажилчны анхаарал шаардах магадлалыг ол. <a href="./ans-17.html#h17-4-37" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-38"><strong>17.4.38.</strong></span> Бэлэн бүтээгдэхүүний багцыг хүлээж авахдаа түүвэр хяналт хэрэглэнэ. Үүний тулд санамсаргүйгээр <span class="math inline">\(3\)</span> бүтээгдэхүүн авна. Тэдгээрийн дунд а) ядаж нэг гологдол; б) нэгээс олон гологдол байвал бүх багц гологдоно. <span class="math inline">\(46\)</span> стандарт, <span class="math inline">\(4\)</span> гологдол бүтээгдэхүүнтэй багц ийм хяналтаар хүлээн авагдах магадлалыг хоёр тохиолдолд бод. <a href="./ans-17.html#h17-4-38" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-39"><strong>17.4.39.</strong></span> Оюутан хөтөлбөрийн <span class="math inline">\(40\)</span> асуултаас <span class="math inline">\(30\)</span>-ыг мэднэ. Шалгагч оюутны мэдлэгийн цоорхойг илрүүлэх хүртлээ асуулт тавина. а) хоёр асуулт; б) хоёроос олон асуулт; в) таваас цөөн асуулт тавих магадлалыг ол. <a href="./ans-17.html#h17-4-39" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-40"><strong>17.4.40.</strong></span> Цахилгаан хэлхээ (196-р зургийн <span class="math inline">\(a\)</span>) <span class="math inline">\(4\)</span> элементээс тогтох ба өгсөн хугацаанд элементүүд эвдрэх нь <span class="math inline">\(q_1=0{,}1\)</span>; <span class="math inline">\(q_2=0{,}2\)</span>; <span class="math inline">\(q_3=0{,}3\)</span>; <span class="math inline">\(q_4=0{,}4\)</span> магадлалтай хамааралгүй үзэгдлүүд. Хэлхээ тасрах магадлалыг ол. <a href="./ans-17.html#h17-4-40" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-41"><strong>17.4.41.</strong></span> Цахилгаан хэлхээ <span class="math inline">\(5\)</span> элементээс тогтоно: а) Зураг 197; б) Зураг 198. Тус тусын элементийн саатал хамааралгүй гэж үзэн хэлхээ тасрах магадлалыг ол. Элементүүдийн саатах магадлал харгалзан <span class="math inline">\(q_1=0{,}1\)</span>; <span class="math inline">\(q_2=0{,}15\)</span>; <span class="math inline">\(q_3=0{,}15\)</span>; <span class="math inline">\(q_4=0{,}15\)</span>; <span class="math inline">\(q_5=0{,}2\)</span>. <a href="./ans-17.html#h17-4-41" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-42"><strong>17.4.42.</strong></span> Хоёр тоглогч ээлжлэн а) зоос; б) шоо хаяна. Түрүүлж сүлд (а тохиолдолд), зургаа (б тохиолдолд) буулгасан нь хожно. Эхний тоглогч хожих магадлалыг ол. <a href="./ans-17.html#h17-4-42" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-43"><strong>17.4.43.</strong></span> <span class="math inline">\(10\)</span> ижил картонд нэг нэгээр нь бичсэн <span class="math inline">\(0\)</span>-ээс <span class="math inline">\(9\)</span> хүртэлх цифрүүдээс нэг нэгээр нь <span class="math inline">\(4\)</span> цифр авч эгнүүлэн тавина. Гарсан тоо а) <span class="math inline">\(1957\)</span>; б) <span class="math inline">\(2003\)</span> байх магадлал ямар байх вэ? Буцаалтгүй ба буцаалттай сонгох хоёр тохиолдлыг авч үз. <a href="./ans-17.html#h17-4-43" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-44"><strong>17.4.44.</strong></span> Хоёр буугаар зэрэг буудахад байг яг нэг нь онох магадлал <span class="math inline">\(0{,}35\)</span>. Хоёр дахь бууны нэг буудалтаар онох магадлал <span class="math inline">\(0{,}75\)</span> бол эхний бууны нэг буудалтаар онох магадлалыг ол.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> <a href="./ans-17.html#h17-4-44" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-45"><strong>17.4.45.</strong></span> Нэг төхөөрөмжийн ажиллагаа дөрвөн блокийн нэг нь эвдэрснээс зогсов. Төхөөрөмж ажиллаж эхлэх хүртэл санамсаргүй авсан блокийг дараалан шинээр солино (шинэ блокийг солихгүй). а) нэг блок; б) хоёр блок; в) дөрвөн блок солих шаардлага гарах магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-45" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-46"><strong>17.4.46.</strong></span> Боолтыг автоматаар үйлдвэрлэхэд дунджаар <span class="math inline">\(3\%\)</span> гологдол гарна. Хяналтад авсан <span class="math inline">\(5\)</span> боолтын дунд а) нэг ч гологдол байхгүй; б) яг нэг гологдол байх магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-46" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-47"><strong>17.4.47.</strong></span> Сугалааны тасалбарын дөрөвний нэг нь хонжвортой. <span class="math inline">\(0{,}9\)</span>-өөс багагүй магадлалтайгаар ядаж нэг тасалбар хожно гэдэгт итгэлтэй байхын тулд хэдэн тасалбар авах хэрэгтэй вэ? <a href="./ans-17.html#h17-4-47" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-48"><strong>17.4.48.</strong></span> Буудагч анх онох хүртлээ бай руу буудна. Нэг буудалтаар онох магадлал <span class="math inline">\(0{,}5\)</span>. а) <span class="math inline">\(7\)</span> удаа; б) <span class="math inline">\(7\)</span>-оос олонгүй удаа буудах магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-48" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-49"><strong>17.4.49.</strong></span> А, А, И, Л, М, Н үсэгтэй картуудаас санамсаргүйгээр нэг нэгээр нь авч эгнүүлэн тавина. а) МИНА; б) НАЛИМ; в) МАЛИНА гэсэн үг гарах магадлалыг ол. <a href="./ans-17.html#h17-4-49" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-50"><strong>17.4.50.</strong></span> Худалдан авагч гурван дэлгүүр хэсэж хэрэгтэй зүйлээ хайна. Дэлгүүр бүрд тэр зүйл байх магадлал <span class="math inline">\(0{,}2\)</span>. Хайсан зүйлээ олох, олохгүйн аль нь илүү магадлалтай вэ? <a href="./ans-17.html#h17-4-50" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-51"><strong>17.4.51.</strong></span> Захиалсан хот хоорондын яриа (өгсөн хугацаанд) болохгүй байх магадлалыг ол; энэ хугацаанд холбооны бүх суваг завгүй байх магадлал <span class="math inline">\(0{,}7\)</span>, дуудаж буй хүн байхгүй байх магадлал <span class="math inline">\(0{,}4\)</span>. <a href="./ans-17.html#h17-4-51" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-52"><strong>17.4.52.</strong></span> Оюутан хүрээлэндээ <span class="math inline">\(20\)</span> минут тутам явдаг автобусаар эсвэл <span class="math inline">\(10\)</span> минут тутам явдаг троллейбусаар хүрч болно. Буудал дээр ирсэн оюутан ойрын <span class="math inline">\(5\)</span> минутад явах магадлалыг ол. <a href="./ans-17.html#h17-4-52" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1493,24 +1499,25 @@ P(A_1)=\frac{C_{10}^1\cdot C_{90}^6}{C_{100}^7},\quad P(A_2)=\frac{C_{10}^2\cdot
 <p><a href="./ans-17.html#ans-17-4">Хариу →</a></p>
 </div>
 <p><span id="p17-4-53"><strong>17.4.53.</strong></span> Нөхцөлт магадлалын чанаруудыг батал: а) <span class="math inline">\(P(\Omega\mid B)=1\)</span>; б) <span class="math inline">\(P(A\mid B)=1-P(\overline A\mid B)\)</span>; в) <span class="math inline">\(P(A+C\mid B)=P(A\mid B)+P(C\mid B)-P(AC\mid B)\)</span>.</p>
-<p><span id="p17-4-54"><strong>17.4.54.</strong></span> <span class="math inline">\(P(A\mid B)+P(A\mid\overline B)=1\)</span> тэнцэтгэл үнэн үү?</p>
-<p><span id="p17-4-55"><strong>17.4.55.</strong></span> Айл хоёр хүүхэдтэй. Хүү, охин төрөх нь хамааралгүй, ижил магадлалтай үзэгдэл гэж үзээд а) хоёр хүүхэд хоёулаа хүү байх; б) айлд хүү байгаа нь мэдэгдэж байвал хоёр хүүхэд хоёулаа хүү байх магадлалыг бод.</p>
-<p><span id="p17-4-56"><strong>17.4.56.</strong></span> Дараах үзэгдлүүд хамааралтай юу: а) нийцгүй үзэгдлүүд; б) бүтэн систем үүсгэх үзэгдлүүд?</p>
+<p><span id="p17-4-54"><strong>17.4.54.</strong></span> <span class="math inline">\(P(A\mid B)+P(A\mid\overline B)=1\)</span> тэнцэтгэл үнэн үү? <a href="./ans-17.html#h17-4-54" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-55"><strong>17.4.55.</strong></span> Айл хоёр хүүхэдтэй. Хүү, охин төрөх нь хамааралгүй, ижил магадлалтай үзэгдэл гэж үзээд а) хоёр хүүхэд хоёулаа хүү байх; б) айлд хүү байгаа нь мэдэгдэж байвал хоёр хүүхэд хоёулаа хүү байх магадлалыг бод. <a href="./ans-17.html#h17-4-55" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-56"><strong>17.4.56.</strong></span> Дараах үзэгдлүүд хамааралтай юу: а) нийцгүй үзэгдлүүд; б) бүтэн систем үүсгэх үзэгдлүүд? <a href="./ans-17.html#h17-4-56" class="ans-btn">Хариу</a></p>
 <p><span id="p17-4-57"><strong>17.4.57.</strong></span> <span class="math inline">\(AB=\varnothing\)</span>, <span class="math inline">\(P(A)&gt;0\)</span>, <span class="math inline">\(P(B)&gt;0\)</span> нь мэдэгдэж байна. <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> үзэгдэл хамааралтай болохыг батал.</p>
-<p><span id="p17-4-58"><strong>17.4.58.</strong></span> <span class="math inline">\(5\)</span> саваа бүрийг дурын байдлаар богино, урт гэсэн хоёр хэсэг болгон хугална. Гарсан хэсгүүдээс санамсаргүйгээр <span class="math inline">\(5\)</span> «шинэ» саваа үүсгэнэ. а) хэсгүүд анх байснаараа нийлэх; б) урт саваа бүр богинотой нийлэх магадлал ямар байх вэ?</p>
-<p><span id="p17-4-59"><strong>17.4.59.</strong></span> Цагаан ба хар шоо хаяв. Цагаан шоо хараасаа олон оноогоор буух магадлал ямар байх вэ?</p>
-<p><span id="p17-4-60"><strong>17.4.60.</strong></span> Захиалагч утасны дугаарын сүүлчийн цифрийг мартаад санамсаргүйгээр залгана. Түүнд таваас олонгүй удаа залгах шаардлага гарах магадлал ямар байх вэ?</p>
+<p><span id="p17-4-58"><strong>17.4.58.</strong></span> <span class="math inline">\(5\)</span> саваа бүрийг дурын байдлаар богино, урт гэсэн хоёр хэсэг болгон хугална. Гарсан хэсгүүдээс санамсаргүйгээр <span class="math inline">\(5\)</span> «шинэ» саваа үүсгэнэ. а) хэсгүүд анх байснаараа нийлэх; б) урт саваа бүр богинотой нийлэх магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-58" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-59"><strong>17.4.59.</strong></span> Цагаан ба хар шоо хаяв. Цагаан шоо хараасаа олон оноогоор буух магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-59" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-60"><strong>17.4.60.</strong></span> Захиалагч утасны дугаарын сүүлчийн цифрийг мартаад санамсаргүйгээр залгана. Түүнд таваас олонгүй удаа залгах шаардлага гарах магадлал ямар байх вэ? <a href="./ans-17.html#h17-4-60" class="ans-btn">Хариу</a></p>
 <p><span id="p17-4-61"><strong>17.4.61.</strong></span> <span class="math display">\[
 P(A\mid B)=P(A\mid\overline B)
 \]</span> гэдэг нь мэдэгдэж байна. <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> үзэгдэл хамааралгүй болохыг батал.</p>
-<p><span id="p17-4-62"><strong>17.4.62.</strong></span> <span class="math inline">\(3\)</span> зоос хаяв. <span class="math inline">\(A\)</span> = {эхний зоос тоогоороо буусан}, <span class="math inline">\(B\)</span> = {ядаж нэг зоос тоогоороо буусан} үзэгдэл хамааралтай юу, хамааралгүй юу гэдгийг тодорхойл.</p>
-<p><span id="p17-4-63"><strong>17.4.63.</strong></span> Өгсөн багажийн <span class="math inline">\(p\)</span> найдваршлыг нэмэгдүүлэхийн тулд түүнийг хэд хэдэн ижил багажаар давхардуулж, ажилладаг систем бий болгоно (ядаж нэг багаж нь ажиллаж байвал систем ажиллана). Найдваршлыг нь өгсөн <span class="math inline">\(p_1\)</span> магадлал хүртэл нэмэгдүүлэхийн тулд хэдэн багаж авах хэрэгтэй вэ?</p>
-<p><span id="p17-4-64"><strong>17.4.64.</strong></span> Саванд хоёр цагаан, гурван хар бөмбөг бий. Хоёр тоглогч ээлжлэн (буцаалтгүй) нэг нэг бөмбөг авна. Цагаан бөмбөгийг түрүүлж авсан нь хожно. Эхний тоглогч хожих магадлалыг ол.</p>
+<p><span id="p17-4-62"><strong>17.4.62.</strong></span> <span class="math inline">\(3\)</span> зоос хаяв. <span class="math inline">\(A\)</span> = {эхний зоос тоогоороо буусан}, <span class="math inline">\(B\)</span> = {ядаж нэг зоос тоогоороо буусан} үзэгдэл хамааралтай юу, хамааралгүй юу гэдгийг тодорхойл. <a href="./ans-17.html#h17-4-62" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-63"><strong>17.4.63.</strong></span> Өгсөн багажийн <span class="math inline">\(p\)</span> найдваршлыг нэмэгдүүлэхийн тулд түүнийг хэд хэдэн ижил багажаар давхардуулж, ажилладаг систем бий болгоно (ядаж нэг багаж нь ажиллаж байвал систем ажиллана). Найдваршлыг нь өгсөн <span class="math inline">\(p_1\)</span> магадлал хүртэл нэмэгдүүлэхийн тулд хэдэн багаж авах хэрэгтэй вэ? <a href="./ans-17.html#h17-4-63" class="ans-btn">Хариу</a></p>
+<p><span id="p17-4-64"><strong>17.4.64.</strong></span> Саванд хоёр цагаан, гурван хар бөмбөг бий. Хоёр тоглогч ээлжлэн (буцаалтгүй) нэг нэг бөмбөг авна. Цагаан бөмбөгийг түрүүлж авсан нь хожно. Эхний тоглогч хожих магадлалыг ол. <a href="./ans-17.html#h17-4-64" class="ans-btn">Хариу</a></p>
 <p><span id="p17-4-65"><strong>17.4.65.</strong></span> Цахилгаан хэлхээ <span class="math inline">\(5\)</span> элементээс тогтох ба (Зураг 203) өгсөн хугацаанд элементүүд эвдрэх нь харгалзан <span class="math inline">\(q_i\)</span> (<span class="math inline">\(i=1,2,3,4,5\)</span>) магадлалтай, бүлээрээ хамааралгүй үзэгдлүүд. Хэлхээ тасрах магадлалыг ол.</p>
 <div class="book-figure">
 <p><img src="images/17-4-203.png" class="img-fluid"></p>
 <p>Зураг 203</p>
 </div>
+<p><a href="./ans-17.html#h17-4-65" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1539,7 +1546,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1555,13 +1562,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1574,9 +1581,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1588,12 +1609,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1603,7 +1625,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1613,8 +1635,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1622,6 +1649,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

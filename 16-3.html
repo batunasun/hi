@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1389,13 +1394,13 @@ window.Quarto = {
 <p>Ингэхлээр вектор орны урсгал <span class="math inline">\(-\dfrac\pi2\)</span>-тэй тэнцүү.</p>
 </div>
 <p><em><span class="math inline">\(\bar F(P,Q,R)\)</span> вектор орны <span class="math inline">\(S\)</span> гадаргуугаар, түүний <span class="math inline">\(\bar n\)</span> нормалиар тодорхойлогдох тал руу гарах урсгалыг бод:</em></p>
-<p><span id="p16-3-2"><strong>16.3.2.</strong></span> <span class="math inline">\(\bar F(2,-1,1)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(0\le x\le1\)</span>, <span class="math inline">\(0\le y\le1\)</span>, <span class="math inline">\(z=1\)</span> квадрат, <span class="math inline">\(\bar n\)</span> нормаль дээш чиглэнэ.</p>
-<p><span id="p16-3-3"><strong>16.3.3.</strong></span> <span class="math inline">\(\bar F(-y,x,z)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x^2+y^2=1\)</span> цилиндрийн <span class="math inline">\(z=0\)</span> ба <span class="math inline">\(z=1\)</span> хавтгайн хоорондох хэсэг, <span class="math inline">\(\bar n\)</span> нь гадна талын нормаль.</p>
-<p><span id="p16-3-4"><strong>16.3.4.</strong></span> <span class="math inline">\(\bar F(x,y,0)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(y+z=1\)</span> хавтгайн нэгдүгээр октантад, <span class="math inline">\(x=0\)</span> ба <span class="math inline">\(x=1\)</span> хавтгайн хооронд орших хэсэг, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Oy\)</span> тэнхлэгтэй хурц өнцөг үүсгэнэ.</p>
-<p><span id="p16-3-5"><strong>16.3.5.</strong></span> <span class="math inline">\(\bar F(x,y,z)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x^2+y^2+z^2=R^2\)</span> бөмбөрцөг гадаргуугийн <span class="math inline">\(z\ge0\)</span> хагас огторгуйд орших хагас, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй хурц өнцөг үүсгэнэ.</p>
-<p><span id="p16-3-6"><strong>16.3.6.</strong></span> <span class="math inline">\(\bar F(y-z,z-x,x-y)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(z^2=x^2+y^2\)</span> конусын <span class="math inline">\(z=0\)</span> ба <span class="math inline">\(z=2\)</span> хавтгайн хоорондох хэсэг, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй мохоо өнцөг үүсгэнэ.</p>
-<p><span id="p16-3-7"><strong>16.3.7.</strong></span> <span class="math inline">\(\bar F(1,0,0)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x+y+z=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> хавтгайнуудаар хязгаарлагдсан пирамидын гадаргуу.</p>
-<p><span id="p16-3-8"><strong>16.3.8.</strong></span> <span class="math inline">\(\bar F(xy,yz,xz)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x^2+y^2+z^2=R^2\)</span> бөмбөрцөг гадаргуугийн нэгдүгээр октантад орших хэсэг, <span class="math inline">\(\bar n\)</span> нь бөмбөрцөг гадаргуугийн гадна талын нормаль.</p>
+<p><span id="p16-3-2"><strong>16.3.2.</strong></span> <span class="math inline">\(\bar F(2,-1,1)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(0\le x\le1\)</span>, <span class="math inline">\(0\le y\le1\)</span>, <span class="math inline">\(z=1\)</span> квадрат, <span class="math inline">\(\bar n\)</span> нормаль дээш чиглэнэ. <a href="./ans-16.html#h16-3-2" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-3"><strong>16.3.3.</strong></span> <span class="math inline">\(\bar F(-y,x,z)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x^2+y^2=1\)</span> цилиндрийн <span class="math inline">\(z=0\)</span> ба <span class="math inline">\(z=1\)</span> хавтгайн хоорондох хэсэг, <span class="math inline">\(\bar n\)</span> нь гадна талын нормаль. <a href="./ans-16.html#h16-3-3" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-4"><strong>16.3.4.</strong></span> <span class="math inline">\(\bar F(x,y,0)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(y+z=1\)</span> хавтгайн нэгдүгээр октантад, <span class="math inline">\(x=0\)</span> ба <span class="math inline">\(x=1\)</span> хавтгайн хооронд орших хэсэг, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Oy\)</span> тэнхлэгтэй хурц өнцөг үүсгэнэ. <a href="./ans-16.html#h16-3-4" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-5"><strong>16.3.5.</strong></span> <span class="math inline">\(\bar F(x,y,z)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x^2+y^2+z^2=R^2\)</span> бөмбөрцөг гадаргуугийн <span class="math inline">\(z\ge0\)</span> хагас огторгуйд орших хагас, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй хурц өнцөг үүсгэнэ. <a href="./ans-16.html#h16-3-5" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-6"><strong>16.3.6.</strong></span> <span class="math inline">\(\bar F(y-z,z-x,x-y)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(z^2=x^2+y^2\)</span> конусын <span class="math inline">\(z=0\)</span> ба <span class="math inline">\(z=2\)</span> хавтгайн хоорондох хэсэг, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй мохоо өнцөг үүсгэнэ. <a href="./ans-16.html#h16-3-6" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-7"><strong>16.3.7.</strong></span> <span class="math inline">\(\bar F(1,0,0)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x+y+z=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> хавтгайнуудаар хязгаарлагдсан пирамидын гадаргуу. <a href="./ans-16.html#h16-3-7" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-8"><strong>16.3.8.</strong></span> <span class="math inline">\(\bar F(xy,yz,xz)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x^2+y^2+z^2=R^2\)</span> бөмбөрцөг гадаргуугийн нэгдүгээр октантад орших хэсэг, <span class="math inline">\(\bar n\)</span> нь бөмбөрцөг гадаргуугийн гадна талын нормаль. <a href="./ans-16.html#h16-3-8" class="ans-btn">Хариу</a></p>
 <div id="p16-3-9" class="book-example">
 <p><strong>16.3.9.</strong> Гаусс–Остроградскийн томьёог ашиглан <span class="math inline">\(\bar F\)</span> вектор орны битүү <span class="math inline">\(S\)</span> гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг бод: а) <span class="math inline">\(\bar F=x^2\cdot\bar i+y^2\cdot\bar j+z^2\cdot\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(0\le x\le a\)</span>, <span class="math inline">\(0\le y\le a\)</span>, <span class="math inline">\(0\le z\le a\)</span> кубийн гадаргуу; б) <span class="math inline">\(\bar F(x(z-y),y(x-z),z(y-x))\)</span>, <span class="math inline">\(S\)</span> нь дурын битүү гадаргуу.</p>
 <p><strong>Бодолт.</strong> а) Орны дивергенцийг бодъё: <span class="math display">\[
@@ -1415,12 +1420,12 @@ window.Quarto = {
 <p><span id="p16-3-10"><strong>16.3.10.</strong></span> <span class="math inline">\(\bar F=\bar c\)</span> тогтмол вектор орны дурын битүү гадаргуугаар гарах урсгал <span class="math inline">\(0\)</span>-тэй тэнцүү болохыг батал.</p>
 <p><span id="p16-3-11"><strong>16.3.11.</strong></span> Гаусс–Остроградскийн томьёог ашиглан <span class="math inline">\(\bar r\)</span> радиус-векторын дурын битүү гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгал нь энэ гадаргуугаар хязгаарлагдсан биеийн эзлэхүүнийг гурав дахин авсантай тэнцүү болохыг батал.</p>
 <p><em>16.3.12–16.3.14 бодлогуудад <span class="math inline">\(\bar F\)</span> вектор орны битүү <span class="math inline">\(S\)</span> гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг бод:</em></p>
-<p><span id="p16-3-12"><strong>16.3.12.</strong></span> <span class="math inline">\(\bar F(x,z,y)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x^2+y^2=R^2\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=H\)</span> цилиндрийн бүтэн гадаргуу.</p>
-<p><span id="p16-3-13"><strong>16.3.13.</strong></span> <span class="math inline">\(\bar F=xz\cdot\bar i+y^2\cdot\bar j+x\cdot\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x+y=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span> хавтгайнуудаар хязгаарлагдсан призмийн бүтэн гадаргуу.</p>
-<p><span id="p16-3-14"><strong>16.3.14.</strong></span> <span class="math inline">\(\bar F=(y^2-z)\cdot\bar i+xy\cdot\bar j-(y+x)\cdot\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x+y+z=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> хавтгайнуудаар хязгаарлагдсан пирамидын бүтэн гадаргуу.</p>
-<p><span id="p16-3-15"><strong>16.3.15.</strong></span> <a href="#p16-3-11">16.3.11</a> бодлогыг ашиглан <span class="math inline">\(\bar r\)</span> радиус-векторын, <span class="math inline">\(A(-1,0,0)\)</span>, <span class="math inline">\(B(1,1,0)\)</span>, <span class="math inline">\(C(1,-1,0)\)</span>, <span class="math inline">\(D(0,2,3)\)</span> цэгүүдэд оройтой <span class="math inline">\(ABCD\)</span> пирамидын бүтэн гадаргуугаар гарах урсгалыг ол.</p>
-<p><span id="p16-3-16"><strong>16.3.16.</strong></span> <span class="math inline">\(U=x^2+y^2+z^2\)</span> скаляр орны градиентын, энэ орны <span class="math inline">\(U=1\)</span> түвшний гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг ол.</p>
-<p><span id="p16-3-17"><strong>16.3.17.</strong></span> <span class="math inline">\(\bar F(yz,zx,xy)\)</span> вектор орны роторын <span class="math inline">\(x^2+y^2+z^2=4\)</span> бөмбөрцөг гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг ол.</p>
+<p><span id="p16-3-12"><strong>16.3.12.</strong></span> <span class="math inline">\(\bar F(x,z,y)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x^2+y^2=R^2\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=H\)</span> цилиндрийн бүтэн гадаргуу. <a href="./ans-16.html#h16-3-12" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-13"><strong>16.3.13.</strong></span> <span class="math inline">\(\bar F=xz\cdot\bar i+y^2\cdot\bar j+x\cdot\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x+y=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span> хавтгайнуудаар хязгаарлагдсан призмийн бүтэн гадаргуу. <a href="./ans-16.html#h16-3-13" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-14"><strong>16.3.14.</strong></span> <span class="math inline">\(\bar F=(y^2-z)\cdot\bar i+xy\cdot\bar j-(y+x)\cdot\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x+y+z=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> хавтгайнуудаар хязгаарлагдсан пирамидын бүтэн гадаргуу. <a href="./ans-16.html#h16-3-14" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-15"><strong>16.3.15.</strong></span> <a href="#p16-3-11">16.3.11</a> бодлогыг ашиглан <span class="math inline">\(\bar r\)</span> радиус-векторын, <span class="math inline">\(A(-1,0,0)\)</span>, <span class="math inline">\(B(1,1,0)\)</span>, <span class="math inline">\(C(1,-1,0)\)</span>, <span class="math inline">\(D(0,2,3)\)</span> цэгүүдэд оройтой <span class="math inline">\(ABCD\)</span> пирамидын бүтэн гадаргуугаар гарах урсгалыг ол. <a href="./ans-16.html#h16-3-15" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-16"><strong>16.3.16.</strong></span> <span class="math inline">\(U=x^2+y^2+z^2\)</span> скаляр орны градиентын, энэ орны <span class="math inline">\(U=1\)</span> түвшний гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг ол. <a href="./ans-16.html#h16-3-16" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-17"><strong>16.3.17.</strong></span> <span class="math inline">\(\bar F(yz,zx,xy)\)</span> вектор орны роторын <span class="math inline">\(x^2+y^2+z^2=4\)</span> бөмбөрцөг гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг ол. <a href="./ans-16.html#h16-3-17" class="ans-btn">Хариу</a></p>
 <div id="p16-3-18" class="book-example">
 <p><strong>16.3.18.</strong> <span class="math inline">\(\bar F(x-1,y+3,z)\)</span> вектор орны, <span class="math inline">\(z^2=x^2+y^2\)</span> конусын <span class="math inline">\(z=0\)</span> ба <span class="math inline">\(z=1\)</span> хавтгайн хоорондох хажуу гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(z^2=x^2+y^2\)</span> конус гадаргуу (<span class="math inline">\(S_1\)</span>) ба <span class="math inline">\(z=1\)</span> хавтгайгаар (<span class="math inline">\(S_2\)</span>) хязгаарлагдсан <span class="math inline">\(V\)</span> биеийг авч үзье (Зураг 192).</p>
@@ -1437,12 +1442,12 @@ window.Quarto = {
 \]</span> хоёрлосон интегралд шилжинэ; энд <span class="math inline">\(D_{xy}\)</span> нь координатын эх дээр төвтэй, <span class="math inline">\(1\)</span> радиустай дугуй. Энэ интеграл уг дугуйн талбайг илэрхийлэх бөгөөд <span class="math inline">\(\pi\)</span>-тэй тэнцүү. Иймд конус гадаргуугаар гарах урсгал <span class="math inline">\(\Pi_1=\Pi-\Pi_2=\pi-\pi=0\)</span>.</p>
 </div>
 <p><em>Гаусс–Остроградскийн томьёог ашиглан <span class="math inline">\(\bar F\)</span> вектор орны битүү биш <span class="math inline">\(S\)</span> гадаргуугаар <span class="math inline">\(\bar n\)</span> нормалийн чиглэлд гарах урсгалыг ол:</em></p>
-<p><span id="p16-3-19"><strong>16.3.19.</strong></span> <span class="math inline">\(\bar F(1,2,3)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй, <span class="math inline">\(M(0,0,h)\)</span> цэгт оройтой, суурь нь <span class="math inline">\(Oxy\)</span> хавтгайд орших <span class="math inline">\(R\)</span> радиустай дугуй байх конусын хажуу гадаргуу.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
-<p><span id="p16-3-20"><strong>16.3.20.</strong></span> <span class="math inline">\(\bar F(x^3,y^3,0)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x^2+y^2+z^2=1\)</span> бөмбөрцөг гадаргуугийн <span class="math inline">\(Oxy\)</span> хавтгайн дээр орших дээд хэсэг, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй хурц өнцөг үүсгэнэ.</p>
-<p><span id="p16-3-21"><strong>16.3.21.</strong></span> <span class="math inline">\(\bar F(2x,-y,z)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x^2+y^2=R^2\)</span> цилиндрийн <span class="math inline">\(z=0\)</span> ба <span class="math inline">\(z=H\)</span> хавтгайн хоорондох хажуу гадаргуу, <span class="math inline">\(\bar n\)</span> нь гадна талын нормаль.</p>
-<p><span id="p16-3-22"><strong>16.3.22.</strong></span> <span class="math inline">\(\bar F=z\bar i+y\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(z=1-x^2\)</span> параболлог цилиндрийн гадаргуугийн <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=1\)</span>, <span class="math inline">\(z=0\)</span> хавтгайнуудаар таслагдсан хэсэг, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй хурц өнцөг үүсгэх нормаль.</p>
-<p><span id="p16-3-23"><strong>16.3.23.</strong></span> <span class="math inline">\(\bar F=(y-1)\bar i+\bar j-y\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x^2+y^2=1\)</span> цилиндрийн <span class="math inline">\(z=0\)</span> ба <span class="math inline">\(x+y+z=5\)</span> хавтгайн хоорондох хэсэг, <span class="math inline">\(\bar n\)</span> нь гадна талын нормаль.</p>
-<p><span id="p16-3-24"><strong>16.3.24.</strong></span> <span class="math inline">\(U=x^2+yz\)</span> скаляр орны градиентын, <span class="math inline">\(x^2+y^2+z^2=R^2\)</span>, <span class="math inline">\(y\ge0\)</span> бөмбөрцөг гадаргуугийн хэсгээр, <span class="math inline">\(Oy\)</span> тэнхлэгтэй хурц өнцөг үүсгэх нэгж нормалийн чиглэлд гарах урсгалыг ол.</p>
+<p><span id="p16-3-19"><strong>16.3.19.</strong></span> <span class="math inline">\(\bar F(1,2,3)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй, <span class="math inline">\(M(0,0,h)\)</span> цэгт оройтой, суурь нь <span class="math inline">\(Oxy\)</span> хавтгайд орших <span class="math inline">\(R\)</span> радиустай дугуй байх конусын хажуу гадаргуу.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> <a href="./ans-16.html#h16-3-19" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-20"><strong>16.3.20.</strong></span> <span class="math inline">\(\bar F(x^3,y^3,0)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x^2+y^2+z^2=1\)</span> бөмбөрцөг гадаргуугийн <span class="math inline">\(Oxy\)</span> хавтгайн дээр орших дээд хэсэг, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй хурц өнцөг үүсгэнэ. <a href="./ans-16.html#h16-3-20" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-21"><strong>16.3.21.</strong></span> <span class="math inline">\(\bar F(2x,-y,z)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x^2+y^2=R^2\)</span> цилиндрийн <span class="math inline">\(z=0\)</span> ба <span class="math inline">\(z=H\)</span> хавтгайн хоорондох хажуу гадаргуу, <span class="math inline">\(\bar n\)</span> нь гадна талын нормаль. <a href="./ans-16.html#h16-3-21" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-22"><strong>16.3.22.</strong></span> <span class="math inline">\(\bar F=z\bar i+y\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(z=1-x^2\)</span> параболлог цилиндрийн гадаргуугийн <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=1\)</span>, <span class="math inline">\(z=0\)</span> хавтгайнуудаар таслагдсан хэсэг, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй хурц өнцөг үүсгэх нормаль. <a href="./ans-16.html#h16-3-22" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-23"><strong>16.3.23.</strong></span> <span class="math inline">\(\bar F=(y-1)\bar i+\bar j-y\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x^2+y^2=1\)</span> цилиндрийн <span class="math inline">\(z=0\)</span> ба <span class="math inline">\(x+y+z=5\)</span> хавтгайн хоорондох хэсэг, <span class="math inline">\(\bar n\)</span> нь гадна талын нормаль. <a href="./ans-16.html#h16-3-23" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-24"><strong>16.3.24.</strong></span> <span class="math inline">\(U=x^2+yz\)</span> скаляр орны градиентын, <span class="math inline">\(x^2+y^2+z^2=R^2\)</span>, <span class="math inline">\(y\ge0\)</span> бөмбөрцөг гадаргуугийн хэсгээр, <span class="math inline">\(Oy\)</span> тэнхлэгтэй хурц өнцөг үүсгэх нэгж нормалийн чиглэлд гарах урсгалыг ол. <a href="./ans-16.html#h16-3-24" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1450,14 +1455,14 @@ window.Quarto = {
 <p><a href="./ans-16.html#ans-16-3">Хариу →</a></p>
 </div>
 <p><em><span class="math inline">\(\bar F\)</span> вектор орны <span class="math inline">\(S\)</span> гадаргуугаар, түүний <span class="math inline">\(\bar n\)</span> нэгж нормалиар тодорхойлогдох тал руу гарах урсгалыг бод:</em></p>
-<p><span id="p16-3-25"><strong>16.3.25.</strong></span> <span class="math inline">\(\bar F=x\bar i-z\bar j+y^2\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(0\le x\le2\)</span>, <span class="math inline">\(0\le y\le1\)</span> тэгш өнцөгт, <span class="math inline">\(\bar n\)</span> нормаль дээш чиглэнэ.</p>
-<p><span id="p16-3-26"><strong>16.3.26.</strong></span> <span class="math inline">\(\bar F=x^2\bar i-2xy\bar j+z\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\((x-1)^2+(y-2)^2+(z-3)^2=9\)</span> бөмбөрцөг гадаргуу, <span class="math inline">\(\bar n\)</span> нь гадна талын нормаль.</p>
-<p><span id="p16-3-27"><strong>16.3.27.</strong></span> <span class="math inline">\(\bar F=(1-yz)\bar i+(1+xz)\bar j+2(x+y)\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(z=x^2+y^2\)</span> параболоидын <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span> хавтгайн хоорондох хэсэг, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй мохоо өнцөг үүсгэх нормаль.</p>
-<p><span id="p16-3-28"><strong>16.3.28.</strong></span> <span class="math inline">\(\bar F=z\bar i+(1-z)\bar j+xy\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x+y=1\)</span> хавтгайн <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span> хавтгайнуудаар хязгаарлагдсан хэсэг, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Ox\)</span> тэнхлэгтэй хурц өнцөг үүсгэх нормаль.</p>
-<p><span id="p16-3-29"><strong>16.3.29.</strong></span> <span class="math inline">\(\bar F(0,0,z)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(z^2=x^2+y^2\)</span> конусын <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span> хавтгайн хоорондох хэсэг, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй мохоо өнцөг үүсгэх нормаль.</p>
-<p><span id="p16-3-30"><strong>16.3.30.</strong></span> <span class="math inline">\(\bar F(x^2,y^2,z^2)\)</span>, <span class="math inline">\(S\)</span> нь цилиндрийн <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=2\)</span> хавтгайн хоорондох хажуу гадаргуу, <span class="math inline">\(\bar n\)</span> нь гадна талын нормаль.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
-<p><span id="p16-3-31"><strong>16.3.31.</strong></span> <span class="math inline">\(\bar r\)</span> радиус-векторын, <span class="math inline">\(A(4,5,3)\)</span> цэгт оройтой, суурь нь <span class="math inline">\(B(0,0,0)\)</span>, <span class="math inline">\(C(1,1,0)\)</span>, <span class="math inline">\(D(3,-1,0)\)</span>, <span class="math inline">\(E(2,-2,0)\)</span> оройнуудтай дөрвөн өнцөгт байх пирамидын хажуу гадаргуугаар гарах урсгалыг ол.</p>
-<p><span id="p16-3-32"><strong>16.3.32.</strong></span> <span class="math inline">\(\bar F(yz,x+2yz,z^2-z)\)</span> вектор орны, <span class="math inline">\(\overline{OA}\)</span>, <span class="math inline">\(\overline{OB}\)</span>, <span class="math inline">\(\overline{OC}\)</span> векторууд дээр байгуулсан параллелепипедийн гадаргуугаар гарах урсгалыг ол; энд <span class="math inline">\(O(0,0,0)\)</span>, <span class="math inline">\(A(1,-2,1)\)</span>, <span class="math inline">\(B(3,2,1)\)</span>, <span class="math inline">\(C(1,0,-1)\)</span>.</p>
+<p><span id="p16-3-25"><strong>16.3.25.</strong></span> <span class="math inline">\(\bar F=x\bar i-z\bar j+y^2\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(0\le x\le2\)</span>, <span class="math inline">\(0\le y\le1\)</span> тэгш өнцөгт, <span class="math inline">\(\bar n\)</span> нормаль дээш чиглэнэ. <a href="./ans-16.html#h16-3-25" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-26"><strong>16.3.26.</strong></span> <span class="math inline">\(\bar F=x^2\bar i-2xy\bar j+z\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\((x-1)^2+(y-2)^2+(z-3)^2=9\)</span> бөмбөрцөг гадаргуу, <span class="math inline">\(\bar n\)</span> нь гадна талын нормаль. <a href="./ans-16.html#h16-3-26" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-27"><strong>16.3.27.</strong></span> <span class="math inline">\(\bar F=(1-yz)\bar i+(1+xz)\bar j+2(x+y)\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(z=x^2+y^2\)</span> параболоидын <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span> хавтгайн хоорондох хэсэг, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй мохоо өнцөг үүсгэх нормаль. <a href="./ans-16.html#h16-3-27" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-28"><strong>16.3.28.</strong></span> <span class="math inline">\(\bar F=z\bar i+(1-z)\bar j+xy\bar k\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(x+y=1\)</span> хавтгайн <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span> хавтгайнуудаар хязгаарлагдсан хэсэг, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Ox\)</span> тэнхлэгтэй хурц өнцөг үүсгэх нормаль. <a href="./ans-16.html#h16-3-28" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-29"><strong>16.3.29.</strong></span> <span class="math inline">\(\bar F(0,0,z)\)</span>, <span class="math inline">\(S\)</span> нь <span class="math inline">\(z^2=x^2+y^2\)</span> конусын <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span> хавтгайн хоорондох хэсэг, <span class="math inline">\(\bar n\)</span> нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй мохоо өнцөг үүсгэх нормаль. <a href="./ans-16.html#h16-3-29" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-30"><strong>16.3.30.</strong></span> <span class="math inline">\(\bar F(x^2,y^2,z^2)\)</span>, <span class="math inline">\(S\)</span> нь цилиндрийн <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=2\)</span> хавтгайн хоорондох хажуу гадаргуу, <span class="math inline">\(\bar n\)</span> нь гадна талын нормаль.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> <a href="./ans-16.html#h16-3-30" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-31"><strong>16.3.31.</strong></span> <span class="math inline">\(\bar r\)</span> радиус-векторын, <span class="math inline">\(A(4,5,3)\)</span> цэгт оройтой, суурь нь <span class="math inline">\(B(0,0,0)\)</span>, <span class="math inline">\(C(1,1,0)\)</span>, <span class="math inline">\(D(3,-1,0)\)</span>, <span class="math inline">\(E(2,-2,0)\)</span> оройнуудтай дөрвөн өнцөгт байх пирамидын хажуу гадаргуугаар гарах урсгалыг ол. <a href="./ans-16.html#h16-3-31" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-32"><strong>16.3.32.</strong></span> <span class="math inline">\(\bar F(yz,x+2yz,z^2-z)\)</span> вектор орны, <span class="math inline">\(\overline{OA}\)</span>, <span class="math inline">\(\overline{OB}\)</span>, <span class="math inline">\(\overline{OC}\)</span> векторууд дээр байгуулсан параллелепипедийн гадаргуугаар гарах урсгалыг ол; энд <span class="math inline">\(O(0,0,0)\)</span>, <span class="math inline">\(A(1,-2,1)\)</span>, <span class="math inline">\(B(3,2,1)\)</span>, <span class="math inline">\(C(1,0,-1)\)</span>. <a href="./ans-16.html#h16-3-32" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1466,17 +1471,17 @@ window.Quarto = {
 </div>
 <p><span id="p16-3-33"><strong>16.3.33.</strong></span> Гармоник функц болох (өөрөөр хэлбэл <span class="math inline">\(\Delta U=0\)</span> тэгшитгэлийг хангах) <span class="math inline">\(U\)</span> скаляр орны градиентын дурын битүү гадаргуугаар гарах урсгал <span class="math inline">\(0\)</span>-тэй тэнцүү болохыг үзүүл.</p>
 <p><span id="p16-3-34"><strong>16.3.34.</strong></span> <span class="math inline">\(\bar r\)</span> нь радиус-вектор, <span class="math inline">\(\bar c\)</span> нь бэхлэгдсэн вектор бол <span class="math inline">\(\overrightarrow{\operatorname{grad}}\,(\bar c\cdot\bar r)\)</span>-ийн дурын битүү гадаргуугаар гарах урсгал <span class="math inline">\(0\)</span>-тэй тэнцүү болохыг үзүүл.</p>
-<p><span id="p16-3-35"><strong>16.3.35.</strong></span> <span class="math inline">\(\bar c\times\bar r\)</span> орны <span class="math inline">\(x^2+y^2+z^2=R^2\)</span> бөмбөрцөг гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг ол.</p>
-<p><span id="p16-3-36"><strong>16.3.36.</strong></span> <span class="math inline">\(Ozy\)</span> хавтгайд орших <span class="math inline">\(z=\sqrt y\)</span> муруйн <span class="math inline">\(O(0,0,0)\)</span> ба <span class="math inline">\(A(0,1,1)\)</span> цэгийн хоорондох хэсэг <span class="math inline">\(Oz\)</span> тэнхлэгийг тойрон эргэж <span class="math inline">\(S\)</span> гадаргуу үүсгэнэ. <span class="math inline">\(\bar F(y,x,z-1)\)</span> вектор орны <span class="math inline">\(S\)</span> гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг ол.</p>
-<p><span id="p16-3-37"><strong>16.3.37.</strong></span> <span class="math inline">\(\bar F(x^3,y^3,z^3)\)</span> вектор орны дараах бөмбөрцөг гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг ол: а) <span class="math inline">\(x^2+y^2+z^2=R^2\)</span>; б) <span class="math inline">\(x^2-x+y^2+z^2=0\)</span>.</p>
-<p><span id="p16-3-38"><strong>16.3.38.</strong></span> <span class="math inline">\(\bar F\left(\dfrac{x^3}{3a^2},\dfrac{y^3}{3b^2},\dfrac{z^3}{3c^2}\right)\)</span> вектор орны <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1\)</span> эллипсоидын гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг ол.</p>
+<p><span id="p16-3-35"><strong>16.3.35.</strong></span> <span class="math inline">\(\bar c\times\bar r\)</span> орны <span class="math inline">\(x^2+y^2+z^2=R^2\)</span> бөмбөрцөг гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг ол. <a href="./ans-16.html#h16-3-35" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-36"><strong>16.3.36.</strong></span> <span class="math inline">\(Ozy\)</span> хавтгайд орших <span class="math inline">\(z=\sqrt y\)</span> муруйн <span class="math inline">\(O(0,0,0)\)</span> ба <span class="math inline">\(A(0,1,1)\)</span> цэгийн хоорондох хэсэг <span class="math inline">\(Oz\)</span> тэнхлэгийг тойрон эргэж <span class="math inline">\(S\)</span> гадаргуу үүсгэнэ. <span class="math inline">\(\bar F(y,x,z-1)\)</span> вектор орны <span class="math inline">\(S\)</span> гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг ол. <a href="./ans-16.html#h16-3-36" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-37"><strong>16.3.37.</strong></span> <span class="math inline">\(\bar F(x^3,y^3,z^3)\)</span> вектор орны дараах бөмбөрцөг гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг ол: а) <span class="math inline">\(x^2+y^2+z^2=R^2\)</span>; б) <span class="math inline">\(x^2-x+y^2+z^2=0\)</span>. <a href="./ans-16.html#h16-3-37" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-38"><strong>16.3.38.</strong></span> <span class="math inline">\(\bar F\left(\dfrac{x^3}{3a^2},\dfrac{y^3}{3b^2},\dfrac{z^3}{3c^2}\right)\)</span> вектор орны <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1\)</span> эллипсоидын гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг ол. <a href="./ans-16.html#h16-3-38" class="ans-btn">Хариу</a></p>
 <p><span id="p16-3-39"><strong>16.3.39.</strong></span> Гаусс–Остроградскийн томьёог ашиглан <span class="math display">\[
 \operatorname{div}\bar F(M)=\lim_{\varepsilon\to0}\left[\frac1{|V_\varepsilon|}\iint\limits_{S_\varepsilon}\bar F\cdot\bar n\,dS\right]
 \]</span> томьёог батал; энд <span class="math inline">\(V_\varepsilon\)</span> нь <span class="math inline">\(M\)</span> цэгт төвтэй бөмбөрцөг, <span class="math inline">\(S_\varepsilon\)</span> нь түүнийг хязгаарлах гадаргуу, <span class="math inline">\(|V_\varepsilon|\)</span> нь энэ бөмбөрцгийн эзлэхүүн. Үүнийг ашиглан дивергенц тэгш өнцөгт координатын системийн сонголтоос хамаардаггүйг үзүүл.</p>
 <p><span id="p16-3-40"><strong>16.3.40.</strong></span> <span class="math inline">\(U\)</span> нь огторгуйн нэг холбоост <span class="math inline">\(\Omega\)</span> мужид хоёр удаа тасралтгүй дифференциалчлагддаг скаляр орон байг. <span class="math inline">\(V\)</span> бие <span class="math inline">\(S\)</span> хилийнхээ хамт <span class="math inline">\(\Omega\)</span>-д орших ба <span class="math inline">\(\dfrac{\partial U}{\partial n}\)</span> нь <span class="math inline">\(U\)</span> орны <span class="math inline">\(S\)</span> гадаргуугийн гадна талын нормалийн чиглэлээр авсан уламжлал байг. <span class="math display">\[
 \iiint\limits_V \Delta U\,dV=\iint\limits_{S}\dfrac{\partial U}{\partial n}\,dS\quad(\text{Гауссын теорем})
-\]</span> болохыг батал.</p>
-<p><span id="p16-3-41"><strong>16.3.41.</strong></span> <span class="math inline">\(U\)</span>, <span class="math inline">\(V\)</span> нь огторгуйн нэг холбоост <span class="math inline">\(\Omega\)</span> мужид хоёр удаа тасралтгүй дифференциалчлагддаг скаляр орнууд байг. <span class="math inline">\(V\)</span> бие <span class="math inline">\(S\)</span> хилийнхээ хамт <span class="math inline">\(\Omega\)</span>-д орших ба <span class="math inline">\(\dfrac{\partial U}{\partial n}\)</span>, <span class="math inline">\(\dfrac{\partial V}{\partial n}\)</span> нь <span class="math inline">\(U\)</span> ба <span class="math inline">\(V\)</span> орны <span class="math inline">\(S\)</span> гадаргуугийн гадна талын нормалийн чиглэлээр авсан уламжлалууд байг. Дараахыг батал: а) <span class="math inline">\(\displaystyle \iint\limits_{S}U\dfrac{\partial U}{\partial n}\,dS=\iiint\limits_V |\nabla U|^2\,dV+\iiint\limits_V  U\cdot\nabla^2U\,dV\)</span>; б) <span class="math inline">\(\displaystyle \iint\limits_{S}\begin{vmatrix}\dfrac{\partial U}{\partial n}&amp;\dfrac{\partial V}{\partial n}\\[6pt] U&amp;V\end{vmatrix}dS=\iiint\limits_V \begin{vmatrix}\Delta U&amp;\Delta V\\ U&amp;V\end{vmatrix}dV\)</span>.</p>
+\]</span> болохыг батал. <a href="./ans-16.html#h16-3-40" class="ans-btn">Хариу</a></p>
+<p><span id="p16-3-41"><strong>16.3.41.</strong></span> <span class="math inline">\(U\)</span>, <span class="math inline">\(V\)</span> нь огторгуйн нэг холбоост <span class="math inline">\(\Omega\)</span> мужид хоёр удаа тасралтгүй дифференциалчлагддаг скаляр орнууд байг. <span class="math inline">\(V\)</span> бие <span class="math inline">\(S\)</span> хилийнхээ хамт <span class="math inline">\(\Omega\)</span>-д орших ба <span class="math inline">\(\dfrac{\partial U}{\partial n}\)</span>, <span class="math inline">\(\dfrac{\partial V}{\partial n}\)</span> нь <span class="math inline">\(U\)</span> ба <span class="math inline">\(V\)</span> орны <span class="math inline">\(S\)</span> гадаргуугийн гадна талын нормалийн чиглэлээр авсан уламжлалууд байг. Дараахыг батал: а) <span class="math inline">\(\displaystyle \iint\limits_{S}U\dfrac{\partial U}{\partial n}\,dS=\iiint\limits_V |\nabla U|^2\,dV+\iiint\limits_V  U\cdot\nabla^2U\,dV\)</span>; б) <span class="math inline">\(\displaystyle \iint\limits_{S}\begin{vmatrix}\dfrac{\partial U}{\partial n}&amp;\dfrac{\partial V}{\partial n}\\[6pt] U&amp;V\end{vmatrix}dS=\iiint\limits_V \begin{vmatrix}\Delta U&amp;\Delta V\\ U&amp;V\end{vmatrix}dV\)</span>. <a href="./ans-16.html#h16-3-41" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1508,7 +1513,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1524,13 +1529,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1543,9 +1548,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1557,12 +1576,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1572,7 +1592,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1582,8 +1602,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1591,6 +1616,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

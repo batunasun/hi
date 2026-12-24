@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1422,10 +1427,10 @@ window.Quarto = {
 \]</span> гэж ч бичиж болно; энд <span class="math inline">\(1\)</span> нь байг онохыг, <span class="math inline">\(0\)</span> нь алдахыг илэрхийлнэ.</p>
 <p>в) Энд мөн туршилтын (ажиглалтын) үр дүн төгсгөлгүй олон бөгөөд <span class="math inline">\(\Omega\)</span> олонлог тоологдом биш: <span class="math inline">\(\Omega=\{t:\ 0\le t&lt;\infty\}\)</span>, энд <span class="math inline">\(t\)</span> нь төхөөрөмжийн сааталгүй ажиллах хугацаа. Ажиглалтын үр дүнд дурын <span class="math inline">\(t\ge0\)</span> тоо гарч болох нь ойлгомжтой.</p>
 </div>
-<p><span id="p17-2-3"><strong>17.2.3.</strong></span> Шоог <span class="math inline">\(1\)</span> удаа хаяна. Элементар үзэгдлийн огторгуйг дүрсэлж, дараах үзэгдлийг ивээх элементар үзэгдлүүдийг заа: <span class="math inline">\(A_1\)</span> — тэгш оноо буух; <span class="math inline">\(A_2\)</span> — <span class="math inline">\(4\)</span>-өөс цөөнгүй оноо буух; <span class="math inline">\(A_3\)</span> — <span class="math inline">\(6\)</span>-аас олон оноо буух.</p>
-<p><span id="p17-2-4"><strong>17.2.4.</strong></span> Дараах сорилын <span class="math inline">\(\Omega\)</span> огторгуйг байгуул: а) шатрын нэг өрөг тоглох; б) зоосыг гурван удаа хаях; в) бүлгийн магадлалын онолын шалгалт өгсөн оюутны тоог тоолох.</p>
-<p><span id="p17-2-5"><strong>17.2.5.</strong></span> Дараах хос үзэгдлийн аль нь нийцгүй, аль нь нийцтэй вэ: а) <span class="math inline">\(A_1\)</span> = {зочны өрөөнд ажиллаж буй зурагт эвдрэх}, <span class="math inline">\(A_2\)</span> = {гал тогооны өрөөнийх эвдрэх}; б) <span class="math inline">\(A_3\)</span> = {нэг буудалтаар онох}, <span class="math inline">\(A_4\)</span> = {алдах}; в) <span class="math inline">\(A_5\)</span> = {зоос хаяхад сүлд буух}, <span class="math inline">\(A_6\)</span> = {тоо буух}; г) <span class="math inline">\(A_7\)</span> = {хоёр буудалтаар ядаж нэг онох}, <span class="math inline">\(A_8\)</span> = {хоёр онох}?</p>
-<p><span id="p17-2-6"><strong>17.2.6.</strong></span> Дараах үзэгдлүүд бүтэн систем үүсгэх үү: а) <a href="#p17-2-5">17.2.5</a> бодлогын <span class="math inline">\(A_3\)</span> ба <span class="math inline">\(A_4\)</span>; б) <a href="#p17-2-5">17.2.5</a> бодлогын <span class="math inline">\(A_7\)</span> ба <span class="math inline">\(A_8\)</span>; в) <span class="math inline">\(B_0\)</span> = {бай руу гурав буудахад нэг ч оноогүй}, <span class="math inline">\(B_1\)</span> = {нэг оносон}, <span class="math inline">\(B_2\)</span> = {хоёр оносон}, <span class="math inline">\(B_3\)</span> = {гурав оносон}; г) <span class="math inline">\(C_1\)</span> = {худалдан авагч гурван дэлгүүрийн ядаж нэгээс бараа авах}, <span class="math inline">\(C_2\)</span> = {нэг ч дэлгүүрээс авахгүй}?</p>
+<p><span id="p17-2-3"><strong>17.2.3.</strong></span> Шоог <span class="math inline">\(1\)</span> удаа хаяна. Элементар үзэгдлийн огторгуйг дүрсэлж, дараах үзэгдлийг ивээх элементар үзэгдлүүдийг заа: <span class="math inline">\(A_1\)</span> — тэгш оноо буух; <span class="math inline">\(A_2\)</span> — <span class="math inline">\(4\)</span>-өөс цөөнгүй оноо буух; <span class="math inline">\(A_3\)</span> — <span class="math inline">\(6\)</span>-аас олон оноо буух. <a href="./ans-17.html#h17-2-3" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-4"><strong>17.2.4.</strong></span> Дараах сорилын <span class="math inline">\(\Omega\)</span> огторгуйг байгуул: а) шатрын нэг өрөг тоглох; б) зоосыг гурван удаа хаях; в) бүлгийн магадлалын онолын шалгалт өгсөн оюутны тоог тоолох. <a href="./ans-17.html#h17-2-4" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-5"><strong>17.2.5.</strong></span> Дараах хос үзэгдлийн аль нь нийцгүй, аль нь нийцтэй вэ: а) <span class="math inline">\(A_1\)</span> = {зочны өрөөнд ажиллаж буй зурагт эвдрэх}, <span class="math inline">\(A_2\)</span> = {гал тогооны өрөөнийх эвдрэх}; б) <span class="math inline">\(A_3\)</span> = {нэг буудалтаар онох}, <span class="math inline">\(A_4\)</span> = {алдах}; в) <span class="math inline">\(A_5\)</span> = {зоос хаяхад сүлд буух}, <span class="math inline">\(A_6\)</span> = {тоо буух}; г) <span class="math inline">\(A_7\)</span> = {хоёр буудалтаар ядаж нэг онох}, <span class="math inline">\(A_8\)</span> = {хоёр онох}? <a href="./ans-17.html#h17-2-5" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-6"><strong>17.2.6.</strong></span> Дараах үзэгдлүүд бүтэн систем үүсгэх үү: а) <a href="#p17-2-5">17.2.5</a> бодлогын <span class="math inline">\(A_3\)</span> ба <span class="math inline">\(A_4\)</span>; б) <a href="#p17-2-5">17.2.5</a> бодлогын <span class="math inline">\(A_7\)</span> ба <span class="math inline">\(A_8\)</span>; в) <span class="math inline">\(B_0\)</span> = {бай руу гурав буудахад нэг ч оноогүй}, <span class="math inline">\(B_1\)</span> = {нэг оносон}, <span class="math inline">\(B_2\)</span> = {хоёр оносон}, <span class="math inline">\(B_3\)</span> = {гурав оносон}; г) <span class="math inline">\(C_1\)</span> = {худалдан авагч гурван дэлгүүрийн ядаж нэгээс бараа авах}, <span class="math inline">\(C_2\)</span> = {нэг ч дэлгүүрээс авахгүй}? <a href="./ans-17.html#h17-2-6" class="ans-btn">Хариу</a></p>
 <div id="p17-2-7" class="book-example">
 <p><strong>17.2.7.</strong> Хоёр буудагч тус бүр бай руу нэг удаа буудна. <span class="math inline">\(A\)</span> = {эхний буудагч байг оносон}, <span class="math inline">\(B\)</span> = {хоёр дахь буудагч байг оносон} үзэгдэл байг. Дараах үзэгдэл юу илэрхийлэх вэ: а) <span class="math inline">\(A+B\)</span>; б) <span class="math inline">\(A\cdot B\)</span>; в) <span class="math inline">\(A\cdot\overline B\)</span>?</p>
 <p><strong>Бодолт.</strong> Энэ туршилтын элементар үзэгдлийн огторгуйг зохиоё: <span class="math inline">\(\Omega=\{\omega_{00},\omega_{10},\omega_{01},\omega_{11}\}\)</span>, энд <span class="math inline">\(\omega_{00}\)</span> нь эхний ба хоёр дахь буудагч алдсаныг, <span class="math inline">\(\omega_{10}\)</span> нь эхнийх нь онож, хоёр дахь нь алдсаныг гэх мэтээр илэрхийлнэ. Тэгвэл <span class="math inline">\(A\)</span> = {(<span class="math inline">\(1\)</span>-р буудагч оносон, <span class="math inline">\(2\)</span>-р нь оноогүй) эсвэл (<span class="math inline">\(1\)</span>-р буудагч оносон, <span class="math inline">\(2\)</span>-р нь мөн оносон)} <span class="math inline">\(=\{\omega_{10},\omega_{11}\}\)</span>, <span class="math inline">\(B=\{\omega_{01},\omega_{11}\}\)</span>.</p>
@@ -1442,12 +1447,12 @@ window.Quarto = {
 <li><p>Бодлогыг зөвхөн эхний оюутан (<span class="math inline">\(A_1\cdot\overline A_2\cdot\overline A_3\)</span>), эсвэл зөвхөн хоёр дахь оюутан (<span class="math inline">\(\overline A_1\cdot A_2\cdot\overline A_3\)</span>), эсвэл зөвхөн гурав дахь оюутан (<span class="math inline">\(\overline A_1\cdot\overline A_2\cdot A_3\)</span>) бодно, өөрөөр хэлбэл <span class="math inline">\(D=A_1\cdot\overline A_2\cdot\overline A_3+\overline A_1\cdot A_2\cdot\overline A_3+\overline A_1\cdot\overline A_2\cdot A_3\)</span> үзэгдлүүдийн нийлбэр болно.</p></li>
 </ol>
 </div>
-<p><span id="p17-2-9"><strong>17.2.9.</strong></span> Улаан, шар, цагаан сарнайтай сагснаас нэг цэцэг сонгоно. <span class="math inline">\(A\)</span> = {улаан сарнай сонгосон}, <span class="math inline">\(B\)</span> = {шар сарнай сонгосон}, <span class="math inline">\(C\)</span> = {цагаан сарнай сонгосон} үзэгдэл байг. Дараах үзэгдэл юу илэрхийлэх вэ: а) <span class="math inline">\(\overline A\)</span>; б) <span class="math inline">\(A+B\)</span>; в) <span class="math inline">\(AC\)</span>; г) <span class="math inline">\(\overline{A+B}\)</span>; д) <span class="math inline">\(\overline A+\overline B\)</span>; е) <span class="math inline">\(AB+C\)</span>?</p>
-<p><span id="p17-2-10"><strong>17.2.10.</strong></span> <a href="#p17-2-8">17.2.8</a> бодлогын хувьд дараах үзэгдлүүдийн илэрхийллийг ол: а) <span class="math inline">\(E\)</span> = {нэг ч оюутан бодлогыг бодож чадаагүй}; б) <span class="math inline">\(F\)</span> = {бодлогыг хоёроос олонгүй оюутан бодсон}.</p>
-<p><span id="p17-2-11"><strong>17.2.11.</strong></span> <a href="#p17-2-1">17.2.1</a> бодлогын хувьд дараах үзэгдлүүд юу илэрхийлэхийг тогтоо: а) <span class="math inline">\(A+B\)</span>; б) <span class="math inline">\(A\cdot D\)</span>; в) <span class="math inline">\(\overline{C-D}\)</span>; г) <span class="math inline">\(\overline{A\cdot B}-C\)</span>; д) <span class="math inline">\(\overline{A\cdot\overline D}\)</span>; е) <span class="math inline">\(\overline A\cdot\overline B\)</span>.</p>
-<p><span id="p17-2-12"><strong>17.2.12.</strong></span> <span class="math inline">\(A,B,C\)</span> нь дурын гурван үзэгдэл байг. Дараах үзэгдлүүдийг <span class="math inline">\(A,B,C\)</span> ба тэдгээрийн үгүйсгэлээр илэрхийл: а) зөвхөн <span class="math inline">\(C\)</span> үзэгдэл явагдсан; б) гурван үзэгдэл бүгд явагдсан; в) эдгээр үзэгдлийн ядаж нэг нь явагдсан; г) ядаж хоёр үзэгдэл явагдсан; д) зөвхөн хоёр үзэгдэл явагдсан; е) нэг ч үзэгдэл явагдаагүй; ж) хоёроос олонгүй үзэгдэл явагдсан.</p>
-<p><span id="p17-2-13"><strong>17.2.13.</strong></span> <span class="math inline">\(C\)</span> үзэгдлээс <span class="math inline">\(D\)</span> үзэгдэл мөрдөнө. Дараах үзэгдлүүд юу байх вэ: а) <span class="math inline">\(C+D\)</span>; б) <span class="math inline">\(C\cdot D\)</span>; в) <span class="math inline">\(C-D\)</span>; г) <span class="math inline">\(\overline D\cdot C\)</span>?</p>
-<p><span id="p17-2-14"><strong>17.2.14.</strong></span> <span class="math inline">\(A\)</span> = {шалгалтад тэнцсэн}, <span class="math inline">\(B\)</span> = {шалгалтыг онц өгсөн} үзэгдэл байг. Дараах үзэгдэл юунд орших вэ: а) <span class="math inline">\(A-B\)</span>; б) <span class="math inline">\(\overline{A-B}\)</span>; в) <span class="math inline">\(A-\overline B\)</span>?</p>
+<p><span id="p17-2-9"><strong>17.2.9.</strong></span> Улаан, шар, цагаан сарнайтай сагснаас нэг цэцэг сонгоно. <span class="math inline">\(A\)</span> = {улаан сарнай сонгосон}, <span class="math inline">\(B\)</span> = {шар сарнай сонгосон}, <span class="math inline">\(C\)</span> = {цагаан сарнай сонгосон} үзэгдэл байг. Дараах үзэгдэл юу илэрхийлэх вэ: а) <span class="math inline">\(\overline A\)</span>; б) <span class="math inline">\(A+B\)</span>; в) <span class="math inline">\(AC\)</span>; г) <span class="math inline">\(\overline{A+B}\)</span>; д) <span class="math inline">\(\overline A+\overline B\)</span>; е) <span class="math inline">\(AB+C\)</span>? <a href="./ans-17.html#h17-2-9" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-10"><strong>17.2.10.</strong></span> <a href="#p17-2-8">17.2.8</a> бодлогын хувьд дараах үзэгдлүүдийн илэрхийллийг ол: а) <span class="math inline">\(E\)</span> = {нэг ч оюутан бодлогыг бодож чадаагүй}; б) <span class="math inline">\(F\)</span> = {бодлогыг хоёроос олонгүй оюутан бодсон}. <a href="./ans-17.html#h17-2-10" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-11"><strong>17.2.11.</strong></span> <a href="#p17-2-1">17.2.1</a> бодлогын хувьд дараах үзэгдлүүд юу илэрхийлэхийг тогтоо: а) <span class="math inline">\(A+B\)</span>; б) <span class="math inline">\(A\cdot D\)</span>; в) <span class="math inline">\(\overline{C-D}\)</span>; г) <span class="math inline">\(\overline{A\cdot B}-C\)</span>; д) <span class="math inline">\(\overline{A\cdot\overline D}\)</span>; е) <span class="math inline">\(\overline A\cdot\overline B\)</span>. <a href="./ans-17.html#h17-2-11" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-12"><strong>17.2.12.</strong></span> <span class="math inline">\(A,B,C\)</span> нь дурын гурван үзэгдэл байг. Дараах үзэгдлүүдийг <span class="math inline">\(A,B,C\)</span> ба тэдгээрийн үгүйсгэлээр илэрхийл: а) зөвхөн <span class="math inline">\(C\)</span> үзэгдэл явагдсан; б) гурван үзэгдэл бүгд явагдсан; в) эдгээр үзэгдлийн ядаж нэг нь явагдсан; г) ядаж хоёр үзэгдэл явагдсан; д) зөвхөн хоёр үзэгдэл явагдсан; е) нэг ч үзэгдэл явагдаагүй; ж) хоёроос олонгүй үзэгдэл явагдсан. <a href="./ans-17.html#h17-2-12" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-13"><strong>17.2.13.</strong></span> <span class="math inline">\(C\)</span> үзэгдлээс <span class="math inline">\(D\)</span> үзэгдэл мөрдөнө. Дараах үзэгдлүүд юу байх вэ: а) <span class="math inline">\(C+D\)</span>; б) <span class="math inline">\(C\cdot D\)</span>; в) <span class="math inline">\(C-D\)</span>; г) <span class="math inline">\(\overline D\cdot C\)</span>? <a href="./ans-17.html#h17-2-13" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-14"><strong>17.2.14.</strong></span> <span class="math inline">\(A\)</span> = {шалгалтад тэнцсэн}, <span class="math inline">\(B\)</span> = {шалгалтыг онц өгсөн} үзэгдэл байг. Дараах үзэгдэл юунд орших вэ: а) <span class="math inline">\(A-B\)</span>; б) <span class="math inline">\(\overline{A-B}\)</span>; в) <span class="math inline">\(A-\overline B\)</span>? <a href="./ans-17.html#h17-2-14" class="ans-btn">Хариу</a></p>
 <p><span id="p17-2-15"><strong>17.2.15.</strong></span> Цахилгаан хэлхээг 193-р зурагт үзүүлсэн схемээр угсарчээ. <span class="math inline">\(A_i\)</span> = {<span class="math inline">\(i\)</span> дугаартай элемент эвдэрсэн}, <span class="math inline">\(i=1,2,3\)</span>; <span class="math inline">\(B\)</span> = {схем эвдэрсэн (хэлхээ тасарсан)}. <span class="math inline">\(B\)</span> ба <span class="math inline">\(\overline B\)</span> үзэгдлийг <span class="math inline">\(A_i\)</span> үзэгдлээр илэрхийл.</p>
 <div class="book-figure">
 <p><img src="images/17-2-193.png" class="img-fluid"></p>
@@ -1457,7 +1462,8 @@ window.Quarto = {
 <p><img src="images/17-2-194.png" class="img-fluid"></p>
 <p>Зураг 194</p>
 </div>
-<p><span id="p17-2-16"><strong>17.2.16.</strong></span> Цахилгаан хэлхээг 194-р зурагт үзүүлсэн схемээр угсарчээ. <span class="math inline">\(A_i\)</span> = {<span class="math inline">\(i\)</span> дугаартай элемент эвдэрсэн}, <span class="math inline">\(i=1,2,3\)</span>; <span class="math inline">\(B\)</span> = {хэлхээ тасарсан}. <span class="math inline">\(B\)</span> ба <span class="math inline">\(\overline B\)</span> үзэгдлийг <span class="math inline">\(A_i\)</span> үзэгдлээр илэрхийл.</p>
+<p><a href="./ans-17.html#h17-2-15" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-16"><strong>17.2.16.</strong></span> Цахилгаан хэлхээг 194-р зурагт үзүүлсэн схемээр угсарчээ. <span class="math inline">\(A_i\)</span> = {<span class="math inline">\(i\)</span> дугаартай элемент эвдэрсэн}, <span class="math inline">\(i=1,2,3\)</span>; <span class="math inline">\(B\)</span> = {хэлхээ тасарсан}. <span class="math inline">\(B\)</span> ба <span class="math inline">\(\overline B\)</span> үзэгдлийг <span class="math inline">\(A_i\)</span> үзэгдлээр илэрхийл. <a href="./ans-17.html#h17-2-16" class="ans-btn">Хариу</a></p>
 <div id="p17-2-17" class="book-example">
 <p><strong>17.2.17.</strong> <span class="math inline">\(A+A\cdot B\)</span> илэрхийллийг хялбарчил.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(A+A\cdot B=A\cdot\Omega+A\cdot B=A\cdot(\Omega+B)=A(B+\Omega)=A\cdot\Omega=A\)</span>, өөрөөр хэлбэл <span class="math inline">\(A+AB=A\)</span>. Үзэгдэл дээрх үйлдлийн 5, 2, 1-р чанарыг ашиглав.</p>
@@ -1479,34 +1485,35 @@ A+B&amp;=A\cdot\Omega+B\cdot\Omega=A\cdot\Omega+B(A+\overline A)=A\cdot\Omega+B\
 <p>Зураг 195</p>
 </div>
 </div>
-<p><span id="p17-2-20"><strong>17.2.20.</strong></span> <span class="math inline">\((A+B)\cdot(A+\overline B)\cdot(\overline A+B)\)</span> илэрхийллийг хялбарчил.</p>
-<p><span id="p17-2-21"><strong>17.2.21.</strong></span> <span class="math inline">\(A\)</span>, <span class="math inline">\(\overline A\cdot B\)</span>, <span class="math inline">\(\overline{A+B}\)</span> үзэгдлүүд бүтэн систем үүсгэхийг батал.</p>
-<p><span id="p17-2-22"><strong>17.2.22.</strong></span> Илэрхийллийг хялбарчил: а) <span class="math inline">\(A(B-AB)\)</span>; б) <span class="math inline">\(A\overline B+AC+BC+B\)</span>; в) <span class="math inline">\(A+\overline AB+\overline{A+B}\)</span>.</p>
+<p><span id="p17-2-20"><strong>17.2.20.</strong></span> <span class="math inline">\((A+B)\cdot(A+\overline B)\cdot(\overline A+B)\)</span> илэрхийллийг хялбарчил. <a href="./ans-17.html#h17-2-20" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-21"><strong>17.2.21.</strong></span> <span class="math inline">\(A\)</span>, <span class="math inline">\(\overline A\cdot B\)</span>, <span class="math inline">\(\overline{A+B}\)</span> үзэгдлүүд бүтэн систем үүсгэхийг батал. <a href="./ans-17.html#h17-2-21" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-22"><strong>17.2.22.</strong></span> Илэрхийллийг хялбарчил: а) <span class="math inline">\(A(B-AB)\)</span>; б) <span class="math inline">\(A\overline B+AC+BC+B\)</span>; в) <span class="math inline">\(A+\overline AB+\overline{A+B}\)</span>. <a href="./ans-17.html#h17-2-22" class="ans-btn">Хариу</a></p>
 <p><span id="p17-2-23"><strong>17.2.23.</strong></span> Де Морганы хуулиуд хүчинтэйг батал: а) <span class="math inline">\(\overline{A+B}=\overline A\cdot\overline B\)</span>; б) <span class="math inline">\(\overline{AB}=\overline A+\overline B\)</span>.</p>
-<p><span id="p17-2-24"><strong>17.2.24.</strong></span> <span class="math inline">\(A\subseteq B\)</span> гэдэг нь мэдэгдэж байвал <span class="math inline">\(AB\)</span>, <span class="math inline">\(A+B\)</span>, <span class="math inline">\(A+B+C\)</span> илэрхийллүүдийг хялбарчил.</p>
-<p><span id="p17-2-25"><strong>17.2.25.</strong></span> Дараах харьцаануудын аль нь зөвийг тогтоо: а) <span class="math inline">\(\overline A+\overline B=\overline{A+B}\)</span>; б) <span class="math inline">\(\overline{A+B+C}=\overline A\cdot\overline B\cdot\overline C\)</span>; в) <span class="math inline">\((A+B)-C=A+(B-C)\)</span>.</p>
-<p><span id="p17-2-26"><strong>17.2.26.</strong></span> <span class="math inline">\(A\)</span> ба <span class="math inline">\(\overline{A+B}\)</span> үзэгдэл нийцтэй юу?</p>
-<p><span id="p17-2-27"><strong>17.2.27.</strong></span> Дараах тэнцэтгэл хүчинтэй юу, ямар тохиолдолд хүчинтэй вэ: а) <span class="math inline">\(A\cdot B=\overline A\)</span>; б) <span class="math inline">\(A+B=\overline A\)</span>?</p>
+<p><span id="p17-2-24"><strong>17.2.24.</strong></span> <span class="math inline">\(A\subseteq B\)</span> гэдэг нь мэдэгдэж байвал <span class="math inline">\(AB\)</span>, <span class="math inline">\(A+B\)</span>, <span class="math inline">\(A+B+C\)</span> илэрхийллүүдийг хялбарчил. <a href="./ans-17.html#h17-2-24" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-25"><strong>17.2.25.</strong></span> Дараах харьцаануудын аль нь зөвийг тогтоо: а) <span class="math inline">\(\overline A+\overline B=\overline{A+B}\)</span>; б) <span class="math inline">\(\overline{A+B+C}=\overline A\cdot\overline B\cdot\overline C\)</span>; в) <span class="math inline">\((A+B)-C=A+(B-C)\)</span>. <a href="./ans-17.html#h17-2-25" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-26"><strong>17.2.26.</strong></span> <span class="math inline">\(A\)</span> ба <span class="math inline">\(\overline{A+B}\)</span> үзэгдэл нийцтэй юу? <a href="./ans-17.html#h17-2-26" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-27"><strong>17.2.27.</strong></span> Дараах тэнцэтгэл хүчинтэй юу, ямар тохиолдолд хүчинтэй вэ: а) <span class="math inline">\(A\cdot B=\overline A\)</span>; б) <span class="math inline">\(A+B=\overline A\)</span>? <a href="./ans-17.html#h17-2-27" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-17.html#ans-17-2">Хариу →</a></p>
 </div>
-<p><span id="p17-2-28"><strong>17.2.28.</strong></span> Дараах сорилын <span class="math inline">\(\Omega\)</span> огторгуйг байгуул: а) зоосыг анх сүлд буух хүртэл, эсвэл тоо гурван удаа дараалан буух хүртэл хаяна; б) эхлээд шоо, дараа нь зоос хаяна.</p>
-<p><span id="p17-2-29"><strong>17.2.29.</strong></span> Саванд <span class="math inline">\(0,1,2,\ldots,9\)</span> тоогоор дугаарласан ижил <span class="math inline">\(10\)</span> бөмбөг бий. Түүнээс нэг нэгээр нь <span class="math inline">\(4\)</span> бөмбөг авна. Авах бүрийн дараа авсан бөмбөгийг буцааж хийнэ. Энэ туршилтын <span class="math inline">\(\Omega\)</span> огторгуйг дүрсэлж, элементийнх нь тоог ол.</p>
-<p><span id="p17-2-30"><strong>17.2.30.</strong></span> <span class="math inline">\(1\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(3\)</span>, <span class="math inline">\(4\)</span> дугаартай дөрвөн картаас санамсаргүйгээр хоёрыг дараалан сонгоно. Энэ туршилтын элементар үзэгдлийн огторгуйн элементүүд нь а) авсан картуудаас үүсэх хоёр оронтой тоонууд; б) авсан картуудын дугаарын нийлбэрүүд бол уг огторгуйг зохио.</p>
-<p><span id="p17-2-31"><strong>17.2.31.</strong></span> Дараах үзэгдлүүдийн эсрэг үзэгдлийг нэрлэ: а) <span class="math inline">\(A\)</span> = {шатрын өрөгт <span class="math inline">\(1\)</span>-р тоглогч хожсон}; б) <span class="math inline">\(B\)</span> = {арван буудалтад ядаж нэг оносон}; в) <span class="math inline">\(C\)</span> = {гурван буудалтад гурав оносон}; г) <span class="math inline">\(D\)</span> = {таван буудалтад хоёроос олонгүй оносон}; д) <span class="math inline">\(E\)</span> = {гэр бүлийн хосын нөхөр нь эхнэрээсээ ах}.</p>
-<p><span id="p17-2-32"><strong>17.2.32.</strong></span> Илэрхийллийг хялбарчил: а) <span class="math inline">\((X+Y)Y+X(XY)\)</span>; б) <span class="math inline">\((X-ZX)+(Y-ZY)+Z\)</span>.</p>
+<p><span id="p17-2-28"><strong>17.2.28.</strong></span> Дараах сорилын <span class="math inline">\(\Omega\)</span> огторгуйг байгуул: а) зоосыг анх сүлд буух хүртэл, эсвэл тоо гурван удаа дараалан буух хүртэл хаяна; б) эхлээд шоо, дараа нь зоос хаяна. <a href="./ans-17.html#h17-2-28" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-29"><strong>17.2.29.</strong></span> Саванд <span class="math inline">\(0,1,2,\ldots,9\)</span> тоогоор дугаарласан ижил <span class="math inline">\(10\)</span> бөмбөг бий. Түүнээс нэг нэгээр нь <span class="math inline">\(4\)</span> бөмбөг авна. Авах бүрийн дараа авсан бөмбөгийг буцааж хийнэ. Энэ туршилтын <span class="math inline">\(\Omega\)</span> огторгуйг дүрсэлж, элементийнх нь тоог ол. <a href="./ans-17.html#h17-2-29" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-30"><strong>17.2.30.</strong></span> <span class="math inline">\(1\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(3\)</span>, <span class="math inline">\(4\)</span> дугаартай дөрвөн картаас санамсаргүйгээр хоёрыг дараалан сонгоно. Энэ туршилтын элементар үзэгдлийн огторгуйн элементүүд нь а) авсан картуудаас үүсэх хоёр оронтой тоонууд; б) авсан картуудын дугаарын нийлбэрүүд бол уг огторгуйг зохио. <a href="./ans-17.html#h17-2-30" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-31"><strong>17.2.31.</strong></span> Дараах үзэгдлүүдийн эсрэг үзэгдлийг нэрлэ: а) <span class="math inline">\(A\)</span> = {шатрын өрөгт <span class="math inline">\(1\)</span>-р тоглогч хожсон}; б) <span class="math inline">\(B\)</span> = {арван буудалтад ядаж нэг оносон}; в) <span class="math inline">\(C\)</span> = {гурван буудалтад гурав оносон}; г) <span class="math inline">\(D\)</span> = {таван буудалтад хоёроос олонгүй оносон}; д) <span class="math inline">\(E\)</span> = {гэр бүлийн хосын нөхөр нь эхнэрээсээ ах}. <a href="./ans-17.html#h17-2-31" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-32"><strong>17.2.32.</strong></span> Илэрхийллийг хялбарчил: а) <span class="math inline">\((X+Y)Y+X(XY)\)</span>; б) <span class="math inline">\((X-ZX)+(Y-ZY)+Z\)</span>. <a href="./ans-17.html#h17-2-32" class="ans-btn">Хариу</a></p>
 <p><span id="p17-2-33"><strong>17.2.33.</strong></span> Адилтгалыг батал: а) <span class="math inline">\(A-B=A\cdot\overline B\)</span>; б) <span class="math inline">\(A-B=A-AB\)</span>; в) <span class="math inline">\(A+B=A\cdot\overline B+\overline AB+AB\)</span>.</p>
 <p><span id="p17-2-34"><strong>17.2.34.</strong></span> Дараахыг үзүүл: а) <span class="math inline">\(AB=A\ \Longrightarrow\ A\subseteq B\)</span>; б) <span class="math inline">\(A\subseteq B\ \Longrightarrow\ A+B=B\)</span>, <span class="math inline">\(AB=A\)</span>.</p>
-<p><span id="p17-2-35"><strong>17.2.35.</strong></span> Илэрхийллийг хялбарчил: а) <span class="math inline">\((A+B)\cdot(A+\overline B)\cdot(\overline A+B)\cdot(\overline A+\overline B)\)</span>; б) <span class="math inline">\(\overline{\overline A\cdot\overline B}\)</span>; в) <span class="math inline">\((A+B)(B+C)(C+A)\)</span>.</p>
+<p><span id="p17-2-35"><strong>17.2.35.</strong></span> Илэрхийллийг хялбарчил: а) <span class="math inline">\((A+B)\cdot(A+\overline B)\cdot(\overline A+B)\cdot(\overline A+\overline B)\)</span>; б) <span class="math inline">\(\overline{\overline A\cdot\overline B}\)</span>; в) <span class="math inline">\((A+B)(B+C)(C+A)\)</span>. <a href="./ans-17.html#h17-2-35" class="ans-btn">Хариу</a></p>
 <p><span id="p17-2-36"><strong>17.2.36.</strong></span> Дараахыг батал: а) <span class="math inline">\(\overline{AB+\overline B}=B-A\)</span>; б) <span class="math inline">\(A\cdot B=\varnothing\)</span> ба <span class="math inline">\(\overline A\cdot\overline B=\varnothing\)</span> бол <span class="math inline">\(B=\overline A\)</span>.</p>
 <p><span id="p17-2-37"><strong>17.2.37.</strong></span> Унтраалгатай цахилгаан хэлхээг 196-р зурагт үзүүлсэн схемээр угсарчээ. <span class="math inline">\(A_i\)</span> = {<span class="math inline">\(i\)</span> дугаартай унтраалга залгаатай}, <span class="math inline">\(i=1,2,\ldots,5\)</span> үзэгдэл байг. а) 196-р зургийн <span class="math inline">\(a\)</span> схемийн хувьд <span class="math inline">\(A\)</span> = {гүйдэл гүйнэ} үзэгдлийг <span class="math inline">\(A_i\)</span>-ээр бич; б) 196-р зургийн <span class="math inline">\(б\)</span> схемийн хувьд <span class="math inline">\(A\)</span> ба <span class="math inline">\(\overline A\)</span> үзэгдлийг <span class="math inline">\(A_i\)</span>-ээр бич.</p>
 <div class="book-figure">
 <p><img src="images/17-2-196.png" class="img-fluid"></p>
 <p>Зураг 196</p>
 </div>
+<p><a href="./ans-17.html#h17-2-37" class="ans-btn">Хариу</a></p>
 <p><span id="p17-2-38"><strong>17.2.38.</strong></span> <span class="math inline">\(A,B,C\)</span> нь санамсаргүй үзэгдлүүд, <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> нийцгүй байг. <span class="math inline">\(AC\)</span> ба <span class="math inline">\(BC\)</span> үзэгдэл мөн нийцгүй болохыг үзүүл.</p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
@@ -1514,11 +1521,11 @@ A+B&amp;=A\cdot\Omega+B\cdot\Omega=A\cdot\Omega+B(A+\overline A)=A\cdot\Omega+B\
 <div class="to-ans">
 <p><a href="./ans-17.html#ans-17-2">Хариу →</a></p>
 </div>
-<p><span id="p17-2-39"><strong>17.2.39.</strong></span> Хөзрийн багцаас (нийт <span class="math inline">\(36\)</span>) нэг хөзөр сугална. Энэ туршилтын хоёроос цөөнгүй элементар үзэгдлийн огторгуй зохио.</p>
-<p><span id="p17-2-40"><strong>17.2.40.</strong></span> <span class="math inline">\(\Omega=\{\omega_1,\omega_2,\omega_3\}\)</span> огторгуйд хэдэн үзэгдэл зохиож болох вэ?</p>
-<p><span id="p17-2-41"><strong>17.2.41.</strong></span> <span class="math inline">\(3\)</span> зоос хаяна. Энэ туршилтын хэдэн ижил боломжтой үр дүн байх вэ? Бүтэн систем үүсгэх үзэгдлүүд зохио. Бүтэн систем үүсгэдэггүй үзэгдлүүдийн жишээ гарга. <span class="math inline">\(A\)</span> — нэгээс олонгүй тоо буусан; <span class="math inline">\(B\)</span> — яг хоёр сүлд буусан үзэгдэлд харгалзах <span class="math inline">\(\Omega\)</span> олонлогийн дэд олонлогийг заа.</p>
-<p><span id="p17-2-42"><strong>17.2.42.</strong></span> <span class="math inline">\(A_1\)</span> ба <span class="math inline">\(A_2\)</span> үзэгдэл явагдаж, <span class="math inline">\(A_3\)</span> үзэгдэл явагдаагүй нь мэдэгдэж байна. Дараах үзэгдлүүд явагдсан уу: а) <span class="math inline">\(\overline A_1\cdot A_2+A_3\)</span>; б) <span class="math inline">\(A_1+A_2A_3\)</span>; в) <span class="math inline">\(A_1\cdot A_2\cdot A_3\)</span>?</p>
-<p><span id="p17-2-43"><strong>17.2.43.</strong></span> Дараах тэнцэтгэл ямар утгатай вэ: а) <span class="math inline">\(A\cdot B\cdot C=A\)</span>; б) <span class="math inline">\(A+B+C=A\)</span>?</p>
+<p><span id="p17-2-39"><strong>17.2.39.</strong></span> Хөзрийн багцаас (нийт <span class="math inline">\(36\)</span>) нэг хөзөр сугална. Энэ туршилтын хоёроос цөөнгүй элементар үзэгдлийн огторгуй зохио. <a href="./ans-17.html#h17-2-39" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-40"><strong>17.2.40.</strong></span> <span class="math inline">\(\Omega=\{\omega_1,\omega_2,\omega_3\}\)</span> огторгуйд хэдэн үзэгдэл зохиож болох вэ? <a href="./ans-17.html#h17-2-40" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-41"><strong>17.2.41.</strong></span> <span class="math inline">\(3\)</span> зоос хаяна. Энэ туршилтын хэдэн ижил боломжтой үр дүн байх вэ? Бүтэн систем үүсгэх үзэгдлүүд зохио. Бүтэн систем үүсгэдэггүй үзэгдлүүдийн жишээ гарга. <span class="math inline">\(A\)</span> — нэгээс олонгүй тоо буусан; <span class="math inline">\(B\)</span> — яг хоёр сүлд буусан үзэгдэлд харгалзах <span class="math inline">\(\Omega\)</span> олонлогийн дэд олонлогийг заа. <a href="./ans-17.html#h17-2-41" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-42"><strong>17.2.42.</strong></span> <span class="math inline">\(A_1\)</span> ба <span class="math inline">\(A_2\)</span> үзэгдэл явагдаж, <span class="math inline">\(A_3\)</span> үзэгдэл явагдаагүй нь мэдэгдэж байна. Дараах үзэгдлүүд явагдсан уу: а) <span class="math inline">\(\overline A_1\cdot A_2+A_3\)</span>; б) <span class="math inline">\(A_1+A_2A_3\)</span>; в) <span class="math inline">\(A_1\cdot A_2\cdot A_3\)</span>? <a href="./ans-17.html#h17-2-42" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-43"><strong>17.2.43.</strong></span> Дараах тэнцэтгэл ямар утгатай вэ: а) <span class="math inline">\(A\cdot B\cdot C=A\)</span>; б) <span class="math inline">\(A+B+C=A\)</span>? <a href="./ans-17.html#h17-2-43" class="ans-btn">Хариу</a></p>
 <p><span id="p17-2-44"><strong>17.2.44.</strong></span> Цахилгаан хэлхээг 197-р зурагт үзүүлсэн схемээр угсарчээ. <span class="math inline">\(A_i\)</span>, <span class="math inline">\(i=1,2,3,4,5\)</span> үзэгдэл нь ижил дугаартай элемент <span class="math inline">\(T\)</span> хугацаанд сааталгүй ажиллахад оршино. <span class="math inline">\(B\)</span> = {схем <span class="math inline">\(T\)</span> хугацаанд сааталгүй ажиллана}. <span class="math inline">\(B\)</span> ба <span class="math inline">\(\overline B\)</span> үзэгдлийг <span class="math inline">\(A_i\)</span> үзэгдлээр илэрхийл.</p>
 <div class="book-figure">
 <p><img src="images/17-2-197.png" class="img-fluid"></p>
@@ -1528,11 +1535,12 @@ A+B&amp;=A\cdot\Omega+B\cdot\Omega=A\cdot\Omega+B(A+\overline A)=A\cdot\Omega+B\
 <p><img src="images/17-2-198.png" class="img-fluid"></p>
 <p>Зураг 198</p>
 </div>
-<p><span id="p17-2-45"><strong>17.2.45.</strong></span> Цахилгаан хэлхээг 198-р зурагт үзүүлсэн схемээр угсарчээ. <span class="math inline">\(A_i\)</span> үзэгдэл нь <span class="math inline">\(i\)</span> дугаартай элемент эвдрэх, <span class="math inline">\(i=1,2,3,4,5\)</span>; <span class="math inline">\(B\)</span> үзэгдэл нь хэлхээ тасрах. <span class="math inline">\(B\)</span> үзэгдлийг <span class="math inline">\(A_i\)</span> үзэгдлээр илэрхийл.</p>
+<p><a href="./ans-17.html#h17-2-44" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-45"><strong>17.2.45.</strong></span> Цахилгаан хэлхээг 198-р зурагт үзүүлсэн схемээр угсарчээ. <span class="math inline">\(A_i\)</span> үзэгдэл нь <span class="math inline">\(i\)</span> дугаартай элемент эвдрэх, <span class="math inline">\(i=1,2,3,4,5\)</span>; <span class="math inline">\(B\)</span> үзэгдэл нь хэлхээ тасрах. <span class="math inline">\(B\)</span> үзэгдлийг <span class="math inline">\(A_i\)</span> үзэгдлээр илэрхийл. <a href="./ans-17.html#h17-2-45" class="ans-btn">Хариу</a></p>
 <p><span id="p17-2-46"><strong>17.2.46.</strong></span> <span class="math inline">\(A,B,C\)</span> санамсаргүй үзэгдэл бол <span class="math inline">\(A\cdot B+C=(A+C)\cdot(B+C)\)</span> болохыг батал.</p>
-<p><span id="p17-2-47"><strong>17.2.47.</strong></span> Дараах тэнцэтгэлээс <span class="math inline">\(X\)</span> санамсаргүй үзэгдлийг ол: а) <span class="math inline">\(A\cdot X=A+X\)</span>; б) <span class="math inline">\(\overline{A+X}+\overline{\overline A+X}=C\)</span>.</p>
-<p><span id="p17-2-48"><strong>17.2.48.</strong></span> Дараах тэнцэтгэл хүчинтэй юу: а) <span class="math inline">\(A+\overline A=A\)</span>; б) <span class="math inline">\(A\cdot\overline A=A\)</span>; в) <span class="math inline">\(A+B=A\cdot B\)</span>?</p>
-<p><span id="p17-2-49"><strong>17.2.49.</strong></span> <span class="math inline">\((A+B)-B=A\)</span> тэнцэтгэл ямар нөхцөлд хүчинтэй вэ?</p>
+<p><span id="p17-2-47"><strong>17.2.47.</strong></span> Дараах тэнцэтгэлээс <span class="math inline">\(X\)</span> санамсаргүй үзэгдлийг ол: а) <span class="math inline">\(A\cdot X=A+X\)</span>; б) <span class="math inline">\(\overline{A+X}+\overline{\overline A+X}=C\)</span>. <a href="./ans-17.html#h17-2-47" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-48"><strong>17.2.48.</strong></span> Дараах тэнцэтгэл хүчинтэй юу: а) <span class="math inline">\(A+\overline A=A\)</span>; б) <span class="math inline">\(A\cdot\overline A=A\)</span>; в) <span class="math inline">\(A+B=A\cdot B\)</span>? <a href="./ans-17.html#h17-2-48" class="ans-btn">Хариу</a></p>
+<p><span id="p17-2-49"><strong>17.2.49.</strong></span> <span class="math inline">\((A+B)-B=A\)</span> тэнцэтгэл ямар нөхцөлд хүчинтэй вэ? <a href="./ans-17.html#h17-2-49" class="ans-btn">Хариу</a></p>
 <p><span id="p17-2-50"><strong>17.2.50.</strong></span> <span class="math inline">\((A+B)-B=A-B\)</span> болохыг батал.</p>
 <p><span id="p17-2-51"><strong>17.2.51.</strong></span> <span class="math inline">\(B\subseteq A\)</span> бол <span class="math inline">\((A-B)+B=A\)</span> болохыг үзүүл.</p>
 <p><span id="p17-2-52"><strong>17.2.52.</strong></span> <span class="math inline">\(A-B=\varnothing\ \Leftrightarrow\ A\subseteq B\)</span> болохыг батал.</p>
@@ -1558,7 +1566,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1574,13 +1582,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1593,9 +1601,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1607,12 +1629,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1622,7 +1645,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1632,8 +1655,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1641,6 +1669,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

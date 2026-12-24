@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1337,9 +1342,9 @@ y^2+xy-x^2\frac{dy}{dx}=0,\quad\text{өөрөөр хэлбэл}\quad\frac{dy}{dx
 <p><strong>в)</strong> Тэгшитгэлийг <a href="#e13-2-2">(2.2)</a> хэлбэрт хувиргая: <span class="math inline">\(y'-\dfrac yx+e^{\frac yx}=0\)</span>. <span class="math inline">\(\dfrac yx=u\)</span>, өөрөөр хэлбэл <span class="math inline">\(y=ux\)</span> орлуулга хийвэл <span class="math inline">\(u'x+u-u+e^u=0\)</span> буюу <span class="math inline">\(\dfrac{du}{e^u}+\dfrac{dx}x=0\)</span>. Интегралчилбал <span class="math inline">\(\displaystyle \int e^{-u}\,du=-\int\dfrac{dx}x\)</span>, өөрөөр хэлбэл <span class="math inline">\(-e^{-u}=-\ln|x|-\ln|C|\)</span>,<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> <span class="math inline">\(C\ne0\)</span>. Эндээс <span class="math inline">\(\ln|Cx|=e^{-u}\)</span>, өөрөөр хэлбэл <span class="math inline">\(-u=\ln\ln|Cx|\)</span>, <span class="math inline">\(C\ne0\)</span>. <span class="math inline">\(u=\dfrac yx\)</span> гэдгийг тооцвол өгсөн тэгшитгэлийн ерөнхий шийд <span class="math inline">\(y=-x\ln\ln|Cx|\)</span>, <span class="math inline">\(C\ne0\)</span> гарна.</p>
 </div>
 <p><em>Тэгшитгэлийг бод:</em></p>
-<p><span id="p13-2-2"><strong>13.2.2.</strong></span> <span class="math inline">\(y\,dx+(x+y)\,dy=0\)</span>.</p>
-<p><span id="p13-2-3"><strong>13.2.3.</strong></span> <span class="math inline">\(y'=\dfrac{xy+y^2}{2x^2+xy}\)</span>.</p>
-<p><span id="p13-2-4"><strong>13.2.4.</strong></span> <span class="math inline">\(xy'=y+x\sin\dfrac yx\)</span>, <span class="math inline">\(y(1)=\dfrac\pi2\)</span>.</p>
+<p><span id="p13-2-2"><strong>13.2.2.</strong></span> <span class="math inline">\(y\,dx+(x+y)\,dy=0\)</span>. <a href="./ans-13.html#h13-2-2" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-3"><strong>13.2.3.</strong></span> <span class="math inline">\(y'=\dfrac{xy+y^2}{2x^2+xy}\)</span>. <a href="./ans-13.html#h13-2-3" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-4"><strong>13.2.4.</strong></span> <span class="math inline">\(xy'=y+x\sin\dfrac yx\)</span>, <span class="math inline">\(y(1)=\dfrac\pi2\)</span>. <a href="./ans-13.html#h13-2-4" class="ans-btn">Хариу</a></p>
 <div id="p13-2-5" class="book-example">
 <p><strong>13.2.5.</strong> <span class="math inline">\((y+2)\,dx-(2x+y+6)\,dy=0\)</span> дифференциал тэгшитгэлийг нэгэн төрлийн тэгшитгэлд шилжүүл.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(x=u+\alpha\)</span>, <span class="math inline">\(y=v+\beta\)</span> гэвэл <span class="math display">\[
@@ -1348,7 +1353,7 @@ y^2+xy-x^2\frac{dy}{dx}=0,\quad\text{өөрөөр хэлбэл}\quad\frac{dy}{dx
 \begin{cases}\beta+2=0,\\ 2\alpha+\beta+6=0\end{cases}
 \]</span> байхаар сонгоё. Системийг бодвол <span class="math inline">\(\alpha=-2\)</span>, <span class="math inline">\(\beta=-2\)</span>. Тэгвэл анхны тэгшитгэл <a href="#e13-2-1">(2.1)</a> хэлбэртэй болно: <span class="math inline">\(v\,du-(2u+v)\,dv=0\)</span>,<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> өөрөөр хэлбэл шаардсан ёсоор нэгэн төрлийн болно.</p>
 </div>
-<p><span id="p13-2-6"><strong>13.2.6.</strong></span> <span class="math inline">\((2x-2)\,dy=(x+2y-3)\,dx\)</span> тэгшитгэлийг нэгэн төрлийн тэгшитгэлд шилжүүлж бод.</p>
+<p><span id="p13-2-6"><strong>13.2.6.</strong></span> <span class="math inline">\((2x-2)\,dy=(x+2y-3)\,dx\)</span> тэгшитгэлийг нэгэн төрлийн тэгшитгэлд шилжүүлж бод. <a href="./ans-13.html#h13-2-6" class="ans-btn">Хариу</a></p>
 <div id="p13-2-7" class="book-example">
 <p><strong>13.2.7.</strong> <span class="math inline">\(A(1,1)\)</span> цэгийг дайрсан, доод шүргэгч (<a href="./13-1.html#p13-1-76">13.1.76</a> бодлогыг үз) нь шүргэлтийн цэгийн координатуудын нийлбэртэй тэнцүү байх муруйн тэгшитгэлийг ол.</p>
 <p><strong>Бодолт.</strong> Зураг 140-д <span class="math inline">\(BC\)</span> хэрчим нь доод шүргэгч юм. Олох <span class="math inline">\(y=f(x)\)</span> муруйн шүргэгчийг <span class="math inline">\(M(x,y)\)</span> цэг дээр татжээ. Нөхцөл ёсоор <span class="math inline">\(BC=x+y\)</span> тул тэгш өнцөгт <span class="math inline">\(MCB\)</span> гурвалжнаас <span class="math inline">\(\operatorname{tg}\alpha=\dfrac y{x+y}\)</span>, өөрөөр хэлбэл <span class="math inline">\(y'=\dfrac y{x+y}\)</span> гэж олно.</p>
@@ -1360,54 +1365,54 @@ y^2+xy-x^2\frac{dy}{dx}=0,\quad\text{өөрөөр хэлбэл}\quad\frac{dy}{dx
 \ln|u|-\frac1u=-\ln|x|-\ln|C|,
 \]</span> <span class="math inline">\(C\ne0\)</span>, өөрөөр хэлбэл <span class="math inline">\(\dfrac1u=\ln|Cxu|\)</span> буюу <span class="math inline">\(\dfrac xy=\ln|Cy|\)</span>, <span class="math inline">\(C\ne0\)</span>. <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=1\)</span>-ийг орлуулж (нөхцөл ёсоор муруй <span class="math inline">\(A(1,1)\)</span> цэгийг дайрна), <span class="math inline">\(C\)</span>-ийн тодорхой утгыг олъё: <span class="math inline">\(1=\ln|C|\)</span>, <span class="math inline">\(C=\pm e\)</span>. Ийнхүү олох муруй нь <span class="math inline">\(x=y\ln|ey|\)</span> тэгшитгэлээр тодорхойлогдох шугам байна.</p>
 </div>
-<p><span id="p13-2-8"><strong>13.2.8.</strong></span> Шүргэгч нь абсцисс тэнхлэгээс шүргэлтийн цэгийн ординаттай тэнцүү хэрчим таслах шугамуудын бүлийг ол.</p>
-<p><span id="p13-2-9"><strong>13.2.9.</strong></span> <span class="math inline">\(A(1,1)\)</span> цэгийг дайрсан, дурын шүргэгч нь координатын эхээс шүргэлтийн цэгийн абсцисстай тэнцүү зайд байх муруйг ол.</p>
+<p><span id="p13-2-8"><strong>13.2.8.</strong></span> Шүргэгч нь абсцисс тэнхлэгээс шүргэлтийн цэгийн ординаттай тэнцүү хэрчим таслах шугамуудын бүлийг ол. <a href="./ans-13.html#h13-2-8" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-9"><strong>13.2.9.</strong></span> <span class="math inline">\(A(1,1)\)</span> цэгийг дайрсан, дурын шүргэгч нь координатын эхээс шүргэлтийн цэгийн абсцисстай тэнцүү зайд байх муруйг ол. <a href="./ans-13.html#h13-2-9" class="ans-btn">Хариу</a></p>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-13.html#ans-13-2">Хариу →</a></p>
 </div>
 <p><em>Дифференциал тэгшитгэлийг бод:</em></p>
-<p><span id="p13-2-10"><strong>13.2.10.</strong></span> <span class="math inline">\(xy'=y+\sqrt{x^2+y^2}\)</span>.</p>
-<p><span id="p13-2-11"><strong>13.2.11.</strong></span> <span class="math inline">\(\dfrac{dy}{dx}=\dfrac yx-\dfrac xy\)</span>.</p>
-<p><span id="p13-2-12"><strong>13.2.12.</strong></span> <span class="math inline">\(y=xy'-xe^{\frac yx}\)</span>.</p>
-<p><span id="p13-2-13"><strong>13.2.13.</strong></span> <span class="math inline">\(xy'-y(\ln y-\ln x)=0\)</span>.</p>
-<p><span id="p13-2-14"><strong>13.2.14.</strong></span> <span class="math inline">\(y'=\dfrac{y+2\sqrt{xy}}x\)</span>.</p>
-<p><span id="p13-2-15"><strong>13.2.15.</strong></span> <span class="math inline">\(ss'-2s+t=0\)</span>.</p>
-<p><span id="p13-2-16"><strong>13.2.16.</strong></span> <span class="math inline">\(x^2+y^2=2xyy'\)</span>.</p>
-<p><span id="p13-2-17"><strong>13.2.17.</strong></span> <span class="math inline">\(\sqrt y(2\sqrt x-\sqrt y)\,dx+x\,dy=0\)</span>.</p>
-<p><span id="p13-2-18"><strong>13.2.18.</strong></span> <span class="math inline">\(y'=\dfrac{x+y}{x-y}\)</span>.</p>
-<p><span id="p13-2-19"><strong>13.2.19.</strong></span> <span class="math inline">\(y'\cos\dfrac yx-\dfrac yx\cos\dfrac yx+1=0\)</span>.</p>
-<p><span id="p13-2-20"><strong>13.2.20.</strong></span> <span class="math inline">\(xy'+x\operatorname{tg}\dfrac yx=y\)</span>.</p>
-<p><span id="p13-2-21"><strong>13.2.21.</strong></span> <span class="math inline">\(\dfrac{dy}{dx}-\dfrac yx(1+\ln y-\ln x)=0\)</span>.</p>
-<p><span id="p13-2-22"><strong>13.2.22.</strong></span> <span class="math inline">\((3x^2-y^2)y'=2xy\)</span>.</p>
-<p><span id="p13-2-23"><strong>13.2.23.</strong></span> <span class="math inline">\(y'-1=e^{\frac yx}+\dfrac yx\)</span>, <span class="math inline">\(y(1)=0\)</span>.</p>
-<p><span id="p13-2-24"><strong>13.2.24.</strong></span> <span class="math inline">\((2x^3y-y^4)\,dx+(2xy^3-x^4)\,dy=0\)</span>.</p>
-<p><span id="p13-2-25"><strong>13.2.25.</strong></span> <span class="math inline">\(x\,dy=(x+y)\,dx\)</span>, <span class="math inline">\(y(1)=0\)</span>.</p>
-<p><span id="p13-2-26"><strong>13.2.26.</strong></span> <span class="math inline">\(y^2+x^2y'=xyy'\)</span>, <span class="math inline">\(y(1)=1\)</span>.</p>
-<p><span id="p13-2-27"><strong>13.2.27.</strong></span> <span class="math inline">\(\left(y'-\dfrac yx\right)\operatorname{arctg}\dfrac yx=1\)</span>, <span class="math inline">\(y\left(\dfrac12\right)=0\)</span>.</p>
-<p><span id="p13-2-28"><strong>13.2.28.</strong></span> <span class="math inline">\(xy'-y=(x+y)\ln\dfrac{x+y}x\)</span>.</p>
-<p><span id="p13-2-29"><strong>13.2.29.</strong></span> <span class="math inline">\(y(x^2+y^2)\,dx-x^3\,dy=0\)</span>.</p>
-<p><span id="p13-2-30"><strong>13.2.30.</strong></span> <span class="math inline">\((x^2+y^2+xy)\,dx-x^2\,dy=0\)</span>.</p>
-<p><span id="p13-2-31"><strong>13.2.31.</strong></span> <span class="math inline">\(x^2y'+xy-x^2-y^2=0\)</span>, <span class="math inline">\(y(1)=0\)</span>.</p>
-<p><span id="p13-2-32"><strong>13.2.32.</strong></span> <span class="math inline">\(x^2-3y^2+2xyy'=0\)</span>, <span class="math inline">\(y(-2)=2\)</span>.</p>
-<p><span id="p13-2-33"><strong>13.2.33.</strong></span> <span class="math inline">\(y-xy'=2(x+yy')\)</span>, <span class="math inline">\(y(1)=0\)</span>.</p>
-<p><span id="p13-2-34"><strong>13.2.34.</strong></span> <span class="math inline">\(y'=\dfrac yx\ln\dfrac yx\)</span>, <span class="math inline">\(y(1)=e\)</span>.</p>
-<p><span id="p13-2-35"><strong>13.2.35.</strong></span> <span class="math inline">\(A(1,0)\)</span> цэгийг дайрсан муруйн дурын цэг дээрх шүргэгч, ординат тэнхлэг ба шүргэлтийн цэгийн радиус-вектороос үүссэн гурвалжин адил хажуут бөгөөд суурь нь шүргэгчийн шүргэлтийн цэгээс ординат тэнхлэг хүртэлх хэрчим болдог бол уг муруйг ол.</p>
-<p><span id="p13-2-36"><strong>13.2.36.</strong></span> <span class="math inline">\(A(1,2)\)</span> цэгийг дайрсан, дурын шүргэгч нь ординат тэнхлэгээс шүргэлтийн цэгийн абсцисстай тэнцүү хэрчим таслах муруйг ол.</p>
-<p><span id="p13-2-37"><strong>13.2.37.</strong></span> Шүргэгчийн өнцгийн коэффициент нь <span class="math inline">\(\dfrac{x+y}x\)</span>-тэй тэнцүү бол <span class="math inline">\(A(3,0)\)</span> цэгийг дайрсан муруйг ол.</p>
-<p><span id="p13-2-38"><strong>13.2.38.</strong></span> Дурын цэг дээрх доод шүргэгч нь шүргэлтийн цэгийн координатуудын арифметик дундажтай тэнцүү байх муруйнуудын бүлийг ол.</p>
+<p><span id="p13-2-10"><strong>13.2.10.</strong></span> <span class="math inline">\(xy'=y+\sqrt{x^2+y^2}\)</span>. <a href="./ans-13.html#h13-2-10" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-11"><strong>13.2.11.</strong></span> <span class="math inline">\(\dfrac{dy}{dx}=\dfrac yx-\dfrac xy\)</span>. <a href="./ans-13.html#h13-2-11" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-12"><strong>13.2.12.</strong></span> <span class="math inline">\(y=xy'-xe^{\frac yx}\)</span>. <a href="./ans-13.html#h13-2-12" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-13"><strong>13.2.13.</strong></span> <span class="math inline">\(xy'-y(\ln y-\ln x)=0\)</span>. <a href="./ans-13.html#h13-2-13" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-14"><strong>13.2.14.</strong></span> <span class="math inline">\(y'=\dfrac{y+2\sqrt{xy}}x\)</span>. <a href="./ans-13.html#h13-2-14" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-15"><strong>13.2.15.</strong></span> <span class="math inline">\(ss'-2s+t=0\)</span>. <a href="./ans-13.html#h13-2-15" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-16"><strong>13.2.16.</strong></span> <span class="math inline">\(x^2+y^2=2xyy'\)</span>. <a href="./ans-13.html#h13-2-16" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-17"><strong>13.2.17.</strong></span> <span class="math inline">\(\sqrt y(2\sqrt x-\sqrt y)\,dx+x\,dy=0\)</span>. <a href="./ans-13.html#h13-2-17" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-18"><strong>13.2.18.</strong></span> <span class="math inline">\(y'=\dfrac{x+y}{x-y}\)</span>. <a href="./ans-13.html#h13-2-18" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-19"><strong>13.2.19.</strong></span> <span class="math inline">\(y'\cos\dfrac yx-\dfrac yx\cos\dfrac yx+1=0\)</span>. <a href="./ans-13.html#h13-2-19" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-20"><strong>13.2.20.</strong></span> <span class="math inline">\(xy'+x\operatorname{tg}\dfrac yx=y\)</span>. <a href="./ans-13.html#h13-2-20" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-21"><strong>13.2.21.</strong></span> <span class="math inline">\(\dfrac{dy}{dx}-\dfrac yx(1+\ln y-\ln x)=0\)</span>. <a href="./ans-13.html#h13-2-21" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-22"><strong>13.2.22.</strong></span> <span class="math inline">\((3x^2-y^2)y'=2xy\)</span>. <a href="./ans-13.html#h13-2-22" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-23"><strong>13.2.23.</strong></span> <span class="math inline">\(y'-1=e^{\frac yx}+\dfrac yx\)</span>, <span class="math inline">\(y(1)=0\)</span>. <a href="./ans-13.html#h13-2-23" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-24"><strong>13.2.24.</strong></span> <span class="math inline">\((2x^3y-y^4)\,dx+(2xy^3-x^4)\,dy=0\)</span>. <a href="./ans-13.html#h13-2-24" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-25"><strong>13.2.25.</strong></span> <span class="math inline">\(x\,dy=(x+y)\,dx\)</span>, <span class="math inline">\(y(1)=0\)</span>. <a href="./ans-13.html#h13-2-25" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-26"><strong>13.2.26.</strong></span> <span class="math inline">\(y^2+x^2y'=xyy'\)</span>, <span class="math inline">\(y(1)=1\)</span>. <a href="./ans-13.html#h13-2-26" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-27"><strong>13.2.27.</strong></span> <span class="math inline">\(\left(y'-\dfrac yx\right)\operatorname{arctg}\dfrac yx=1\)</span>, <span class="math inline">\(y\left(\dfrac12\right)=0\)</span>. <a href="./ans-13.html#h13-2-27" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-28"><strong>13.2.28.</strong></span> <span class="math inline">\(xy'-y=(x+y)\ln\dfrac{x+y}x\)</span>. <a href="./ans-13.html#h13-2-28" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-29"><strong>13.2.29.</strong></span> <span class="math inline">\(y(x^2+y^2)\,dx-x^3\,dy=0\)</span>. <a href="./ans-13.html#h13-2-29" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-30"><strong>13.2.30.</strong></span> <span class="math inline">\((x^2+y^2+xy)\,dx-x^2\,dy=0\)</span>. <a href="./ans-13.html#h13-2-30" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-31"><strong>13.2.31.</strong></span> <span class="math inline">\(x^2y'+xy-x^2-y^2=0\)</span>, <span class="math inline">\(y(1)=0\)</span>. <a href="./ans-13.html#h13-2-31" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-32"><strong>13.2.32.</strong></span> <span class="math inline">\(x^2-3y^2+2xyy'=0\)</span>, <span class="math inline">\(y(-2)=2\)</span>. <a href="./ans-13.html#h13-2-32" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-33"><strong>13.2.33.</strong></span> <span class="math inline">\(y-xy'=2(x+yy')\)</span>, <span class="math inline">\(y(1)=0\)</span>. <a href="./ans-13.html#h13-2-33" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-34"><strong>13.2.34.</strong></span> <span class="math inline">\(y'=\dfrac yx\ln\dfrac yx\)</span>, <span class="math inline">\(y(1)=e\)</span>. <a href="./ans-13.html#h13-2-34" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-35"><strong>13.2.35.</strong></span> <span class="math inline">\(A(1,0)\)</span> цэгийг дайрсан муруйн дурын цэг дээрх шүргэгч, ординат тэнхлэг ба шүргэлтийн цэгийн радиус-вектороос үүссэн гурвалжин адил хажуут бөгөөд суурь нь шүргэгчийн шүргэлтийн цэгээс ординат тэнхлэг хүртэлх хэрчим болдог бол уг муруйг ол. <a href="./ans-13.html#h13-2-35" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-36"><strong>13.2.36.</strong></span> <span class="math inline">\(A(1,2)\)</span> цэгийг дайрсан, дурын шүргэгч нь ординат тэнхлэгээс шүргэлтийн цэгийн абсцисстай тэнцүү хэрчим таслах муруйг ол. <a href="./ans-13.html#h13-2-36" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-37"><strong>13.2.37.</strong></span> Шүргэгчийн өнцгийн коэффициент нь <span class="math inline">\(\dfrac{x+y}x\)</span>-тэй тэнцүү бол <span class="math inline">\(A(3,0)\)</span> цэгийг дайрсан муруйг ол. <a href="./ans-13.html#h13-2-37" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-38"><strong>13.2.38.</strong></span> Дурын цэг дээрх доод шүргэгч нь шүргэлтийн цэгийн координатуудын арифметик дундажтай тэнцүү байх муруйнуудын бүлийг ол. <a href="./ans-13.html#h13-2-38" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хүндэвтэр-бодлого">Хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-13.html#ans-13-2">Хариу →</a></p>
 </div>
-<p><span id="p13-2-39"><strong>13.2.39.</strong></span> Тэгшитгэлийг нэгэн төрлийн тэгшитгэлд шилжүүлж бод: <strong>а)</strong> <span class="math inline">\(y'=\dfrac{3x-4y-2}{3x-4y-3}\)</span>; <strong>б)</strong> <span class="math inline">\(y'=\dfrac{x+y-2}{3x-y-2}\)</span>.</p>
-<p><span id="p13-2-40"><strong>13.2.40.</strong></span> <span class="math inline">\(x^3(y'-x)=y^2\)</span> тэгшитгэлийг бод. (<span class="math inline">\(y=u^m\)</span> орлуулга хийж, <span class="math inline">\(m\)</span> тоог тэгшитгэл нэгэн төрлийн болохоор сонго.)</p>
-<p><span id="p13-2-41"><strong>13.2.41.</strong></span> Дифференциал тэгшитгэлийн ерөнхий интегралыг ол: <strong>а)</strong> <span class="math inline">\(y'=\dfrac yx+\dfrac{\varphi\left(\frac yx\right)}{\varphi'\left(\frac yx\right)}\)</span>; <strong>б)</strong> <span class="math inline">\(xy'=4\sqrt{2x^2+y^2}+y\)</span>; <strong>в)</strong> <span class="math inline">\(3y'=\dfrac{y^2}{x^2}+10\dfrac yx+10\)</span>.</p>
-<p><span id="p13-2-42"><strong>13.2.42.</strong></span> <em>Прожекторын тухай бодлого.</em> Нэг цэгээс гарсан бүх цацрагийг өгсөн чиглэлтэй параллель ойлгох толины хэлбэрийг ол. (Толины <span class="math inline">\(Oxy\)</span> хавтгайгаарх огтлолыг авч үз; цацрагийн (гэрлийн) үүсгүүрийг координатын эхэд байрлуулж, <span class="math inline">\(Ox\)</span> тэнхлэгийг ойсон цацрагуудтай параллель чиглүүл.)</p>
-<p><span id="p13-2-43"><strong>13.2.43.</strong></span> <span class="math inline">\(\alpha\)</span> ба <span class="math inline">\(\beta\)</span>-ийн ямар утгад <span class="math inline">\(y'=2x^\alpha+3y^\beta\)</span> тэгшитгэл <span class="math inline">\(y=u^m\)</span> орлуулгын тусламжтайгаар нэгэн төрлийн тэгшитгэлд шилжих вэ? (<a href="#p13-2-40">13.2.40</a> бодлогын заавраас үз.)</p>
+<p><span id="p13-2-39"><strong>13.2.39.</strong></span> Тэгшитгэлийг нэгэн төрлийн тэгшитгэлд шилжүүлж бод: <strong>а)</strong> <span class="math inline">\(y'=\dfrac{3x-4y-2}{3x-4y-3}\)</span>; <strong>б)</strong> <span class="math inline">\(y'=\dfrac{x+y-2}{3x-y-2}\)</span>. <a href="./ans-13.html#h13-2-39" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-40"><strong>13.2.40.</strong></span> <span class="math inline">\(x^3(y'-x)=y^2\)</span> тэгшитгэлийг бод. (<span class="math inline">\(y=u^m\)</span> орлуулга хийж, <span class="math inline">\(m\)</span> тоог тэгшитгэл нэгэн төрлийн болохоор сонго.) <a href="./ans-13.html#h13-2-40" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-41"><strong>13.2.41.</strong></span> Дифференциал тэгшитгэлийн ерөнхий интегралыг ол: <strong>а)</strong> <span class="math inline">\(y'=\dfrac yx+\dfrac{\varphi\left(\frac yx\right)}{\varphi'\left(\frac yx\right)}\)</span>; <strong>б)</strong> <span class="math inline">\(xy'=4\sqrt{2x^2+y^2}+y\)</span>; <strong>в)</strong> <span class="math inline">\(3y'=\dfrac{y^2}{x^2}+10\dfrac yx+10\)</span>. <a href="./ans-13.html#h13-2-41" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-42"><strong>13.2.42.</strong></span> <em>Прожекторын тухай бодлого.</em> Нэг цэгээс гарсан бүх цацрагийг өгсөн чиглэлтэй параллель ойлгох толины хэлбэрийг ол. (Толины <span class="math inline">\(Oxy\)</span> хавтгайгаарх огтлолыг авч үз; цацрагийн (гэрлийн) үүсгүүрийг координатын эхэд байрлуулж, <span class="math inline">\(Ox\)</span> тэнхлэгийг ойсон цацрагуудтай параллель чиглүүл.) <a href="./ans-13.html#h13-2-42" class="ans-btn">Хариу</a></p>
+<p><span id="p13-2-43"><strong>13.2.43.</strong></span> <span class="math inline">\(\alpha\)</span> ба <span class="math inline">\(\beta\)</span>-ийн ямар утгад <span class="math inline">\(y'=2x^\alpha+3y^\beta\)</span> тэгшитгэл <span class="math inline">\(y=u^m\)</span> орлуулгын тусламжтайгаар нэгэн төрлийн тэгшитгэлд шилжих вэ? (<a href="#p13-2-40">13.2.40</a> бодлогын заавраас үз.) <a href="./ans-13.html#h13-2-43" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1438,7 +1443,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1454,13 +1459,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1473,9 +1478,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1487,12 +1506,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1502,7 +1522,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1512,8 +1532,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1521,6 +1546,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

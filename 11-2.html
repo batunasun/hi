@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1406,19 +1411,19 @@ M\to M_0\iff\begin{cases}x\to x_0,\\ y\to y_0\end{cases}\iff\Delta r\to0
 <p><strong>Бодолт.</strong> <span class="math inline">\(t=2+y+x^2\)</span> гэж тэмдэглэе. Тэгвэл <span class="math inline">\(x\to1\)</span>, <span class="math inline">\(y\to-3\)</span> үед <span class="math inline">\(t\to0\)</span>. Иймд <span class="math inline">\(\lim\limits_{\substack{x\to1\\ y\to-3}}\dfrac{\ln(3+x^2+y)}{2+y+x^2}=\lim\limits_{t\to0}\dfrac{\ln(1+t)}t=1\)</span>.</p>
 </div>
 <p><em>Хязгаарыг бод:</em></p>
-<p><span id="p11-2-6"><strong>11.2.6.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}(x+y)\sin\dfrac1x\cdot\cos\dfrac1y\)</span>.</p>
-<p><span id="p11-2-7"><strong>11.2.7.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to1\\ y\to2}}\dfrac{2(x-1)(y-2)}{(x-1)^2+(y-2)^2}\)</span>.</p>
-<p><span id="p11-2-8"><strong>11.2.8.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to1\\ y\to-1}}\dfrac{\operatorname{tg}(x+y)\cdot e^{x-y}}{x^2-y^2}\)</span>.</p>
-<p><span id="p11-2-9"><strong>11.2.9.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to1}}\dfrac{\sin x(y^2+2y-4)}{x(y^2+2)}\)</span>.</p>
-<p><span id="p11-2-10"><strong>11.2.10.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to\infty\\ y\to\infty}}\dfrac{x^2+y^2}{x^4+y^4}\)</span>.</p>
+<p><span id="p11-2-6"><strong>11.2.6.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}(x+y)\sin\dfrac1x\cdot\cos\dfrac1y\)</span>. <a href="./ans-11.html#h11-2-6" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-7"><strong>11.2.7.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to1\\ y\to2}}\dfrac{2(x-1)(y-2)}{(x-1)^2+(y-2)^2}\)</span>. <a href="./ans-11.html#h11-2-7" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-8"><strong>11.2.8.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to1\\ y\to-1}}\dfrac{\operatorname{tg}(x+y)\cdot e^{x-y}}{x^2-y^2}\)</span>. <a href="./ans-11.html#h11-2-8" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-9"><strong>11.2.9.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to1}}\dfrac{\sin x(y^2+2y-4)}{x(y^2+2)}\)</span>. <a href="./ans-11.html#h11-2-9" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-10"><strong>11.2.10.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to\infty\\ y\to\infty}}\dfrac{x^2+y^2}{x^4+y^4}\)</span>. <a href="./ans-11.html#h11-2-10" class="ans-btn">Хариу</a></p>
 <div id="p11-2-11" class="book-example">
 <p><strong>11.2.11.</strong> <span class="math inline">\(\lim\limits_{\substack{x\to\infty\\ y\to\infty}}\dfrac{x+y}{x^2-xy+y^2}\)</span> хязгаарыг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\((x;y)\to(\infty;\infty)\)</span> нөхцөлийг <span class="math inline">\(x=\dfrac1z\)</span>, <span class="math inline">\(y=\dfrac1t\)</span> орлуулгаар <span class="math inline">\((z;t)\to(0;0)\)</span> нөхцөлд хувиргая. <span class="math inline">\(\lim\limits_{\substack{z\to0\\ t\to0}}\dfrac{(z+t)zt}{z^2-tz+t^2}\)</span> гарна. Мэдэгдэж байгаа (Кошийн) тэнцэтгэл бишээс <span class="math inline">\(z^2+t^2\ge2tz\)</span>. Тэгвэл <span class="math inline">\(t^2+z^2-tz\ge tz\)</span> тул <span class="math inline">\(\left|\dfrac{(z+t)zt}{z^2-tz+t^2}\right|\le\left|\dfrac{(z+t)zt}{zt}\right|\le|z+t|\)</span>. <span class="math inline">\(\lim\limits_{\substack{z\to0\\ t\to0}}(z+t)=0\)</span> тул <span class="math inline">\(\lim\limits_{\substack{z\to0\\ t\to0}}\dfrac{(z+t)zt}{z^2-tz+t^2}=0\)</span> гэж дүгнэнэ.</p>
 </div>
 <p><em>Хязгаарыг ол:</em></p>
-<p><span id="p11-2-12"><strong>11.2.12.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to\infty\\ y\to\infty}}\left(\dfrac{xy}{x^2+y^2}\right)^{x^2}\)</span>.</p>
-<p><span id="p11-2-13"><strong>11.2.13.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to\infty\\ y\to\infty}}(x^2+y^2)e^{-3(x+y)}\)</span>.</p>
-<p><span id="p11-2-14"><strong>11.2.14.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to1\\ y\to0}}\dfrac{\ln(1+e^y)}{\sqrt{x^2+y^2}}\)</span>.</p>
+<p><span id="p11-2-12"><strong>11.2.12.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to\infty\\ y\to\infty}}\left(\dfrac{xy}{x^2+y^2}\right)^{x^2}\)</span>. <a href="./ans-11.html#h11-2-12" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-13"><strong>11.2.13.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to\infty\\ y\to\infty}}(x^2+y^2)e^{-3(x+y)}\)</span>. <a href="./ans-11.html#h11-2-13" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-14"><strong>11.2.14.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to1\\ y\to0}}\dfrac{\ln(1+e^y)}{\sqrt{x^2+y^2}}\)</span>. <a href="./ans-11.html#h11-2-14" class="ans-btn">Хариу</a></p>
 <div id="p11-2-15" class="book-example">
 <p><strong>11.2.15.</strong> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{\operatorname{tg}^23y-\sin x}{\sqrt{9+\sin x-\operatorname{tg}^23y}-3}\)</span> хязгаарыг бод.</p>
 <p><strong>Бодолт.</strong> Хязгаарын тэмдгийн доорх бутархайн хүртвэр, хуваарийг хуваарийн хосмогоор үржүүлье. Бутархайг хураасны дараа үр дүнг орлуулгаар олно: <span class="math display">\[
@@ -1432,10 +1437,10 @@ M\to M_0\iff\begin{cases}x\to x_0,\\ y\to y_0\end{cases}\iff\Delta r\to0
 \]</span></p>
 </div>
 <p><em>Хязгаарыг ол:</em></p>
-<p><span id="p11-2-17"><strong>11.2.17.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}(x^2+y^2)\sin^3\dfrac1{xy}\)</span>.</p>
-<p><span id="p11-2-18"><strong>11.2.18.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to1\\ y\to-2}}\dfrac{(x-1)^5(y+2)}{(x-1)^2+(y+2)^2}\)</span>.</p>
-<p><span id="p11-2-19"><strong>11.2.19.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{x^2y^3}{x^2+y^2}\)</span>.</p>
-<p><span id="p11-2-20"><strong>11.2.20.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{x-y^2}{\sqrt{4-x+y^2}-2}\)</span>.</p>
+<p><span id="p11-2-17"><strong>11.2.17.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}(x^2+y^2)\sin^3\dfrac1{xy}\)</span>. <a href="./ans-11.html#h11-2-17" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-18"><strong>11.2.18.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to1\\ y\to-2}}\dfrac{(x-1)^5(y+2)}{(x-1)^2+(y+2)^2}\)</span>. <a href="./ans-11.html#h11-2-18" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-19"><strong>11.2.19.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{x^2y^3}{x^2+y^2}\)</span>. <a href="./ans-11.html#h11-2-19" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-20"><strong>11.2.20.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{x-y^2}{\sqrt{4-x+y^2}-2}\)</span>. <a href="./ans-11.html#h11-2-20" class="ans-btn">Хариу</a></p>
 <div id="p11-2-21" class="book-example">
 <p><strong>11.2.21.</strong> <span class="math inline">\(x\ne0\)</span>, <span class="math inline">\(y\ne0\)</span> үед <span class="math inline">\(f(x;y)=(x+y)\sin\dfrac1{x^2+y^2}\)</span> ба <span class="math inline">\(f(0;0)=0\)</span> функц тасралтгүй юу?</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(O(0;0)\)</span> цэг дээрх тасралтгүй чанарын нөхцөлүүдийг шалгая.</p>
@@ -1446,9 +1451,9 @@ M\to M_0\iff\begin{cases}x\to x_0,\\ y\to y_0\end{cases}\iff\Delta r\to0
 <p><em>Тэмдэглэл.</em> Хэрэв <span class="math inline">\(f(x;y)\)</span> функц <span class="math inline">\(O(0;0)\)</span> цэгт тодорхойлогдоогүй байсан бол энэ цэгт тэгээр нэмж тодорхойлоход тасралтгүй функц гарах байв.</p>
 </div>
 <p><em>Дараах функцийн заасан цэг дээрх тасралтгүй чанарыг судал:</em></p>
-<p><span id="p11-2-22"><strong>11.2.22.</strong></span> <span class="math inline">\(O(0;0)\)</span> цэгт <span class="math inline">\(f(x;y)=\begin{cases}(x+y)\arccos\dfrac{2xy}{x^2+y^2},&amp;x\ne0,\ y\ne0\text{ үед},\\ 0,&amp;x=0,\ y=0\text{ үед}.\end{cases}\)</span></p>
-<p><span id="p11-2-23"><strong>11.2.23.</strong></span> <span class="math inline">\(M_0(4;1)\)</span> цэгт <span class="math inline">\(f(x;y)=\begin{cases}(x-y-3)\cos\dfrac{x+y-1}{x-y+3},&amp;x\ne4,\ y\ne1\text{ үед},\\ 0,&amp;x=4,\ y=1\text{ үед}.\end{cases}\)</span></p>
-<p><span id="p11-2-24"><strong>11.2.24.</strong></span> <span class="math inline">\(O(0;0)\)</span> цэгт <span class="math inline">\(f(x;y)=\begin{cases}\dfrac{\ln(1+xy^2)}{3xy^2},&amp;x\ne0,\ y\ne0\text{ үед},\\ \dfrac13,&amp;x=0,\ y=0\text{ үед}.\end{cases}\)</span></p>
+<p><span id="p11-2-22"><strong>11.2.22.</strong></span> <span class="math inline">\(O(0;0)\)</span> цэгт <span class="math inline">\(f(x;y)=\begin{cases}(x+y)\arccos\dfrac{2xy}{x^2+y^2},&amp;x\ne0,\ y\ne0\text{ үед},\\ 0,&amp;x=0,\ y=0\text{ үед}.\end{cases}\)</span> <a href="./ans-11.html#h11-2-22" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-23"><strong>11.2.23.</strong></span> <span class="math inline">\(M_0(4;1)\)</span> цэгт <span class="math inline">\(f(x;y)=\begin{cases}(x-y-3)\cos\dfrac{x+y-1}{x-y+3},&amp;x\ne4,\ y\ne1\text{ үед},\\ 0,&amp;x=4,\ y=1\text{ үед}.\end{cases}\)</span> <a href="./ans-11.html#h11-2-23" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-24"><strong>11.2.24.</strong></span> <span class="math inline">\(O(0;0)\)</span> цэгт <span class="math inline">\(f(x;y)=\begin{cases}\dfrac{\ln(1+xy^2)}{3xy^2},&amp;x\ne0,\ y\ne0\text{ үед},\\ \dfrac13,&amp;x=0,\ y=0\text{ үед}.\end{cases}\)</span> <a href="./ans-11.html#h11-2-24" class="ans-btn">Хариу</a></p>
 <div id="p11-2-25" class="book-example">
 <p><strong>11.2.25.</strong> <span class="math inline">\(f(x;y)=(x^2+y)^{\frac1{x^2+y-1}}\)</span>, <span class="math inline">\(x\ne0\)</span>, <span class="math inline">\(y\ne1\)</span> функц <span class="math inline">\(M_0(0;1)\)</span> цэгт тодорхойлогдоогүй. Түүнийг энэ цэгт тасралтгүй болохоор нэмж тодорхойлж болох уу?</p>
 <p><strong>Бодолт.</strong> Өгсөн функц <span class="math inline">\(y=1-x^2\)</span> параболын цэгүүдэд тодорхойлогдоогүй, иймд <span class="math inline">\(M_0(0;1)\)</span> цэгийн цоорхой орчинд бүхэлдээ тодорхойлогдоогүй. Тэгвэл бид тасралтгүй чанарын тодорхойлолтын дараах тэмдэглэлийн нөхцөлд байна. <span class="math inline">\(E\)</span> олонлог болгон <span class="math inline">\(M_0(0;1)\)</span> цэгийн параболын цэгүүдийг хассан дурын орчныг авна. Харгалзах хязгаарыг олох л үлдэнэ: <span class="math display">\[
@@ -1457,11 +1462,11 @@ M\to M_0\iff\begin{cases}x\to x_0,\\ y\to y_0\end{cases}\iff\Delta r\to0
 <p>Иймд <span class="math inline">\(f(0;1)=e\)</span> гэж авбал харгалзах функц <span class="math inline">\((0;1)\)</span> цэгт тасралтгүй болно. <span class="math inline">\(y=1-x^2\)</span> параболын <span class="math inline">\((x_0;y_0)\)</span> цэг бүрд <span class="math inline">\(f(x_0;y_0)=e\)</span> гэж авбал авч үзэж байгаа функцийг тасралтгүй болгон нэмж тодорхойлж болохыг нэмж хэлье.</p>
 </div>
 <p><em>Дараах функцийг заасан цэгт тасралтгүй болгон нэмж тодорхойл (<a href="#p11-2-21">11.2.21</a> бодлогын тэмдэглэлийг үз):</em></p>
-<p><span id="p11-2-26"><strong>11.2.26.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{(x-1)^3(y-2)}{(x-1)^2+(y-2)^2}\)</span>, <span class="math inline">\(M_0(1;2)\)</span>.</p>
-<p><span id="p11-2-27"><strong>11.2.27.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{(x-1)(y-1)^2}{(x-1)(y-1)+(x-1)^2+(y-1)^2}\)</span>, <span class="math inline">\(M_0(1;1)\)</span>.</p>
-<p><span id="p11-2-28"><strong>11.2.28.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{x(y-1)^2}{6-\sqrt{x(y-1)^2+36}}\)</span>, <span class="math inline">\(M_0(0;1)\)</span>.</p>
-<p><span id="p11-2-29"><strong>11.2.29.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{\ln(1+xy^2)}{3xy^2}\)</span>, <span class="math inline">\(M_0(0;4)\)</span>.</p>
-<p><span id="p11-2-30"><strong>11.2.30.</strong></span> <span class="math inline">\(f(x;y)=(x-y)\arcsin\dfrac{2\sqrt{|xy|}}{|x|+|y|}\)</span>, <span class="math inline">\(M_0(0;0)\)</span>.</p>
+<p><span id="p11-2-26"><strong>11.2.26.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{(x-1)^3(y-2)}{(x-1)^2+(y-2)^2}\)</span>, <span class="math inline">\(M_0(1;2)\)</span>. <a href="./ans-11.html#h11-2-26" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-27"><strong>11.2.27.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{(x-1)(y-1)^2}{(x-1)(y-1)+(x-1)^2+(y-1)^2}\)</span>, <span class="math inline">\(M_0(1;1)\)</span>. <a href="./ans-11.html#h11-2-27" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-28"><strong>11.2.28.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{x(y-1)^2}{6-\sqrt{x(y-1)^2+36}}\)</span>, <span class="math inline">\(M_0(0;1)\)</span>. <a href="./ans-11.html#h11-2-28" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-29"><strong>11.2.29.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{\ln(1+xy^2)}{3xy^2}\)</span>, <span class="math inline">\(M_0(0;4)\)</span>. <a href="./ans-11.html#h11-2-29" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-30"><strong>11.2.30.</strong></span> <span class="math inline">\(f(x;y)=(x-y)\arcsin\dfrac{2\sqrt{|xy|}}{|x|+|y|}\)</span>, <span class="math inline">\(M_0(0;0)\)</span>. <a href="./ans-11.html#h11-2-30" class="ans-btn">Хариу</a></p>
 <div id="p11-2-31" class="book-example">
 <p><strong>11.2.31.</strong> <span class="math inline">\(f(x;y)=\dfrac{x^2+3x-y^2+2}{x^2+y^2}\)</span> функцийн тасралтын цэгүүдийг судал.</p>
 <p><strong>Бодолт.</strong> Өгсөн функц цор ганц <span class="math inline">\(M_0(0;0)\)</span> тасралтын цэгтэй. Энэ цэгт функц тодорхойлогдоогүй, <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}f(x;y)=+\infty\)</span>. Нэг хувьсагчийн функцтэй адилтгавал энэ нь төгсгөлгүй тасралтын цэг (хоёрдугаар төрлийн тасралт) юм. Бусад цэгт функц тасралтгүй.</p>
@@ -1475,10 +1480,10 @@ M\to M_0\iff\begin{cases}x\to x_0,\\ y\to y_0\end{cases}\iff\Delta r\to0
 <p><strong>Бодолт.</strong> Гурван хувьсагчийн энэ функцийн хувьд <span class="math inline">\(x^2+y^2-z^2=0\)</span> конусын бүх цэг тасралтын цэг болно. (Тасралтын) конусын гадаргуугийн цэг бүрийн орчинд <span class="math inline">\(f(x;y;z)\)</span> функц төгсгөлгүй их.</p>
 </div>
 <p><em>Дараах функцийн тасралтын цэгүүдийг олж судал:</em></p>
-<p><span id="p11-2-34"><strong>11.2.34.</strong></span> <span class="math inline">\(f(x;y)=e^{-\frac3{x^2+y^2}}\)</span>.</p>
-<p><span id="p11-2-35"><strong>11.2.35.</strong></span> <span class="math inline">\(f(x;y)=e^{\frac2{x^2+y^2}}\)</span>.</p>
-<p><span id="p11-2-36"><strong>11.2.36.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{x^2+y^2+1}{(x-y)^4}\)</span>.</p>
-<p><span id="p11-2-37"><strong>11.2.37.</strong></span> <span class="math inline">\(f(x;y)=\dfrac1{y-x^2}\)</span>.</p>
+<p><span id="p11-2-34"><strong>11.2.34.</strong></span> <span class="math inline">\(f(x;y)=e^{-\frac3{x^2+y^2}}\)</span>. <a href="./ans-11.html#h11-2-34" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-35"><strong>11.2.35.</strong></span> <span class="math inline">\(f(x;y)=e^{\frac2{x^2+y^2}}\)</span>. <a href="./ans-11.html#h11-2-35" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-36"><strong>11.2.36.</strong></span> <span class="math inline">\(f(x;y)=\dfrac{x^2+y^2+1}{(x-y)^4}\)</span>. <a href="./ans-11.html#h11-2-36" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-37"><strong>11.2.37.</strong></span> <span class="math inline">\(f(x;y)=\dfrac1{y-x^2}\)</span>. <a href="./ans-11.html#h11-2-37" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1486,16 +1491,16 @@ M\to M_0\iff\begin{cases}x\to x_0,\\ y\to y_0\end{cases}\iff\Delta r\to0
 <p><a href="./ans-11.html#ans-11-2">Хариу →</a></p>
 </div>
 <p><em>Хязгаарыг бод:</em></p>
-<p><span id="p11-2-38"><strong>11.2.38.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{5\sin^3x-\sin y^2}{\sqrt{25+\sin y^2-5\sin^3x}-5}\)</span>.</p>
-<p><span id="p11-2-39"><strong>11.2.39.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{(x^2+y^2)x^2y^2}{1-\cos\sqrt{x^2+y^2}}\)</span>.</p>
-<p><span id="p11-2-40"><strong>11.2.40.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to2}}\dfrac{\sqrt{x^2+(y-2)^2+1}-1}{x^2+y^2-4y+4}\)</span>.</p>
-<p><span id="p11-2-41"><strong>11.2.41.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to+\infty\\ y\to5}}\left(1+\dfrac3x\right)^{\frac{x^2}{x+y}}\)</span>.</p>
-<p><span id="p11-2-42"><strong>11.2.42.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}(x+y^2)\left(\sin\dfrac1x+\cos\dfrac1y\right)\)</span>.</p>
-<p><span id="p11-2-43"><strong>11.2.43.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to2}}\dfrac{\arcsin x^2y}{xy^2}\)</span>.</p>
-<p><span id="p11-2-44"><strong>11.2.44.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to\infty\\ y\to\infty}}\dfrac{x^2+y^2+3(x^4+y^4)}{7(x^4+y^4)}\)</span>.</p>
-<p><span id="p11-2-45"><strong>11.2.45.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to-1}}\dfrac{e^{\sin xy}-1}{2x(x^2+y^2)}\)</span>.</p>
-<p><span id="p11-2-46"><strong>11.2.46.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{e^{x^2+y^2}-1}{x^2+y^2}\)</span>.</p>
-<p><span id="p11-2-47"><strong>11.2.47.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}(1+3x^2+2y^2)^{\frac{2+x^2-y^2}{3x^2+2y^2}}\)</span>.</p>
+<p><span id="p11-2-38"><strong>11.2.38.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{5\sin^3x-\sin y^2}{\sqrt{25+\sin y^2-5\sin^3x}-5}\)</span>. <a href="./ans-11.html#h11-2-38" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-39"><strong>11.2.39.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{(x^2+y^2)x^2y^2}{1-\cos\sqrt{x^2+y^2}}\)</span>. <a href="./ans-11.html#h11-2-39" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-40"><strong>11.2.40.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to2}}\dfrac{\sqrt{x^2+(y-2)^2+1}-1}{x^2+y^2-4y+4}\)</span>. <a href="./ans-11.html#h11-2-40" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-41"><strong>11.2.41.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to+\infty\\ y\to5}}\left(1+\dfrac3x\right)^{\frac{x^2}{x+y}}\)</span>. <a href="./ans-11.html#h11-2-41" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-42"><strong>11.2.42.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}(x+y^2)\left(\sin\dfrac1x+\cos\dfrac1y\right)\)</span>. <a href="./ans-11.html#h11-2-42" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-43"><strong>11.2.43.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to2}}\dfrac{\arcsin x^2y}{xy^2}\)</span>. <a href="./ans-11.html#h11-2-43" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-44"><strong>11.2.44.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to\infty\\ y\to\infty}}\dfrac{x^2+y^2+3(x^4+y^4)}{7(x^4+y^4)}\)</span>. <a href="./ans-11.html#h11-2-44" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-45"><strong>11.2.45.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to-1}}\dfrac{e^{\sin xy}-1}{2x(x^2+y^2)}\)</span>. <a href="./ans-11.html#h11-2-45" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-46"><strong>11.2.46.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{e^{x^2+y^2}-1}{x^2+y^2}\)</span>. <a href="./ans-11.html#h11-2-46" class="ans-btn">Хариу</a></p>
+<p><span id="p11-2-47"><strong>11.2.47.</strong></span> <span class="math inline">\(\lim\limits_{\substack{x\to0\\ y\to0}}(1+3x^2+2y^2)^{\frac{2+x^2-y^2}{3x^2+2y^2}}\)</span>. <a href="./ans-11.html#h11-2-47" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1525,7 +1530,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1541,13 +1546,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1560,9 +1565,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1574,12 +1593,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1589,7 +1609,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1599,8 +1619,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1608,6 +1633,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

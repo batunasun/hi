@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1362,40 +1367,40 @@ x(t)=c_1e^t+\tilde c_2te^t+\frac12t^2e^t
 \]</span> функц (энд <span class="math inline">\(\tilde c_2=c_2-c_1\)</span>).</p>
 </div>
 <p><em>Операторын тооллын хэрэгслээр шугаман (нэгэн төрлийн ба нэгэн төрлийн биш) дифференциал тэгшитгэлүүдийг бод (хаа сайгүй <span class="math inline">\(x=x(t)\)</span>):</em></p>
-<p><span id="p19-3-3"><strong>19.3.3.</strong></span> <span class="math inline">\(x'+3x=0\)</span>, <span class="math inline">\(\ x(0)=2\)</span>.</p>
-<p><span id="p19-3-4"><strong>19.3.4.</strong></span> <span class="math inline">\(x'-4x=1-4t\)</span>, <span class="math inline">\(\ x(0)=1\)</span>.</p>
-<p><span id="p19-3-5"><strong>19.3.5.</strong></span> <span class="math inline">\(x'+x=2\cos t\)</span>, <span class="math inline">\(\ x(0)=0\)</span>.</p>
-<p><span id="p19-3-6"><strong>19.3.6.</strong></span> <span class="math inline">\(x''+4x'-5x=0\)</span>, <span class="math inline">\(\ x(0)=3\)</span>, <span class="math inline">\(x'(0)=-3\)</span>.</p>
-<p><span id="p19-3-7"><strong>19.3.7.</strong></span> <span class="math inline">\(x''-6x'+9x=0\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=2\)</span>.</p>
-<p><span id="p19-3-8"><strong>19.3.8.</strong></span> <span class="math inline">\(x''+4x=0\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=6\)</span>.</p>
-<p><span id="p19-3-9"><strong>19.3.9.</strong></span> <span class="math inline">\(x''+x'-2x=1\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=-2\)</span>.</p>
-<p><span id="p19-3-10"><strong>19.3.10.</strong></span> <span class="math inline">\(x''-3x'+10x=9\sin t-3\cos t\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=-2\)</span>.</p>
-<p><span id="p19-3-11"><strong>19.3.11.</strong></span> <span class="math inline">\(x''-4x'+4x=4t\)</span>, <span class="math inline">\(\ x(0)=4\)</span>, <span class="math inline">\(x'(0)=7\)</span>.</p>
-<p><span id="p19-3-12"><strong>19.3.12.</strong></span> <span class="math inline">\(x''+2x'+x=t+2\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=2\)</span>.</p>
-<p><span id="p19-3-13"><strong>19.3.13.</strong></span> <span class="math inline">\(x''-2x'+5x=1-t\)</span>, <span class="math inline">\(\ x(0)=x'(0)=0\)</span>.</p>
-<p><span id="p19-3-14"><strong>19.3.14.</strong></span> <span class="math inline">\(x''-2x'+2x=1\)</span>, <span class="math inline">\(\ x(0)=x'(0)=0\)</span>.</p>
-<p><span id="p19-3-15"><strong>19.3.15.</strong></span> <span class="math inline">\(x''-x'=e^t\)</span>, <span class="math inline">\(\ x(0)=x'(0)=4\)</span>.</p>
-<p><span id="p19-3-16"><strong>19.3.16.</strong></span> <span class="math inline">\(x''+x=1\)</span>, <span class="math inline">\(\ x(0)=-1\)</span>, <span class="math inline">\(x'(0)=0\)</span>.</p>
-<p><span id="p19-3-17"><strong>19.3.17.</strong></span> <span class="math inline">\(x''-x=\sin t\)</span>, <span class="math inline">\(\ x(0)=-1\)</span>, <span class="math inline">\(x'(0)=0\)</span>.</p>
-<p><span id="p19-3-18"><strong>19.3.18.</strong></span> <span class="math inline">\(x''-x=2\operatorname{sh} t\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=1\)</span>.</p>
-<p><span id="p19-3-19"><strong>19.3.19.</strong></span> <span class="math inline">\(x''+2x'+x=t\)</span>, <span class="math inline">\(\ x(0)=x'(0)=0\)</span>.</p>
-<p><span id="p19-3-20"><strong>19.3.20.</strong></span> <span class="math inline">\(x''+2x'+10x=\sin3t+6\cos3t\)</span>, <span class="math inline">\(\ x(0)=x'(0)=1\)</span>.</p>
-<p><span id="p19-3-21"><strong>19.3.21.</strong></span> <span class="math inline">\(x'''+x''=0\)</span>, <span class="math inline">\(\ x(0)=2\)</span>, <span class="math inline">\(x'(0)=x''(0)=1\)</span>.</p>
-<p><span id="p19-3-22"><strong>19.3.22.</strong></span> <span class="math inline">\(x'''+x'=0\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=2\)</span>, <span class="math inline">\(x''(0)=3\)</span>.</p>
-<p><span id="p19-3-23"><strong>19.3.23.</strong></span> <span class="math inline">\(x'''-3x''+3x'-x=0\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=x''(0)=0\)</span>.</p>
-<p><span id="p19-3-24"><strong>19.3.24.</strong></span> <span class="math inline">\(x^{IV}-x''=0\)</span>, <span class="math inline">\(\ x(0)=x'(0)=x''(0)=0\)</span>, <span class="math inline">\(x'''(0)=2\)</span>.</p>
-<p><span id="p19-3-25"><strong>19.3.25.</strong></span> <span class="math inline">\(x'''-x''=-2e^t\sin t\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=1\)</span>, <span class="math inline">\(x''(0)=2\)</span>.</p>
-<p><span id="p19-3-26"><strong>19.3.26.</strong></span> <span class="math inline">\(x'''-x'=\cos t\)</span>, <span class="math inline">\(\ x(0)=x'(0)=x''(0)=0\)</span>.</p>
-<p><span id="p19-3-27"><strong>19.3.27.</strong></span> <span class="math inline">\(x'''+2x''-3x'=4e^t\)</span>, <span class="math inline">\(\ x(0)=x'(0)=x''(0)=0\)</span>.</p>
-<p><span id="p19-3-28"><strong>19.3.28.</strong></span> <span class="math inline">\(x^{IV}-x=t^3\)</span>, <span class="math inline">\(\ x(0)=3\)</span>, <span class="math inline">\(x'(0)=1\)</span>, <span class="math inline">\(x''(0)=3\)</span>, <span class="math inline">\(x'''(0)=1\)</span>.</p>
-<p><span id="p19-3-29"><strong>19.3.29.</strong></span> <span class="math inline">\(x^{IV}-2x''+x=4t\sin t-8\cos t\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=2\)</span>, <span class="math inline">\(x''(0)=1\)</span>, <span class="math inline">\(x'''(0)=4\)</span>.</p>
-<p><span id="p19-3-30"><strong>19.3.30.</strong></span> <span class="math inline">\(x^{IV}-x''=1\)</span>, <span class="math inline">\(\ x(0)=x'(0)=x''(0)=x'''(0)=0\)</span>.</p>
+<p><span id="p19-3-3"><strong>19.3.3.</strong></span> <span class="math inline">\(x'+3x=0\)</span>, <span class="math inline">\(\ x(0)=2\)</span>. <a href="./ans-19.html#h19-3-3" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-4"><strong>19.3.4.</strong></span> <span class="math inline">\(x'-4x=1-4t\)</span>, <span class="math inline">\(\ x(0)=1\)</span>. <a href="./ans-19.html#h19-3-4" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-5"><strong>19.3.5.</strong></span> <span class="math inline">\(x'+x=2\cos t\)</span>, <span class="math inline">\(\ x(0)=0\)</span>. <a href="./ans-19.html#h19-3-5" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-6"><strong>19.3.6.</strong></span> <span class="math inline">\(x''+4x'-5x=0\)</span>, <span class="math inline">\(\ x(0)=3\)</span>, <span class="math inline">\(x'(0)=-3\)</span>. <a href="./ans-19.html#h19-3-6" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-7"><strong>19.3.7.</strong></span> <span class="math inline">\(x''-6x'+9x=0\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=2\)</span>. <a href="./ans-19.html#h19-3-7" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-8"><strong>19.3.8.</strong></span> <span class="math inline">\(x''+4x=0\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=6\)</span>. <a href="./ans-19.html#h19-3-8" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-9"><strong>19.3.9.</strong></span> <span class="math inline">\(x''+x'-2x=1\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=-2\)</span>. <a href="./ans-19.html#h19-3-9" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-10"><strong>19.3.10.</strong></span> <span class="math inline">\(x''-3x'+10x=9\sin t-3\cos t\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=-2\)</span>. <a href="./ans-19.html#h19-3-10" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-11"><strong>19.3.11.</strong></span> <span class="math inline">\(x''-4x'+4x=4t\)</span>, <span class="math inline">\(\ x(0)=4\)</span>, <span class="math inline">\(x'(0)=7\)</span>. <a href="./ans-19.html#h19-3-11" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-12"><strong>19.3.12.</strong></span> <span class="math inline">\(x''+2x'+x=t+2\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=2\)</span>. <a href="./ans-19.html#h19-3-12" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-13"><strong>19.3.13.</strong></span> <span class="math inline">\(x''-2x'+5x=1-t\)</span>, <span class="math inline">\(\ x(0)=x'(0)=0\)</span>. <a href="./ans-19.html#h19-3-13" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-14"><strong>19.3.14.</strong></span> <span class="math inline">\(x''-2x'+2x=1\)</span>, <span class="math inline">\(\ x(0)=x'(0)=0\)</span>. <a href="./ans-19.html#h19-3-14" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-15"><strong>19.3.15.</strong></span> <span class="math inline">\(x''-x'=e^t\)</span>, <span class="math inline">\(\ x(0)=x'(0)=4\)</span>. <a href="./ans-19.html#h19-3-15" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-16"><strong>19.3.16.</strong></span> <span class="math inline">\(x''+x=1\)</span>, <span class="math inline">\(\ x(0)=-1\)</span>, <span class="math inline">\(x'(0)=0\)</span>. <a href="./ans-19.html#h19-3-16" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-17"><strong>19.3.17.</strong></span> <span class="math inline">\(x''-x=\sin t\)</span>, <span class="math inline">\(\ x(0)=-1\)</span>, <span class="math inline">\(x'(0)=0\)</span>. <a href="./ans-19.html#h19-3-17" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-18"><strong>19.3.18.</strong></span> <span class="math inline">\(x''-x=2\operatorname{sh} t\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=1\)</span>. <a href="./ans-19.html#h19-3-18" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-19"><strong>19.3.19.</strong></span> <span class="math inline">\(x''+2x'+x=t\)</span>, <span class="math inline">\(\ x(0)=x'(0)=0\)</span>. <a href="./ans-19.html#h19-3-19" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-20"><strong>19.3.20.</strong></span> <span class="math inline">\(x''+2x'+10x=\sin3t+6\cos3t\)</span>, <span class="math inline">\(\ x(0)=x'(0)=1\)</span>. <a href="./ans-19.html#h19-3-20" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-21"><strong>19.3.21.</strong></span> <span class="math inline">\(x'''+x''=0\)</span>, <span class="math inline">\(\ x(0)=2\)</span>, <span class="math inline">\(x'(0)=x''(0)=1\)</span>. <a href="./ans-19.html#h19-3-21" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-22"><strong>19.3.22.</strong></span> <span class="math inline">\(x'''+x'=0\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=2\)</span>, <span class="math inline">\(x''(0)=3\)</span>. <a href="./ans-19.html#h19-3-22" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-23"><strong>19.3.23.</strong></span> <span class="math inline">\(x'''-3x''+3x'-x=0\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=x''(0)=0\)</span>. <a href="./ans-19.html#h19-3-23" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-24"><strong>19.3.24.</strong></span> <span class="math inline">\(x^{IV}-x''=0\)</span>, <span class="math inline">\(\ x(0)=x'(0)=x''(0)=0\)</span>, <span class="math inline">\(x'''(0)=2\)</span>. <a href="./ans-19.html#h19-3-24" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-25"><strong>19.3.25.</strong></span> <span class="math inline">\(x'''-x''=-2e^t\sin t\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=1\)</span>, <span class="math inline">\(x''(0)=2\)</span>. <a href="./ans-19.html#h19-3-25" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-26"><strong>19.3.26.</strong></span> <span class="math inline">\(x'''-x'=\cos t\)</span>, <span class="math inline">\(\ x(0)=x'(0)=x''(0)=0\)</span>. <a href="./ans-19.html#h19-3-26" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-27"><strong>19.3.27.</strong></span> <span class="math inline">\(x'''+2x''-3x'=4e^t\)</span>, <span class="math inline">\(\ x(0)=x'(0)=x''(0)=0\)</span>. <a href="./ans-19.html#h19-3-27" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-28"><strong>19.3.28.</strong></span> <span class="math inline">\(x^{IV}-x=t^3\)</span>, <span class="math inline">\(\ x(0)=3\)</span>, <span class="math inline">\(x'(0)=1\)</span>, <span class="math inline">\(x''(0)=3\)</span>, <span class="math inline">\(x'''(0)=1\)</span>. <a href="./ans-19.html#h19-3-28" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-29"><strong>19.3.29.</strong></span> <span class="math inline">\(x^{IV}-2x''+x=4t\sin t-8\cos t\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=2\)</span>, <span class="math inline">\(x''(0)=1\)</span>, <span class="math inline">\(x'''(0)=4\)</span>. <a href="./ans-19.html#h19-3-29" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-30"><strong>19.3.30.</strong></span> <span class="math inline">\(x^{IV}-x''=1\)</span>, <span class="math inline">\(\ x(0)=x'(0)=x''(0)=x'''(0)=0\)</span>. <a href="./ans-19.html#h19-3-30" class="ans-btn">Хариу</a></p>
 <p><em>Дифференциал тэгшитгэлүүдийн ерөнхий шийдийг ол:</em></p>
-<p><span id="p19-3-31"><strong>19.3.31.</strong></span> <span class="math inline">\(x''-x=0\)</span>.</p>
-<p><span id="p19-3-32"><strong>19.3.32.</strong></span> <span class="math inline">\(x''+2x'+x=1\)</span>.</p>
-<p><span id="p19-3-33"><strong>19.3.33.</strong></span> <span class="math inline">\(x''+x'-2x=3e^t\)</span>.</p>
-<p><span id="p19-3-34"><strong>19.3.34.</strong></span> <span class="math inline">\(x''-2x'+5x=5t^2+t\)</span>.</p>
-<p><span id="p19-3-35"><strong>19.3.35.</strong></span> <span class="math inline">\(x'''+x'=2\)</span>.</p>
+<p><span id="p19-3-31"><strong>19.3.31.</strong></span> <span class="math inline">\(x''-x=0\)</span>. <a href="./ans-19.html#h19-3-31" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-32"><strong>19.3.32.</strong></span> <span class="math inline">\(x''+2x'+x=1\)</span>. <a href="./ans-19.html#h19-3-32" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-33"><strong>19.3.33.</strong></span> <span class="math inline">\(x''+x'-2x=3e^t\)</span>. <a href="./ans-19.html#h19-3-33" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-34"><strong>19.3.34.</strong></span> <span class="math inline">\(x''-2x'+5x=5t^2+t\)</span>. <a href="./ans-19.html#h19-3-34" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-35"><strong>19.3.35.</strong></span> <span class="math inline">\(x'''+x'=2\)</span>. <a href="./ans-19.html#h19-3-35" class="ans-btn">Хариу</a></p>
 <div id="p19-3-36" class="book-example">
 <p><strong>19.3.36.</strong> Кошийн бодлогыг бод: <span class="math display">\[
 \begin{cases}x''+x=f(t),\\ x(0)=x'(0)=0,\end{cases}
@@ -1422,27 +1427,31 @@ x(t)=(1-\cos t)\chi(t)-2(1-\cos(t-1))\chi(t-1)+(1-\cos(t-2))\chi(t-2).
 \]</span></p>
 </div>
 <p><em>Дифференциал тэгшитгэлүүдийн тухайн шийдийг ол:</em></p>
-<p><span id="p19-3-37"><strong>19.3.37.</strong></span> <span class="math inline">\(x'+x=\chi(t-1)\)</span>, <span class="math inline">\(\ x(0)=0\)</span>.</p>
+<p><span id="p19-3-37"><strong>19.3.37.</strong></span> <span class="math inline">\(x'+x=\chi(t-1)\)</span>, <span class="math inline">\(\ x(0)=0\)</span>. <a href="./ans-19.html#h19-3-37" class="ans-btn">Хариу</a></p>
 <p><span id="p19-3-38"><strong>19.3.38.</strong></span> <span class="math inline">\(x''-x'=f(t)\)</span>, <span class="math inline">\(\ x(0)=x'(0)=0\)</span>,<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> <span class="math inline">\(f(t)\)</span> функцийг графикаар өгсөн (Зураг 251).</p>
 <div class="book-figure">
 <p><img src="images/19-3-251.png" class="img-fluid"></p>
 <p>Зураг 251</p>
 </div>
+<p><a href="./ans-19.html#h19-3-38" class="ans-btn">Хариу</a></p>
 <p><span id="p19-3-39"><strong>19.3.39.</strong></span> <span class="math inline">\(x''+x=f(t)\)</span>,<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=0\)</span>, <span class="math inline">\(f(t)\)</span> функцийг графикаар өгсөн (Зураг 252).</p>
 <div class="book-figure">
 <p><img src="images/19-3-252.png" class="img-fluid"></p>
 <p>Зураг 252</p>
 </div>
+<p><a href="./ans-19.html#h19-3-39" class="ans-btn">Хариу</a></p>
 <p><span id="p19-3-40"><strong>19.3.40.</strong></span> <span class="math inline">\(x''+4x=f(t)\)</span>, <span class="math inline">\(\ x(0)=x'(0)=0\)</span>, <span class="math inline">\(f(t)\)</span> функцийг графикаар өгсөн (Зураг 253).</p>
 <div class="book-figure">
 <p><img src="images/19-3-253.png" class="img-fluid"></p>
 <p>Зураг 253</p>
 </div>
+<p><a href="./ans-19.html#h19-3-40" class="ans-btn">Хариу</a></p>
 <p><span id="p19-3-41"><strong>19.3.41.</strong></span> <span class="math inline">\(x''-x=f(t)\)</span>, <span class="math inline">\(\ x(0)=x'(0)=0\)</span>, <span class="math inline">\(f(t)\)</span> функцийг графикаар өгсөн (Зураг 254).</p>
 <div class="book-figure">
 <p><img src="images/19-3-254.png" class="img-fluid"></p>
 <p>Зураг 254</p>
 </div>
+<p><a href="./ans-19.html#h19-3-41" class="ans-btn">Хариу</a></p>
 <div id="p19-3-42" class="book-example">
 <p><strong>19.3.42.</strong> <span class="math inline">\(tx''+tx'-x=0\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=1\)</span> Кошийн бодлогын шийдийг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(x(t)\mathrel{\dot{\to}} X(p)\)</span> байг. Тэгвэл <span class="math display">\[
@@ -1466,9 +1475,9 @@ pX'(p)+2X(p)=0.
 \]</span> Энэ функцийн оригинал нь <span class="math inline">\(x(t)=C\cdot t\)</span> функц. <span class="math inline">\(x'(0)=1\)</span> анхны нөхцөлийг ашиглавал <span class="math inline">\(C=1\)</span>. Эцэст нь <span class="math inline">\(x(t)=t\)</span>.</p>
 </div>
 <p><em>Операторын тооллын хэрэгслээр дифференциал тэгшитгэлүүдийн тухайн шийдийг ол:</em></p>
-<p><span id="p19-3-43"><strong>19.3.43.</strong></span> <span class="math inline">\(tx''-3x'=0\)</span>, <span class="math inline">\(\ x(0)=2\)</span>, <span class="math inline">\(x'(0)=0\)</span>.</p>
-<p><span id="p19-3-44"><strong>19.3.44.</strong></span> <span class="math inline">\(tx''+2x'=0\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=0\)</span>.</p>
-<p><span id="p19-3-45"><strong>19.3.45.</strong></span> <span class="math inline">\(tx''+tx'+x=0\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=1\)</span>.</p>
+<p><span id="p19-3-43"><strong>19.3.43.</strong></span> <span class="math inline">\(tx''-3x'=0\)</span>, <span class="math inline">\(\ x(0)=2\)</span>, <span class="math inline">\(x'(0)=0\)</span>. <a href="./ans-19.html#h19-3-43" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-44"><strong>19.3.44.</strong></span> <span class="math inline">\(tx''+2x'=0\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=0\)</span>. <a href="./ans-19.html#h19-3-44" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-45"><strong>19.3.45.</strong></span> <span class="math inline">\(tx''+tx'+x=0\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=1\)</span>. <a href="./ans-19.html#h19-3-45" class="ans-btn">Хариу</a></p>
 <div id="p19-3-46" class="book-example">
 <p><strong>19.3.46.</strong> Шугаман тэгшитгэлийн системийг бод: <span class="math display">\[
 \begin{cases}x'+y=2e^t,\\ y'+x=2e^t,\end{cases}\quad x(0)=y(0)=1.
@@ -1478,13 +1487,13 @@ pX'(p)+2X(p)=0.
 \]</span> Энэ системийг бодвол <span class="math inline">\(X(p)=Y(p)=\dfrac1{p-1}\)</span>. Одоо дүрийн хүснэгтээс <span class="math inline">\(x(t)=e^t\)</span> ба <span class="math inline">\(y(t)=e^t\)</span>.</p>
 </div>
 <p><em>Тэгшитгэлийн системүүдийг бод:</em></p>
-<p><span id="p19-3-47"><strong>19.3.47.</strong></span> <span class="math inline">\(\begin{cases}x'+y=0,\\ y'+x=0,\end{cases}\)</span> <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(y(0)=-1\)</span>.</p>
-<p><span id="p19-3-48"><strong>19.3.48.</strong></span> <span class="math inline">\(\begin{cases}x'-3x-4y=0,\\ y'-4x+3y=0,\end{cases}\)</span> <span class="math inline">\(\ x(0)=y(0)=1\)</span>.</p>
-<p><span id="p19-3-49"><strong>19.3.49.</strong></span> <span class="math inline">\(\begin{cases}x'+x-y=2,\\ y'+x+y=2t,\end{cases}\)</span> <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(y(0)=-1\)</span>.</p>
-<p><span id="p19-3-50"><strong>19.3.50.</strong></span> <span class="math inline">\(\begin{cases}x'+y+z=0,\\ y'+x+z=0,\\ z'+x+y=0,\end{cases}\)</span> <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(y(0)=0\)</span>, <span class="math inline">\(z(0)=-1\)</span>.</p>
-<p><span id="p19-3-51"><strong>19.3.51.</strong></span> <span class="math inline">\(\begin{cases}x'+y=t,\\ y'+z=t^2+1,\\ z'+x=2t+1,\end{cases}\)</span> <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(y(0)=z(0)=0\)</span>.</p>
-<p><span id="p19-3-52"><strong>19.3.52.</strong></span> <span class="math inline">\(\begin{cases}x''-2y'-x=0,\\ y'+x'-x-y=e^t,\end{cases}\)</span> <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=y(0)=1\)</span>.</p>
-<p><span id="p19-3-53"><strong>19.3.53.</strong></span> <span class="math inline">\(\begin{cases}2x''-x'+9x-y''-y'-3y=0,\\ 2x''+x'+7x-y''+y'-5y=0,\end{cases}\)</span> <span class="math inline">\(\ x(0)=x'(0)=1\)</span>, <span class="math inline">\(y(0)=y'(0)=0\)</span>.</p>
+<p><span id="p19-3-47"><strong>19.3.47.</strong></span> <span class="math inline">\(\begin{cases}x'+y=0,\\ y'+x=0,\end{cases}\)</span> <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(y(0)=-1\)</span>. <a href="./ans-19.html#h19-3-47" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-48"><strong>19.3.48.</strong></span> <span class="math inline">\(\begin{cases}x'-3x-4y=0,\\ y'-4x+3y=0,\end{cases}\)</span> <span class="math inline">\(\ x(0)=y(0)=1\)</span>. <a href="./ans-19.html#h19-3-48" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-49"><strong>19.3.49.</strong></span> <span class="math inline">\(\begin{cases}x'+x-y=2,\\ y'+x+y=2t,\end{cases}\)</span> <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(y(0)=-1\)</span>. <a href="./ans-19.html#h19-3-49" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-50"><strong>19.3.50.</strong></span> <span class="math inline">\(\begin{cases}x'+y+z=0,\\ y'+x+z=0,\\ z'+x+y=0,\end{cases}\)</span> <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(y(0)=0\)</span>, <span class="math inline">\(z(0)=-1\)</span>. <a href="./ans-19.html#h19-3-50" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-51"><strong>19.3.51.</strong></span> <span class="math inline">\(\begin{cases}x'+y=t,\\ y'+z=t^2+1,\\ z'+x=2t+1,\end{cases}\)</span> <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(y(0)=z(0)=0\)</span>. <a href="./ans-19.html#h19-3-51" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-52"><strong>19.3.52.</strong></span> <span class="math inline">\(\begin{cases}x''-2y'-x=0,\\ y'+x'-x-y=e^t,\end{cases}\)</span> <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=y(0)=1\)</span>. <a href="./ans-19.html#h19-3-52" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-53"><strong>19.3.53.</strong></span> <span class="math inline">\(\begin{cases}2x''-x'+9x-y''-y'-3y=0,\\ 2x''+x'+7x-y''+y'-5y=0,\end{cases}\)</span> <span class="math inline">\(\ x(0)=x'(0)=1\)</span>, <span class="math inline">\(y(0)=y'(0)=0\)</span>. <a href="./ans-19.html#h19-3-53" class="ans-btn">Хариу</a></p>
 <div id="p19-3-54" class="book-example">
 <p><strong>19.3.54.</strong> Интеграл тэгшитгэлүүдийг бод: а) <span class="math inline">\(\displaystyle \int\limits_{0}^{t}e^{t-\tau}x(\tau)\,d\tau=t\)</span>; б) <span class="math inline">\(\displaystyle x(t)-\int\limits_{0}^{t}(t-\tau)x(\tau)\,d\tau=\sin t\)</span>.</p>
 <p><strong>Бодолт.</strong> а) Тэгшитгэлийн зүүн талын интеграл нь <span class="math inline">\(e^t\)</span> ба <span class="math inline">\(x(t)\)</span> функцийн хуниас юм. <span class="math inline">\(x(t)\mathrel{\dot{\to}} X(p)\)</span> байг. Тэгвэл хуниасын теоремоор интегралын дүр <span class="math display">\[
@@ -1503,18 +1512,18 @@ X(p)=\frac{p^2}{(p^2-1)(p^2+1)}=\frac12\left(\frac1{p^2-1}+\frac1{p^2+1}\right).
 \]</span> <span class="math inline">\(X(p)\)</span> функцийн оригиналыг олж, анхны интеграл тэгшитгэлийн шийдийг гаргана: <span class="math inline">\(x(t)=\dfrac12(\operatorname{sh} t+\sin t)\)</span>.</p>
 </div>
 <p><em>Интеграл тэгшитгэлүүдийг бод:</em></p>
-<p><span id="p19-3-55"><strong>19.3.55.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}e^{t-\tau}x(\tau)\,d\tau=\sin t\)</span>.</p>
-<p><span id="p19-3-56"><strong>19.3.56.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\cos\tau\cdot x(t-\tau)\,d\tau=\sin t\)</span>.</p>
-<p><span id="p19-3-57"><strong>19.3.57.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\cos(t-\tau)x(\tau)\,d\tau=t^2\)</span>.</p>
-<p><span id="p19-3-58"><strong>19.3.58.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}e^{2(t-u)}x(u)\,du=t^2e^t\)</span>.</p>
-<p><span id="p19-3-59"><strong>19.3.59.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}(t-\tau)x(\tau)\,d\tau-x(t)=-\cos t\)</span>.</p>
-<p><span id="p19-3-60"><strong>19.3.60.</strong></span> <span class="math inline">\(\displaystyle x(t)=\int\limits_{0}^{t}e^{t-\tau}x(\tau)\,d\tau+\cos t\)</span>.</p>
-<p><span id="p19-3-61"><strong>19.3.61.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}(t-\tau)^2x(\tau)\,d\tau-2x(t)+2e^t=0\)</span>.</p>
-<p><span id="p19-3-62"><strong>19.3.62.</strong></span> <span class="math inline">\(\displaystyle x(t)-2\int\limits_{0}^{t}[(t-u)-\sin(t-u)]x(u)\,du=t\)</span>.</p>
-<p><span id="p19-3-63"><strong>19.3.63.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}(1-2(t-\tau))x(\tau)\,d\tau-x(t)=1+2(t-e^t)\)</span>.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a></p>
-<p><span id="p19-3-64"><strong>19.3.64.</strong></span> <span class="math inline">\(\displaystyle x(t)=1+\dfrac16\int\limits_{0}^{t}(t-u)^3x(u)\,du\)</span>.</p>
-<p><span id="p19-3-65"><strong>19.3.65.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\operatorname{sh}(t-\tau)x(\tau)\,d\tau+x(t)=t\)</span>.</p>
-<p><span id="p19-3-66"><strong>19.3.66.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}x(u)\,du+\int\limits_{0}^{t}(t-u)x(u)\,du+x(t)=t\)</span>.</p>
+<p><span id="p19-3-55"><strong>19.3.55.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}e^{t-\tau}x(\tau)\,d\tau=\sin t\)</span>. <a href="./ans-19.html#h19-3-55" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-56"><strong>19.3.56.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\cos\tau\cdot x(t-\tau)\,d\tau=\sin t\)</span>. <a href="./ans-19.html#h19-3-56" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-57"><strong>19.3.57.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\cos(t-\tau)x(\tau)\,d\tau=t^2\)</span>. <a href="./ans-19.html#h19-3-57" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-58"><strong>19.3.58.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}e^{2(t-u)}x(u)\,du=t^2e^t\)</span>. <a href="./ans-19.html#h19-3-58" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-59"><strong>19.3.59.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}(t-\tau)x(\tau)\,d\tau-x(t)=-\cos t\)</span>. <a href="./ans-19.html#h19-3-59" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-60"><strong>19.3.60.</strong></span> <span class="math inline">\(\displaystyle x(t)=\int\limits_{0}^{t}e^{t-\tau}x(\tau)\,d\tau+\cos t\)</span>. <a href="./ans-19.html#h19-3-60" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-61"><strong>19.3.61.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}(t-\tau)^2x(\tau)\,d\tau-2x(t)+2e^t=0\)</span>. <a href="./ans-19.html#h19-3-61" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-62"><strong>19.3.62.</strong></span> <span class="math inline">\(\displaystyle x(t)-2\int\limits_{0}^{t}[(t-u)-\sin(t-u)]x(u)\,du=t\)</span>. <a href="./ans-19.html#h19-3-62" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-63"><strong>19.3.63.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}(1-2(t-\tau))x(\tau)\,d\tau-x(t)=1+2(t-e^t)\)</span>.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> <a href="./ans-19.html#h19-3-63" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-64"><strong>19.3.64.</strong></span> <span class="math inline">\(\displaystyle x(t)=1+\dfrac16\int\limits_{0}^{t}(t-u)^3x(u)\,du\)</span>. <a href="./ans-19.html#h19-3-64" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-65"><strong>19.3.65.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\operatorname{sh}(t-\tau)x(\tau)\,d\tau+x(t)=t\)</span>. <a href="./ans-19.html#h19-3-65" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-66"><strong>19.3.66.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}x(u)\,du+\int\limits_{0}^{t}(t-u)x(u)\,du+x(t)=t\)</span>. <a href="./ans-19.html#h19-3-66" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1522,44 +1531,45 @@ X(p)=\frac{p^2}{(p^2-1)(p^2+1)}=\frac12\left(\frac1{p^2-1}+\frac1{p^2+1}\right).
 <p><a href="./ans-19.html#ans-19-3">Хариу →</a></p>
 </div>
 <p><em>Операторын тооллын хэрэгслээр дифференциал тэгшитгэлүүдийг бод:</em></p>
-<p><span id="p19-3-67"><strong>19.3.67.</strong></span> <span class="math inline">\(x''+3x'=e^t\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=-1\)</span>.</p>
-<p><span id="p19-3-68"><strong>19.3.68.</strong></span> <span class="math inline">\(x''-4x'+x=1-2e^t\)</span>, <span class="math inline">\(\ x(0)=2\)</span>, <span class="math inline">\(x'(0)=1\)</span>.</p>
-<p><span id="p19-3-69"><strong>19.3.69.</strong></span> <span class="math inline">\(x''+2x'+x=t^2\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=0\)</span>.</p>
-<p><span id="p19-3-70"><strong>19.3.70.</strong></span> <span class="math inline">\(x''+x=\cos t\)</span>, <span class="math inline">\(\ x(0)=-1\)</span>, <span class="math inline">\(x'(0)=1\)</span>.</p>
-<p><span id="p19-3-71"><strong>19.3.71.</strong></span> <span class="math inline">\(x'''-x'+3x=12+3\sin t-2\cos t\)</span>, <span class="math inline">\(\ x(0)=4\)</span>, <span class="math inline">\(x'(0)=1\)</span>, <span class="math inline">\(x''(0)=0\)</span>.</p>
-<p><span id="p19-3-72"><strong>19.3.72.</strong></span> <span class="math inline">\(x''+x=1\)</span>, <span class="math inline">\(\ x(0)=-1\)</span>, <span class="math inline">\(x'(0)=0\)</span>.</p>
-<p><span id="p19-3-73"><strong>19.3.73.</strong></span> <span class="math inline">\(x''-x'=te^t\)</span>, <span class="math inline">\(\ x(0)=x'(0)=0\)</span>.</p>
-<p><span id="p19-3-74"><strong>19.3.74.</strong></span> <span class="math inline">\(x'''-2x''+x'=4\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=2\)</span>, <span class="math inline">\(x''(0)=-2\)</span>.</p>
-<p><span id="p19-3-75"><strong>19.3.75.</strong></span> <span class="math inline">\(x'''+x'=e^{2t}\)</span>, <span class="math inline">\(\ x(0)=x'(0)=x''(0)=0\)</span>.</p>
-<p><span id="p19-3-76"><strong>19.3.76.</strong></span> <span class="math inline">\(x^{IV}-x=1\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=3\)</span>, <span class="math inline">\(x''(0)=-1\)</span>, <span class="math inline">\(x'''(0)=1\)</span>.</p>
-<p><span id="p19-3-77"><strong>19.3.77.</strong></span> <span class="math inline">\(x'''+x=1\)</span>, <span class="math inline">\(\ x(0)=x'(0)=x''(0)=0\)</span>.</p>
+<p><span id="p19-3-67"><strong>19.3.67.</strong></span> <span class="math inline">\(x''+3x'=e^t\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=-1\)</span>. <a href="./ans-19.html#h19-3-67" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-68"><strong>19.3.68.</strong></span> <span class="math inline">\(x''-4x'+x=1-2e^t\)</span>, <span class="math inline">\(\ x(0)=2\)</span>, <span class="math inline">\(x'(0)=1\)</span>. <a href="./ans-19.html#h19-3-68" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-69"><strong>19.3.69.</strong></span> <span class="math inline">\(x''+2x'+x=t^2\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=0\)</span>. <a href="./ans-19.html#h19-3-69" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-70"><strong>19.3.70.</strong></span> <span class="math inline">\(x''+x=\cos t\)</span>, <span class="math inline">\(\ x(0)=-1\)</span>, <span class="math inline">\(x'(0)=1\)</span>. <a href="./ans-19.html#h19-3-70" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-71"><strong>19.3.71.</strong></span> <span class="math inline">\(x'''-x'+3x=12+3\sin t-2\cos t\)</span>, <span class="math inline">\(\ x(0)=4\)</span>, <span class="math inline">\(x'(0)=1\)</span>, <span class="math inline">\(x''(0)=0\)</span>. <a href="./ans-19.html#h19-3-71" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-72"><strong>19.3.72.</strong></span> <span class="math inline">\(x''+x=1\)</span>, <span class="math inline">\(\ x(0)=-1\)</span>, <span class="math inline">\(x'(0)=0\)</span>. <a href="./ans-19.html#h19-3-72" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-73"><strong>19.3.73.</strong></span> <span class="math inline">\(x''-x'=te^t\)</span>, <span class="math inline">\(\ x(0)=x'(0)=0\)</span>. <a href="./ans-19.html#h19-3-73" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-74"><strong>19.3.74.</strong></span> <span class="math inline">\(x'''-2x''+x'=4\)</span>, <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(x'(0)=2\)</span>, <span class="math inline">\(x''(0)=-2\)</span>. <a href="./ans-19.html#h19-3-74" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-75"><strong>19.3.75.</strong></span> <span class="math inline">\(x'''+x'=e^{2t}\)</span>, <span class="math inline">\(\ x(0)=x'(0)=x''(0)=0\)</span>. <a href="./ans-19.html#h19-3-75" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-76"><strong>19.3.76.</strong></span> <span class="math inline">\(x^{IV}-x=1\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(x'(0)=3\)</span>, <span class="math inline">\(x''(0)=-1\)</span>, <span class="math inline">\(x'''(0)=1\)</span>. <a href="./ans-19.html#h19-3-76" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-77"><strong>19.3.77.</strong></span> <span class="math inline">\(x'''+x=1\)</span>, <span class="math inline">\(\ x(0)=x'(0)=x''(0)=0\)</span>. <a href="./ans-19.html#h19-3-77" class="ans-btn">Хариу</a></p>
 <p><span id="p19-3-78"><strong>19.3.78.</strong></span> <span class="math inline">\(x'-x=f(t)\)</span>, <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(f(t)\)</span> функцийг графикаар өгсөн (Зураг 255-ыг үз).</p>
 <div class="book-figure">
 <p><img src="images/19-3-255.png" class="img-fluid"></p>
 <p>Зураг 255</p>
 </div>
+<p><a href="./ans-19.html#h19-3-78" class="ans-btn">Хариу</a></p>
 <p><em>Операторын тооллын хэрэгслээр дифференциал тэгшитгэлүүдийн ерөнхий шийдийг ол:</em></p>
-<p><span id="p19-3-79"><strong>19.3.79.</strong></span> <span class="math inline">\(x''-4x'=t\)</span>.</p>
-<p><span id="p19-3-80"><strong>19.3.80.</strong></span> <span class="math inline">\(x''+2x'+x=t^2+5t+4\)</span>.</p>
-<p><span id="p19-3-81"><strong>19.3.81.</strong></span> <span class="math inline">\(x''+x=2\cos t\)</span>.</p>
-<p><span id="p19-3-82"><strong>19.3.82.</strong></span> <span class="math inline">\(x'''-x''=e^t\)</span>.</p>
-<p><span id="p19-3-83"><strong>19.3.83.</strong></span> <span class="math inline">\(x^{IV}-8x''+16x=\cos t\)</span>.</p>
+<p><span id="p19-3-79"><strong>19.3.79.</strong></span> <span class="math inline">\(x''-4x'=t\)</span>. <a href="./ans-19.html#h19-3-79" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-80"><strong>19.3.80.</strong></span> <span class="math inline">\(x''+2x'+x=t^2+5t+4\)</span>. <a href="./ans-19.html#h19-3-80" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-81"><strong>19.3.81.</strong></span> <span class="math inline">\(x''+x=2\cos t\)</span>. <a href="./ans-19.html#h19-3-81" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-82"><strong>19.3.82.</strong></span> <span class="math inline">\(x'''-x''=e^t\)</span>. <a href="./ans-19.html#h19-3-82" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-83"><strong>19.3.83.</strong></span> <span class="math inline">\(x^{IV}-8x''+16x=\cos t\)</span>. <a href="./ans-19.html#h19-3-83" class="ans-btn">Хариу</a></p>
 <p><em>Интеграл ба интеграл-дифференциал тэгшитгэлүүдийг бод:</em></p>
-<p><span id="p19-3-84"><strong>19.3.84.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\operatorname{ch}(t-u)x(u)\,du=\operatorname{sh} t\)</span>.</p>
-<p><span id="p19-3-85"><strong>19.3.85.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\operatorname{ch} u\cdot x(t-u)\,du=t\)</span>.</p>
-<p><span id="p19-3-86"><strong>19.3.86.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}x(\tau)x(t-\tau)\,d\tau=\dfrac12\sin t-\dfrac12t\cos t\)</span>.</p>
-<p><span id="p19-3-87"><strong>19.3.87.</strong></span> <span class="math inline">\(\displaystyle x(t)-t=\dfrac12\int\limits_{0}^{t}(t-\tau)^2x(\tau)\,d\tau\)</span>.</p>
-<p><span id="p19-3-88"><strong>19.3.88.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\cos(t-u)x(u)\,du-x(t)+1+t=0\)</span>.</p>
-<p><span id="p19-3-89"><strong>19.3.89.</strong></span> <span class="math inline">\(\displaystyle 2x(t)-2=\int\limits_{0}^{t}\sin2(t-\tau)x(\tau)\,d\tau\)</span>.</p>
-<p><span id="p19-3-90"><strong>19.3.90.</strong></span> <span class="math inline">\(\displaystyle x'(t)+\int\limits_{0}^{t}x(\tau)\,d\tau=1\)</span>, <span class="math inline">\(\ x(0)=0\)</span>.</p>
-<p><span id="p19-3-91"><strong>19.3.91.</strong></span> <span class="math inline">\(\displaystyle x'(t)+\int\limits_{0}^{t}(t-\tau)x(\tau)\,d\tau=1+t\)</span>, <span class="math inline">\(\ x(0)=0\)</span>.</p>
+<p><span id="p19-3-84"><strong>19.3.84.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\operatorname{ch}(t-u)x(u)\,du=\operatorname{sh} t\)</span>. <a href="./ans-19.html#h19-3-84" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-85"><strong>19.3.85.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\operatorname{ch} u\cdot x(t-u)\,du=t\)</span>. <a href="./ans-19.html#h19-3-85" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-86"><strong>19.3.86.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}x(\tau)x(t-\tau)\,d\tau=\dfrac12\sin t-\dfrac12t\cos t\)</span>. <a href="./ans-19.html#h19-3-86" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-87"><strong>19.3.87.</strong></span> <span class="math inline">\(\displaystyle x(t)-t=\dfrac12\int\limits_{0}^{t}(t-\tau)^2x(\tau)\,d\tau\)</span>. <a href="./ans-19.html#h19-3-87" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-88"><strong>19.3.88.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{t}\cos(t-u)x(u)\,du-x(t)+1+t=0\)</span>. <a href="./ans-19.html#h19-3-88" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-89"><strong>19.3.89.</strong></span> <span class="math inline">\(\displaystyle 2x(t)-2=\int\limits_{0}^{t}\sin2(t-\tau)x(\tau)\,d\tau\)</span>. <a href="./ans-19.html#h19-3-89" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-90"><strong>19.3.90.</strong></span> <span class="math inline">\(\displaystyle x'(t)+\int\limits_{0}^{t}x(\tau)\,d\tau=1\)</span>, <span class="math inline">\(\ x(0)=0\)</span>. <a href="./ans-19.html#h19-3-90" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-91"><strong>19.3.91.</strong></span> <span class="math inline">\(\displaystyle x'(t)+\int\limits_{0}^{t}(t-\tau)x(\tau)\,d\tau=1+t\)</span>, <span class="math inline">\(\ x(0)=0\)</span>. <a href="./ans-19.html#h19-3-91" class="ans-btn">Хариу</a></p>
 <p><em>Дифференциал тэгшитгэлийн системүүдийг бод:</em></p>
-<p><span id="p19-3-92"><strong>19.3.92.</strong></span> <span class="math inline">\(\begin{cases}x'-2x+y=3-2t,\\ y'+x+2y=4+t,\end{cases}\)</span> <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(y(0)=2\)</span>.</p>
-<p><span id="p19-3-93"><strong>19.3.93.</strong></span> <span class="math inline">\(\begin{cases}x'+x-y=\sin t,\\ y'+2x=\sin t,\end{cases}\)</span> <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(y(0)=1\)</span>.</p>
-<p><span id="p19-3-94"><strong>19.3.94.</strong></span> <span class="math inline">\(\begin{cases}x''+y'-x=4-t^2,\\ x'-2y+2x=2t^2,\end{cases}\)</span> <span class="math inline">\(\ x(0)=-1\)</span>, <span class="math inline">\(x'(0)=0\)</span>, <span class="math inline">\(y(0)=-1\)</span>.</p>
-<p><span id="p19-3-95"><strong>19.3.95.</strong></span> <span class="math inline">\(\begin{cases}x'-y+z=0,\\ y'-z-x=-1,\\ z'-x+y=1,\end{cases}\)</span> <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(y(0)=2\)</span>, <span class="math inline">\(z(0)=1\)</span>.</p>
-<p><span id="p19-3-96"><strong>19.3.96.</strong></span> <span class="math inline">\(\begin{cases}x'=2x-y+z,\\ y'=x+z,\\ z'=-3x+y-2z,\end{cases}\)</span> <span class="math inline">\(\ x(0)=y(0)=1\)</span>, <span class="math inline">\(z(0)=0\)</span>.</p>
-<p><span id="p19-3-97"><strong>19.3.97.</strong></span> <span class="math inline">\(\begin{cases}x'+y+z=2e^t+3,\\ y'+x+z=2e^t+2,\\ z'+x+y=2e^t+1,\end{cases}\)</span> <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(y(0)=3\)</span>, <span class="math inline">\(z(0)=1\)</span>.</p>
+<p><span id="p19-3-92"><strong>19.3.92.</strong></span> <span class="math inline">\(\begin{cases}x'-2x+y=3-2t,\\ y'+x+2y=4+t,\end{cases}\)</span> <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(y(0)=2\)</span>. <a href="./ans-19.html#h19-3-92" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-93"><strong>19.3.93.</strong></span> <span class="math inline">\(\begin{cases}x'+x-y=\sin t,\\ y'+2x=\sin t,\end{cases}\)</span> <span class="math inline">\(\ x(0)=0\)</span>, <span class="math inline">\(y(0)=1\)</span>. <a href="./ans-19.html#h19-3-93" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-94"><strong>19.3.94.</strong></span> <span class="math inline">\(\begin{cases}x''+y'-x=4-t^2,\\ x'-2y+2x=2t^2,\end{cases}\)</span> <span class="math inline">\(\ x(0)=-1\)</span>, <span class="math inline">\(x'(0)=0\)</span>, <span class="math inline">\(y(0)=-1\)</span>. <a href="./ans-19.html#h19-3-94" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-95"><strong>19.3.95.</strong></span> <span class="math inline">\(\begin{cases}x'-y+z=0,\\ y'-z-x=-1,\\ z'-x+y=1,\end{cases}\)</span> <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(y(0)=2\)</span>, <span class="math inline">\(z(0)=1\)</span>. <a href="./ans-19.html#h19-3-95" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-96"><strong>19.3.96.</strong></span> <span class="math inline">\(\begin{cases}x'=2x-y+z,\\ y'=x+z,\\ z'=-3x+y-2z,\end{cases}\)</span> <span class="math inline">\(\ x(0)=y(0)=1\)</span>, <span class="math inline">\(z(0)=0\)</span>. <a href="./ans-19.html#h19-3-96" class="ans-btn">Хариу</a></p>
+<p><span id="p19-3-97"><strong>19.3.97.</strong></span> <span class="math inline">\(\begin{cases}x'+y+z=2e^t+3,\\ y'+x+z=2e^t+2,\\ z'+x+y=2e^t+1,\end{cases}\)</span> <span class="math inline">\(\ x(0)=1\)</span>, <span class="math inline">\(y(0)=3\)</span>, <span class="math inline">\(z(0)=1\)</span>. <a href="./ans-19.html#h19-3-97" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1594,7 +1604,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1610,13 +1620,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1629,9 +1639,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1643,12 +1667,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1658,7 +1683,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1668,8 +1693,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1677,6 +1707,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

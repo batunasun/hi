@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1382,8 +1387,8 @@ b_n=\frac2l\int_0^lf(x)\sin\frac{n\pi x}l\,dx\quad(n=1,2,\ldots). \tag{4.7}
 <p>Ийнхүү <span class="math inline">\(a_0=2\)</span>, <span class="math inline">\(a_n=0\)</span> <span class="math inline">\((n=1,2,\ldots)\)</span>. Иймд энэ тохиолдолд Фурьегийн цуваа тэгээс ялгаатай цор ганц нэмэгдэхүүнээс тогтох ба тэр нь <span class="math inline">\(\dfrac{a_0}2=\dfrac22=1\)</span>, задаргаа нь <span class="math inline">\(1=1\)</span> гэсэн илэрхий хэлбэртэй.</p>
 </div>
 <p><em><span class="math inline">\((-\pi;\pi)\)</span> интервалд өгөгдсөн дараах функцийг Фурьегийн цуваанд задал:</em></p>
-<p><span id="p12-4-2"><strong>12.4.2.</strong></span> <span class="math inline">\(f(x)=\cos^2x\)</span>.</p>
-<p><span id="p12-4-3"><strong>12.4.3.</strong></span> <span class="math inline">\(f(x)=\sin^2x\)</span>.</p>
+<p><span id="p12-4-2"><strong>12.4.2.</strong></span> <span class="math inline">\(f(x)=\cos^2x\)</span>. <a href="./ans-12.html#h12-4-2" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-3"><strong>12.4.3.</strong></span> <span class="math inline">\(f(x)=\sin^2x\)</span>. <a href="./ans-12.html#h12-4-3" class="ans-btn">Хариу</a></p>
 <div id="p12-4-4" class="book-example">
 <p><strong>12.4.4.</strong> <span class="math inline">\(f(x)=\begin{cases}-1,&amp;-\pi&lt;x&lt;0,\\ 1,&amp;0&lt;x&lt;\pi\end{cases}\)</span> функцийг Фурьегийн цуваанд задал.</p>
 <p><strong>Бодолт.</strong> Функц сондгой тул синусаар Фурьегийн цуваанд задарна. <span class="math inline">\(b_n\)</span> коэффициентийг <a href="#e12-4-5">(4.5)</a> томьёогоор олъё: <span class="math display">\[
@@ -1396,7 +1401,7 @@ f(x)=\frac4\pi\sum_{k=1}^\infty\frac{\sin(2k-1)x}{2k-1}=\frac4\pi\left(\frac{\si
 1=\frac4\pi\left(\frac{\sin\frac\pi2}1+\frac{\sin\frac{3\pi}2}3+\frac{\sin\frac{5\pi}2}5+\ldots\right)=\frac4\pi\left(1-\frac13+\frac15-\ldots\right),
 \]</span> эндээс <span class="math inline">\(\dfrac\pi4=1-\dfrac13+\dfrac15-\ldots+(-1)^{k+1}\dfrac1{2k-1}+\ldots\)</span>, өөрөөр хэлбэл <span class="math inline">\(\dfrac\pi4\)</span> тооны төгсгөлгүй цуваан дахь задаргаа гарлаа. Энэ задаргааг анх Германы нэрт математикч, гүн ухаантан Лейбниц (1646–1716) нээсэн.</p>
 </div>
-<p><span id="p12-4-5"><strong>12.4.5.</strong></span> <span class="math inline">\(f(x)=\begin{cases}3,&amp;-\pi&lt;x&lt;0,\\ -3,&amp;0&lt;x&lt;\pi\end{cases}\)</span> функцийг Фурьегийн цуваанд задал.</p>
+<p><span id="p12-4-5"><strong>12.4.5.</strong></span> <span class="math inline">\(f(x)=\begin{cases}3,&amp;-\pi&lt;x&lt;0,\\ -3,&amp;0&lt;x&lt;\pi\end{cases}\)</span> функцийг Фурьегийн цуваанд задал. <a href="./ans-12.html#h12-4-5" class="ans-btn">Хариу</a></p>
 <div id="p12-4-6" class="book-example">
 <p><strong>12.4.6.</strong> <span class="math inline">\(f(x)=x\)</span> функцийг Фурьегийн цуваанд задал.</p>
 <p><strong>Бодолт.</strong> Функц сондгой тул <span class="math inline">\(a_n=0\)</span> <span class="math inline">\((n=0,1,2,\ldots)\)</span>. <span class="math inline">\(b_n\)</span> коэффициентийг <a href="#e12-4-5">(4.5)</a> томьёогоор тодорхойлоход л болно, өөрөөр хэлбэл <span class="math display">\[
@@ -1415,8 +1420,8 @@ b_n=\frac2\pi\int_0^\pi x\sin nx\,dx.
 \]</span></p>
 </div>
 <p><em><span class="math inline">\((-\pi;\pi)\)</span> интервалд өгөгдсөн функцийг Фурьегийн цуваанд задал:</em></p>
-<p><span id="p12-4-7"><strong>12.4.7.</strong></span> <span class="math inline">\(f(x)=1-2x\)</span>.</p>
-<p><span id="p12-4-8"><strong>12.4.8.</strong></span> <span class="math inline">\(f(x)=\dfrac12x-3\)</span>.</p>
+<p><span id="p12-4-7"><strong>12.4.7.</strong></span> <span class="math inline">\(f(x)=1-2x\)</span>. <a href="./ans-12.html#h12-4-7" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-8"><strong>12.4.8.</strong></span> <span class="math inline">\(f(x)=\dfrac12x-3\)</span>. <a href="./ans-12.html#h12-4-8" class="ans-btn">Хариу</a></p>
 <div id="p12-4-9" class="book-example">
 <p><strong>12.4.9.</strong> <span class="math inline">\(f(x)=\begin{cases}2,&amp;-\pi&lt;x&lt;0,\\ -4,&amp;0&lt;x&lt;\pi\end{cases}\)</span> функцийг Фурьегийн цуваанд задал.</p>
 <p><strong>Бодолт.</strong> Функц ерөнхий хэлбэртэй тул Фурьегийн коэффициентүүдийг <a href="#e12-4-1">(4.1)</a>–<a href="#e12-4-3">(4.3)</a> томьёогоор олъё: <span class="math display">\[
@@ -1427,18 +1432,18 @@ f(x)=\frac{a_0}2+\sum\limits_{n=1}^{\infty} b_n\sin nx=-1-\frac{12}\pi\sum_{k=1}
 \]</span></p>
 </div>
 <p><em><span class="math inline">\((-\pi;\pi)\)</span> интервалд өгөгдсөн функцийг Фурьегийн цуваанд задал:</em></p>
-<p><span id="p12-4-10"><strong>12.4.10.</strong></span> <span class="math inline">\(f(x)=\begin{cases}5,&amp;-\pi&lt;x&lt;0,\\ -3,&amp;0&lt;x&lt;\pi.\end{cases}\)</span></p>
-<p><span id="p12-4-11"><strong>12.4.11.</strong></span> <span class="math inline">\(f(x)=\begin{cases}-7,&amp;-\pi&lt;x&lt;0,\\ 2,&amp;0&lt;x&lt;\pi.\end{cases}\)</span></p>
+<p><span id="p12-4-10"><strong>12.4.10.</strong></span> <span class="math inline">\(f(x)=\begin{cases}5,&amp;-\pi&lt;x&lt;0,\\ -3,&amp;0&lt;x&lt;\pi.\end{cases}\)</span> <a href="./ans-12.html#h12-4-10" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-11"><strong>12.4.11.</strong></span> <span class="math inline">\(f(x)=\begin{cases}-7,&amp;-\pi&lt;x&lt;0,\\ 2,&amp;0&lt;x&lt;\pi.\end{cases}\)</span> <a href="./ans-12.html#h12-4-11" class="ans-btn">Хариу</a></p>
 <p><em><span class="math inline">\([-\pi;\pi]\)</span> хэрчимд өгөгдсөн функцийг Фурьегийн цуваанд задал:</em></p>
-<p><span id="p12-4-12"><strong>12.4.12.</strong></span> <span class="math inline">\(f(x)=x^2\)</span>.</p>
-<p><span id="p12-4-13"><strong>12.4.13.</strong></span> <span class="math inline">\(f(x)=|x|\)</span>.</p>
-<p><span id="p12-4-14"><strong>12.4.14.</strong></span> <a href="#p12-4-12">12.4.12</a> бодлогын задаргааг ашиглан <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac1{n^2}\)</span> цувааны нийлбэрийг бод.</p>
-<p><span id="p12-4-15"><strong>12.4.15.</strong></span> <a href="#p12-4-13">12.4.13</a> бодлогын задаргааг ашиглан <span class="math inline">\(\displaystyle \sum\limits_{k=1}^\infty\dfrac1{(2k-1)^2}\)</span> цувааны нийлбэрийг ол.</p>
+<p><span id="p12-4-12"><strong>12.4.12.</strong></span> <span class="math inline">\(f(x)=x^2\)</span>. <a href="./ans-12.html#h12-4-12" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-13"><strong>12.4.13.</strong></span> <span class="math inline">\(f(x)=|x|\)</span>. <a href="./ans-12.html#h12-4-13" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-14"><strong>12.4.14.</strong></span> <a href="#p12-4-12">12.4.12</a> бодлогын задаргааг ашиглан <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac1{n^2}\)</span> цувааны нийлбэрийг бод. <a href="./ans-12.html#h12-4-14" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-15"><strong>12.4.15.</strong></span> <a href="#p12-4-13">12.4.13</a> бодлогын задаргааг ашиглан <span class="math inline">\(\displaystyle \sum\limits_{k=1}^\infty\dfrac1{(2k-1)^2}\)</span> цувааны нийлбэрийг ол. <a href="./ans-12.html#h12-4-15" class="ans-btn">Хариу</a></p>
 <p><em><span class="math inline">\((-\pi;\pi)\)</span> интервалд дараах функцийг Фурьегийн цуваанд задал:</em></p>
-<p><span id="p12-4-16"><strong>12.4.16.</strong></span> <span class="math inline">\(f(x)=1-\dfrac14|x|\)</span>.</p>
-<p><span id="p12-4-17"><strong>12.4.17.</strong></span> <span class="math inline">\(f(x)=\sin ax\)</span> (<span class="math inline">\(a\)</span> — бүхэл биш тоо).</p>
-<p><span id="p12-4-18"><strong>12.4.18.</strong></span> <span class="math inline">\(f(x)=\begin{cases}-x,&amp;-\pi&lt;x\le0,\\ 0,&amp;0&lt;x&lt;\pi.\end{cases}\)</span></p>
-<p><span id="p12-4-19"><strong>12.4.19.</strong></span> <a href="#p12-4-18">12.4.18</a> бодлогын задаргааг ашиглан <span class="math inline">\(1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots+\dfrac1{(2k-1)^2}+\ldots\)</span> цувааны нийлбэрийг ол.</p>
+<p><span id="p12-4-16"><strong>12.4.16.</strong></span> <span class="math inline">\(f(x)=1-\dfrac14|x|\)</span>. <a href="./ans-12.html#h12-4-16" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-17"><strong>12.4.17.</strong></span> <span class="math inline">\(f(x)=\sin ax\)</span> (<span class="math inline">\(a\)</span> — бүхэл биш тоо). <a href="./ans-12.html#h12-4-17" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-18"><strong>12.4.18.</strong></span> <span class="math inline">\(f(x)=\begin{cases}-x,&amp;-\pi&lt;x\le0,\\ 0,&amp;0&lt;x&lt;\pi.\end{cases}\)</span> <a href="./ans-12.html#h12-4-18" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-19"><strong>12.4.19.</strong></span> <a href="#p12-4-18">12.4.18</a> бодлогын задаргааг ашиглан <span class="math inline">\(1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots+\dfrac1{(2k-1)^2}+\ldots\)</span> цувааны нийлбэрийг ол. <a href="./ans-12.html#h12-4-19" class="ans-btn">Хариу</a></p>
 <div id="p12-4-20" class="book-example">
 <p><strong>12.4.20.</strong> <span class="math inline">\(f(x)=\begin{cases}x,&amp;0\le x&lt;\dfrac\pi2,\\[2mm] \pi-x,&amp;\dfrac\pi2\le x\le\pi\end{cases}\)</span> функцийг <span class="math inline">\([0;\pi]\)</span> хэрчимд синусаар Фурьегийн цуваанд задал.</p>
 <p><strong>Бодолт.</strong> Функцийг <span class="math inline">\([-\pi;0]\)</span> хэрчимд сондгойгоор үргэлжлүүлье (зураг 135). Тэгвэл гарсан функц сондгой бөгөөд Фурьегийн цуваа нь зөвхөн синусуудыг агуулна.</p>
@@ -1452,7 +1457,7 @@ f(x)=\frac{a_0}2+\sum\limits_{n=1}^{\infty} b_n\sin nx=-1-\frac{12}\pi\sum_{k=1}
 <p>Ийнхүү <span class="math inline">\(\displaystyle f(x)=\dfrac4\pi\sum\limits_{k=1}^\infty\dfrac{(-1)^{k+1}\sin(2k-1)x}{(2k-1)^2}\)</span>.</p>
 <p><span class="math inline">\(x=\dfrac\pi2\)</span> үед <span class="math inline">\(\dfrac\pi2=\dfrac4\pi\left(1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots+\dfrac1{(2k-1)^2}+\ldots\right)\)</span>, эндээс <span class="math inline">\(1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots+\dfrac1{(2k-1)^2}+\ldots\)</span> цувааны нийлбэр <span class="math inline">\(\dfrac{\pi^2}8\)</span>-тай тэнцүү болохыг дахин олно.</p>
 </div>
-<p><span id="p12-4-21"><strong>12.4.21.</strong></span> Дараах функцийг <span class="math inline">\((0;\pi)\)</span> интервалд синусаар Фурьегийн цуваанд задал: <strong>а)</strong> <span class="math inline">\(f(x)=x\)</span>; <strong>б)</strong> <span class="math inline">\(f(x)=\dfrac\pi4-\dfrac x2\)</span>.</p>
+<p><span id="p12-4-21"><strong>12.4.21.</strong></span> Дараах функцийг <span class="math inline">\((0;\pi)\)</span> интервалд синусаар Фурьегийн цуваанд задал: <strong>а)</strong> <span class="math inline">\(f(x)=x\)</span>; <strong>б)</strong> <span class="math inline">\(f(x)=\dfrac\pi4-\dfrac x2\)</span>. <a href="./ans-12.html#h12-4-21" class="ans-btn">Хариу</a></p>
 <div id="p12-4-22" class="book-example">
 <p><strong>12.4.22.</strong> <span class="math inline">\(f(x)=\dfrac\pi4-\dfrac x2\)</span> функцийг <span class="math inline">\([0;\pi]\)</span> хэрчимд косинусаар Фурьегийн цуваанд задал.</p>
 <p><strong>Бодолт.</strong> Өгсөн функцийг <span class="math inline">\([-\pi;0]\)</span> хэрчимд тэгшээр үргэлжлүүлье (зураг 136). Үр дүнд нь Фурьегийн цуваа нь зөвхөн косинусуудаас тогтох тэгш функц гарна.</p>
@@ -1465,7 +1470,7 @@ f(x)=\frac{a_0}2+\sum\limits_{n=1}^{\infty} b_n\sin nx=-1-\frac{12}\pi\sum_{k=1}
 \]</span></p>
 <p>Ийнхүү <span class="math inline">\(\displaystyle f(x)=\dfrac2\pi\sum\limits_{k=1}^\infty\dfrac{\cos(2k-1)x}{(2k-1)^2}\)</span>. Энэ томьёонд <span class="math inline">\(x=0\)</span> гэж авъя. Тэгвэл <span class="math inline">\(\displaystyle \dfrac\pi4=\dfrac2\pi\sum\limits_{k=1}^\infty\dfrac1{(2k-1)^2}\)</span>, эндээс <span class="math inline">\(\displaystyle \sum\limits_{k=1}^\infty\dfrac1{(2k-1)^2}=1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots=\dfrac{\pi^2}8\)</span> болох нь энэ цувааны нийлбэрийн өмнө олсон утгатай давхцаж байна.</p>
 </div>
-<p><span id="p12-4-23"><strong>12.4.23.</strong></span> Дараах функцийг <span class="math inline">\([0;\pi]\)</span> хэрчимд косинусаар Фурьегийн цуваанд задал: <strong>а)</strong> <span class="math inline">\(f(x)=-x\)</span>; <strong>б)</strong> <span class="math inline">\(f(x)=\dfrac12x-1\)</span>; <strong>в)</strong> <span class="math inline">\(f(x)=-x^2\)</span>; <strong>г)</strong> <span class="math inline">\(f(x)=\dfrac12x^2+3\)</span>.</p>
+<p><span id="p12-4-23"><strong>12.4.23.</strong></span> Дараах функцийг <span class="math inline">\([0;\pi]\)</span> хэрчимд косинусаар Фурьегийн цуваанд задал: <strong>а)</strong> <span class="math inline">\(f(x)=-x\)</span>; <strong>б)</strong> <span class="math inline">\(f(x)=\dfrac12x-1\)</span>; <strong>в)</strong> <span class="math inline">\(f(x)=-x^2\)</span>; <strong>г)</strong> <span class="math inline">\(f(x)=\dfrac12x^2+3\)</span>. <a href="./ans-12.html#h12-4-23" class="ans-btn">Хариу</a></p>
 <div id="p12-4-24" class="book-example">
 <p><strong>12.4.24.</strong> <span class="math inline">\(f(x)=x\)</span> функцийг <span class="math inline">\((-3;3)\)</span> интервалд Фурьегийн цуваанд задал.</p>
 <p><strong>Бодолт.</strong> Функц сондгой тул синусаар Фурьегийн цуваанд задарна (<a href="#e12-4-6">(4.6)</a>–<a href="#e12-4-7">(4.7)</a> томьёо). Манай тохиолдолд <span class="math inline">\(f(x)=x\)</span>, <span class="math inline">\(l=3\)</span>, иймд <span class="math inline">\(u=x\)</span>, <span class="math inline">\(dv=\sin\dfrac{n\pi x}3dx\)</span>, <span class="math inline">\(du=dx\)</span>, <span class="math inline">\(\displaystyle v=\int\sin\dfrac{n\pi x}3dx=-\dfrac3{\pi n}\cos\dfrac{n\pi x}3\)</span> гэж хэсэгчлэн интегралчилбал <span class="math display">\[
@@ -1476,12 +1481,12 @@ f(x)=\frac{a_0}2+\sum\limits_{n=1}^{\infty} b_n\sin nx=-1-\frac{12}\pi\sum_{k=1}
 \]</span></p>
 </div>
 <p><em>Дараах функцийг заасан завсарт Фурьегийн цуваанд задал:</em></p>
-<p><span id="p12-4-25"><strong>12.4.25.</strong></span> <span class="math inline">\(f(x)=x\)</span>, <span class="math inline">\((-2;2)\)</span>.</p>
-<p><span id="p12-4-26"><strong>12.4.26.</strong></span> <span class="math inline">\(f(x)=x\)</span>, <span class="math inline">\(\left(-\dfrac12;\dfrac12\right)\)</span>.</p>
-<p><span id="p12-4-27"><strong>12.4.27.</strong></span> <span class="math inline">\(f(x)=|x|\)</span>, <span class="math inline">\((-2;2)\)</span>.</p>
-<p><span id="p12-4-28"><strong>12.4.28.</strong></span> <span class="math inline">\(f(x)=|x|\)</span>, <span class="math inline">\(\left(-\dfrac14;\dfrac14\right)\)</span>.</p>
-<p><span id="p12-4-29"><strong>12.4.29.</strong></span> <span class="math inline">\(f(x)=x^2\)</span>, <span class="math inline">\((-3;3)\)</span>.</p>
-<p><span id="p12-4-30"><strong>12.4.30.</strong></span> <span class="math inline">\(f(x)=x^2\)</span>, <span class="math inline">\(\left(-\dfrac12;\dfrac12\right)\)</span>.</p>
+<p><span id="p12-4-25"><strong>12.4.25.</strong></span> <span class="math inline">\(f(x)=x\)</span>, <span class="math inline">\((-2;2)\)</span>. <a href="./ans-12.html#h12-4-25" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-26"><strong>12.4.26.</strong></span> <span class="math inline">\(f(x)=x\)</span>, <span class="math inline">\(\left(-\dfrac12;\dfrac12\right)\)</span>. <a href="./ans-12.html#h12-4-26" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-27"><strong>12.4.27.</strong></span> <span class="math inline">\(f(x)=|x|\)</span>, <span class="math inline">\((-2;2)\)</span>. <a href="./ans-12.html#h12-4-27" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-28"><strong>12.4.28.</strong></span> <span class="math inline">\(f(x)=|x|\)</span>, <span class="math inline">\(\left(-\dfrac14;\dfrac14\right)\)</span>. <a href="./ans-12.html#h12-4-28" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-29"><strong>12.4.29.</strong></span> <span class="math inline">\(f(x)=x^2\)</span>, <span class="math inline">\((-3;3)\)</span>. <a href="./ans-12.html#h12-4-29" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-30"><strong>12.4.30.</strong></span> <span class="math inline">\(f(x)=x^2\)</span>, <span class="math inline">\(\left(-\dfrac12;\dfrac12\right)\)</span>. <a href="./ans-12.html#h12-4-30" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1489,31 +1494,31 @@ f(x)=\frac{a_0}2+\sum\limits_{n=1}^{\infty} b_n\sin nx=-1-\frac{12}\pi\sum_{k=1}
 <p><a href="./ans-12.html#ans-12-4">Хариу →</a></p>
 </div>
 <p><em>Дараах функцийг <span class="math inline">\((-\pi;\pi)\)</span> интервалд Фурьегийн цуваанд задал:</em></p>
-<p><span id="p12-4-31"><strong>12.4.31.</strong></span> <span class="math inline">\(f(x)=\begin{cases}9,&amp;-\pi&lt;x&lt;0,\\ 5,&amp;0&lt;x&lt;\pi.\end{cases}\)</span></p>
-<p><span id="p12-4-32"><strong>12.4.32.</strong></span> <span class="math inline">\(f(x)=\begin{cases}a,&amp;-\pi&lt;x&lt;0,\\ b,&amp;0&lt;x&lt;\pi.\end{cases}\)</span></p>
-<p><span id="p12-4-33"><strong>12.4.33.</strong></span> <span class="math inline">\(f(x)=\dfrac\pi2-|x|\)</span>.</p>
-<p><span id="p12-4-34"><strong>12.4.34.</strong></span> <span class="math inline">\(f(x)=\cos ax\)</span> (<span class="math inline">\(a\)</span> — бүхэл биш тоо).</p>
-<p><span id="p12-4-35"><strong>12.4.35.</strong></span> <span class="math inline">\(f(x)=\begin{cases}\dfrac{2a}\pi\left(\dfrac\pi2+x\right),&amp;-\pi&lt;x&lt;0,\\[2mm] \dfrac{2a}\pi\left(\dfrac\pi2-x\right),&amp;0\le x&lt;\pi.\end{cases}\)</span></p>
-<p><span id="p12-4-36"><strong>12.4.36.</strong></span> <span class="math inline">\(f(x)=\begin{cases}0,&amp;-\pi&lt;x&lt;0,\\ x,&amp;0\le x&lt;\pi.\end{cases}\)</span></p>
-<p><span id="p12-4-37"><strong>12.4.37.</strong></span> <a href="#p12-4-35">12.4.35</a> бодлогын задаргааг ашиглан <span class="math inline">\(1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots+\dfrac1{(2k-1)^2}+\ldots\)</span> цувааны нийлбэрийг бод.</p>
-<p><span id="p12-4-38"><strong>12.4.38.</strong></span> <a href="#p12-4-36">12.4.36</a> бодлогын задаргааг ашиглан цувааны нийлбэрийг ол: <strong>а)</strong> <span class="math inline">\(1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots+\dfrac1{(2k-1)^2}+\ldots\)</span>; <strong>б)</strong> <span class="math inline">\(1-\dfrac13+\dfrac15-\dfrac17+\dfrac19-\ldots\)</span> (Лейбницийн цуваа).<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
-<p><span id="p12-4-39"><strong>12.4.39.</strong></span> <span class="math inline">\(f(x)=\begin{cases}x,&amp;0\le x&lt;\dfrac\pi2,\\[2mm] 0,&amp;\dfrac\pi2\le x&lt;\pi\end{cases}\)</span> функцийг синусаар Фурьегийн цуваанд задал.</p>
+<p><span id="p12-4-31"><strong>12.4.31.</strong></span> <span class="math inline">\(f(x)=\begin{cases}9,&amp;-\pi&lt;x&lt;0,\\ 5,&amp;0&lt;x&lt;\pi.\end{cases}\)</span> <a href="./ans-12.html#h12-4-31" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-32"><strong>12.4.32.</strong></span> <span class="math inline">\(f(x)=\begin{cases}a,&amp;-\pi&lt;x&lt;0,\\ b,&amp;0&lt;x&lt;\pi.\end{cases}\)</span> <a href="./ans-12.html#h12-4-32" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-33"><strong>12.4.33.</strong></span> <span class="math inline">\(f(x)=\dfrac\pi2-|x|\)</span>. <a href="./ans-12.html#h12-4-33" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-34"><strong>12.4.34.</strong></span> <span class="math inline">\(f(x)=\cos ax\)</span> (<span class="math inline">\(a\)</span> — бүхэл биш тоо). <a href="./ans-12.html#h12-4-34" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-35"><strong>12.4.35.</strong></span> <span class="math inline">\(f(x)=\begin{cases}\dfrac{2a}\pi\left(\dfrac\pi2+x\right),&amp;-\pi&lt;x&lt;0,\\[2mm] \dfrac{2a}\pi\left(\dfrac\pi2-x\right),&amp;0\le x&lt;\pi.\end{cases}\)</span> <a href="./ans-12.html#h12-4-35" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-36"><strong>12.4.36.</strong></span> <span class="math inline">\(f(x)=\begin{cases}0,&amp;-\pi&lt;x&lt;0,\\ x,&amp;0\le x&lt;\pi.\end{cases}\)</span> <a href="./ans-12.html#h12-4-36" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-37"><strong>12.4.37.</strong></span> <a href="#p12-4-35">12.4.35</a> бодлогын задаргааг ашиглан <span class="math inline">\(1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots+\dfrac1{(2k-1)^2}+\ldots\)</span> цувааны нийлбэрийг бод. <a href="./ans-12.html#h12-4-37" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-38"><strong>12.4.38.</strong></span> <a href="#p12-4-36">12.4.36</a> бодлогын задаргааг ашиглан цувааны нийлбэрийг ол: <strong>а)</strong> <span class="math inline">\(1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots+\dfrac1{(2k-1)^2}+\ldots\)</span>; <strong>б)</strong> <span class="math inline">\(1-\dfrac13+\dfrac15-\dfrac17+\dfrac19-\ldots\)</span> (Лейбницийн цуваа).<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> <a href="./ans-12.html#h12-4-38" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-39"><strong>12.4.39.</strong></span> <span class="math inline">\(f(x)=\begin{cases}x,&amp;0\le x&lt;\dfrac\pi2,\\[2mm] 0,&amp;\dfrac\pi2\le x&lt;\pi\end{cases}\)</span> функцийг синусаар Фурьегийн цуваанд задал. <a href="./ans-12.html#h12-4-39" class="ans-btn">Хариу</a></p>
 <p><em>Дараах функцийг <span class="math inline">\((-l;l)\)</span> интервалд Фурьегийн цуваанд задал:</em></p>
-<p><span id="p12-4-40"><strong>12.4.40.</strong></span> <span class="math inline">\(f(x)=x\)</span>.</p>
-<p><span id="p12-4-41"><strong>12.4.41.</strong></span> <span class="math inline">\(f(x)=|x|\)</span>.</p>
-<p><span id="p12-4-42"><strong>12.4.42.</strong></span> <span class="math inline">\(f(x)=x^2\)</span>.</p>
+<p><span id="p12-4-40"><strong>12.4.40.</strong></span> <span class="math inline">\(f(x)=x\)</span>. <a href="./ans-12.html#h12-4-40" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-41"><strong>12.4.41.</strong></span> <span class="math inline">\(f(x)=|x|\)</span>. <a href="./ans-12.html#h12-4-41" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-42"><strong>12.4.42.</strong></span> <span class="math inline">\(f(x)=x^2\)</span>. <a href="./ans-12.html#h12-4-42" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хүндэвтэр-бодлого">Хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-12.html#ans-12-4">Хариу →</a></p>
 </div>
-<p><span id="p12-4-43"><strong>12.4.43.</strong></span> <span class="math inline">\(f(x)=e^x\)</span> функцийг <span class="math inline">\((-\pi;\pi)\)</span> интервалд Фурьегийн цуваанд задал.</p>
-<p><span id="p12-4-44"><strong>12.4.44.</strong></span> Дараах функцийг <span class="math inline">\((0;\pi)\)</span> интервалд синусаар Фурьегийн цуваанд задал: <strong>а)</strong> <span class="math inline">\(f(x)=x^2\)</span>; <strong>б)</strong> <span class="math inline">\(f(x)=\cos ax\)</span>, энд <span class="math inline">\(a\)</span> — бүхэл тоо.</p>
-<p><span id="p12-4-45"><strong>12.4.45.</strong></span> <span class="math inline">\(f(x)=\sin ax\)</span> функцийг (<span class="math inline">\(a\)</span> — бүхэл тоо) <span class="math inline">\((0;\pi)\)</span> интервалд косинусаар Фурьегийн цуваанд задал.</p>
-<p><span id="p12-4-46"><strong>12.4.46.</strong></span> <span class="math inline">\(f(x)=x^2\)</span> функцийг <span class="math inline">\(\left[0;\dfrac12\right]\)</span> хэрчимд синусаар Фурьегийн цуваанд задал.</p>
-<p><span id="p12-4-47"><strong>12.4.47.</strong></span> <span class="math inline">\(f(x)=\begin{cases}x,&amp;0\le x\le1;\\ 1,&amp;1&lt;x&lt;2;\\ 3-x,&amp;2\le x\le3\end{cases}\)</span> функцийг <span class="math inline">\([0;3]\)</span> хэрчимд Фурьегийн цуваанд задал.</p>
-<p><span id="p12-4-48"><strong>12.4.48.</strong></span> <span class="math inline">\(f(x)=e^x\)</span> функцийг <span class="math inline">\([-l;l]\)</span> хэрчимд Фурьегийн цуваанд задал.</p>
+<p><span id="p12-4-43"><strong>12.4.43.</strong></span> <span class="math inline">\(f(x)=e^x\)</span> функцийг <span class="math inline">\((-\pi;\pi)\)</span> интервалд Фурьегийн цуваанд задал. <a href="./ans-12.html#h12-4-43" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-44"><strong>12.4.44.</strong></span> Дараах функцийг <span class="math inline">\((0;\pi)\)</span> интервалд синусаар Фурьегийн цуваанд задал: <strong>а)</strong> <span class="math inline">\(f(x)=x^2\)</span>; <strong>б)</strong> <span class="math inline">\(f(x)=\cos ax\)</span>, энд <span class="math inline">\(a\)</span> — бүхэл тоо. <a href="./ans-12.html#h12-4-44" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-45"><strong>12.4.45.</strong></span> <span class="math inline">\(f(x)=\sin ax\)</span> функцийг (<span class="math inline">\(a\)</span> — бүхэл тоо) <span class="math inline">\((0;\pi)\)</span> интервалд косинусаар Фурьегийн цуваанд задал. <a href="./ans-12.html#h12-4-45" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-46"><strong>12.4.46.</strong></span> <span class="math inline">\(f(x)=x^2\)</span> функцийг <span class="math inline">\(\left[0;\dfrac12\right]\)</span> хэрчимд синусаар Фурьегийн цуваанд задал. <a href="./ans-12.html#h12-4-46" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-47"><strong>12.4.47.</strong></span> <span class="math inline">\(f(x)=\begin{cases}x,&amp;0\le x\le1;\\ 1,&amp;1&lt;x&lt;2;\\ 3-x,&amp;2\le x\le3\end{cases}\)</span> функцийг <span class="math inline">\([0;3]\)</span> хэрчимд Фурьегийн цуваанд задал. <a href="./ans-12.html#h12-4-47" class="ans-btn">Хариу</a></p>
+<p><span id="p12-4-48"><strong>12.4.48.</strong></span> <span class="math inline">\(f(x)=e^x\)</span> функцийг <span class="math inline">\([-l;l]\)</span> хэрчимд Фурьегийн цуваанд задал. <a href="./ans-12.html#h12-4-48" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1545,7 +1550,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1561,13 +1566,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1580,9 +1585,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1594,12 +1613,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1609,7 +1629,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1619,8 +1639,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1628,6 +1653,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

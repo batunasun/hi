@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1344,10 +1349,10 @@ P_{12\,000}(0\le m\le3)=P_{12\,000}(0)+P_{12\,000}(1)+P_{12\,000}(2)+P_{12\,000}
 P_{12\,000}(0\le m\le1)=P_{12\,000}(0)+P_{12\,000}(1)\approx e^{-6}+6e^{-6}=0{,}0174.
 \]</span> Иймд <span class="math inline">\(P_{12\,000}(m\ge2)=1-0{,}0174=0{,}9826\)</span>.</p>
 </div>
-<p><span id="p17-7-3"><strong>17.7.3.</strong></span> Төхөөрөмжийн нэг элемент <span class="math inline">\(t\)</span> цаг ажиллах хугацаандаа эвдрэх магадлал <span class="math inline">\(0{,}002\)</span>. <span class="math inline">\(t\)</span> хугацаанд хамааралгүй ажилладаг <span class="math inline">\(1500\)</span> элементээс а) <span class="math inline">\(4\)</span> элемент; б) <span class="math inline">\(2\)</span>-оос олонгүй элемент эвдрэх магадлал ямар байх вэ?</p>
-<p><span id="p17-7-4"><strong>17.7.4.</strong></span> <span class="math inline">\(1200\)</span> тэмдэгтээс тогтох эх шивэхэд алдаа гаргах магадлал <span class="math inline">\(0{,}005\)</span>. Шивэхэд а) <span class="math inline">\(6\)</span> алдаа; б) ядаж нэг алдаа гарах магадлалыг ол.</p>
-<p><span id="p17-7-5"><strong>17.7.5.</strong></span> Галт тэрэгний <span class="math inline">\(730\)</span> зорчигчийн а) дөрөв нь <span class="math inline">\(2\)</span>-р сарын <span class="math inline">\(23\)</span>-нд; б) хоёр нь <span class="math inline">\(3\)</span>-р сарын <span class="math inline">\(1\)</span>-нд төрсөн; в) хэн нь ч <span class="math inline">\(6\)</span>-р сарын <span class="math inline">\(22\)</span>-нд төрөөгүй байх магадлал ямар байх вэ? (Жилийг <span class="math inline">\(365\)</span> хоногтой гэж үз.)</p>
-<p><span id="p17-7-6"><strong>17.7.6.</strong></span> Чанаргүй бүтээгдэхүүн цехийн нийт бүтээгдэхүүний <span class="math inline">\(2\%\)</span>-ийг эзэлдэг. Санамсаргүй авсан <span class="math inline">\(200\)</span> бүтээгдэхүүний дунд а) <span class="math inline">\(5\)</span>-аас олонгүй чанаргүй бүтээгдэхүүн; б) хоёр эсвэл гурван чанаргүй бүтээгдэхүүн байх магадлал ямар байх вэ?</p>
+<p><span id="p17-7-3"><strong>17.7.3.</strong></span> Төхөөрөмжийн нэг элемент <span class="math inline">\(t\)</span> цаг ажиллах хугацаандаа эвдрэх магадлал <span class="math inline">\(0{,}002\)</span>. <span class="math inline">\(t\)</span> хугацаанд хамааралгүй ажилладаг <span class="math inline">\(1500\)</span> элементээс а) <span class="math inline">\(4\)</span> элемент; б) <span class="math inline">\(2\)</span>-оос олонгүй элемент эвдрэх магадлал ямар байх вэ? <a href="./ans-17.html#h17-7-3" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-4"><strong>17.7.4.</strong></span> <span class="math inline">\(1200\)</span> тэмдэгтээс тогтох эх шивэхэд алдаа гаргах магадлал <span class="math inline">\(0{,}005\)</span>. Шивэхэд а) <span class="math inline">\(6\)</span> алдаа; б) ядаж нэг алдаа гарах магадлалыг ол. <a href="./ans-17.html#h17-7-4" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-5"><strong>17.7.5.</strong></span> Галт тэрэгний <span class="math inline">\(730\)</span> зорчигчийн а) дөрөв нь <span class="math inline">\(2\)</span>-р сарын <span class="math inline">\(23\)</span>-нд; б) хоёр нь <span class="math inline">\(3\)</span>-р сарын <span class="math inline">\(1\)</span>-нд төрсөн; в) хэн нь ч <span class="math inline">\(6\)</span>-р сарын <span class="math inline">\(22\)</span>-нд төрөөгүй байх магадлал ямар байх вэ? (Жилийг <span class="math inline">\(365\)</span> хоногтой гэж үз.) <a href="./ans-17.html#h17-7-5" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-6"><strong>17.7.6.</strong></span> Чанаргүй бүтээгдэхүүн цехийн нийт бүтээгдэхүүний <span class="math inline">\(2\%\)</span>-ийг эзэлдэг. Санамсаргүй авсан <span class="math inline">\(200\)</span> бүтээгдэхүүний дунд а) <span class="math inline">\(5\)</span>-аас олонгүй чанаргүй бүтээгдэхүүн; б) хоёр эсвэл гурван чанаргүй бүтээгдэхүүн байх магадлал ямар байх вэ? <a href="./ans-17.html#h17-7-6" class="ans-btn">Хариу</a></p>
 <div id="p17-7-7" class="book-example">
 <p><strong>17.7.7.</strong> Бүтээгдэхүүнийг автоматаар дарж хэлбэржүүлэхэд тухайн бүтээгдэхүүн гологдол (өөрөөр хэлбэл стандартаас хазайлттай) гарах магадлал тогтмол бөгөөд <span class="math inline">\(0{,}05\)</span>. <span class="math inline">\(1000\)</span> бүтээгдэхүүнтэй багцад яг <span class="math inline">\(40\)</span> гологдол байх магадлал ямар байх вэ?</p>
 <p><strong>Бодолт.</strong> Бодлогын нөхцөлөөр <span class="math inline">\(n=1000\)</span>, <span class="math inline">\(m=40\)</span>, <span class="math inline">\(p=0{,}05\)</span>, <span class="math inline">\(q=0{,}95\)</span>. Онолын хувьд Бернуллийн томьёог ашиглаж болох ба тэгвэл <span class="math display">\[
@@ -1367,10 +1372,10 @@ P_{1000}(m)\approx\frac1{6{,}892}\cdot\varphi(x)=0{,}042.
 \]</span> Эндээс <span class="math inline">\(\varphi(x)=6{,}892\cdot0{,}042\approx0{,}289\)</span>.</p>
 <p><span class="math inline">\(\varphi(x)\)</span> функцийн утгын хүснэгтээс <span class="math inline">\(x\approx\pm0{,}80\)</span>. <span class="math inline">\(x=\dfrac{m-np}{\sqrt{npq}}=\dfrac{m-1000\cdot0{,}95}{6{,}892}=\dfrac{m-950}{6{,}892}\)</span> болохыг тооцвол <span class="math inline">\(\dfrac{m-950}{6{,}892}=\pm0{,}80\)</span>. Эндээс <span class="math inline">\(m=950\pm5{,}51\)</span>, өөрөөр хэлбэл <span class="math inline">\(m=955\)</span> эсвэл <span class="math inline">\(m=945\)</span> (<span class="math inline">\(m\)</span> бүхэл тоо тул бүхэлчилнэ).</p>
 </div>
-<p><span id="p17-7-9"><strong>17.7.9.</strong></span> Туршилтад багаж бүр саатах магадлал <span class="math inline">\(0{,}2\)</span>. Багажуудыг бие биеэсээ үл хамааран турших бол <span class="math inline">\(80\)</span>-ыг туршихад <span class="math inline">\(10\)</span> багаж саатах, <span class="math inline">\(120\)</span>-ыг туршихад <span class="math inline">\(15\)</span> багаж саатахын аль нь илүү магадлалтай вэ?<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
-<p><span id="p17-7-10"><strong>17.7.10.</strong></span> Зоосыг <span class="math inline">\(2020\)</span> удаа хаяна. Сүлд <span class="math inline">\(1000\)</span> удаа буух магадлал ямар байх вэ?</p>
-<p><span id="p17-7-11"><strong>17.7.11.</strong></span> Тухайн сортын ургамлын үрийн соёололт <span class="math inline">\(70\%\)</span>. Тарьсан <span class="math inline">\(700\)</span> үрээс <span class="math inline">\(500\)</span> нь соёолох магадлалыг ол.</p>
-<p><span id="p17-7-12"><strong>17.7.12.</strong></span> <span class="math inline">\(N\)</span> хотод <span class="math inline">\(100\)</span> айл тутмын <span class="math inline">\(85\)</span> нь өнгөт зурагттай. <span class="math inline">\(400\)</span> айлаас <span class="math inline">\(340\)</span> нь ийм зурагттай байх магадлал ямар байх вэ?</p>
+<p><span id="p17-7-9"><strong>17.7.9.</strong></span> Туршилтад багаж бүр саатах магадлал <span class="math inline">\(0{,}2\)</span>. Багажуудыг бие биеэсээ үл хамааран турших бол <span class="math inline">\(80\)</span>-ыг туршихад <span class="math inline">\(10\)</span> багаж саатах, <span class="math inline">\(120\)</span>-ыг туршихад <span class="math inline">\(15\)</span> багаж саатахын аль нь илүү магадлалтай вэ?<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> <a href="./ans-17.html#h17-7-9" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-10"><strong>17.7.10.</strong></span> Зоосыг <span class="math inline">\(2020\)</span> удаа хаяна. Сүлд <span class="math inline">\(1000\)</span> удаа буух магадлал ямар байх вэ? <a href="./ans-17.html#h17-7-10" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-11"><strong>17.7.11.</strong></span> Тухайн сортын ургамлын үрийн соёололт <span class="math inline">\(70\%\)</span>. Тарьсан <span class="math inline">\(700\)</span> үрээс <span class="math inline">\(500\)</span> нь соёолох магадлалыг ол. <a href="./ans-17.html#h17-7-11" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-12"><strong>17.7.12.</strong></span> <span class="math inline">\(N\)</span> хотод <span class="math inline">\(100\)</span> айл тутмын <span class="math inline">\(85\)</span> нь өнгөт зурагттай. <span class="math inline">\(400\)</span> айлаас <span class="math inline">\(340\)</span> нь ийм зурагттай байх магадлал ямар байх вэ? <a href="./ans-17.html#h17-7-12" class="ans-btn">Хариу</a></p>
 <div id="p17-7-13" class="book-example">
 <p><strong>17.7.13.</strong> Түргэн буудлагатай буу нэг буудалтаар байг онох магадлал <span class="math inline">\(0{,}75\)</span>. <span class="math inline">\(300\)</span> буудалтад онолтын тоо <span class="math inline">\(210\)</span>-аас цөөнгүй, <span class="math inline">\(230\)</span>-аас олонгүй байх магадлалыг ол.</p>
 <p><strong>Бодолт.</strong> Нөхцөлөөр <span class="math inline">\(n=300\)</span>, <span class="math inline">\(p=0{,}75\)</span>, <span class="math inline">\(q=0{,}25\)</span>, <span class="math inline">\(m_1=210\)</span>, <span class="math inline">\(m_2=230\)</span>. <span class="math inline">\(P_{300}(210\le m\le230)\)</span> магадлалыг олохдоо Муавр–Лапласын интеграл томьёог ашиглая.</p>
@@ -1394,40 +1399,40 @@ P_n\left(\left|\frac mn-p\right|&lt;\varepsilon\right)=2\Phi_0\left(\varepsilon\
 2\Phi_0\left(0{,}01\cdot\sqrt{\frac n{\frac12\cdot\frac12}}\right)=0{,}90,
 \]</span> эндээс <span class="math inline">\(\Phi_0(0{,}02\sqrt n)=0{,}45\)</span>, өөрөөр хэлбэл <span class="math inline">\(0{,}02\sqrt n\approx1{,}65\)</span>, иймд <span class="math inline">\(n\approx7000\)</span>.</p>
 </div>
-<p><span id="p17-7-15"><strong>17.7.15.</strong></span> <span class="math inline">\(100\)</span> хамааралгүй туршилт бүрд ямар нэг үзэгдэл явагдах магадлал <span class="math inline">\(0{,}7\)</span>. Үзэгдэл явагдсан тооны <span class="math inline">\(m\)</span> дараах тэнцэтгэл бишийг хангах магадлалыг ол: а) <span class="math inline">\(83\le m\le93\)</span>; б) <span class="math inline">\(m\ge70\)</span>.</p>
-<p><span id="p17-7-16"><strong>17.7.16.</strong></span> Гудамж гэрэлтүүлэх <span class="math inline">\(2450\)</span> чийдэнгээс жилийн эцэст <span class="math inline">\(1500\)</span>-аас <span class="math inline">\(1600\)</span> хүртэл чийдэн асаж байх магадлал ямар байх вэ? Чийдэн бүр жилийн турш <span class="math inline">\(0{,}64\)</span> магадлалтай ажиллана гэж үз.</p>
-<p><span id="p17-7-17"><strong>17.7.17.</strong></span> Тарьсан үрийн дунджаар <span class="math inline">\(80\%\)</span> нь соёолдог нь ажиглагджээ. <span class="math inline">\(0{,}90\)</span> магадлалтайгаар <span class="math inline">\(100\)</span>-аас цөөнгүй үр соёолно гэж хүлээхийн тулд хэдэн үр тарих хэрэгтэй вэ?</p>
-<p><span id="p17-7-18"><strong>17.7.18.</strong></span> <a href="#p17-7-11">17.7.11</a> бодлогын нөхцөлийг ашиглан соёолсон үрийн тоо <span class="math inline">\([450;520]\)</span> завсарт орших магадлалыг ол.</p>
+<p><span id="p17-7-15"><strong>17.7.15.</strong></span> <span class="math inline">\(100\)</span> хамааралгүй туршилт бүрд ямар нэг үзэгдэл явагдах магадлал <span class="math inline">\(0{,}7\)</span>. Үзэгдэл явагдсан тооны <span class="math inline">\(m\)</span> дараах тэнцэтгэл бишийг хангах магадлалыг ол: а) <span class="math inline">\(83\le m\le93\)</span>; б) <span class="math inline">\(m\ge70\)</span>. <a href="./ans-17.html#h17-7-15" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-16"><strong>17.7.16.</strong></span> Гудамж гэрэлтүүлэх <span class="math inline">\(2450\)</span> чийдэнгээс жилийн эцэст <span class="math inline">\(1500\)</span>-аас <span class="math inline">\(1600\)</span> хүртэл чийдэн асаж байх магадлал ямар байх вэ? Чийдэн бүр жилийн турш <span class="math inline">\(0{,}64\)</span> магадлалтай ажиллана гэж үз. <a href="./ans-17.html#h17-7-16" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-17"><strong>17.7.17.</strong></span> Тарьсан үрийн дунджаар <span class="math inline">\(80\%\)</span> нь соёолдог нь ажиглагджээ. <span class="math inline">\(0{,}90\)</span> магадлалтайгаар <span class="math inline">\(100\)</span>-аас цөөнгүй үр соёолно гэж хүлээхийн тулд хэдэн үр тарих хэрэгтэй вэ? <a href="./ans-17.html#h17-7-17" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-18"><strong>17.7.18.</strong></span> <a href="#p17-7-11">17.7.11</a> бодлогын нөхцөлийг ашиглан соёолсон үрийн тоо <span class="math inline">\([450;520]\)</span> завсарт орших магадлалыг ол. <a href="./ans-17.html#h17-7-18" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-17.html#ans-17-7">Хариу →</a></p>
 </div>
-<p><span id="p17-7-19"><strong>17.7.19.</strong></span> Багаж <span class="math inline">\(1000\)</span> элементтэй бөгөөд тус бүр нь <span class="math inline">\(t\)</span> хугацаанд бусдаасаа үл хамааран <span class="math inline">\(0{,}002\)</span> магадлалтай эвдэрч болно. Ядаж нэг элемент саатахад багаж эвдэрдэг бол <span class="math inline">\(t\)</span> хугацаанд багаж эвдрэх магадлал ямар байх вэ?</p>
-<p><span id="p17-7-20"><strong>17.7.20.</strong></span> Буудалт бүрд байг онох магадлал <span class="math inline">\(0{,}005\)</span>. <span class="math inline">\(800\)</span> удаа буудвал байг гурваас цөөнгүй удаа онох магадлал ямар байх вэ?</p>
-<p><span id="p17-7-21"><strong>17.7.21.</strong></span> <span class="math inline">\(1000\)</span> үр тарив. Үр бүр соёолохгүй байх магадлал <span class="math inline">\(0{,}002\)</span>. а) <span class="math inline">\(10\)</span> үр соёолохгүй; б) бүх үр соёолох магадлалыг ол.</p>
-<p><span id="p17-7-22"><strong>17.7.22.</strong></span> Цэцэрлэгжүүлэгчдийн хоршоо зуслангийн байшингуудаа нэг жилийн хугацаатай галын эрсдэлээс даатгуулав. <span class="math inline">\(600\)</span> байшингийн эзэн тус бүр <span class="math inline">\(150\)</span> рубль төлжээ. Нэг байшинд жилийн дотор гал гарах магадлал <span class="math inline">\(0{,}005\)</span>, хохирогчид олгох даатгалын мөнгө <span class="math inline">\(12\,000\)</span> рубль. Даатгалын компани алдагдал хүлээх магадлал ямар байх вэ?</p>
-<p><span id="p17-7-23"><strong>17.7.23.</strong></span> Номыг <span class="math inline">\(10\,000\)</span> хувь хэвлэв. Ном буруу үдэгдэх магадлал <span class="math inline">\(0{,}0002\)</span>. Энэ хэвлэлд <span class="math inline">\(5\)</span>-аас цөөн гологдол ном байх магадлалыг ол.</p>
-<p><span id="p17-7-24"><strong>17.7.24.</strong></span> Буудагч <span class="math inline">\(80\)</span> удаа буудав; буудалт бүрд онох магадлал <span class="math inline">\(0{,}7\)</span>. а) буудагч <span class="math inline">\(56\)</span> удаа онох; б) онолтын тоо <span class="math inline">\(50\)</span> ба <span class="math inline">\(60\)</span>-ын хооронд байх магадлалыг ол.</p>
-<p><span id="p17-7-25"><strong>17.7.25.</strong></span> Сайн чанарын бүтээгдэхүүн үйлдвэрлэх магадлал <span class="math inline">\(0{,}9\)</span>. Санамсаргүй авсан <span class="math inline">\(300\)</span> бүтээгдэхүүний <span class="math inline">\(95\%\)</span> нь сайн чанарынх байх магадлалыг ол.</p>
-<p><span id="p17-7-26"><strong>17.7.26.</strong></span> <a href="#p17-7-11">17.7.11</a> бодлогын нөхцөлийг ашиглан тарьсан <span class="math inline">\(700\)</span> үрээс соёолсон нь <span class="math inline">\(460\)</span> ба <span class="math inline">\(510\)</span>-ын хооронд байх магадлалыг ол.</p>
-<p><span id="p17-7-27"><strong>17.7.27.</strong></span> Охин төрөх магадлал <span class="math inline">\(0{,}485\)</span>. Төрсөн <span class="math inline">\(600\)</span> хүүхдийн дунд охид а) <span class="math inline">\(300\)</span>; б) хөвгүүдээс олон байх магадлалыг ол.</p>
-<p><span id="p17-7-28"><strong>17.7.28.</strong></span> Магадлалын онолын хяналтын ажлыг дунджаар оюутнуудын <span class="math inline">\(70\%\)</span> нь амжилттай биелүүлдэг. <span class="math inline">\(200\)</span> оюутнаас а) <span class="math inline">\(150\)</span> оюутан; б) <span class="math inline">\(100\)</span>-аас цөөнгүй оюутан; в) <span class="math inline">\(150\)</span>-аас олонгүй оюутан ажлыг амжилттай биелүүлэх магадлал ямар байх вэ?</p>
-<p><span id="p17-7-29"><strong>17.7.29.</strong></span> Шоог <span class="math inline">\(180\)</span> удаа хаяна. Нэг буух <span class="math inline">\(m\)</span> тоо <span class="math inline">\(0{,}997\)</span> магадлалтайгаар ямар хязгаарт орших ойролцоо хил заагийг ол.</p>
+<p><span id="p17-7-19"><strong>17.7.19.</strong></span> Багаж <span class="math inline">\(1000\)</span> элементтэй бөгөөд тус бүр нь <span class="math inline">\(t\)</span> хугацаанд бусдаасаа үл хамааран <span class="math inline">\(0{,}002\)</span> магадлалтай эвдэрч болно. Ядаж нэг элемент саатахад багаж эвдэрдэг бол <span class="math inline">\(t\)</span> хугацаанд багаж эвдрэх магадлал ямар байх вэ? <a href="./ans-17.html#h17-7-19" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-20"><strong>17.7.20.</strong></span> Буудалт бүрд байг онох магадлал <span class="math inline">\(0{,}005\)</span>. <span class="math inline">\(800\)</span> удаа буудвал байг гурваас цөөнгүй удаа онох магадлал ямар байх вэ? <a href="./ans-17.html#h17-7-20" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-21"><strong>17.7.21.</strong></span> <span class="math inline">\(1000\)</span> үр тарив. Үр бүр соёолохгүй байх магадлал <span class="math inline">\(0{,}002\)</span>. а) <span class="math inline">\(10\)</span> үр соёолохгүй; б) бүх үр соёолох магадлалыг ол. <a href="./ans-17.html#h17-7-21" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-22"><strong>17.7.22.</strong></span> Цэцэрлэгжүүлэгчдийн хоршоо зуслангийн байшингуудаа нэг жилийн хугацаатай галын эрсдэлээс даатгуулав. <span class="math inline">\(600\)</span> байшингийн эзэн тус бүр <span class="math inline">\(150\)</span> рубль төлжээ. Нэг байшинд жилийн дотор гал гарах магадлал <span class="math inline">\(0{,}005\)</span>, хохирогчид олгох даатгалын мөнгө <span class="math inline">\(12\,000\)</span> рубль. Даатгалын компани алдагдал хүлээх магадлал ямар байх вэ? <a href="./ans-17.html#h17-7-22" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-23"><strong>17.7.23.</strong></span> Номыг <span class="math inline">\(10\,000\)</span> хувь хэвлэв. Ном буруу үдэгдэх магадлал <span class="math inline">\(0{,}0002\)</span>. Энэ хэвлэлд <span class="math inline">\(5\)</span>-аас цөөн гологдол ном байх магадлалыг ол. <a href="./ans-17.html#h17-7-23" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-24"><strong>17.7.24.</strong></span> Буудагч <span class="math inline">\(80\)</span> удаа буудав; буудалт бүрд онох магадлал <span class="math inline">\(0{,}7\)</span>. а) буудагч <span class="math inline">\(56\)</span> удаа онох; б) онолтын тоо <span class="math inline">\(50\)</span> ба <span class="math inline">\(60\)</span>-ын хооронд байх магадлалыг ол. <a href="./ans-17.html#h17-7-24" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-25"><strong>17.7.25.</strong></span> Сайн чанарын бүтээгдэхүүн үйлдвэрлэх магадлал <span class="math inline">\(0{,}9\)</span>. Санамсаргүй авсан <span class="math inline">\(300\)</span> бүтээгдэхүүний <span class="math inline">\(95\%\)</span> нь сайн чанарынх байх магадлалыг ол. <a href="./ans-17.html#h17-7-25" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-26"><strong>17.7.26.</strong></span> <a href="#p17-7-11">17.7.11</a> бодлогын нөхцөлийг ашиглан тарьсан <span class="math inline">\(700\)</span> үрээс соёолсон нь <span class="math inline">\(460\)</span> ба <span class="math inline">\(510\)</span>-ын хооронд байх магадлалыг ол. <a href="./ans-17.html#h17-7-26" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-27"><strong>17.7.27.</strong></span> Охин төрөх магадлал <span class="math inline">\(0{,}485\)</span>. Төрсөн <span class="math inline">\(600\)</span> хүүхдийн дунд охид а) <span class="math inline">\(300\)</span>; б) хөвгүүдээс олон байх магадлалыг ол. <a href="./ans-17.html#h17-7-27" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-28"><strong>17.7.28.</strong></span> Магадлалын онолын хяналтын ажлыг дунджаар оюутнуудын <span class="math inline">\(70\%\)</span> нь амжилттай биелүүлдэг. <span class="math inline">\(200\)</span> оюутнаас а) <span class="math inline">\(150\)</span> оюутан; б) <span class="math inline">\(100\)</span>-аас цөөнгүй оюутан; в) <span class="math inline">\(150\)</span>-аас олонгүй оюутан ажлыг амжилттай биелүүлэх магадлал ямар байх вэ? <a href="./ans-17.html#h17-7-28" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-29"><strong>17.7.29.</strong></span> Шоог <span class="math inline">\(180\)</span> удаа хаяна. Нэг буух <span class="math inline">\(m\)</span> тоо <span class="math inline">\(0{,}997\)</span> магадлалтайгаар ямар хязгаарт орших ойролцоо хил заагийг ол. <a href="./ans-17.html#h17-7-29" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-17.html#ans-17-7">Хариу →</a></p>
 </div>
-<p><span id="p17-7-30"><strong>17.7.30.</strong></span> Зүүн гартнууд хүн амын дунджаар <span class="math inline">\(1\%\)</span>-ийг эзэлдэг нь мэдэгдэж байна. Бернуллийн, Пуассоны ба Муавр–Лапласын локал томьёог ашиглан <span class="math inline">\(100\)</span> хүний дунд таван зүүн гартан байх магадлалыг ол.</p>
-<p><span id="p17-7-31"><strong>17.7.31.</strong></span> «Спортлото <span class="math inline">\(6\times49\)</span>» тоглоомд <span class="math inline">\(49\)</span> дугаараас <span class="math inline">\(6\)</span>-г нь таавал хамгийн их хонжвор авна. Ээлжит тохиролд <span class="math inline">\(10\)</span> сая карт оролцож байна. Ядаж нэг карт дээр хонжвортой <span class="math inline">\(6\)</span> дугаарыг дарсан байх магадлал ямар байх вэ?</p>
-<p><span id="p17-7-32"><strong>17.7.32.</strong></span> Хамааралгүй туршилтад үзэгдэл илрэх тооны, Пуассоны томьёогоор бодсон магадлалуудын нийлбэр нэгтэй тэнцүү юу? Хариугаа тайлбарла.</p>
-<p><span id="p17-7-33"><strong>17.7.33.</strong></span> <span class="math inline">\(0{,}95\)</span>-аас багагүй магадлалтайгаар дунд нь <span class="math inline">\(2\)</span> цифр ядаж нэг удаа гарахын тулд хэдэн санамсаргүй цифр авах хэрэгтэй вэ?</p>
-<p><span id="p17-7-34"><strong>17.7.34.</strong></span> Байгууллагын <span class="math inline">\(144\)</span> ажилтан хоёр кафены аль нэгэнд өдрийн хоол иддэг бөгөөд кафег сонгох нь ижил магадлалтай. Нэг кафены эзэн ирсэн бүх ажилтан <span class="math inline">\(0{,}95\)</span> магадлалтайгаар зэрэг хооллож чаддаг байхыг хүсчээ. Үүний тулд кафе нь хэдэн суудалтай байх ёстой вэ?</p>
-<p><span id="p17-7-35"><strong>17.7.35.</strong></span> Саванд цагаан, хар бөмбөг <span class="math inline">\(4:3\)</span> харьцаатай бий. Түүнээс бөмбөг авч, өнгийг нь тэмдэглээд саванд буцааж хийнэ. Цагаан бөмбөг гарах харьцангуй давтамж нь нэг туршилтад гарах магадлалаасаа абсолют хэмжээгээр <span class="math inline">\(0{,}05\)</span>-аас ихгүй хазайна гэж <span class="math inline">\(0{,}9545\)</span> магадлалтайгаар хүлээж болох хамгийн цөөн <span class="math inline">\(n\)</span> авалтын тоо хэд вэ?</p>
-<p><span id="p17-7-36"><strong>17.7.36.</strong></span> Нэг буудалтаар байг онох магадлал <span class="math inline">\(0{,}4\)</span>. <span class="math inline">\(600\)</span> удаа буудав. а) байг онох тоо <span class="math inline">\(0{,}9948\)</span> магадлалтайгаар орших хил заагийг; б) харьцангуй давтамж нь нэг буудалтаар онох магадлалаас абсолют хэмжээгээр <span class="math inline">\(0{,}05\)</span>-аас бага хазайна гэж <span class="math inline">\(0{,}9948\)</span> магадлалтайгаар хүлээхийн тулд бай руу хийх буудалтын тоог ол.</p>
+<p><span id="p17-7-30"><strong>17.7.30.</strong></span> Зүүн гартнууд хүн амын дунджаар <span class="math inline">\(1\%\)</span>-ийг эзэлдэг нь мэдэгдэж байна. Бернуллийн, Пуассоны ба Муавр–Лапласын локал томьёог ашиглан <span class="math inline">\(100\)</span> хүний дунд таван зүүн гартан байх магадлалыг ол. <a href="./ans-17.html#h17-7-30" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-31"><strong>17.7.31.</strong></span> «Спортлото <span class="math inline">\(6\times49\)</span>» тоглоомд <span class="math inline">\(49\)</span> дугаараас <span class="math inline">\(6\)</span>-г нь таавал хамгийн их хонжвор авна. Ээлжит тохиролд <span class="math inline">\(10\)</span> сая карт оролцож байна. Ядаж нэг карт дээр хонжвортой <span class="math inline">\(6\)</span> дугаарыг дарсан байх магадлал ямар байх вэ? <a href="./ans-17.html#h17-7-31" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-32"><strong>17.7.32.</strong></span> Хамааралгүй туршилтад үзэгдэл илрэх тооны, Пуассоны томьёогоор бодсон магадлалуудын нийлбэр нэгтэй тэнцүү юу? Хариугаа тайлбарла. <a href="./ans-17.html#h17-7-32" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-33"><strong>17.7.33.</strong></span> <span class="math inline">\(0{,}95\)</span>-аас багагүй магадлалтайгаар дунд нь <span class="math inline">\(2\)</span> цифр ядаж нэг удаа гарахын тулд хэдэн санамсаргүй цифр авах хэрэгтэй вэ? <a href="./ans-17.html#h17-7-33" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-34"><strong>17.7.34.</strong></span> Байгууллагын <span class="math inline">\(144\)</span> ажилтан хоёр кафены аль нэгэнд өдрийн хоол иддэг бөгөөд кафег сонгох нь ижил магадлалтай. Нэг кафены эзэн ирсэн бүх ажилтан <span class="math inline">\(0{,}95\)</span> магадлалтайгаар зэрэг хооллож чаддаг байхыг хүсчээ. Үүний тулд кафе нь хэдэн суудалтай байх ёстой вэ? <a href="./ans-17.html#h17-7-34" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-35"><strong>17.7.35.</strong></span> Саванд цагаан, хар бөмбөг <span class="math inline">\(4:3\)</span> харьцаатай бий. Түүнээс бөмбөг авч, өнгийг нь тэмдэглээд саванд буцааж хийнэ. Цагаан бөмбөг гарах харьцангуй давтамж нь нэг туршилтад гарах магадлалаасаа абсолют хэмжээгээр <span class="math inline">\(0{,}05\)</span>-аас ихгүй хазайна гэж <span class="math inline">\(0{,}9545\)</span> магадлалтайгаар хүлээж болох хамгийн цөөн <span class="math inline">\(n\)</span> авалтын тоо хэд вэ? <a href="./ans-17.html#h17-7-35" class="ans-btn">Хариу</a></p>
+<p><span id="p17-7-36"><strong>17.7.36.</strong></span> Нэг буудалтаар байг онох магадлал <span class="math inline">\(0{,}4\)</span>. <span class="math inline">\(600\)</span> удаа буудав. а) байг онох тоо <span class="math inline">\(0{,}9948\)</span> магадлалтайгаар орших хил заагийг; б) харьцангуй давтамж нь нэг буудалтаар онох магадлалаас абсолют хэмжээгээр <span class="math inline">\(0{,}05\)</span>-аас бага хазайна гэж <span class="math inline">\(0{,}9948\)</span> магадлалтайгаар хүлээхийн тулд бай руу хийх буудалтын тоог ол. <a href="./ans-17.html#h17-7-36" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1456,7 +1461,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1472,13 +1477,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1491,9 +1496,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1505,12 +1524,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1520,7 +1540,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1530,8 +1550,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1539,6 +1564,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

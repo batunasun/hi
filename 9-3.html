@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1375,9 +1380,9 @@ S=\frac12\int_\alpha^\beta r^2(\varphi)\,d\varphi \tag{3.7}
 \]</span></p>
 </div>
 <p><em>Дараах шугамуудаар зааглагдсан дүрсийн талбайг бод:</em></p>
-<p><span id="p9-3-2"><strong>9.3.2.</strong></span> <span class="math inline">\(y=-x^3\)</span>, <span class="math inline">\(y=-9x\)</span>.</p>
-<p><span id="p9-3-3"><strong>9.3.3.</strong></span> <span class="math inline">\(y=\arccos x\)</span>, <span class="math inline">\(x=-1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>.</p>
-<p><span id="p9-3-4"><strong>9.3.4.</strong></span> <span class="math inline">\(y=\operatorname{tg}^2x\)</span>, <span class="math inline">\(x=\dfrac\pi4\)</span>, <span class="math inline">\(y=0\)</span>.</p>
+<p><span id="p9-3-2"><strong>9.3.2.</strong></span> <span class="math inline">\(y=-x^3\)</span>, <span class="math inline">\(y=-9x\)</span>. <a href="./ans-9.html#h9-3-2" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-3"><strong>9.3.3.</strong></span> <span class="math inline">\(y=\arccos x\)</span>, <span class="math inline">\(x=-1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>. <a href="./ans-9.html#h9-3-3" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-4"><strong>9.3.4.</strong></span> <span class="math inline">\(y=\operatorname{tg}^2x\)</span>, <span class="math inline">\(x=\dfrac\pi4\)</span>, <span class="math inline">\(y=0\)</span>. <a href="./ans-9.html#h9-3-4" class="ans-btn">Хариу</a></p>
 <div id="p9-3-5" class="book-example">
 <p><strong>9.3.5.</strong> <span class="math inline">\(y=x^2-6\)</span> ба <span class="math inline">\(y=-x^2+5x-6\)</span> шугамаар зааглагдсан дүрсийн талбайг ол.</p>
 <div class="book-figure">
@@ -1391,13 +1396,13 @@ S=\int_0^{2{,}5}(-x^2+5x-6-x^2+6)\,dx=\int_0^{2{,}5}(-2x^2+5x)\,dx=5\frac5{24}.
 \]</span></p>
 </div>
 <p><em>Дараах шугамуудаар зааглагдсан дүрсийн талбайг ол:</em></p>
-<p><span id="p9-3-6"><strong>9.3.6.</strong></span> <span class="math inline">\(y=\sin x\)</span>, <span class="math inline">\(y=2\sin x\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=\dfrac74\pi\)</span>.</p>
-<p><span id="p9-3-7"><strong>9.3.7.</strong></span> <span class="math inline">\(y=x^2\)</span>, <span class="math inline">\(y=\dfrac1{x^2}\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=3\)</span>.</p>
-<p><span id="p9-3-8"><strong>9.3.8.</strong></span> <span class="math inline">\(y^2=2x+1\)</span>, <span class="math inline">\(y=x-1\)</span>.</p>
-<p><span id="p9-3-9"><strong>9.3.9.</strong></span> <span class="math inline">\(y=-\dfrac12x^2+3x+6\)</span>, <span class="math inline">\(y=\dfrac12x^2-x+1\)</span>.</p>
-<p><span id="p9-3-10"><strong>9.3.10.</strong></span> <span class="math inline">\(y=x^2\)</span>, <span class="math inline">\(y=2x\)</span>, <span class="math inline">\(y=x\)</span>.</p>
-<p><span id="p9-3-11"><strong>9.3.11.</strong></span> <span class="math inline">\(y=x^3-3x\)</span>, <span class="math inline">\(y=x\)</span>.</p>
-<p><span id="p9-3-12"><strong>9.3.12.</strong></span> <span class="math inline">\(y=x^2-2x+3\)</span>, <span class="math inline">\(y=3x-1\)</span>.</p>
+<p><span id="p9-3-6"><strong>9.3.6.</strong></span> <span class="math inline">\(y=\sin x\)</span>, <span class="math inline">\(y=2\sin x\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=\dfrac74\pi\)</span>. <a href="./ans-9.html#h9-3-6" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-7"><strong>9.3.7.</strong></span> <span class="math inline">\(y=x^2\)</span>, <span class="math inline">\(y=\dfrac1{x^2}\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=3\)</span>. <a href="./ans-9.html#h9-3-7" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-8"><strong>9.3.8.</strong></span> <span class="math inline">\(y^2=2x+1\)</span>, <span class="math inline">\(y=x-1\)</span>. <a href="./ans-9.html#h9-3-8" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-9"><strong>9.3.9.</strong></span> <span class="math inline">\(y=-\dfrac12x^2+3x+6\)</span>, <span class="math inline">\(y=\dfrac12x^2-x+1\)</span>. <a href="./ans-9.html#h9-3-9" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-10"><strong>9.3.10.</strong></span> <span class="math inline">\(y=x^2\)</span>, <span class="math inline">\(y=2x\)</span>, <span class="math inline">\(y=x\)</span>. <a href="./ans-9.html#h9-3-10" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-11"><strong>9.3.11.</strong></span> <span class="math inline">\(y=x^3-3x\)</span>, <span class="math inline">\(y=x\)</span>. <a href="./ans-9.html#h9-3-11" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-12"><strong>9.3.12.</strong></span> <span class="math inline">\(y=x^2-2x+3\)</span>, <span class="math inline">\(y=3x-1\)</span>. <a href="./ans-9.html#h9-3-12" class="ans-btn">Хариу</a></p>
 <div id="p9-3-13" class="book-example">
 <p><strong>9.3.13.</strong> <span class="math inline">\(y^2=x^3\)</span>, <span class="math inline">\(y=8\)</span>, <span class="math inline">\(x=0\)</span> шугамаар зааглагдсан дүрсийн талбайг ол.</p>
 <p><strong>Бодолт.</strong> Олох талбайг бодохдоо <a href="#e9-3-5">(3.5)</a> томьёог ашиглая: <span class="math display">\[
@@ -1412,10 +1417,10 @@ S=4\cdot8-\int_0^4\sqrt{x^3}\,dx=32-\frac25x^{\frac52}\Big|_0^4=32-\frac{64}5=\f
 <p>Зураг 93</p>
 </div>
 <p><em>Дараах шугамуудаар зааглагдсан дүрсийн талбайг ол:</em></p>
-<p><span id="p9-3-14"><strong>9.3.14.</strong></span> <span class="math inline">\(y=\arcsin x\)</span>, <span class="math inline">\(\pi x=2y\)</span>.</p>
-<p><span id="p9-3-15"><strong>9.3.15.</strong></span> <span class="math inline">\(xy=8\)</span>, <span class="math inline">\(y=8x^3\)</span>, <span class="math inline">\(y=27\)</span>.</p>
-<p><span id="p9-3-16"><strong>9.3.16.</strong></span> <span class="math inline">\(y^2=(4-x)^3\)</span>, <span class="math inline">\(x=0\)</span>.</p>
-<p><span id="p9-3-17"><strong>9.3.17.</strong></span> <span class="math inline">\((y-x)^2=x^3\)</span>, <span class="math inline">\(x=1\)</span>.</p>
+<p><span id="p9-3-14"><strong>9.3.14.</strong></span> <span class="math inline">\(y=\arcsin x\)</span>, <span class="math inline">\(\pi x=2y\)</span>. <a href="./ans-9.html#h9-3-14" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-15"><strong>9.3.15.</strong></span> <span class="math inline">\(xy=8\)</span>, <span class="math inline">\(y=8x^3\)</span>, <span class="math inline">\(y=27\)</span>. <a href="./ans-9.html#h9-3-15" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-16"><strong>9.3.16.</strong></span> <span class="math inline">\(y^2=(4-x)^3\)</span>, <span class="math inline">\(x=0\)</span>. <a href="./ans-9.html#h9-3-16" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-17"><strong>9.3.17.</strong></span> <span class="math inline">\((y-x)^2=x^3\)</span>, <span class="math inline">\(x=1\)</span>. <a href="./ans-9.html#h9-3-17" class="ans-btn">Хариу</a></p>
 <div id="p9-3-18" class="book-example">
 <p><strong>9.3.18.</strong> <span class="math inline">\(x=a\cos^3t\)</span>, <span class="math inline">\(y=a\sin^3t\)</span> астроидаар зааглагдсан дүрсийн талбайг ол.</p>
 <div class="book-figure">
@@ -1428,12 +1433,12 @@ S=4\cdot8-\int_0^4\sqrt{x^3}\,dx=32-\frac25x^{\frac52}\Big|_0^4=32-\frac{64}5=\f
 <p>Иймд <span class="math inline">\(S=\dfrac{3a^2\pi}8\)</span>.</p>
 </div>
 <p><em>Дараах шугамуудаар зааглагдсан дүрсийн талбайг ол:</em></p>
-<p><span id="p9-3-19"><strong>9.3.19.</strong></span> <span class="math inline">\(\begin{cases}x=2+3\cos t,\\ y=3+2\sin t.\end{cases}\)</span></p>
-<p><span id="p9-3-20"><strong>9.3.20.</strong></span> <span class="math inline">\(\begin{cases}x=a\cos t,\\ y=b\sin t\end{cases}\)</span> эллипс.</p>
-<p><span id="p9-3-21"><strong>9.3.21.</strong></span> <span class="math inline">\(\begin{cases}x=3t^2,\\ y=3t-t^3\end{cases}\)</span> муруйн гогцоо.</p>
-<p><span id="p9-3-22"><strong>9.3.22.</strong></span> <span class="math inline">\(\begin{cases}x=8\cos^3t,\\ y=8\sin^3t,\end{cases}\)</span> <span class="math inline">\(x=1\)</span> (<span class="math inline">\(x\ge1\)</span>).</p>
-<p><span id="p9-3-23"><strong>9.3.23.</strong></span> <span class="math inline">\(\begin{cases}x=\cos^3t,\\ y=\sin^3t,\end{cases}\)</span> <span class="math inline">\(t\in[0;2\pi]\)</span> астроид.</p>
-<p><span id="p9-3-24"><strong>9.3.24.</strong></span> <span class="math inline">\(\begin{cases}x=t-\sin t,\\ y=1-\cos t\end{cases}\)</span> циклоидын нэгдүгээр нум ба <span class="math inline">\(y=\dfrac12\)</span> шулуун (<span class="math inline">\(0&lt;x&lt;2\pi\)</span>).</p>
+<p><span id="p9-3-19"><strong>9.3.19.</strong></span> <span class="math inline">\(\begin{cases}x=2+3\cos t,\\ y=3+2\sin t.\end{cases}\)</span> <a href="./ans-9.html#h9-3-19" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-20"><strong>9.3.20.</strong></span> <span class="math inline">\(\begin{cases}x=a\cos t,\\ y=b\sin t\end{cases}\)</span> эллипс. <a href="./ans-9.html#h9-3-20" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-21"><strong>9.3.21.</strong></span> <span class="math inline">\(\begin{cases}x=3t^2,\\ y=3t-t^3\end{cases}\)</span> муруйн гогцоо. <a href="./ans-9.html#h9-3-21" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-22"><strong>9.3.22.</strong></span> <span class="math inline">\(\begin{cases}x=8\cos^3t,\\ y=8\sin^3t,\end{cases}\)</span> <span class="math inline">\(x=1\)</span> (<span class="math inline">\(x\ge1\)</span>). <a href="./ans-9.html#h9-3-22" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-23"><strong>9.3.23.</strong></span> <span class="math inline">\(\begin{cases}x=\cos^3t,\\ y=\sin^3t,\end{cases}\)</span> <span class="math inline">\(t\in[0;2\pi]\)</span> астроид. <a href="./ans-9.html#h9-3-23" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-24"><strong>9.3.24.</strong></span> <span class="math inline">\(\begin{cases}x=t-\sin t,\\ y=1-\cos t\end{cases}\)</span> циклоидын нэгдүгээр нум ба <span class="math inline">\(y=\dfrac12\)</span> шулуун (<span class="math inline">\(0&lt;x&lt;2\pi\)</span>). <a href="./ans-9.html#h9-3-24" class="ans-btn">Хариу</a></p>
 <div id="p9-3-25" class="book-example">
 <p><strong>9.3.25.</strong> <span class="math inline">\(r=a\sin3\varphi\)</span> «гурван дэлбээт сарнай»-гаар зааглагдсан дүрсийн талбайг ол.</p>
 <div class="book-figure">
@@ -1458,13 +1463,13 @@ S=4\cdot8-\int_0^4\sqrt{x^3}\,dx=32-\frac25x^{\frac52}\Big|_0^4=32-\frac{64}5=\f
 \]</span> эндээс <span class="math inline">\(S=2a^2\left(\dfrac58\pi-1\right)\)</span>.</p>
 </div>
 <p><em>Дараах шугамуудаар зааглагдсан дүрсийн талбайг ол:</em></p>
-<p><span id="p9-3-27"><strong>9.3.27.</strong></span> <span class="math inline">\(r=5\cos\varphi\)</span>.</p>
-<p><span id="p9-3-28"><strong>9.3.28.</strong></span> <span class="math inline">\(r=\sqrt3\sin\varphi\)</span>.</p>
-<p><span id="p9-3-29"><strong>9.3.29.</strong></span> <span class="math inline">\(r=3(1+\sin\varphi)\)</span>.</p>
-<p><span id="p9-3-30"><strong>9.3.30.</strong></span> <span class="math inline">\(r=2\sqrt{\sin2\varphi}\)</span>.</p>
-<p><span id="p9-3-31"><strong>9.3.31.</strong></span> <span class="math inline">\(r=a\cos2\varphi\)</span>, <span class="math inline">\(a&gt;0\)</span> «сарнайн» нэг дэлбээ.</p>
-<p><span id="p9-3-32"><strong>9.3.32.</strong></span> <span class="math inline">\(r=2a(1-\cos\varphi)\)</span>, <span class="math inline">\(a&gt;0\)</span> кардиоид.</p>
-<p><span id="p9-3-33"><strong>9.3.33.</strong></span> <span class="math inline">\(r=2+\cos\varphi\)</span> Паскалийн эмгэн хумс.</p>
+<p><span id="p9-3-27"><strong>9.3.27.</strong></span> <span class="math inline">\(r=5\cos\varphi\)</span>. <a href="./ans-9.html#h9-3-27" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-28"><strong>9.3.28.</strong></span> <span class="math inline">\(r=\sqrt3\sin\varphi\)</span>. <a href="./ans-9.html#h9-3-28" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-29"><strong>9.3.29.</strong></span> <span class="math inline">\(r=3(1+\sin\varphi)\)</span>. <a href="./ans-9.html#h9-3-29" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-30"><strong>9.3.30.</strong></span> <span class="math inline">\(r=2\sqrt{\sin2\varphi}\)</span>. <a href="./ans-9.html#h9-3-30" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-31"><strong>9.3.31.</strong></span> <span class="math inline">\(r=a\cos2\varphi\)</span>, <span class="math inline">\(a&gt;0\)</span> «сарнайн» нэг дэлбээ. <a href="./ans-9.html#h9-3-31" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-32"><strong>9.3.32.</strong></span> <span class="math inline">\(r=2a(1-\cos\varphi)\)</span>, <span class="math inline">\(a&gt;0\)</span> кардиоид. <a href="./ans-9.html#h9-3-32" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-33"><strong>9.3.33.</strong></span> <span class="math inline">\(r=2+\cos\varphi\)</span> Паскалийн эмгэн хумс. <a href="./ans-9.html#h9-3-33" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1472,41 +1477,41 @@ S=4\cdot8-\int_0^4\sqrt{x^3}\,dx=32-\frac25x^{\frac52}\Big|_0^4=32-\frac{64}5=\f
 <p><a href="./ans-9.html#ans-9-3">Хариу →</a></p>
 </div>
 <p><em>Дараах шугамуудаар зааглагдсан дүрсийн талбайг бод:</em></p>
-<p><span id="p9-3-34"><strong>9.3.34.</strong></span> <span class="math inline">\(y=2-|x|\)</span>, <span class="math inline">\(y=x^2\)</span>.</p>
-<p><span id="p9-3-35"><strong>9.3.35.</strong></span> <span class="math inline">\(y=\dfrac1{\sqrt{x+1}}\)</span>, <span class="math inline">\(x=-\dfrac34\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=1\)</span>.</p>
-<p><span id="p9-3-36"><strong>9.3.36.</strong></span> <span class="math inline">\(y=\sin|x|\)</span>, <span class="math inline">\(y=|x|-\pi\)</span>.</p>
-<p><span id="p9-3-37"><strong>9.3.37.</strong></span> <span class="math inline">\(x^2+y^2=16\)</span>, <span class="math inline">\(y=2\)</span>, <span class="math inline">\(y=2\sqrt2\)</span>.</p>
-<p><span id="p9-3-38"><strong>9.3.38.</strong></span> <span class="math inline">\(y=x^2+8x-12\)</span>, <span class="math inline">\(y=18x-x^2\)</span>.</p>
-<p><span id="p9-3-39"><strong>9.3.39.</strong></span> <span class="math inline">\(\begin{cases}x=a(t-\sin t),\\ y=a(1-\cos t)\end{cases}\)</span> циклоидын нэг нум ба <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-40"><strong>9.3.40.</strong></span> <span class="math inline">\(\begin{cases}x=2\cos t,\\ y=6\sin t,\end{cases}\)</span> <span class="math inline">\(y=3\)</span> (<span class="math inline">\(y\ge3\)</span>).</p>
-<p><span id="p9-3-41"><strong>9.3.41.</strong></span> <span class="math inline">\(\begin{cases}x=\frac13\cos t,\\ y=2\sin t.\end{cases}\)</span></p>
-<p><span id="p9-3-42"><strong>9.3.42.</strong></span> <span class="math inline">\(\begin{cases}x=3{,}5\cos t,\\ y=3{,}5\sin t.\end{cases}\)</span></p>
-<p><span id="p9-3-43"><strong>9.3.43.</strong></span> <span class="math inline">\(r=1\)</span>, <span class="math inline">\(r=3\)</span>, <span class="math inline">\(\varphi=\dfrac\pi4\)</span>, <span class="math inline">\(\varphi=\dfrac\pi3\)</span>.</p>
-<p><span id="p9-3-44"><strong>9.3.44.</strong></span> <span class="math inline">\(r=2\sin\varphi\)</span>, <span class="math inline">\(r=2\sqrt3\cos\varphi\)</span>.</p>
-<p><span id="p9-3-45"><strong>9.3.45.</strong></span> <span class="math inline">\(r^2=a^2\cos2\varphi\)</span> Бернуллийн лемнискат.</p>
-<p><span id="p9-3-46"><strong>9.3.46.</strong></span> <span class="math inline">\(y=\cos^2x\)</span>, <span class="math inline">\(y=\sin^2x\)</span>, <span class="math inline">\(-\dfrac\pi4\le x\le\dfrac\pi4\)</span>.</p>
-<p><span id="p9-3-47"><strong>9.3.47.</strong></span> <span class="math inline">\(y=\ln(x+2)\)</span>, <span class="math inline">\(y=2\ln x\)</span>, <span class="math inline">\(y=0\)</span>.</p>
-<p><span id="p9-3-48"><strong>9.3.48.</strong></span> <span class="math inline">\(y=x^2-4x+5\)</span> парабол, түүний <span class="math inline">\(A(3;2)\)</span> цэгт татсан шүргэгч, <span class="math inline">\(x=1\)</span> шулуун.</p>
-<p><span id="p9-3-49"><strong>9.3.49.</strong></span> <span class="math inline">\(y^2=x\)</span> парабол, түүний 16 абсцисстэй цэгүүдэд татсан шүргэгчид.</p>
-<p><span id="p9-3-50"><strong>9.3.50.</strong></span> <span class="math inline">\(y=\dfrac1{1+x^2}\)</span>, <span class="math inline">\(y=0\)</span>.</p>
-<p><span id="p9-3-51"><strong>9.3.51.</strong></span> <span class="math inline">\(y=\dfrac8{x^2+4}\)</span>, <span class="math inline">\(y=\dfrac{x^2}4\)</span>.</p>
-<p><span id="p9-3-52"><strong>9.3.52.</strong></span> <span class="math inline">\(y=\dfrac a2\left(e^{\frac xa}+e^{-\frac xa}\right)\)</span> гинжин шугам, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=a\)</span> шулуун.</p>
-<p><span id="p9-3-53"><strong>9.3.53.</strong></span> <span class="math inline">\(y=\sin x\)</span>, <span class="math inline">\(y=\dfrac{2x}\pi\)</span>.</p>
-<p><span id="p9-3-54"><strong>9.3.54.</strong></span> <span class="math inline">\(x^2+y^2=13\)</span>, <span class="math inline">\(xy=6\)</span>.</p>
-<p><span id="p9-3-55"><strong>9.3.55.</strong></span> <span class="math inline">\(y=\cos x\)</span>, <span class="math inline">\(y=x+1\)</span>, <span class="math inline">\(y=0\)</span>.</p>
-<p><span id="p9-3-56"><strong>9.3.56.</strong></span> <span class="math inline">\(y^2=x(x-1)^2\)</span> муруйн гогцоо.</p>
-<p><span id="p9-3-57"><strong>9.3.57.</strong></span> <span class="math inline">\(x^2+y^4=y^2\)</span> битүү шугам.</p>
-<p><span id="p9-3-58"><strong>9.3.58.</strong></span> <span class="math inline">\(x^2+y^2=9\)</span>, <span class="math inline">\(x^2-4y^2=4\)</span>.</p>
-<p><span id="p9-3-59"><strong>9.3.59.</strong></span> <span class="math inline">\(y=\arcsin x\)</span>, <span class="math inline">\(y=\arccos x\)</span>, <span class="math inline">\(y=0\)</span>.</p>
-<p><span id="p9-3-60"><strong>9.3.60.</strong></span> <span class="math inline">\(y=36x(x-1)^2\)</span>, <span class="math inline">\(y=0\)</span>.</p>
-<p><span id="p9-3-61"><strong>9.3.61.</strong></span> <span class="math inline">\(\begin{cases}x=t^2+1,\\ y=t^3-3t\end{cases}\)</span> муруйн гогцоо.</p>
-<p><span id="p9-3-62"><strong>9.3.62.</strong></span> <span class="math inline">\(\begin{cases}x=4(t-\sin t),\\ y=4(1-\cos t),\end{cases}\)</span> <span class="math inline">\(y=4\)</span> шулуун (<span class="math inline">\(y\ge4\)</span>, <span class="math inline">\(0&lt;x&lt;8\pi\)</span>).</p>
-<p><span id="p9-3-63"><strong>9.3.63.</strong></span> <span class="math inline">\(\begin{cases}x=6\cos t,\\ y=4\sin t,\end{cases}\)</span> <span class="math inline">\(y=2\sqrt3\)</span> (<span class="math inline">\(y\ge2\sqrt3\)</span>).</p>
-<p><span id="p9-3-64"><strong>9.3.64.</strong></span> <span class="math inline">\(r=2\sin5\varphi\)</span>.</p>
-<p><span id="p9-3-65"><strong>9.3.65.</strong></span> <span class="math inline">\(r=\dfrac a\varphi\)</span>, <span class="math inline">\(\varphi\in\left[\dfrac\pi4;2\pi\right]\)</span>.</p>
-<p><span id="p9-3-66"><strong>9.3.66.</strong></span> <span class="math inline">\(r=\cos^3\varphi\)</span>.</p>
-<p><span id="p9-3-67"><strong>9.3.67.</strong></span> <span class="math inline">\(r=4(1-\cos\varphi)\)</span>, <span class="math inline">\(r=4\cos\varphi\)</span> (ерөнхий муж).</p>
-<p><span id="p9-3-68"><strong>9.3.68.</strong></span> <span class="math inline">\(r=a(\cos\varphi+\sin\varphi)\)</span>, <span class="math inline">\(a&gt;0\)</span>.</p>
+<p><span id="p9-3-34"><strong>9.3.34.</strong></span> <span class="math inline">\(y=2-|x|\)</span>, <span class="math inline">\(y=x^2\)</span>. <a href="./ans-9.html#h9-3-34" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-35"><strong>9.3.35.</strong></span> <span class="math inline">\(y=\dfrac1{\sqrt{x+1}}\)</span>, <span class="math inline">\(x=-\dfrac34\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=1\)</span>. <a href="./ans-9.html#h9-3-35" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-36"><strong>9.3.36.</strong></span> <span class="math inline">\(y=\sin|x|\)</span>, <span class="math inline">\(y=|x|-\pi\)</span>. <a href="./ans-9.html#h9-3-36" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-37"><strong>9.3.37.</strong></span> <span class="math inline">\(x^2+y^2=16\)</span>, <span class="math inline">\(y=2\)</span>, <span class="math inline">\(y=2\sqrt2\)</span>. <a href="./ans-9.html#h9-3-37" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-38"><strong>9.3.38.</strong></span> <span class="math inline">\(y=x^2+8x-12\)</span>, <span class="math inline">\(y=18x-x^2\)</span>. <a href="./ans-9.html#h9-3-38" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-39"><strong>9.3.39.</strong></span> <span class="math inline">\(\begin{cases}x=a(t-\sin t),\\ y=a(1-\cos t)\end{cases}\)</span> циклоидын нэг нум ба <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-39" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-40"><strong>9.3.40.</strong></span> <span class="math inline">\(\begin{cases}x=2\cos t,\\ y=6\sin t,\end{cases}\)</span> <span class="math inline">\(y=3\)</span> (<span class="math inline">\(y\ge3\)</span>). <a href="./ans-9.html#h9-3-40" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-41"><strong>9.3.41.</strong></span> <span class="math inline">\(\begin{cases}x=\frac13\cos t,\\ y=2\sin t.\end{cases}\)</span> <a href="./ans-9.html#h9-3-41" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-42"><strong>9.3.42.</strong></span> <span class="math inline">\(\begin{cases}x=3{,}5\cos t,\\ y=3{,}5\sin t.\end{cases}\)</span> <a href="./ans-9.html#h9-3-42" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-43"><strong>9.3.43.</strong></span> <span class="math inline">\(r=1\)</span>, <span class="math inline">\(r=3\)</span>, <span class="math inline">\(\varphi=\dfrac\pi4\)</span>, <span class="math inline">\(\varphi=\dfrac\pi3\)</span>. <a href="./ans-9.html#h9-3-43" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-44"><strong>9.3.44.</strong></span> <span class="math inline">\(r=2\sin\varphi\)</span>, <span class="math inline">\(r=2\sqrt3\cos\varphi\)</span>. <a href="./ans-9.html#h9-3-44" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-45"><strong>9.3.45.</strong></span> <span class="math inline">\(r^2=a^2\cos2\varphi\)</span> Бернуллийн лемнискат. <a href="./ans-9.html#h9-3-45" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-46"><strong>9.3.46.</strong></span> <span class="math inline">\(y=\cos^2x\)</span>, <span class="math inline">\(y=\sin^2x\)</span>, <span class="math inline">\(-\dfrac\pi4\le x\le\dfrac\pi4\)</span>. <a href="./ans-9.html#h9-3-46" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-47"><strong>9.3.47.</strong></span> <span class="math inline">\(y=\ln(x+2)\)</span>, <span class="math inline">\(y=2\ln x\)</span>, <span class="math inline">\(y=0\)</span>. <a href="./ans-9.html#h9-3-47" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-48"><strong>9.3.48.</strong></span> <span class="math inline">\(y=x^2-4x+5\)</span> парабол, түүний <span class="math inline">\(A(3;2)\)</span> цэгт татсан шүргэгч, <span class="math inline">\(x=1\)</span> шулуун. <a href="./ans-9.html#h9-3-48" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-49"><strong>9.3.49.</strong></span> <span class="math inline">\(y^2=x\)</span> парабол, түүний 16 абсцисстэй цэгүүдэд татсан шүргэгчид. <a href="./ans-9.html#h9-3-49" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-50"><strong>9.3.50.</strong></span> <span class="math inline">\(y=\dfrac1{1+x^2}\)</span>, <span class="math inline">\(y=0\)</span>. <a href="./ans-9.html#h9-3-50" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-51"><strong>9.3.51.</strong></span> <span class="math inline">\(y=\dfrac8{x^2+4}\)</span>, <span class="math inline">\(y=\dfrac{x^2}4\)</span>. <a href="./ans-9.html#h9-3-51" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-52"><strong>9.3.52.</strong></span> <span class="math inline">\(y=\dfrac a2\left(e^{\frac xa}+e^{-\frac xa}\right)\)</span> гинжин шугам, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=a\)</span> шулуун. <a href="./ans-9.html#h9-3-52" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-53"><strong>9.3.53.</strong></span> <span class="math inline">\(y=\sin x\)</span>, <span class="math inline">\(y=\dfrac{2x}\pi\)</span>. <a href="./ans-9.html#h9-3-53" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-54"><strong>9.3.54.</strong></span> <span class="math inline">\(x^2+y^2=13\)</span>, <span class="math inline">\(xy=6\)</span>. <a href="./ans-9.html#h9-3-54" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-55"><strong>9.3.55.</strong></span> <span class="math inline">\(y=\cos x\)</span>, <span class="math inline">\(y=x+1\)</span>, <span class="math inline">\(y=0\)</span>. <a href="./ans-9.html#h9-3-55" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-56"><strong>9.3.56.</strong></span> <span class="math inline">\(y^2=x(x-1)^2\)</span> муруйн гогцоо. <a href="./ans-9.html#h9-3-56" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-57"><strong>9.3.57.</strong></span> <span class="math inline">\(x^2+y^4=y^2\)</span> битүү шугам. <a href="./ans-9.html#h9-3-57" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-58"><strong>9.3.58.</strong></span> <span class="math inline">\(x^2+y^2=9\)</span>, <span class="math inline">\(x^2-4y^2=4\)</span>. <a href="./ans-9.html#h9-3-58" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-59"><strong>9.3.59.</strong></span> <span class="math inline">\(y=\arcsin x\)</span>, <span class="math inline">\(y=\arccos x\)</span>, <span class="math inline">\(y=0\)</span>. <a href="./ans-9.html#h9-3-59" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-60"><strong>9.3.60.</strong></span> <span class="math inline">\(y=36x(x-1)^2\)</span>, <span class="math inline">\(y=0\)</span>. <a href="./ans-9.html#h9-3-60" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-61"><strong>9.3.61.</strong></span> <span class="math inline">\(\begin{cases}x=t^2+1,\\ y=t^3-3t\end{cases}\)</span> муруйн гогцоо. <a href="./ans-9.html#h9-3-61" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-62"><strong>9.3.62.</strong></span> <span class="math inline">\(\begin{cases}x=4(t-\sin t),\\ y=4(1-\cos t),\end{cases}\)</span> <span class="math inline">\(y=4\)</span> шулуун (<span class="math inline">\(y\ge4\)</span>, <span class="math inline">\(0&lt;x&lt;8\pi\)</span>). <a href="./ans-9.html#h9-3-62" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-63"><strong>9.3.63.</strong></span> <span class="math inline">\(\begin{cases}x=6\cos t,\\ y=4\sin t,\end{cases}\)</span> <span class="math inline">\(y=2\sqrt3\)</span> (<span class="math inline">\(y\ge2\sqrt3\)</span>). <a href="./ans-9.html#h9-3-63" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-64"><strong>9.3.64.</strong></span> <span class="math inline">\(r=2\sin5\varphi\)</span>. <a href="./ans-9.html#h9-3-64" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-65"><strong>9.3.65.</strong></span> <span class="math inline">\(r=\dfrac a\varphi\)</span>, <span class="math inline">\(\varphi\in\left[\dfrac\pi4;2\pi\right]\)</span>. <a href="./ans-9.html#h9-3-65" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-66"><strong>9.3.66.</strong></span> <span class="math inline">\(r=\cos^3\varphi\)</span>. <a href="./ans-9.html#h9-3-66" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-67"><strong>9.3.67.</strong></span> <span class="math inline">\(r=4(1-\cos\varphi)\)</span>, <span class="math inline">\(r=4\cos\varphi\)</span> (ерөнхий муж). <a href="./ans-9.html#h9-3-67" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-68"><strong>9.3.68.</strong></span> <span class="math inline">\(r=a(\cos\varphi+\sin\varphi)\)</span>, <span class="math inline">\(a&gt;0\)</span>. <a href="./ans-9.html#h9-3-68" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1514,30 +1519,31 @@ S=4\cdot8-\int_0^4\sqrt{x^3}\,dx=32-\frac25x^{\frac52}\Big|_0^4=32-\frac{64}5=\f
 <p><a href="./ans-9.html#ans-9-3">Хариу →</a></p>
 </div>
 <p><em>Дараах шугамуудаар зааглагдсан дүрсийн талбайг бод:</em></p>
-<p><span id="p9-3-69"><strong>9.3.69.</strong></span> <span class="math inline">\(y=\sin x\)</span>, <span class="math inline">\(y=\dfrac3\pi x\)</span>, <span class="math inline">\(y=0\)</span> (<span class="math inline">\(x\ge0\)</span>).</p>
-<p><span id="p9-3-70"><strong>9.3.70.</strong></span> <span class="math inline">\(y=1+\cos\pi x\)</span>, <span class="math inline">\(y=2x^2-2\)</span> (огтлолцлын цэгүүдийн абсцисс бүхэл тоо).</p>
-<p><span id="p9-3-71"><strong>9.3.71.</strong></span> <span class="math inline">\(x^3+y^3-3axy=0\)</span> Декартын навчны гогцоо (туйлын координатад шилж).</p>
-<p><span id="p9-3-72"><strong>9.3.72.</strong></span> <span class="math inline">\(3x^2+y^2=3\)</span>, <span class="math inline">\(x^2+3y^2=3\)</span> (ерөнхий хэсэг).</p>
-<p><span id="p9-3-73"><strong>9.3.73.</strong></span> <span class="math inline">\(y=x^2e^{-x^2}\)</span>, түүний асимптот.</p>
-<p><span id="p9-3-74"><strong>9.3.74.</strong></span> <span class="math inline">\(\begin{cases}x=t-\sin t,\\ y=1-\cos t\end{cases}\)</span> (<span class="math inline">\(t\ge0\)</span>) циклоидын эхний хоёр нум, <span class="math inline">\(y=2\)</span> шулуун.</p>
-<p><span id="p9-3-75"><strong>9.3.75.</strong></span> <span class="math inline">\(\begin{cases}x=a\sin2t,\\ y=b\sin t\end{cases}\)</span> (<span class="math inline">\(a&gt;0\)</span>, <span class="math inline">\(b&gt;0\)</span>).</p>
-<p><span id="p9-3-76"><strong>9.3.76.</strong></span> <span class="math inline">\(x=a\cos t\)</span>, <span class="math inline">\(y=b\sin t\cos^2t\)</span> (<span class="math inline">\(a&gt;0\)</span>, <span class="math inline">\(b&gt;0\)</span>).</p>
-<p><span id="p9-3-77"><strong>9.3.77.</strong></span> <span class="math inline">\(r=a(1+\sin^2\varphi)\)</span>, <span class="math inline">\(r=a\)</span>.</p>
-<p><span id="p9-3-78"><strong>9.3.78.</strong></span> <span class="math inline">\(r=2\cos3\varphi\)</span>, <span class="math inline">\(r=1\)</span> (<span class="math inline">\(r\ge1\)</span>).</p>
-<p><span id="p9-3-79"><strong>9.3.79.</strong></span> Интегралын геометр утгыг ашиглан бод: <strong>а)</strong> <span class="math inline">\(\displaystyle \int_0^1\sqrt{1-x^2}\,dx\)</span>; <strong>б)</strong> <span class="math inline">\(\displaystyle \int_{-\pi}^\pi x^2\sin x\,dx\)</span>; <strong>в)</strong> <span class="math inline">\(\displaystyle \int_0^6|x-2|\,dx\)</span>.</p>
+<p><span id="p9-3-69"><strong>9.3.69.</strong></span> <span class="math inline">\(y=\sin x\)</span>, <span class="math inline">\(y=\dfrac3\pi x\)</span>, <span class="math inline">\(y=0\)</span> (<span class="math inline">\(x\ge0\)</span>). <a href="./ans-9.html#h9-3-69" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-70"><strong>9.3.70.</strong></span> <span class="math inline">\(y=1+\cos\pi x\)</span>, <span class="math inline">\(y=2x^2-2\)</span> (огтлолцлын цэгүүдийн абсцисс бүхэл тоо). <a href="./ans-9.html#h9-3-70" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-71"><strong>9.3.71.</strong></span> <span class="math inline">\(x^3+y^3-3axy=0\)</span> Декартын навчны гогцоо (туйлын координатад шилж). <a href="./ans-9.html#h9-3-71" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-72"><strong>9.3.72.</strong></span> <span class="math inline">\(3x^2+y^2=3\)</span>, <span class="math inline">\(x^2+3y^2=3\)</span> (ерөнхий хэсэг). <a href="./ans-9.html#h9-3-72" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-73"><strong>9.3.73.</strong></span> <span class="math inline">\(y=x^2e^{-x^2}\)</span>, түүний асимптот. <a href="./ans-9.html#h9-3-73" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-74"><strong>9.3.74.</strong></span> <span class="math inline">\(\begin{cases}x=t-\sin t,\\ y=1-\cos t\end{cases}\)</span> (<span class="math inline">\(t\ge0\)</span>) циклоидын эхний хоёр нум, <span class="math inline">\(y=2\)</span> шулуун. <a href="./ans-9.html#h9-3-74" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-75"><strong>9.3.75.</strong></span> <span class="math inline">\(\begin{cases}x=a\sin2t,\\ y=b\sin t\end{cases}\)</span> (<span class="math inline">\(a&gt;0\)</span>, <span class="math inline">\(b&gt;0\)</span>). <a href="./ans-9.html#h9-3-75" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-76"><strong>9.3.76.</strong></span> <span class="math inline">\(x=a\cos t\)</span>, <span class="math inline">\(y=b\sin t\cos^2t\)</span> (<span class="math inline">\(a&gt;0\)</span>, <span class="math inline">\(b&gt;0\)</span>). <a href="./ans-9.html#h9-3-76" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-77"><strong>9.3.77.</strong></span> <span class="math inline">\(r=a(1+\sin^2\varphi)\)</span>, <span class="math inline">\(r=a\)</span>. <a href="./ans-9.html#h9-3-77" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-78"><strong>9.3.78.</strong></span> <span class="math inline">\(r=2\cos3\varphi\)</span>, <span class="math inline">\(r=1\)</span> (<span class="math inline">\(r\ge1\)</span>). <a href="./ans-9.html#h9-3-78" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-79"><strong>9.3.79.</strong></span> Интегралын геометр утгыг ашиглан бод: <strong>а)</strong> <span class="math inline">\(\displaystyle \int_0^1\sqrt{1-x^2}\,dx\)</span>; <strong>б)</strong> <span class="math inline">\(\displaystyle \int_{-\pi}^\pi x^2\sin x\,dx\)</span>; <strong>в)</strong> <span class="math inline">\(\displaystyle \int_0^6|x-2|\,dx\)</span>. <a href="./ans-9.html#h9-3-79" class="ans-btn">Хариу</a></p>
 <p><span id="p9-3-80"><strong>9.3.80.</strong></span> 97-р зурагт заасан өгөгдлөөр зурааслагдсан дүрсийн талбайг ол.</p>
 <div class="book-figure">
 <p><img src="images/9-3-97.png" class="img-fluid"></p>
 <p>Зураг 97</p>
 </div>
-<p><span id="p9-3-81"><strong>9.3.81.</strong></span> <span class="math inline">\(a\)</span>-ийн ямар утгад <span class="math inline">\(x=a\)</span> шулуун <span class="math inline">\(y=|x|\)</span>, <span class="math inline">\(x=1\)</span>, <span class="math inline">\(x=\sqrt3\)</span> шугамаар зааглагдсан дүрсийн талбайг таллан хуваах вэ?</p>
+<p><a href="./ans-9.html#h9-3-80" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-81"><strong>9.3.81.</strong></span> <span class="math inline">\(a\)</span>-ийн ямар утгад <span class="math inline">\(x=a\)</span> шулуун <span class="math inline">\(y=|x|\)</span>, <span class="math inline">\(x=1\)</span>, <span class="math inline">\(x=\sqrt3\)</span> шугамаар зааглагдсан дүрсийн талбайг таллан хуваах вэ? <a href="./ans-9.html#h9-3-81" class="ans-btn">Хариу</a></p>
 <p><span id="p9-3-82"><strong>9.3.82.</strong></span> Зурааслагдсан дүрсүүдийн (зураг 98) талбайг муруй шугаман трапецуудын талбайн нийлбэр эсвэл ялгавар болгон бич.</p>
 <div class="book-figure">
 <p><img src="images/9-3-98.png" class="img-fluid"></p>
 <p>Зураг 98</p>
 </div>
-<p><span id="p9-3-83"><strong>9.3.83.</strong></span> <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span>-ийн ямар утгад <span class="math inline">\(\displaystyle S=\int_{-1}^1(Ax^2+Bx+C)\,dx\)</span> талбай тэгтэй тэнцүү байх вэ? <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span>-ийн ийм утга хэчнээн байх вэ?</p>
-<p><span id="p9-3-84"><strong>9.3.84.</strong></span> <span class="math inline">\(\displaystyle \int_0^1(\sqrt[4]x-\sqrt x)\,dx\)</span> ба <span class="math inline">\(\displaystyle \int_0^1(x^2-x^4)\,dx\)</span> талбайн аль нь их болохыг бодохгүйгээр жиш.</p>
+<p><span id="p9-3-83"><strong>9.3.83.</strong></span> <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span>-ийн ямар утгад <span class="math inline">\(\displaystyle S=\int_{-1}^1(Ax^2+Bx+C)\,dx\)</span> талбай тэгтэй тэнцүү байх вэ? <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span>-ийн ийм утга хэчнээн байх вэ? <a href="./ans-9.html#h9-3-83" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-84"><strong>9.3.84.</strong></span> <span class="math inline">\(\displaystyle \int_0^1(\sqrt[4]x-\sqrt x)\,dx\)</span> ба <span class="math inline">\(\displaystyle \int_0^1(x^2-x^4)\,dx\)</span> талбайн аль нь их болохыг бодохгүйгээр жиш. <a href="./ans-9.html#h9-3-84" class="ans-btn">Хариу</a></p>
 </section>
 <section id="муруйн-нумын-уртыг-бодох" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="муруйн-нумын-уртыг-бодох">Муруйн нумын уртыг бодох</h2>
@@ -1579,12 +1585,12 @@ l=\int_{\frac\pi3}^{\frac23\pi}\frac{dx}{\sin x}=\ln\left|\operatorname{tg}\frac
 \]</span></p>
 </div>
 <p><em>Дараах муруйн нумын уртыг ол:</em></p>
-<p><span id="p9-3-86"><strong>9.3.86.</strong></span> <span class="math inline">\(y=-x^2+2x\)</span>, оройгоос <span class="math inline">\(x=2\)</span> абсцисстэй цэг хүртэл.</p>
-<p><span id="p9-3-87"><strong>9.3.87.</strong></span> <span class="math inline">\(y^2=\dfrac{x^3}6\)</span>, <span class="math inline">\(x=6\)</span> абсцисстэй цэг хүртэл.</p>
-<p><span id="p9-3-88"><strong>9.3.88.</strong></span> <span class="math inline">\(y=\ln x\)</span>, <span class="math inline">\(x=\sqrt8\)</span>-аас <span class="math inline">\(x=\sqrt{15}\)</span> хүртэл.</p>
-<p><span id="p9-3-89"><strong>9.3.89.</strong></span> <span class="math inline">\(y=\dfrac12x^2-4x+\dfrac{15}2\)</span>, <span class="math inline">\(Ox\)</span> тэнхлэгээр тасалсан хэсэг.</p>
-<p><span id="p9-3-90"><strong>9.3.90.</strong></span> <span class="math inline">\(\dfrac32x=y^{\frac32}\)</span>, <span class="math inline">\(O(0;0)\)</span> цэгээс <span class="math inline">\(A(2\sqrt3;3)\)</span> цэг хүртэл.</p>
-<p><span id="p9-3-91"><strong>9.3.91.</strong></span> <span class="math inline">\(y=\dfrac a2\left(e^{\frac xa}+e^{-\frac xa}\right)\)</span>, 0 ба <span class="math inline">\(a\)</span> абсцисстэй цэгүүдийн хооронд.</p>
+<p><span id="p9-3-86"><strong>9.3.86.</strong></span> <span class="math inline">\(y=-x^2+2x\)</span>, оройгоос <span class="math inline">\(x=2\)</span> абсцисстэй цэг хүртэл. <a href="./ans-9.html#h9-3-86" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-87"><strong>9.3.87.</strong></span> <span class="math inline">\(y^2=\dfrac{x^3}6\)</span>, <span class="math inline">\(x=6\)</span> абсцисстэй цэг хүртэл. <a href="./ans-9.html#h9-3-87" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-88"><strong>9.3.88.</strong></span> <span class="math inline">\(y=\ln x\)</span>, <span class="math inline">\(x=\sqrt8\)</span>-аас <span class="math inline">\(x=\sqrt{15}\)</span> хүртэл. <a href="./ans-9.html#h9-3-88" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-89"><strong>9.3.89.</strong></span> <span class="math inline">\(y=\dfrac12x^2-4x+\dfrac{15}2\)</span>, <span class="math inline">\(Ox\)</span> тэнхлэгээр тасалсан хэсэг. <a href="./ans-9.html#h9-3-89" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-90"><strong>9.3.90.</strong></span> <span class="math inline">\(\dfrac32x=y^{\frac32}\)</span>, <span class="math inline">\(O(0;0)\)</span> цэгээс <span class="math inline">\(A(2\sqrt3;3)\)</span> цэг хүртэл. <a href="./ans-9.html#h9-3-90" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-91"><strong>9.3.91.</strong></span> <span class="math inline">\(y=\dfrac a2\left(e^{\frac xa}+e^{-\frac xa}\right)\)</span>, 0 ба <span class="math inline">\(a\)</span> абсцисстэй цэгүүдийн хооронд. <a href="./ans-9.html#h9-3-91" class="ans-btn">Хариу</a></p>
 <div id="p9-3-92" class="book-example">
 <p><strong>9.3.92.</strong> <span class="math inline">\(\begin{cases}x=a\cos^3t,\\ y=a\sin^3t\end{cases}\)</span> астроидын уртыг ол (зураг 94).</p>
 <p><strong>Бодолт.</strong> Эхлээд <span class="math inline">\(l/4\)</span>, өөрөөр хэлбэл муруйн нэгдүгээр мөчид орших нумын уртыг олъё. <a href="#e9-3-10">(3.10)</a> томьёог ашиглавал <span class="math display">\[
@@ -1594,14 +1600,14 @@ l=\int_{\frac\pi3}^{\frac23\pi}\frac{dx}{\sin x}=\ln\left|\operatorname{tg}\frac
 <p>Астроидын тэгш өнцөгт координат дахь тэгшитгэл <span class="math inline">\(x^{\frac23}+y^{\frac23}=a^{\frac23}\)</span> хэлбэртэй болохыг тэмдэглэе. Уртыг нь олохдоо <a href="#e9-3-8">(3.8)</a> томьёог ашиглаж ч болох байв.</p>
 </div>
 <p><em>Дараах муруйн нумын уртыг ол:</em></p>
-<p><span id="p9-3-93"><strong>9.3.93.</strong></span> <span class="math inline">\(y^2=16x\)</span>, <span class="math inline">\(x=4\)</span> шулуунаар тасалсан хэсэг.</p>
-<p><span id="p9-3-94"><strong>9.3.94.</strong></span> <span class="math inline">\(y^2=9-x\)</span>, <span class="math inline">\(y=-3\)</span>, <span class="math inline">\(y=0\)</span>.</p>
-<p><span id="p9-3-95"><strong>9.3.95.</strong></span> <span class="math inline">\(5y^3=x^2\)</span>, <span class="math inline">\(x^2+y^2=6\)</span> тойргийн дотор орших хэсэг.</p>
-<p><span id="p9-3-96"><strong>9.3.96.</strong></span> <span class="math inline">\(\begin{cases}x=t-\sin t,\\ y=1-\cos t\end{cases}\)</span> (нэг нум).</p>
-<p><span id="p9-3-97"><strong>9.3.97.</strong></span> <span class="math inline">\(\begin{cases}x=a\cos t,\\ y=a\sin t.\end{cases}\)</span></p>
-<p><span id="p9-3-98"><strong>9.3.98.</strong></span> <span class="math inline">\(\begin{cases}x=3t^2,\\ y=3t-t^3\end{cases}\)</span> (гогцоо).</p>
-<p><span id="p9-3-99"><strong>9.3.99.</strong></span> <span class="math inline">\(\begin{cases}x=\cos^3t,\\ y=\sin^3t,\end{cases}\)</span> <span class="math inline">\(t=0\)</span>-ээс <span class="math inline">\(t=\dfrac\pi2\)</span> хүртэл.</p>
-<p><span id="p9-3-100"><strong>9.3.100.</strong></span> <span class="math inline">\(\begin{cases}x=e^t\cos t,\\ y=e^t\sin t,\end{cases}\)</span> <span class="math inline">\(t=0\)</span>-ээс <span class="math inline">\(t=1\)</span> хүртэл.</p>
+<p><span id="p9-3-93"><strong>9.3.93.</strong></span> <span class="math inline">\(y^2=16x\)</span>, <span class="math inline">\(x=4\)</span> шулуунаар тасалсан хэсэг. <a href="./ans-9.html#h9-3-93" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-94"><strong>9.3.94.</strong></span> <span class="math inline">\(y^2=9-x\)</span>, <span class="math inline">\(y=-3\)</span>, <span class="math inline">\(y=0\)</span>. <a href="./ans-9.html#h9-3-94" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-95"><strong>9.3.95.</strong></span> <span class="math inline">\(5y^3=x^2\)</span>, <span class="math inline">\(x^2+y^2=6\)</span> тойргийн дотор орших хэсэг. <a href="./ans-9.html#h9-3-95" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-96"><strong>9.3.96.</strong></span> <span class="math inline">\(\begin{cases}x=t-\sin t,\\ y=1-\cos t\end{cases}\)</span> (нэг нум). <a href="./ans-9.html#h9-3-96" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-97"><strong>9.3.97.</strong></span> <span class="math inline">\(\begin{cases}x=a\cos t,\\ y=a\sin t.\end{cases}\)</span> <a href="./ans-9.html#h9-3-97" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-98"><strong>9.3.98.</strong></span> <span class="math inline">\(\begin{cases}x=3t^2,\\ y=3t-t^3\end{cases}\)</span> (гогцоо). <a href="./ans-9.html#h9-3-98" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-99"><strong>9.3.99.</strong></span> <span class="math inline">\(\begin{cases}x=\cos^3t,\\ y=\sin^3t,\end{cases}\)</span> <span class="math inline">\(t=0\)</span>-ээс <span class="math inline">\(t=\dfrac\pi2\)</span> хүртэл. <a href="./ans-9.html#h9-3-99" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-100"><strong>9.3.100.</strong></span> <span class="math inline">\(\begin{cases}x=e^t\cos t,\\ y=e^t\sin t,\end{cases}\)</span> <span class="math inline">\(t=0\)</span>-ээс <span class="math inline">\(t=1\)</span> хүртэл. <a href="./ans-9.html#h9-3-100" class="ans-btn">Хариу</a></p>
 <div id="p9-3-101" class="book-example">
 <p><strong>9.3.101.</strong> <span class="math inline">\(r=a(1+\cos\varphi)\)</span> кардиоидын уртыг ол (зураг 100).</p>
 <div class="book-figure">
@@ -1613,12 +1619,12 @@ l=\int_{\frac\pi3}^{\frac23\pi}\frac{dx}{\sin x}=\ln\left|\operatorname{tg}\frac
 \]</span> иймд <span class="math inline">\(l=8a\)</span>.</p>
 </div>
 <p><em>Дараах муруйн нумын уртыг ол:</em></p>
-<p><span id="p9-3-102"><strong>9.3.102.</strong></span> <span class="math inline">\(r=\sqrt2\sin\varphi\)</span>.</p>
-<p><span id="p9-3-103"><strong>9.3.103.</strong></span> <span class="math inline">\(r=3{,}5(1-\cos\varphi)\)</span>.</p>
-<p><span id="p9-3-104"><strong>9.3.104.</strong></span> <span class="math inline">\(r=\dfrac1\varphi\)</span>, <span class="math inline">\(\varphi=\dfrac34\)</span>-өөс <span class="math inline">\(\varphi=\dfrac43\)</span> хүртэл.</p>
-<p><span id="p9-3-105"><strong>9.3.105.</strong></span> <span class="math inline">\(r=5\varphi\)</span>, <span class="math inline">\(r=10\pi\)</span> тойргийн дотор орших хэсэг.</p>
-<p><span id="p9-3-106"><strong>9.3.106.</strong></span> <span class="math inline">\(r=6(1+\sin\varphi)\)</span>, <span class="math inline">\(\varphi\in\left[-\dfrac\pi2;0\right]\)</span>.</p>
-<p><span id="p9-3-107"><strong>9.3.107.</strong></span> <span class="math inline">\(r=\sqrt2e^\varphi\)</span>, <span class="math inline">\(0\le\varphi\le\dfrac\pi2\)</span>.</p>
+<p><span id="p9-3-102"><strong>9.3.102.</strong></span> <span class="math inline">\(r=\sqrt2\sin\varphi\)</span>. <a href="./ans-9.html#h9-3-102" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-103"><strong>9.3.103.</strong></span> <span class="math inline">\(r=3{,}5(1-\cos\varphi)\)</span>. <a href="./ans-9.html#h9-3-103" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-104"><strong>9.3.104.</strong></span> <span class="math inline">\(r=\dfrac1\varphi\)</span>, <span class="math inline">\(\varphi=\dfrac34\)</span>-өөс <span class="math inline">\(\varphi=\dfrac43\)</span> хүртэл. <a href="./ans-9.html#h9-3-104" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-105"><strong>9.3.105.</strong></span> <span class="math inline">\(r=5\varphi\)</span>, <span class="math inline">\(r=10\pi\)</span> тойргийн дотор орших хэсэг. <a href="./ans-9.html#h9-3-105" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-106"><strong>9.3.106.</strong></span> <span class="math inline">\(r=6(1+\sin\varphi)\)</span>, <span class="math inline">\(\varphi\in\left[-\dfrac\pi2;0\right]\)</span>. <a href="./ans-9.html#h9-3-106" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-107"><strong>9.3.107.</strong></span> <span class="math inline">\(r=\sqrt2e^\varphi\)</span>, <span class="math inline">\(0\le\varphi\le\dfrac\pi2\)</span>. <a href="./ans-9.html#h9-3-107" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого-1" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого-1">Нэмэлт бодлого</h2>
@@ -1626,47 +1632,47 @@ l=\int_{\frac\pi3}^{\frac23\pi}\frac{dx}{\sin x}=\ln\left|\operatorname{tg}\frac
 <p><a href="./ans-9.html#ans-9-3">Хариу →</a></p>
 </div>
 <p><em>Дараах муруйн нумын уртыг бод:</em></p>
-<p><span id="p9-3-108"><strong>9.3.108.</strong></span> <span class="math inline">\(\begin{cases}x=\frac16t^6,\\ y=2-\frac{t^4}4\end{cases}\)</span>, <span class="math inline">\(Ox\)</span> ба <span class="math inline">\(Oy\)</span> тэнхлэгтэй огтлолцох цэгүүдийн хооронд.</p>
-<p><span id="p9-3-109"><strong>9.3.109.</strong></span> <span class="math inline">\(\begin{cases}x=\cos t+t\sin t,\\ y=\sin t-t\cos t,\end{cases}\)</span> <span class="math inline">\(t=0\)</span>-ээс <span class="math inline">\(t=\pi/4\)</span> хүртэл.</p>
-<p><span id="p9-3-110"><strong>9.3.110.</strong></span> <span class="math inline">\(\begin{cases}x=4(t-\sin t),\\ y=4(1-\cos t),\end{cases}\)</span> <span class="math inline">\(\dfrac\pi2\le t\le\dfrac{2\pi}3\)</span>.</p>
-<p><span id="p9-3-111"><strong>9.3.111.</strong></span> <span class="math inline">\(y=\ln\dfrac e{\cos x}\)</span>, <span class="math inline">\(x=0\)</span>-ээс <span class="math inline">\(x=\dfrac\pi6\)</span> хүртэл.</p>
-<p><span id="p9-3-112"><strong>9.3.112.</strong></span> <span class="math inline">\(y=\sqrt{x-1}\)</span>, <span class="math inline">\(A(1;0)\)</span> цэгээс <span class="math inline">\(B(2;1)\)</span> цэг хүртэл.</p>
-<p><span id="p9-3-113"><strong>9.3.113.</strong></span> <span class="math inline">\(y=\ln(1-x^2)\)</span>, <span class="math inline">\(x=0\)</span>-ээс <span class="math inline">\(x=\dfrac34\)</span> хүртэл.</p>
-<p><span id="p9-3-114"><strong>9.3.114.</strong></span> <span class="math inline">\(2y-x^2+3=0\)</span>, <span class="math inline">\(Ox\)</span> тэнхлэгтэй огтлолцох цэгүүдийн хооронд.</p>
-<p><span id="p9-3-115"><strong>9.3.115.</strong></span> <span class="math inline">\(x^2=(y-1)^3\)</span>, <span class="math inline">\(y=2\)</span> шулуунаар тасалсан хэсэг.</p>
-<p><span id="p9-3-116"><strong>9.3.116.</strong></span> <span class="math inline">\(\begin{cases}x=t^2,\\ y=t-\frac13t^3\end{cases}\)</span> (гогцоо).</p>
-<p><span id="p9-3-117"><strong>9.3.117.</strong></span> <span class="math inline">\(\begin{cases}x=3\sin t+4\cos t,\\ y=4\sin t-3\cos t.\end{cases}\)</span></p>
-<p><span id="p9-3-118"><strong>9.3.118.</strong></span> <span class="math inline">\(\begin{cases}x=2\cos^3\frac t4,\\ y=2\sin^3\frac t4\end{cases}\)</span> (астроид).</p>
-<p><span id="p9-3-119"><strong>9.3.119.</strong></span> <span class="math inline">\(\begin{cases}x=2\cos t-\cos2t,\\ y=2\sin t-\sin2t,\end{cases}\)</span> <span class="math inline">\(0\le t\le\dfrac\pi2\)</span>.</p>
-<p><span id="p9-3-120"><strong>9.3.120.</strong></span> <span class="math inline">\(\begin{cases}x=3(t-\sin t),\\ y=3(1-\cos t),\end{cases}\)</span> <span class="math inline">\(\pi\le t\le2\pi\)</span>.</p>
-<p><span id="p9-3-121"><strong>9.3.121.</strong></span> <span class="math inline">\(r=2(1-\cos\varphi)\)</span>, <span class="math inline">\(-\pi\le\varphi\le-\dfrac\pi2\)</span>.</p>
-<p><span id="p9-3-122"><strong>9.3.122.</strong></span> <span class="math inline">\(r=5e^{\frac5{12}\varphi}\)</span>, <span class="math inline">\(-\dfrac\pi2\le\varphi\le\dfrac\pi2\)</span>.</p>
-<p><span id="p9-3-123"><strong>9.3.123.</strong></span> <span class="math inline">\(r=2\cos\varphi\)</span>, <span class="math inline">\(0\le\varphi\le\dfrac\pi{12}\)</span>.</p>
-<p><span id="p9-3-124"><strong>9.3.124.</strong></span> <span class="math inline">\(r=3\varphi\)</span>, <span class="math inline">\(0\le\varphi\le\dfrac34\)</span>.</p>
-<p><span id="p9-3-125"><strong>9.3.125.</strong></span> <span class="math inline">\(r=2e^\varphi\)</span>, <span class="math inline">\(r=2\)</span> радиустай дугуйн дотор орших хэсэг.</p>
+<p><span id="p9-3-108"><strong>9.3.108.</strong></span> <span class="math inline">\(\begin{cases}x=\frac16t^6,\\ y=2-\frac{t^4}4\end{cases}\)</span>, <span class="math inline">\(Ox\)</span> ба <span class="math inline">\(Oy\)</span> тэнхлэгтэй огтлолцох цэгүүдийн хооронд. <a href="./ans-9.html#h9-3-108" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-109"><strong>9.3.109.</strong></span> <span class="math inline">\(\begin{cases}x=\cos t+t\sin t,\\ y=\sin t-t\cos t,\end{cases}\)</span> <span class="math inline">\(t=0\)</span>-ээс <span class="math inline">\(t=\pi/4\)</span> хүртэл. <a href="./ans-9.html#h9-3-109" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-110"><strong>9.3.110.</strong></span> <span class="math inline">\(\begin{cases}x=4(t-\sin t),\\ y=4(1-\cos t),\end{cases}\)</span> <span class="math inline">\(\dfrac\pi2\le t\le\dfrac{2\pi}3\)</span>. <a href="./ans-9.html#h9-3-110" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-111"><strong>9.3.111.</strong></span> <span class="math inline">\(y=\ln\dfrac e{\cos x}\)</span>, <span class="math inline">\(x=0\)</span>-ээс <span class="math inline">\(x=\dfrac\pi6\)</span> хүртэл. <a href="./ans-9.html#h9-3-111" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-112"><strong>9.3.112.</strong></span> <span class="math inline">\(y=\sqrt{x-1}\)</span>, <span class="math inline">\(A(1;0)\)</span> цэгээс <span class="math inline">\(B(2;1)\)</span> цэг хүртэл. <a href="./ans-9.html#h9-3-112" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-113"><strong>9.3.113.</strong></span> <span class="math inline">\(y=\ln(1-x^2)\)</span>, <span class="math inline">\(x=0\)</span>-ээс <span class="math inline">\(x=\dfrac34\)</span> хүртэл. <a href="./ans-9.html#h9-3-113" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-114"><strong>9.3.114.</strong></span> <span class="math inline">\(2y-x^2+3=0\)</span>, <span class="math inline">\(Ox\)</span> тэнхлэгтэй огтлолцох цэгүүдийн хооронд. <a href="./ans-9.html#h9-3-114" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-115"><strong>9.3.115.</strong></span> <span class="math inline">\(x^2=(y-1)^3\)</span>, <span class="math inline">\(y=2\)</span> шулуунаар тасалсан хэсэг. <a href="./ans-9.html#h9-3-115" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-116"><strong>9.3.116.</strong></span> <span class="math inline">\(\begin{cases}x=t^2,\\ y=t-\frac13t^3\end{cases}\)</span> (гогцоо). <a href="./ans-9.html#h9-3-116" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-117"><strong>9.3.117.</strong></span> <span class="math inline">\(\begin{cases}x=3\sin t+4\cos t,\\ y=4\sin t-3\cos t.\end{cases}\)</span> <a href="./ans-9.html#h9-3-117" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-118"><strong>9.3.118.</strong></span> <span class="math inline">\(\begin{cases}x=2\cos^3\frac t4,\\ y=2\sin^3\frac t4\end{cases}\)</span> (астроид). <a href="./ans-9.html#h9-3-118" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-119"><strong>9.3.119.</strong></span> <span class="math inline">\(\begin{cases}x=2\cos t-\cos2t,\\ y=2\sin t-\sin2t,\end{cases}\)</span> <span class="math inline">\(0\le t\le\dfrac\pi2\)</span>. <a href="./ans-9.html#h9-3-119" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-120"><strong>9.3.120.</strong></span> <span class="math inline">\(\begin{cases}x=3(t-\sin t),\\ y=3(1-\cos t),\end{cases}\)</span> <span class="math inline">\(\pi\le t\le2\pi\)</span>. <a href="./ans-9.html#h9-3-120" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-121"><strong>9.3.121.</strong></span> <span class="math inline">\(r=2(1-\cos\varphi)\)</span>, <span class="math inline">\(-\pi\le\varphi\le-\dfrac\pi2\)</span>. <a href="./ans-9.html#h9-3-121" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-122"><strong>9.3.122.</strong></span> <span class="math inline">\(r=5e^{\frac5{12}\varphi}\)</span>, <span class="math inline">\(-\dfrac\pi2\le\varphi\le\dfrac\pi2\)</span>. <a href="./ans-9.html#h9-3-122" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-123"><strong>9.3.123.</strong></span> <span class="math inline">\(r=2\cos\varphi\)</span>, <span class="math inline">\(0\le\varphi\le\dfrac\pi{12}\)</span>. <a href="./ans-9.html#h9-3-123" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-124"><strong>9.3.124.</strong></span> <span class="math inline">\(r=3\varphi\)</span>, <span class="math inline">\(0\le\varphi\le\dfrac34\)</span>. <a href="./ans-9.html#h9-3-124" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-125"><strong>9.3.125.</strong></span> <span class="math inline">\(r=2e^\varphi\)</span>, <span class="math inline">\(r=2\)</span> радиустай дугуйн дотор орших хэсэг. <a href="./ans-9.html#h9-3-125" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хүндэвтэр-бодлого">Хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-9.html#ans-9-3">Хариу →</a></p>
 </div>
-<p><span id="p9-3-126"><strong>9.3.126.</strong></span> <span class="math inline">\(9y^2-x(x-3)^2=0\)</span> битүү муруйн уртыг ол.</p>
-<p><span id="p9-3-127"><strong>9.3.127.</strong></span> <span class="math inline">\(x^2+y^2=4x\)</span> ба <span class="math inline">\(x^2+y^2=2y\)</span> тойргуудын огтлолцлоор үүссэн дүрсийн периметрийг ол.</p>
-<p><span id="p9-3-128"><strong>9.3.128.</strong></span> <span class="math inline">\(y^2=x^3\)</span> ба <span class="math inline">\(x^2+y^2=12\)</span> муруйн хэсгүүдээс тогтсон битүү муруйн уртыг бод.</p>
-<p><span id="p9-3-129"><strong>9.3.129.</strong></span> <span class="math inline">\(y=\sqrt{x-x^2}+\arcsin\sqrt x+3\)</span>, <span class="math inline">\(\dfrac1{16}\le x\le1\)</span> муруйн уртыг бод.</p>
-<p><span id="p9-3-130"><strong>9.3.130.</strong></span> <span class="math inline">\(y=\ln\sin x\)</span>, <span class="math inline">\(y=\ln\cos x\)</span>, <span class="math inline">\(y=0\)</span> шугамуудаар зааглагдсан муруй шугаман гурвалжнуудын нэгийн периметрийг бод.</p>
-<p><span id="p9-3-131"><strong>9.3.131.</strong></span> <span class="math inline">\(\begin{cases}x=(t^2-2)\sin t+2t\cos t,\\ y=(2-t^2)\cos t+2t\sin t,\end{cases}\)</span> <span class="math inline">\(0\le t\le\dfrac\pi3\)</span> муруйн нумын уртыг бод.</p>
-<p><span id="p9-3-132"><strong>9.3.132.</strong></span> <span class="math inline">\(\begin{cases}x=t-\sin t,\\ y=1-\cos t\end{cases}\)</span> циклоидын эхний нумыг уртаар нь <span class="math inline">\(1:3\)</span> харьцаагаар хуваах <span class="math inline">\(M\)</span> цэгийг ол.</p>
-<p><span id="p9-3-133"><strong>9.3.133.</strong></span> <span class="math inline">\(\begin{cases}x=e^t(\cos t+\sin t),\\ y=e^t(\cos t-\sin t),\end{cases}\)</span> <span class="math inline">\(0\le t\le\dfrac\pi4\)</span> муруйн нумын уртыг бод.</p>
+<p><span id="p9-3-126"><strong>9.3.126.</strong></span> <span class="math inline">\(9y^2-x(x-3)^2=0\)</span> битүү муруйн уртыг ол. <a href="./ans-9.html#h9-3-126" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-127"><strong>9.3.127.</strong></span> <span class="math inline">\(x^2+y^2=4x\)</span> ба <span class="math inline">\(x^2+y^2=2y\)</span> тойргуудын огтлолцлоор үүссэн дүрсийн периметрийг ол. <a href="./ans-9.html#h9-3-127" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-128"><strong>9.3.128.</strong></span> <span class="math inline">\(y^2=x^3\)</span> ба <span class="math inline">\(x^2+y^2=12\)</span> муруйн хэсгүүдээс тогтсон битүү муруйн уртыг бод. <a href="./ans-9.html#h9-3-128" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-129"><strong>9.3.129.</strong></span> <span class="math inline">\(y=\sqrt{x-x^2}+\arcsin\sqrt x+3\)</span>, <span class="math inline">\(\dfrac1{16}\le x\le1\)</span> муруйн уртыг бод. <a href="./ans-9.html#h9-3-129" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-130"><strong>9.3.130.</strong></span> <span class="math inline">\(y=\ln\sin x\)</span>, <span class="math inline">\(y=\ln\cos x\)</span>, <span class="math inline">\(y=0\)</span> шугамуудаар зааглагдсан муруй шугаман гурвалжнуудын нэгийн периметрийг бод. <a href="./ans-9.html#h9-3-130" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-131"><strong>9.3.131.</strong></span> <span class="math inline">\(\begin{cases}x=(t^2-2)\sin t+2t\cos t,\\ y=(2-t^2)\cos t+2t\sin t,\end{cases}\)</span> <span class="math inline">\(0\le t\le\dfrac\pi3\)</span> муруйн нумын уртыг бод. <a href="./ans-9.html#h9-3-131" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-132"><strong>9.3.132.</strong></span> <span class="math inline">\(\begin{cases}x=t-\sin t,\\ y=1-\cos t\end{cases}\)</span> циклоидын эхний нумыг уртаар нь <span class="math inline">\(1:3\)</span> харьцаагаар хуваах <span class="math inline">\(M\)</span> цэгийг ол. <a href="./ans-9.html#h9-3-132" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-133"><strong>9.3.133.</strong></span> <span class="math inline">\(\begin{cases}x=e^t(\cos t+\sin t),\\ y=e^t(\cos t-\sin t),\end{cases}\)</span> <span class="math inline">\(0\le t\le\dfrac\pi4\)</span> муруйн нумын уртыг бод. <a href="./ans-9.html#h9-3-133" class="ans-btn">Хариу</a></p>
 <p><span id="p9-3-134"><strong>9.3.134.</strong></span> Координатын эхээс босоо шүргэгчтэй хамгийн ойр цэг хүртэлх <span class="math display">\[
 \begin{cases}x=\int_1^t\frac{\cos z}z\,dz,\\ y=\int_1^t\frac{\sin z}z\,dz\end{cases}
-\]</span> муруйн нумын уртыг бод.</p>
-<p><span id="p9-3-135"><strong>9.3.135.</strong></span> <span class="math inline">\(\begin{cases}x=\cos^5t,\\ y=\sin^5t,\end{cases}\)</span> <span class="math inline">\(0\le t\le\dfrac\pi2\)</span> муруйн нумын уртыг бод.</p>
-<p><span id="p9-3-136"><strong>9.3.136.</strong></span> <span class="math inline">\(r=a\sin^3\dfrac\varphi3\)</span> муруйн уртыг ол.</p>
-<p><span id="p9-3-137"><strong>9.3.137.</strong></span> <span class="math inline">\(r=2\varphi\)</span> Архимедийн спиралийн <span class="math inline">\(r=2\pi\)</span> тойргийн дотор орших нумын уртыг ол.</p>
-<p><span id="p9-3-138"><strong>9.3.138.</strong></span> <span class="math inline">\(r=\dfrac1{1+\cos\varphi}\)</span> муруйн <span class="math inline">\(\varphi=0\)</span>-ээс <span class="math inline">\(\varphi=\dfrac\pi2\)</span> хүртэлх нумын уртыг бод.</p>
-<p><span id="p9-3-139"><strong>9.3.139.</strong></span> <span class="math inline">\(r=3\cos^4\dfrac\varphi4\)</span> муруйн уртыг ол.</p>
-<p><span id="p9-3-140"><strong>9.3.140.</strong></span> <span class="math inline">\(r=ae^{b\varphi}\)</span> (<span class="math inline">\(a&gt;0\)</span>, <span class="math inline">\(b&gt;0\)</span>) муруйн <span class="math inline">\(r=a\)</span> тойргийн дотор орших нумын уртыг ол.</p>
+\]</span> муруйн нумын уртыг бод. <a href="./ans-9.html#h9-3-134" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-135"><strong>9.3.135.</strong></span> <span class="math inline">\(\begin{cases}x=\cos^5t,\\ y=\sin^5t,\end{cases}\)</span> <span class="math inline">\(0\le t\le\dfrac\pi2\)</span> муруйн нумын уртыг бод. <a href="./ans-9.html#h9-3-135" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-136"><strong>9.3.136.</strong></span> <span class="math inline">\(r=a\sin^3\dfrac\varphi3\)</span> муруйн уртыг ол. <a href="./ans-9.html#h9-3-136" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-137"><strong>9.3.137.</strong></span> <span class="math inline">\(r=2\varphi\)</span> Архимедийн спиралийн <span class="math inline">\(r=2\pi\)</span> тойргийн дотор орших нумын уртыг ол. <a href="./ans-9.html#h9-3-137" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-138"><strong>9.3.138.</strong></span> <span class="math inline">\(r=\dfrac1{1+\cos\varphi}\)</span> муруйн <span class="math inline">\(\varphi=0\)</span>-ээс <span class="math inline">\(\varphi=\dfrac\pi2\)</span> хүртэлх нумын уртыг бод. <a href="./ans-9.html#h9-3-138" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-139"><strong>9.3.139.</strong></span> <span class="math inline">\(r=3\cos^4\dfrac\varphi4\)</span> муруйн уртыг ол. <a href="./ans-9.html#h9-3-139" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-140"><strong>9.3.140.</strong></span> <span class="math inline">\(r=ae^{b\varphi}\)</span> (<span class="math inline">\(a&gt;0\)</span>, <span class="math inline">\(b&gt;0\)</span>) муруйн <span class="math inline">\(r=a\)</span> тойргийн дотор орших нумын уртыг ол. <a href="./ans-9.html#h9-3-140" class="ans-btn">Хариу</a></p>
 </section>
 <section id="биеийн-эзлэхүүнийг-бодох" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="биеийн-эзлэхүүнийг-бодох">Биеийн эзлэхүүнийг бодох</h2>
@@ -1727,28 +1733,28 @@ V=\int_0^1x\sqrt{1-x^2}\,dx=-\frac12\int_0^1(1-x^2)^{\frac12}\,d(1-x^2)=-\frac13
 \frac18V=\int_0^R(R^2-x^2)\,dx=\left(R^2x-\frac{x^3}3\right)\Big|_0^R=\frac23R^3,
 \]</span> өөрөөр хэлбэл <span class="math inline">\(V=\dfrac{16}3R^3\)</span>.</p>
 </div>
-<p><span id="p9-3-144"><strong>9.3.144.</strong></span> <span class="math inline">\(R\)</span> радиустай бөмбөлгийн эзлэхүүнийг ол.</p>
-<p><span id="p9-3-145"><strong>9.3.145.</strong></span> Суурийн радиус нь <span class="math inline">\(R\)</span>, өндөр нь <span class="math inline">\(H\)</span> конусын эзлэхүүнийг ол.</p>
-<p><span id="p9-3-146"><strong>9.3.146.</strong></span> <span class="math inline">\(z=x^2\)</span> параболлог цилиндр, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=6\)</span>, <span class="math inline">\(z=1\)</span> хавтгайгаар зааглагдсан биеийн эзлэхүүнийг ол.</p>
-<p><span id="p9-3-147"><strong>9.3.147.</strong></span> <span class="math inline">\(z=1-y^2\)</span> параболлог цилиндр, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=12\)</span> хавтгайгаар зааглагдсан биеийн эзлэхүүнийг ол.</p>
-<p><span id="p9-3-148"><strong>9.3.148.</strong></span> <span class="math inline">\(z=x^2+y^2\)</span> параболоид ба <span class="math inline">\(z=4\)</span> хавтгайгаар зааглагдсан биеийн эзлэхүүнийг ол.</p>
-<p><span id="p9-3-149"><strong>9.3.149.</strong></span> <span class="math inline">\(x^2+y^2+4z^2\le4\)</span> эллипсоидын эзлэхүүнийг ол.</p>
-<p><span id="p9-3-150"><strong>9.3.150.</strong></span> <span class="math inline">\(x^2+y^2+z^2=25\)</span> бөмбөлгөөс <span class="math inline">\(y=1\)</span> ба <span class="math inline">\(y=4\)</span> хавтгайгаар огтлон авсан бөмбөлгийн үеийн эзлэхүүнийг бод.</p>
-<p><span id="p9-3-151"><strong>9.3.151.</strong></span> <span class="math inline">\(x^2+\dfrac{y^2}4-z^2=1\)</span> нэг хөндийт гиперболоид ба <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=3\)</span> хавтгайгаар зааглагдсан биеийн эзлэхүүнийг ол.</p>
-<p><span id="p9-3-152"><strong>9.3.152.</strong></span> <span class="math inline">\(\dfrac{x^2}9+\dfrac{y^2}3=z\)</span> эллипслэг параболоид ба <span class="math inline">\(z=4\)</span> хавтгайгаар зааглагдсан биеийн эзлэхүүнийг ол.</p>
-<p><span id="p9-3-153"><strong>9.3.153.</strong></span> Параллель суурь нь <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span> (<span class="math inline">\(a&gt;b\)</span>) талтай квадратууд, өндөр нь <span class="math inline">\(h\)</span> обелискийн эзлэхүүнийг ол.</p>
-<p><span id="p9-3-154"><strong>9.3.154.</strong></span> <span class="math inline">\((y-3)^2=\dfrac{x^2}2+\dfrac{z^2}3\)</span> каноник гадаргуу ба <span class="math inline">\(y=1\)</span> хавтгайгаар зааглагдсан биеийн эзлэхүүнийг ол.</p>
-<p><span id="p9-3-155"><strong>9.3.155.</strong></span> <span class="math inline">\(\dfrac{y^2}8+\dfrac{z^2}{18}=x\)</span>, <span class="math inline">\(x=2\)</span> гадаргуугаар зааглагдсан биеийн эзлэхүүнийг ол.</p>
-<p><span id="p9-3-156"><strong>9.3.156.</strong></span> <span class="math inline">\(\dfrac{x^2}1+\dfrac{y^2}4=2z\)</span> (параболоид) ба <span class="math inline">\(\dfrac{x^2}1+\dfrac{y^2}4=z^2\)</span> (конус) гадаргуугаар зааглагдсан биеийн эзлэхүүнийг ол.</p>
-<p><span id="p9-3-157"><strong>9.3.157.</strong></span> Суурь нь <span class="math inline">\(4x^2+25y^2=400\)</span> эллипс байх цилиндрийг эллипсийн бага тэнхлэгийг дайрсан налуу хавтгайгаар огтлов. Үүссэн «цилиндр шаантаг»-ийн өндөр 5-тай тэнцүү. Түүний эзлэхүүнийг ол.</p>
-<p><span id="p9-3-158"><strong>9.3.158.</strong></span> 4 радиустай бөмбөлгөөс огтолсон 2 өндөртэй бөмбөлгийн сегментийн эзлэхүүнийг ол.</p>
-<p><span id="p9-3-159"><strong>9.3.159.</strong></span> Биеийн хөндлөн огтлолын талбай нь координатын эхээс огтлол хүртэлх зайн квадраттай урвуу пропорционал, <span class="math inline">\(z=3\)</span> үед огтлолын талбай <span class="math inline">\(S(z)=20\)</span> бол <span class="math inline">\(z=1\)</span>, <span class="math inline">\(z=4\)</span> хавтгайгаар зааглагдсан энэ биеийн эзлэхүүнийг ол.</p>
+<p><span id="p9-3-144"><strong>9.3.144.</strong></span> <span class="math inline">\(R\)</span> радиустай бөмбөлгийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-144" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-145"><strong>9.3.145.</strong></span> Суурийн радиус нь <span class="math inline">\(R\)</span>, өндөр нь <span class="math inline">\(H\)</span> конусын эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-145" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-146"><strong>9.3.146.</strong></span> <span class="math inline">\(z=x^2\)</span> параболлог цилиндр, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=6\)</span>, <span class="math inline">\(z=1\)</span> хавтгайгаар зааглагдсан биеийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-146" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-147"><strong>9.3.147.</strong></span> <span class="math inline">\(z=1-y^2\)</span> параболлог цилиндр, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=12\)</span> хавтгайгаар зааглагдсан биеийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-147" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-148"><strong>9.3.148.</strong></span> <span class="math inline">\(z=x^2+y^2\)</span> параболоид ба <span class="math inline">\(z=4\)</span> хавтгайгаар зааглагдсан биеийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-148" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-149"><strong>9.3.149.</strong></span> <span class="math inline">\(x^2+y^2+4z^2\le4\)</span> эллипсоидын эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-149" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-150"><strong>9.3.150.</strong></span> <span class="math inline">\(x^2+y^2+z^2=25\)</span> бөмбөлгөөс <span class="math inline">\(y=1\)</span> ба <span class="math inline">\(y=4\)</span> хавтгайгаар огтлон авсан бөмбөлгийн үеийн эзлэхүүнийг бод. <a href="./ans-9.html#h9-3-150" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-151"><strong>9.3.151.</strong></span> <span class="math inline">\(x^2+\dfrac{y^2}4-z^2=1\)</span> нэг хөндийт гиперболоид ба <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=3\)</span> хавтгайгаар зааглагдсан биеийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-151" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-152"><strong>9.3.152.</strong></span> <span class="math inline">\(\dfrac{x^2}9+\dfrac{y^2}3=z\)</span> эллипслэг параболоид ба <span class="math inline">\(z=4\)</span> хавтгайгаар зааглагдсан биеийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-152" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-153"><strong>9.3.153.</strong></span> Параллель суурь нь <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span> (<span class="math inline">\(a&gt;b\)</span>) талтай квадратууд, өндөр нь <span class="math inline">\(h\)</span> обелискийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-153" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-154"><strong>9.3.154.</strong></span> <span class="math inline">\((y-3)^2=\dfrac{x^2}2+\dfrac{z^2}3\)</span> каноник гадаргуу ба <span class="math inline">\(y=1\)</span> хавтгайгаар зааглагдсан биеийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-154" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-155"><strong>9.3.155.</strong></span> <span class="math inline">\(\dfrac{y^2}8+\dfrac{z^2}{18}=x\)</span>, <span class="math inline">\(x=2\)</span> гадаргуугаар зааглагдсан биеийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-155" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-156"><strong>9.3.156.</strong></span> <span class="math inline">\(\dfrac{x^2}1+\dfrac{y^2}4=2z\)</span> (параболоид) ба <span class="math inline">\(\dfrac{x^2}1+\dfrac{y^2}4=z^2\)</span> (конус) гадаргуугаар зааглагдсан биеийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-156" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-157"><strong>9.3.157.</strong></span> Суурь нь <span class="math inline">\(4x^2+25y^2=400\)</span> эллипс байх цилиндрийг эллипсийн бага тэнхлэгийг дайрсан налуу хавтгайгаар огтлов. Үүссэн «цилиндр шаантаг»-ийн өндөр 5-тай тэнцүү. Түүний эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-157" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-158"><strong>9.3.158.</strong></span> 4 радиустай бөмбөлгөөс огтолсон 2 өндөртэй бөмбөлгийн сегментийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-158" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-159"><strong>9.3.159.</strong></span> Биеийн хөндлөн огтлолын талбай нь координатын эхээс огтлол хүртэлх зайн квадраттай урвуу пропорционал, <span class="math inline">\(z=3\)</span> үед огтлолын талбай <span class="math inline">\(S(z)=20\)</span> бол <span class="math inline">\(z=1\)</span>, <span class="math inline">\(z=4\)</span> хавтгайгаар зааглагдсан энэ биеийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-159" class="ans-btn">Хариу</a></p>
 <p><em>Дараах гадаргуунуудаар зааглагдсан биеийн эзлэхүүнийг бод:</em></p>
-<p><span id="p9-3-160"><strong>9.3.160.</strong></span> <span class="math inline">\(z=9-x^2-y^2\)</span>, <span class="math inline">\(z=0\)</span>.</p>
-<p><span id="p9-3-161"><strong>9.3.161.</strong></span> <span class="math inline">\(x^2+y^2=9\)</span>, <span class="math inline">\(y+z=3\)</span>, <span class="math inline">\(z=0\)</span>.</p>
-<p><span id="p9-3-162"><strong>9.3.162.</strong></span> <span class="math inline">\(y=x^2\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z+y=6\)</span>.</p>
-<p><span id="p9-3-163"><strong>9.3.163.</strong></span> <span class="math inline">\(\dfrac{x^2}4+\dfrac{y^2}9+\dfrac{z^2}{144}=1\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=3\)</span>.</p>
-<p><span id="p9-3-164"><strong>9.3.164.</strong></span> <span class="math inline">\(\dfrac{x^2}{27}+\dfrac{y^2}{25}=1\)</span>, <span class="math inline">\(z=\dfrac1{\sqrt3}y\)</span> (<span class="math inline">\(y\ge0\)</span>), <span class="math inline">\(z=0\)</span>.</p>
+<p><span id="p9-3-160"><strong>9.3.160.</strong></span> <span class="math inline">\(z=9-x^2-y^2\)</span>, <span class="math inline">\(z=0\)</span>. <a href="./ans-9.html#h9-3-160" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-161"><strong>9.3.161.</strong></span> <span class="math inline">\(x^2+y^2=9\)</span>, <span class="math inline">\(y+z=3\)</span>, <span class="math inline">\(z=0\)</span>. <a href="./ans-9.html#h9-3-161" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-162"><strong>9.3.162.</strong></span> <span class="math inline">\(y=x^2\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z+y=6\)</span>. <a href="./ans-9.html#h9-3-162" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-163"><strong>9.3.163.</strong></span> <span class="math inline">\(\dfrac{x^2}4+\dfrac{y^2}9+\dfrac{z^2}{144}=1\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=3\)</span>. <a href="./ans-9.html#h9-3-163" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-164"><strong>9.3.164.</strong></span> <span class="math inline">\(\dfrac{x^2}{27}+\dfrac{y^2}{25}=1\)</span>, <span class="math inline">\(z=\dfrac1{\sqrt3}y\)</span> (<span class="math inline">\(y\ge0\)</span>), <span class="math inline">\(z=0\)</span>. <a href="./ans-9.html#h9-3-164" class="ans-btn">Хариу</a></p>
 <div id="p9-3-165" class="book-example">
 <p><strong>9.3.165.</strong> <span class="math inline">\(xy=6\)</span>, <span class="math inline">\(x=1\)</span>, <span class="math inline">\(x=4\)</span>, <span class="math inline">\(y=0\)</span> шугамаар зааглагдсан дүрсийг <span class="math inline">\(Ox\)</span> тэнхлэг ба <span class="math inline">\(Oy\)</span> тэнхлэгийг тойруулан эргүүлэхэд үүсэх биеийн эзлэхүүнийг ол (зураг 105).</p>
 <div class="book-figure">
@@ -1804,59 +1810,59 @@ V=V_\text{э}+V_\text{д}=\int_0^43\pi\,dy+\int_{-1}^0\pi(3+4\sqrt[3]y+\sqrt[3]{
 \]</span></p>
 </div>
 <p><em>Дараах шугамуудаар зааглагдсан дүрсийг заасан тэнхлэгийг тойруулан эргүүлэхэд үүсэх биеийн эзлэхүүнийг ол:</em></p>
-<p><span id="p9-3-170"><strong>9.3.170.</strong></span> <span class="math inline">\(y=x^3\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=8\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-171"><strong>9.3.171.</strong></span> <span class="math inline">\(y=\dfrac2{1+x^2}\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=1\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-172"><strong>9.3.172.</strong></span> <span class="math inline">\(y^2=(x+1)^3\)</span>, <span class="math inline">\(x=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-173"><strong>9.3.173.</strong></span> <span class="math inline">\(y^2=16-x\)</span>, <span class="math inline">\(x=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-174"><strong>9.3.174.</strong></span> <span class="math inline">\(y=\sqrt xe^x\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=\ln2\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-175"><strong>9.3.175.</strong></span> <span class="math inline">\(y=2\sin x\)</span>, <span class="math inline">\(0\le x\le\pi\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-176"><strong>9.3.176.</strong></span> <span class="math inline">\(y^2=4x\)</span>, <span class="math inline">\(y^2=x^3\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-177"><strong>9.3.177.</strong></span> <span class="math inline">\(y^2=6x\)</span>, <span class="math inline">\(y=\sqrt6x^2\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-178"><strong>9.3.178.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\)</span>, <span class="math inline">\(y=-b\)</span>, <span class="math inline">\(y=b\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-179"><strong>9.3.179.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-180"><strong>9.3.180.</strong></span> <span class="math inline">\(x^2+y^2=1\)</span>; <span class="math inline">\(x=2\)</span> шулуун.</p>
-<p><span id="p9-3-181"><strong>9.3.181.</strong></span> <span class="math inline">\(y=\cos x\)</span>, <span class="math inline">\(y=-1\)</span>, <span class="math inline">\(x\in\left[-\dfrac\pi2;\dfrac\pi2\right]\)</span>; <span class="math inline">\(y=-1\)</span> шулуун.</p>
-<p><span id="p9-3-182"><strong>9.3.182.</strong></span> <span class="math inline">\(y^2=6x\)</span>, <span class="math inline">\(x=3\)</span>, <span class="math inline">\(x=5\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-183"><strong>9.3.183.</strong></span> <span class="math inline">\(3x-y=0\)</span>, <span class="math inline">\(3x-4y=0\)</span>, <span class="math inline">\(y=3\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-184"><strong>9.3.184.</strong></span> <span class="math inline">\(2y=16-x^2\)</span>, <span class="math inline">\(y-4=0\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-185"><strong>9.3.185.</strong></span> <span class="math inline">\(\sqrt x+\sqrt y=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-186"><strong>9.3.186.</strong></span> <span class="math inline">\(\begin{cases}x=\cos^3t,\\ y=\sin^3t,\\ \end{cases}\)</span> <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-187"><strong>9.3.187.</strong></span> <span class="math inline">\(y=a\operatorname{ch}\dfrac xa\)</span>, <span class="math inline">\(x=-a\)</span>, <span class="math inline">\(x=a\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-188"><strong>9.3.188.</strong></span> <span class="math inline">\(x=(y-2)^2\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-189"><strong>9.3.189.</strong></span> <span class="math inline">\(y=xe^x\)</span>, <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-190"><strong>9.3.190.</strong></span> <span class="math inline">\(y=\dfrac12x^2\)</span>, <span class="math inline">\(2x+2y-3=0\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-191"><strong>9.3.191.</strong></span> <span class="math inline">\(y=2x-x^2\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-192"><strong>9.3.192.</strong></span> <span class="math inline">\(\begin{cases}x=2R\cos t-R\cos2t,\\ y=2R\sin t-R\sin2t,\end{cases}\)</span> <span class="math inline">\(0\le t\le2\pi\)</span> (кардиоид); <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-193"><strong>9.3.193.</strong></span> <span class="math inline">\(x^2-y^2=a^2\)</span>, <span class="math inline">\(x=2a\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-194"><strong>9.3.194.</strong></span> <span class="math inline">\(y=\dfrac1{1+x^2}\)</span>; түүний асимптот.</p>
-<p><span id="p9-3-195"><strong>9.3.195.</strong></span> <span class="math inline">\(y=x\sqrt{-x}\)</span>, <span class="math inline">\(x=-1\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-196"><strong>9.3.196.</strong></span> <span class="math inline">\(\begin{cases}x=t^2,\\ y=t-\frac13t^3\end{cases}\)</span> (гогцоо); <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-197"><strong>9.3.197.</strong></span> <span class="math inline">\(2y=x^2+4x+4\)</span>, <span class="math inline">\(y=2\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
+<p><span id="p9-3-170"><strong>9.3.170.</strong></span> <span class="math inline">\(y=x^3\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=8\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-170" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-171"><strong>9.3.171.</strong></span> <span class="math inline">\(y=\dfrac2{1+x^2}\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=1\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-171" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-172"><strong>9.3.172.</strong></span> <span class="math inline">\(y^2=(x+1)^3\)</span>, <span class="math inline">\(x=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-172" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-173"><strong>9.3.173.</strong></span> <span class="math inline">\(y^2=16-x\)</span>, <span class="math inline">\(x=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-173" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-174"><strong>9.3.174.</strong></span> <span class="math inline">\(y=\sqrt xe^x\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=\ln2\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-174" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-175"><strong>9.3.175.</strong></span> <span class="math inline">\(y=2\sin x\)</span>, <span class="math inline">\(0\le x\le\pi\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-175" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-176"><strong>9.3.176.</strong></span> <span class="math inline">\(y^2=4x\)</span>, <span class="math inline">\(y^2=x^3\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-176" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-177"><strong>9.3.177.</strong></span> <span class="math inline">\(y^2=6x\)</span>, <span class="math inline">\(y=\sqrt6x^2\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-177" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-178"><strong>9.3.178.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\)</span>, <span class="math inline">\(y=-b\)</span>, <span class="math inline">\(y=b\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-178" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-179"><strong>9.3.179.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-179" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-180"><strong>9.3.180.</strong></span> <span class="math inline">\(x^2+y^2=1\)</span>; <span class="math inline">\(x=2\)</span> шулуун. <a href="./ans-9.html#h9-3-180" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-181"><strong>9.3.181.</strong></span> <span class="math inline">\(y=\cos x\)</span>, <span class="math inline">\(y=-1\)</span>, <span class="math inline">\(x\in\left[-\dfrac\pi2;\dfrac\pi2\right]\)</span>; <span class="math inline">\(y=-1\)</span> шулуун. <a href="./ans-9.html#h9-3-181" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-182"><strong>9.3.182.</strong></span> <span class="math inline">\(y^2=6x\)</span>, <span class="math inline">\(x=3\)</span>, <span class="math inline">\(x=5\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-182" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-183"><strong>9.3.183.</strong></span> <span class="math inline">\(3x-y=0\)</span>, <span class="math inline">\(3x-4y=0\)</span>, <span class="math inline">\(y=3\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-183" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-184"><strong>9.3.184.</strong></span> <span class="math inline">\(2y=16-x^2\)</span>, <span class="math inline">\(y-4=0\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-184" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-185"><strong>9.3.185.</strong></span> <span class="math inline">\(\sqrt x+\sqrt y=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-185" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-186"><strong>9.3.186.</strong></span> <span class="math inline">\(\begin{cases}x=\cos^3t,\\ y=\sin^3t,\\ \end{cases}\)</span> <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-186" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-187"><strong>9.3.187.</strong></span> <span class="math inline">\(y=a\operatorname{ch}\dfrac xa\)</span>, <span class="math inline">\(x=-a\)</span>, <span class="math inline">\(x=a\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-187" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-188"><strong>9.3.188.</strong></span> <span class="math inline">\(x=(y-2)^2\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-188" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-189"><strong>9.3.189.</strong></span> <span class="math inline">\(y=xe^x\)</span>, <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-189" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-190"><strong>9.3.190.</strong></span> <span class="math inline">\(y=\dfrac12x^2\)</span>, <span class="math inline">\(2x+2y-3=0\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-190" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-191"><strong>9.3.191.</strong></span> <span class="math inline">\(y=2x-x^2\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-191" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-192"><strong>9.3.192.</strong></span> <span class="math inline">\(\begin{cases}x=2R\cos t-R\cos2t,\\ y=2R\sin t-R\sin2t,\end{cases}\)</span> <span class="math inline">\(0\le t\le2\pi\)</span> (кардиоид); <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-192" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-193"><strong>9.3.193.</strong></span> <span class="math inline">\(x^2-y^2=a^2\)</span>, <span class="math inline">\(x=2a\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-193" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-194"><strong>9.3.194.</strong></span> <span class="math inline">\(y=\dfrac1{1+x^2}\)</span>; түүний асимптот. <a href="./ans-9.html#h9-3-194" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-195"><strong>9.3.195.</strong></span> <span class="math inline">\(y=x\sqrt{-x}\)</span>, <span class="math inline">\(x=-1\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-195" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-196"><strong>9.3.196.</strong></span> <span class="math inline">\(\begin{cases}x=t^2,\\ y=t-\frac13t^3\end{cases}\)</span> (гогцоо); <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-196" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-197"><strong>9.3.197.</strong></span> <span class="math inline">\(2y=x^2+4x+4\)</span>, <span class="math inline">\(y=2\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-197" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-1" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-1">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-9.html#ans-9-3">Хариу →</a></p>
 </div>
-<p><span id="p9-3-198"><strong>9.3.198.</strong></span> <span class="math inline">\(R=9\)</span> радиустай дугуйн нэг чиглэлтэй параллель бүх хөвч дээр <span class="math inline">\(H=4\)</span> тогтмол өндөртэй тэгш хэмтэй параболын сегментүүд байгуулав. Сегментүүдийн хавтгай дугуйн хавтгайд перпендикуляр. Ийнхүү үүссэн биеийн эзлэхүүнийг ол.</p>
-<p><span id="p9-3-199"><strong>9.3.199.</strong></span> Хэмжээ нь хувьсах квадратын төв <span class="math inline">\(R\)</span> радиустай дугуйн диаметрийн дагуу шилжинэ. Квадратын орших хавтгай дугуйн хавтгайд үргэлж перпендикуляр бөгөөд квадратын эсрэг орших хоёр орой тойргийн дагуу шилжинэ. Энэ хөдөлгөөнт квадратын үүсгэх биеийн эзлэхүүнийг ол.</p>
-<p><span id="p9-3-200"><strong>9.3.200.</strong></span> <span class="math inline">\(z=\sqrt3y\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(\dfrac{x^2}3+\dfrac{y^2}4=1\)</span> (<span class="math inline">\(y\ge0\)</span>) гадаргуугаар зааглагдсан биеийн эзлэхүүнийг бод.</p>
-<p><span id="p9-3-201"><strong>9.3.201.</strong></span> Биеийн суурь нь <span class="math inline">\(x^2+y^2\le4\)</span> дугуй. <span class="math inline">\(Ox\)</span> тэнхлэгт перпендикуляр огтлол бүр нь хагас дугуй. Биеийн эзлэхүүнийг ол.</p>
-<p><span id="p9-3-202"><strong>9.3.202.</strong></span> <span class="math inline">\(36x^2+9y^2+4z^2-72x+18y+9=0\)</span> эллипсоид ба <span class="math inline">\(y=-2\)</span>, <span class="math inline">\(y=1\)</span> хавтгайгаар зааглагдсан биеийн эзлэхүүнийг бод.</p>
+<p><span id="p9-3-198"><strong>9.3.198.</strong></span> <span class="math inline">\(R=9\)</span> радиустай дугуйн нэг чиглэлтэй параллель бүх хөвч дээр <span class="math inline">\(H=4\)</span> тогтмол өндөртэй тэгш хэмтэй параболын сегментүүд байгуулав. Сегментүүдийн хавтгай дугуйн хавтгайд перпендикуляр. Ийнхүү үүссэн биеийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-198" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-199"><strong>9.3.199.</strong></span> Хэмжээ нь хувьсах квадратын төв <span class="math inline">\(R\)</span> радиустай дугуйн диаметрийн дагуу шилжинэ. Квадратын орших хавтгай дугуйн хавтгайд үргэлж перпендикуляр бөгөөд квадратын эсрэг орших хоёр орой тойргийн дагуу шилжинэ. Энэ хөдөлгөөнт квадратын үүсгэх биеийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-199" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-200"><strong>9.3.200.</strong></span> <span class="math inline">\(z=\sqrt3y\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(\dfrac{x^2}3+\dfrac{y^2}4=1\)</span> (<span class="math inline">\(y\ge0\)</span>) гадаргуугаар зааглагдсан биеийн эзлэхүүнийг бод. <a href="./ans-9.html#h9-3-200" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-201"><strong>9.3.201.</strong></span> Биеийн суурь нь <span class="math inline">\(x^2+y^2\le4\)</span> дугуй. <span class="math inline">\(Ox\)</span> тэнхлэгт перпендикуляр огтлол бүр нь хагас дугуй. Биеийн эзлэхүүнийг ол. <a href="./ans-9.html#h9-3-201" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-202"><strong>9.3.202.</strong></span> <span class="math inline">\(36x^2+9y^2+4z^2-72x+18y+9=0\)</span> эллипсоид ба <span class="math inline">\(y=-2\)</span>, <span class="math inline">\(y=1\)</span> хавтгайгаар зааглагдсан биеийн эзлэхүүнийг бод. <a href="./ans-9.html#h9-3-202" class="ans-btn">Хариу</a></p>
 <p><em>Дараах шугамуудаар зааглагдсан дүрсийг заасан тэнхлэгийг тойруулан эргүүлэхэд үүсэх биеийн эзлэхүүнийг ол:</em></p>
-<p><span id="p9-3-203"><strong>9.3.203.</strong></span> <span class="math inline">\(y=x^2\)</span>, <span class="math inline">\(y=4\)</span>; <span class="math inline">\(x=2\)</span> шулуун.</p>
-<p><span id="p9-3-204"><strong>9.3.204.</strong></span> <span class="math inline">\(y=x^2-1\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(y=-1\)</span> шулуун.</p>
-<p><span id="p9-3-205"><strong>9.3.205.</strong></span> <span class="math inline">\(x^2+(y-2)^2=1\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-206"><strong>9.3.206.</strong></span> <span class="math inline">\(y=\arccos x\)</span>, <span class="math inline">\(y=\arcsin x\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-207"><strong>9.3.207.</strong></span> <span class="math inline">\(y=\sqrt{x-1}\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=1\)</span>, <span class="math inline">\(x=0{,}5\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-208"><strong>9.3.208.</strong></span> <span class="math inline">\((x-4)y^2=x(x-3)\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-209"><strong>9.3.209.</strong></span> <span class="math inline">\(y=x^2e^{-x^2}\)</span>; өөрийн асимптот <span class="math inline">\(\displaystyle \left(\int_0^{+\infty}e^{-x^2}\,dx=\dfrac{\sqrt\pi}2\right)\)</span>.</p>
-<p><span id="p9-3-210"><strong>9.3.210.</strong></span> <span class="math inline">\(y=\dfrac{\sin x}x\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг <span class="math inline">\(\displaystyle \left(\int_0^{+\infty}\dfrac{\sin x}x\,dx=\dfrac\pi2\right)\)</span>.</p>
-<p><span id="p9-3-211"><strong>9.3.211.</strong></span> <span class="math inline">\(r=\cos^2\varphi\)</span>; туйлын тэнхлэг.</p>
-<p><span id="p9-3-212"><strong>9.3.212.</strong></span> <span class="math inline">\(x^2+(y-2)^2=1\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-213"><strong>9.3.213.</strong></span> <span class="math inline">\(y=\dfrac1x\)</span>, <span class="math inline">\(1\le x\le a\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <span class="math inline">\(a\to+\infty\)</span> үед эзлэхүүн яаж өөрчлөгдөх вэ?</p>
-<p><span id="p9-3-214"><strong>9.3.214.</strong></span> <span class="math inline">\(\begin{cases}x=2\cos t,\\ y=2\sin t,\\ \end{cases}\)</span> <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-215"><strong>9.3.215.</strong></span> Ямар нэгэн функцийн графикийг <span class="math inline">\(Ox\)</span> тэнхлэгийг тойруулан эргүүлэхэд үүсэх, <span class="math inline">\(x=a\)</span> ба <span class="math inline">\(x=b\)</span> (<span class="math inline">\(a&lt;b\)</span>) хавтгайгаар зааглагдсан биеийн эзлэхүүн <span class="math inline">\(b\)</span>-ийн дурын утгад 1-ээс бага байж болох уу?</p>
+<p><span id="p9-3-203"><strong>9.3.203.</strong></span> <span class="math inline">\(y=x^2\)</span>, <span class="math inline">\(y=4\)</span>; <span class="math inline">\(x=2\)</span> шулуун. <a href="./ans-9.html#h9-3-203" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-204"><strong>9.3.204.</strong></span> <span class="math inline">\(y=x^2-1\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(y=-1\)</span> шулуун. <a href="./ans-9.html#h9-3-204" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-205"><strong>9.3.205.</strong></span> <span class="math inline">\(x^2+(y-2)^2=1\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-205" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-206"><strong>9.3.206.</strong></span> <span class="math inline">\(y=\arccos x\)</span>, <span class="math inline">\(y=\arcsin x\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-206" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-207"><strong>9.3.207.</strong></span> <span class="math inline">\(y=\sqrt{x-1}\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=1\)</span>, <span class="math inline">\(x=0{,}5\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-207" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-208"><strong>9.3.208.</strong></span> <span class="math inline">\((x-4)y^2=x(x-3)\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-208" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-209"><strong>9.3.209.</strong></span> <span class="math inline">\(y=x^2e^{-x^2}\)</span>; өөрийн асимптот <span class="math inline">\(\displaystyle \left(\int_0^{+\infty}e^{-x^2}\,dx=\dfrac{\sqrt\pi}2\right)\)</span>. <a href="./ans-9.html#h9-3-209" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-210"><strong>9.3.210.</strong></span> <span class="math inline">\(y=\dfrac{\sin x}x\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг <span class="math inline">\(\displaystyle \left(\int_0^{+\infty}\dfrac{\sin x}x\,dx=\dfrac\pi2\right)\)</span>. <a href="./ans-9.html#h9-3-210" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-211"><strong>9.3.211.</strong></span> <span class="math inline">\(r=\cos^2\varphi\)</span>; туйлын тэнхлэг. <a href="./ans-9.html#h9-3-211" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-212"><strong>9.3.212.</strong></span> <span class="math inline">\(x^2+(y-2)^2=1\)</span>; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-212" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-213"><strong>9.3.213.</strong></span> <span class="math inline">\(y=\dfrac1x\)</span>, <span class="math inline">\(1\le x\le a\)</span>, <span class="math inline">\(y=0\)</span>; <span class="math inline">\(Ox\)</span> тэнхлэг. <span class="math inline">\(a\to+\infty\)</span> үед эзлэхүүн яаж өөрчлөгдөх вэ? <a href="./ans-9.html#h9-3-213" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-214"><strong>9.3.214.</strong></span> <span class="math inline">\(\begin{cases}x=2\cos t,\\ y=2\sin t,\\ \end{cases}\)</span> <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-214" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-215"><strong>9.3.215.</strong></span> Ямар нэгэн функцийн графикийг <span class="math inline">\(Ox\)</span> тэнхлэгийг тойруулан эргүүлэхэд үүсэх, <span class="math inline">\(x=a\)</span> ба <span class="math inline">\(x=b\)</span> (<span class="math inline">\(a&lt;b\)</span>) хавтгайгаар зааглагдсан биеийн эзлэхүүн <span class="math inline">\(b\)</span>-ийн дурын утгад 1-ээс бага байж болох уу? <a href="./ans-9.html#h9-3-215" class="ans-btn">Хариу</a></p>
 </section>
 <section id="эргэлтийн-гадаргуугийн-талбайг-бодох" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="эргэлтийн-гадаргуугийн-талбайг-бодох">Эргэлтийн гадаргуугийн талбайг бодох</h2>
@@ -1927,28 +1933,28 @@ S_x=2\pi\int_\alpha^\beta r|\sin\varphi|\sqrt{r^2+(r'_\varphi)^2}\,d\varphi. \ta
 \]</span></p>
 </div>
 <p><em>Муруй заасан тэнхлэгийг тойрон эргэнэ. Эргэлтийн гадаргуугийн талбайг бод:</em></p>
-<p><span id="p9-3-220"><strong>9.3.220.</strong></span> <span class="math inline">\(x=a(t-\sin t)\)</span>, <span class="math inline">\(y=a(1-\cos t)\)</span> циклоидын нэг нум; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-221"><strong>9.3.221.</strong></span> Циклоидын нэг нум; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-222"><strong>9.3.222.</strong></span> <span class="math inline">\(y^2=2x\)</span>, <span class="math inline">\(x\in[0;4]\)</span> параболын нум; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-223"><strong>9.3.223.</strong></span> <span class="math inline">\(y=\sin x\)</span>, <span class="math inline">\(0\le x\le\pi\)</span> синусоидын нум; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-224"><strong>9.3.224.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипс; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-225"><strong>9.3.225.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипс; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-226"><strong>9.3.226.</strong></span> <span class="math inline">\(r=4\sin\varphi\)</span> тойрог; туйлын тэнхлэг.</p>
-<p><span id="p9-3-227"><strong>9.3.227.</strong></span> <span class="math inline">\(r=2\cos\varphi\)</span> тойрог; туйлын тэнхлэг.</p>
-<p><span id="p9-3-228"><strong>9.3.228.</strong></span> <span class="math inline">\(y=\dfrac13x^3\)</span> муруйн <span class="math inline">\(x=-1\)</span>-ээс <span class="math inline">\(x=1\)</span> хүртэлх нум; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-229"><strong>9.3.229.</strong></span> <span class="math inline">\(O(0;0)\)</span> цэгт эхлэлтэй, <span class="math inline">\(A(R;H)\)</span> цэгт төгсгөлтэй хэрчим; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-230"><strong>9.3.230.</strong></span> <span class="math inline">\(y=2\operatorname{ch}\dfrac x2\)</span>, <span class="math inline">\(0\le x\le1\)</span> гинжин шугамын нум; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-231"><strong>9.3.231.</strong></span> <span class="math inline">\(y=\sin3x\)</span>, <span class="math inline">\(0\le x\le\dfrac\pi3\)</span> муруйн нум; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-232"><strong>9.3.232.</strong></span> <span class="math inline">\(x^{\frac23}+y^{\frac23}=a^{\frac23}\)</span> астроид; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-233"><strong>9.3.233.</strong></span> <span class="math inline">\(y=e^{-x}\)</span>, <span class="math inline">\(x\ge0\)</span> муруйн нум; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-234"><strong>9.3.234.</strong></span> <span class="math inline">\(x=\dfrac14y^2-\dfrac12\ln y\)</span>, <span class="math inline">\(1\le y\le e\)</span> муруй; <span class="math inline">\(Oy\)</span> тэнхлэг.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a></p>
-<p><span id="p9-3-235"><strong>9.3.235.</strong></span> <span class="math inline">\(\begin{cases}x=2R\cos t-R\cos2t,\\ y=2R\sin t-R\sin2t,\end{cases}\)</span> <span class="math inline">\(0\le t\le2\pi\)</span> кардиоидын нум; түүний өөрийн тэнхлэг.</p>
-<p><span id="p9-3-236"><strong>9.3.236.</strong></span> <span class="math inline">\(\begin{cases}x=e^t\sin t,\\ y=e^t\cos t\end{cases}\)</span> шугамын <span class="math inline">\(t_1=0\)</span>-ээс <span class="math inline">\(t_2=\dfrac\pi2\)</span> хүртэлх нум; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-237"><strong>9.3.237.</strong></span> <span class="math inline">\(\begin{cases}x=\frac{t^3}3,\\ y=4-\frac{t^2}2,\end{cases}\)</span> <span class="math inline">\(0\le t\le2\sqrt2\)</span> муруйн нум; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-238"><strong>9.3.238.</strong></span> <span class="math inline">\(\begin{cases}x=\frac{t^3}{24},\\ y=4-\frac{t^2}{16},\end{cases}\)</span> <span class="math inline">\(0\le t\le4\sqrt2\)</span> муруйн нум; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-239"><strong>9.3.239.</strong></span> <span class="math inline">\(r=10(1+\cos\varphi)\)</span> кардиоид; туйлын тэнхлэг.</p>
-<p><span id="p9-3-240"><strong>9.3.240.</strong></span> <span class="math inline">\(r=2\sqrt{\cos2\varphi}\)</span> лемнискат; туйлын тэнхлэг.</p>
-<p><span id="p9-3-241"><strong>9.3.241.</strong></span> <span class="math inline">\(r=\dfrac1{\cos^2\frac\varphi2}\)</span>, <span class="math inline">\(0\le\varphi\le\dfrac\pi2\)</span> муруйн нум; туйлын тэнхлэг.</p>
+<p><span id="p9-3-220"><strong>9.3.220.</strong></span> <span class="math inline">\(x=a(t-\sin t)\)</span>, <span class="math inline">\(y=a(1-\cos t)\)</span> циклоидын нэг нум; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-220" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-221"><strong>9.3.221.</strong></span> Циклоидын нэг нум; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-221" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-222"><strong>9.3.222.</strong></span> <span class="math inline">\(y^2=2x\)</span>, <span class="math inline">\(x\in[0;4]\)</span> параболын нум; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-222" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-223"><strong>9.3.223.</strong></span> <span class="math inline">\(y=\sin x\)</span>, <span class="math inline">\(0\le x\le\pi\)</span> синусоидын нум; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-223" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-224"><strong>9.3.224.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипс; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-224" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-225"><strong>9.3.225.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипс; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-225" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-226"><strong>9.3.226.</strong></span> <span class="math inline">\(r=4\sin\varphi\)</span> тойрог; туйлын тэнхлэг. <a href="./ans-9.html#h9-3-226" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-227"><strong>9.3.227.</strong></span> <span class="math inline">\(r=2\cos\varphi\)</span> тойрог; туйлын тэнхлэг. <a href="./ans-9.html#h9-3-227" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-228"><strong>9.3.228.</strong></span> <span class="math inline">\(y=\dfrac13x^3\)</span> муруйн <span class="math inline">\(x=-1\)</span>-ээс <span class="math inline">\(x=1\)</span> хүртэлх нум; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-228" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-229"><strong>9.3.229.</strong></span> <span class="math inline">\(O(0;0)\)</span> цэгт эхлэлтэй, <span class="math inline">\(A(R;H)\)</span> цэгт төгсгөлтэй хэрчим; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-229" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-230"><strong>9.3.230.</strong></span> <span class="math inline">\(y=2\operatorname{ch}\dfrac x2\)</span>, <span class="math inline">\(0\le x\le1\)</span> гинжин шугамын нум; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-230" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-231"><strong>9.3.231.</strong></span> <span class="math inline">\(y=\sin3x\)</span>, <span class="math inline">\(0\le x\le\dfrac\pi3\)</span> муруйн нум; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-231" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-232"><strong>9.3.232.</strong></span> <span class="math inline">\(x^{\frac23}+y^{\frac23}=a^{\frac23}\)</span> астроид; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-232" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-233"><strong>9.3.233.</strong></span> <span class="math inline">\(y=e^{-x}\)</span>, <span class="math inline">\(x\ge0\)</span> муруйн нум; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-233" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-234"><strong>9.3.234.</strong></span> <span class="math inline">\(x=\dfrac14y^2-\dfrac12\ln y\)</span>, <span class="math inline">\(1\le y\le e\)</span> муруй; <span class="math inline">\(Oy\)</span> тэнхлэг.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> <a href="./ans-9.html#h9-3-234" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-235"><strong>9.3.235.</strong></span> <span class="math inline">\(\begin{cases}x=2R\cos t-R\cos2t,\\ y=2R\sin t-R\sin2t,\end{cases}\)</span> <span class="math inline">\(0\le t\le2\pi\)</span> кардиоидын нум; түүний өөрийн тэнхлэг. <a href="./ans-9.html#h9-3-235" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-236"><strong>9.3.236.</strong></span> <span class="math inline">\(\begin{cases}x=e^t\sin t,\\ y=e^t\cos t\end{cases}\)</span> шугамын <span class="math inline">\(t_1=0\)</span>-ээс <span class="math inline">\(t_2=\dfrac\pi2\)</span> хүртэлх нум; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-236" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-237"><strong>9.3.237.</strong></span> <span class="math inline">\(\begin{cases}x=\frac{t^3}3,\\ y=4-\frac{t^2}2,\end{cases}\)</span> <span class="math inline">\(0\le t\le2\sqrt2\)</span> муруйн нум; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-237" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-238"><strong>9.3.238.</strong></span> <span class="math inline">\(\begin{cases}x=\frac{t^3}{24},\\ y=4-\frac{t^2}{16},\end{cases}\)</span> <span class="math inline">\(0\le t\le4\sqrt2\)</span> муруйн нум; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-238" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-239"><strong>9.3.239.</strong></span> <span class="math inline">\(r=10(1+\cos\varphi)\)</span> кардиоид; туйлын тэнхлэг. <a href="./ans-9.html#h9-3-239" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-240"><strong>9.3.240.</strong></span> <span class="math inline">\(r=2\sqrt{\cos2\varphi}\)</span> лемнискат; туйлын тэнхлэг. <a href="./ans-9.html#h9-3-240" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-241"><strong>9.3.241.</strong></span> <span class="math inline">\(r=\dfrac1{\cos^2\frac\varphi2}\)</span>, <span class="math inline">\(0\le\varphi\le\dfrac\pi2\)</span> муруйн нум; туйлын тэнхлэг. <a href="./ans-9.html#h9-3-241" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хүндэвтэр-бодлого-1" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хүндэвтэр-бодлого-1">Хүндэвтэр бодлого</h2>
@@ -1956,13 +1962,13 @@ S_x=2\pi\int_\alpha^\beta r|\sin\varphi|\sqrt{r^2+(r'_\varphi)^2}\,d\varphi. \ta
 <p><a href="./ans-9.html#ans-9-3">Хариу →</a></p>
 </div>
 <p><em>Муруй заасан тэнхлэгийг тойрон эргэнэ. Эргэлтийн гадаргуугийн талбайг бод:</em></p>
-<p><span id="p9-3-242"><strong>9.3.242.</strong></span> <span class="math inline">\(x^2+(y-2)^2=1\)</span> тойрог; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-243"><strong>9.3.243.</strong></span> <span class="math inline">\(y=\operatorname{tg} x\)</span> тангенсоидын <span class="math inline">\(x=0\)</span>-ээс <span class="math inline">\(x=\dfrac\pi4\)</span> хүртэлх нум; <span class="math inline">\(Ox\)</span> тэнхлэг.</p>
-<p><span id="p9-3-244"><strong>9.3.244.</strong></span> <span class="math inline">\(x^2+y^2=1\)</span>, <span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span> нум; түүнийг татсан хөвч.</p>
-<p><span id="p9-3-245"><strong>9.3.245.</strong></span> <span class="math inline">\(9x^2=y(3-y)^2\)</span> муруйн гогцоо; <span class="math inline">\(Oy\)</span> тэнхлэг.</p>
-<p><span id="p9-3-246"><strong>9.3.246.</strong></span> <span class="math inline">\(\begin{cases}x=t-\sin t,\\ y=1-\cos t,\end{cases}\)</span> <span class="math inline">\(0\le t\le2\pi\)</span> циклоидын нум; циклоидын оройг дайрсан, <span class="math inline">\(Ox\)</span> тэнхлэгтэй параллель шүргэгч.</p>
-<p><span id="p9-3-247"><strong>9.3.247.</strong></span> <span class="math inline">\(\begin{cases}x=2(t-\sin t),\\ y=2(1-\cos t)\end{cases}\)</span> циклоидын нэг нум; түүний тэгш хэмийн тэнхлэг.</p>
-<p><span id="p9-3-248"><strong>9.3.248.</strong></span> <span class="math inline">\(r=1+\cos\varphi\)</span> кардиоид; түүний <span class="math inline">\((2;0)\)</span> оройд татсан шүргэгч.</p>
+<p><span id="p9-3-242"><strong>9.3.242.</strong></span> <span class="math inline">\(x^2+(y-2)^2=1\)</span> тойрог; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-242" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-243"><strong>9.3.243.</strong></span> <span class="math inline">\(y=\operatorname{tg} x\)</span> тангенсоидын <span class="math inline">\(x=0\)</span>-ээс <span class="math inline">\(x=\dfrac\pi4\)</span> хүртэлх нум; <span class="math inline">\(Ox\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-243" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-244"><strong>9.3.244.</strong></span> <span class="math inline">\(x^2+y^2=1\)</span>, <span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span> нум; түүнийг татсан хөвч. <a href="./ans-9.html#h9-3-244" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-245"><strong>9.3.245.</strong></span> <span class="math inline">\(9x^2=y(3-y)^2\)</span> муруйн гогцоо; <span class="math inline">\(Oy\)</span> тэнхлэг. <a href="./ans-9.html#h9-3-245" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-246"><strong>9.3.246.</strong></span> <span class="math inline">\(\begin{cases}x=t-\sin t,\\ y=1-\cos t,\end{cases}\)</span> <span class="math inline">\(0\le t\le2\pi\)</span> циклоидын нум; циклоидын оройг дайрсан, <span class="math inline">\(Ox\)</span> тэнхлэгтэй параллель шүргэгч. <a href="./ans-9.html#h9-3-246" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-247"><strong>9.3.247.</strong></span> <span class="math inline">\(\begin{cases}x=2(t-\sin t),\\ y=2(1-\cos t)\end{cases}\)</span> циклоидын нэг нум; түүний тэгш хэмийн тэнхлэг. <a href="./ans-9.html#h9-3-247" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-248"><strong>9.3.248.</strong></span> <span class="math inline">\(r=1+\cos\varphi\)</span> кардиоид; түүний <span class="math inline">\((2;0)\)</span> оройд татсан шүргэгч. <a href="./ans-9.html#h9-3-248" class="ans-btn">Хариу</a></p>
 </section>
 <section id="тодорхой-интегралын-физик-механик-хэрэглээ" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="тодорхой-интегралын-физик-механик-хэрэглээ">Тодорхой интегралын физик (механик) хэрэглээ</h2>
@@ -2008,8 +2014,8 @@ x_c=\frac{S_y}m,\quad y_c=\frac{S_x}m,\quad m=\int_a^b\gamma\sqrt{1+(y'_x)^2}\,d
 <p><strong>9.3.249.</strong> Автобус 1 м/с² хурдатгалтай хөдөлж эхэлнэ. Хөдөлгөөн эхэлснээс хойш 12 секундэд автобус ямар зам явах вэ?</p>
 <p><strong>Бодолт.</strong> Автобусны хөдөлгөөний хурд <span class="math inline">\(v=t\)</span> м/с томьёогоор илэрхийлэгдэнэ. <span class="math inline">\(t_1=0\)</span>-ээс <span class="math inline">\(t_2=12\)</span> с хүртэлх хугацаанд автобусны явсан замыг <a href="#e9-3-20">(3.20)</a> томьёогоор олъё: <span class="math inline">\(\displaystyle \int_0^{12}t\,dt=\dfrac{t^2}2\Big|_0^{12}=72\)</span> м.</p>
 </div>
-<p><span id="p9-3-250"><strong>9.3.250.</strong></span> Биеийн хурд <span class="math inline">\(v=0{,}03t^2\)</span> м/с хуулиар өөрчлөгдөнө. 10 секундэд бие ямар зам явах вэ? Хөдөлгөөний дундаж хурд хэд вэ?</p>
-<p><span id="p9-3-251"><strong>9.3.251.</strong></span> Тоормослох үед автобусны хурд <span class="math inline">\(15-3t\)</span> м/с хуулиар өөрчлөгдөнө. Тоормослож эхэлснээс бүрэн зогсох хүртэл автобус ямар зам явах вэ?</p>
+<p><span id="p9-3-250"><strong>9.3.250.</strong></span> Биеийн хурд <span class="math inline">\(v=0{,}03t^2\)</span> м/с хуулиар өөрчлөгдөнө. 10 секундэд бие ямар зам явах вэ? Хөдөлгөөний дундаж хурд хэд вэ? <a href="./ans-9.html#h9-3-250" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-251"><strong>9.3.251.</strong></span> Тоормослох үед автобусны хурд <span class="math inline">\(15-3t\)</span> м/с хуулиар өөрчлөгдөнө. Тоормослож эхэлснээс бүрэн зогсох хүртэл автобус ямар зам явах вэ? <a href="./ans-9.html#h9-3-251" class="ans-btn">Хариу</a></p>
 <div id="p9-3-252" class="book-example">
 <p><strong>9.3.252.</strong> 20 Н хүч пүршийг 5 см сунгадаг бол пүршийг 10 см сунгахад ямар ажил хийх шаардлагатай вэ?</p>
 <p><strong>Бодолт.</strong> Гукийн хуулиар пүршийг сунгах уян хүч нь <span class="math inline">\(x\)</span> суналттай пропорционал, өөрөөр хэлбэл <span class="math inline">\(F(x)=kx\)</span>, энд <span class="math inline">\(k\)</span> — пропорционалын коэффициент. Бодлогын нөхцөлөөр <span class="math inline">\(F=20\)</span> Н хүч пүршийг <span class="math inline">\(x=0{,}05\)</span> м сунгана. Иймд <span class="math inline">\(20=k\cdot0{,}05\)</span>, эндээс <span class="math inline">\(k=400\)</span>, <span class="math inline">\(F=400x\)</span>. <a href="#e9-3-21">(3.21)</a> томьёо ёсоор олох ажил <span class="math display">\[
@@ -2030,9 +2036,9 @@ A=\int_0^{0{,}1}400x\,dx=200x^2\Big|_0^{0{,}1}=2\text{ Ж}.
 \begin{aligned}A&amp;=\frac{\gamma gab}{\sqrt H}\int_0^Hx\sqrt{H-x}\,dx=\left[\begin{array}{c}\sqrt{H-x}=t,\ x=H-t^2,\\ dx=-2t\,dt\end{array}\right]=\\ &amp;=\frac{\gamma gab}{\sqrt H}\int_0^{\sqrt H}2(Ht^2-t^4)\,dt=\frac{\gamma gab}{\sqrt H}\cdot2\left(\frac{Ht^3}3-\frac{t^5}5\right)\Big|_0^{\sqrt H}=\\ &amp;=\frac{\gamma gab}{\sqrt H}\cdot\frac4{15}H^2\sqrt H=\frac4{15}\gamma gabH^2.\end{aligned}
 \]</span></p>
 </div>
-<p><span id="p9-3-254"><strong>9.3.254.</strong></span> Суурийн радиус нь <span class="math inline">\(R\)</span>, өндөр нь <span class="math inline">\(H\)</span> конус хэлбэртэй элсэн (<span class="math inline">\(\gamma\)</span> нягттай) овоолго үүсгэхэд хүндийн хүчийг даван туулахын тулд ямар ажил хийх шаардлагатай вэ?</p>
-<p><span id="p9-3-255"><strong>9.3.255.</strong></span> Пүршийг 4 см сунгахад 24 Ж ажил хийх шаардлагатай. 150 Ж ажил хийж пүршийг ямар урт хүртэл сунгаж болох вэ?</p>
-<p><span id="p9-3-256"><strong>9.3.256.</strong></span> Рессор 2 т ачааны дор 1,5 см нугална. Рессорыг 3 см хэв гажилтад оруулахад ямар ажил хийх вэ? (Хэв гажаах хүч нь хэв гажилтын хэмжээтэй пропорционал.)</p>
+<p><span id="p9-3-254"><strong>9.3.254.</strong></span> Суурийн радиус нь <span class="math inline">\(R\)</span>, өндөр нь <span class="math inline">\(H\)</span> конус хэлбэртэй элсэн (<span class="math inline">\(\gamma\)</span> нягттай) овоолго үүсгэхэд хүндийн хүчийг даван туулахын тулд ямар ажил хийх шаардлагатай вэ? <a href="./ans-9.html#h9-3-254" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-255"><strong>9.3.255.</strong></span> Пүршийг 4 см сунгахад 24 Ж ажил хийх шаардлагатай. 150 Ж ажил хийж пүршийг ямар урт хүртэл сунгаж болох вэ? <a href="./ans-9.html#h9-3-255" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-256"><strong>9.3.256.</strong></span> Рессор 2 т ачааны дор 1,5 см нугална. Рессорыг 3 см хэв гажилтад оруулахад ямар ажил хийх вэ? (Хэв гажаах хүч нь хэв гажилтын хэмжээтэй пропорционал.) <a href="./ans-9.html#h9-3-256" class="ans-btn">Хариу</a></p>
 <div id="p9-3-257" class="book-example">
 <p><strong>9.3.257.</strong> Төв нь усанд <span class="math inline">\(H=10\)</span> м гүнд живсэн, <span class="math inline">\(R=0{,}2\)</span> м радиустай босоо дугуйд үйлчлэх далайн усны даралтын хэмжээг тодорхойл. Далайн усны нягт <span class="math inline">\(\gamma=1020\)</span> кг/м³.</p>
 <p><strong>Бодолт.</strong> Координатын эхийг усны гадаргуу дээр авч, <span class="math inline">\(Oy\)</span> тэнхлэгийг хэвтээ, <span class="math inline">\(Ox\)</span> тэнхлэгийг босоо доош чиглүүлье. <a href="#e9-3-22">(3.22)</a> томьёог ашиглая. Энэ тохиолдолд ялтас (өөрөөр хэлбэл дугуй) <span class="math display">\[
@@ -2057,9 +2063,9 @@ P=9{,}81\cdot1020\cdot\pi\cdot10\cdot0{,}04\approx12{,}6\text{ кН}.
 P=g\gamma\int_0^h\left(ax+\frac{b-a}hx^2\right)dx=\frac16g\gamma h^2(a+2b).
 \]</span></p>
 </div>
-<p><span id="p9-3-259"><strong>9.3.259.</strong></span> Хагас нь усанд (<span class="math inline">\(\gamma\)</span> нягттай) живсэн, <span class="math inline">\(D\)</span> диаметртэй дугуй цонхон дээрх (усан онгоцны босоо хажууд байрласан) усны даралтын хүчийг ол.</p>
-<p><span id="p9-3-260"><strong>9.3.260.</strong></span> Шлюзийн <span class="math inline">\(a\)</span> өргөн, <span class="math inline">\(b\)</span> өндөртэй тэгш өнцөгт хаалган дээрх усны (<span class="math inline">\(\gamma\)</span> нягттай) даралтын хүчийг шлюзийн гуравны нэг нь усаар дүүрсэн үед бод.</p>
-<p><span id="p9-3-261"><strong>9.3.261.</strong></span> Ирмэг нь 0,5 м куб хэлбэртэй сав усаар бүрэн дүүрсэн. Усны даралтын хүчийг ол: <strong>а)</strong> савны ёроолд; <strong>б)</strong> хажуугийн хананд.</p>
+<p><span id="p9-3-259"><strong>9.3.259.</strong></span> Хагас нь усанд (<span class="math inline">\(\gamma\)</span> нягттай) живсэн, <span class="math inline">\(D\)</span> диаметртэй дугуй цонхон дээрх (усан онгоцны босоо хажууд байрласан) усны даралтын хүчийг ол. <a href="./ans-9.html#h9-3-259" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-260"><strong>9.3.260.</strong></span> Шлюзийн <span class="math inline">\(a\)</span> өргөн, <span class="math inline">\(b\)</span> өндөртэй тэгш өнцөгт хаалган дээрх усны (<span class="math inline">\(\gamma\)</span> нягттай) даралтын хүчийг шлюзийн гуравны нэг нь усаар дүүрсэн үед бод. <a href="./ans-9.html#h9-3-260" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-261"><strong>9.3.261.</strong></span> Ирмэг нь 0,5 м куб хэлбэртэй сав усаар бүрэн дүүрсэн. Усны даралтын хүчийг ол: <strong>а)</strong> савны ёроолд; <strong>б)</strong> хажуугийн хананд. <a href="./ans-9.html#h9-3-261" class="ans-btn">Хариу</a></p>
 <div id="p9-3-262" class="book-example">
 <p><strong>9.3.262.</strong> <span class="math inline">\(y=\cos x\)</span>, <span class="math inline">\(0\le x\le\dfrac\pi2\)</span> муруйн нэгэн төрлийн (<span class="math inline">\(\gamma=\text{const}\)</span> нягттай) нумын <span class="math inline">\(Ox\)</span> тэнхлэгтэй харьцангуй статик моментыг ол.</p>
 <p><strong>Бодолт.</strong> <a href="#e9-3-23">(3.23)</a> томьёог ашиглая. <span class="math inline">\(y=\cos x\)</span> тул<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a> <span class="math display">\[
@@ -2083,44 +2089,44 @@ M_y=\int_0^l\gamma x^2\sqrt{1+0^2}\,dx=\gamma\frac{x^3}3\Big|_0^l=\frac{\gamma l
 \begin{aligned}y_c&amp;=\frac{\gamma\int_0^{2\pi}a(1-\cos t)\sqrt{[a(t-\sin t)']^2+[a(1-\cos t)']^2}\,dt}{\gamma\int_0^{2\pi}\sqrt{[a(t-\sin t)']^2+[a(1-\cos t)']^2}\,dt}=\\ &amp;=\frac{a\int_0^{2\pi}(1-\cos t)\cdot a\cdot2\sin\frac t2\,dt}{a\int_0^{2\pi}2\sin\frac t2\,dt}=\frac{2a\int_0^{2\pi}2\sin^2\frac t2\cdot\sin\frac t2\,dt}{-4\cos\frac t2\Big|_0^{2\pi}}=\\ &amp;=\frac{-2\cdot4a\int_0^{2\pi}\left(1-\cos^2\frac t2\right)d\left(\cos\frac t2\right)}8=\\ &amp;=-a\left(\cos\frac t2-\frac13\cos^3\frac t2\right)\Big|_0^{2\pi}=-a\left(-1-1+\frac13+\frac13\right)=\frac43a,\\ x_c&amp;=\frac{\gamma\int_0^{2\pi}a(t-\sin t)\cdot2a\sin\frac t2\,dt}{\gamma\cdot8a}=\\ &amp;=\frac{2a^2\int_0^{2\pi}\left(t\cdot\sin\frac t2-\sin t\sin\frac t2\right)dt}{8a}=\frac14a(4\pi-0)=\pi a.\end{aligned}
 \]</span></p>
 </div>
-<p><span id="p9-3-265"><strong>9.3.265.</strong></span> <span class="math inline">\(x^2+y^2=R^2\)</span> тойргийн гуравдугаар координатын мөчид орших нэгэн төрлийн (<span class="math inline">\(\gamma=\text{const}\)</span>) нумын хүндийн төвийн координатыг ол.</p>
-<p><span id="p9-3-266"><strong>9.3.266.</strong></span> <span class="math inline">\(m\)</span> масстай <span class="math inline">\(x^2+y^2=R^2\)</span> тойргийн <span class="math inline">\(Oy\)</span> тэнхлэгтэй харьцангуй инерцийн моментыг бод.</p>
-<p><span id="p9-3-267"><strong>9.3.267.</strong></span> <span class="math inline">\(x=\cos^3t\)</span>, <span class="math inline">\(y=\sin^3t\)</span> астроидын <span class="math inline">\(Oy\)</span> тэнхлэгийн зүүн талд орших нэгэн төрлийн нумын хүндийн төвийн координатыг ол.</p>
+<p><span id="p9-3-265"><strong>9.3.265.</strong></span> <span class="math inline">\(x^2+y^2=R^2\)</span> тойргийн гуравдугаар координатын мөчид орших нэгэн төрлийн (<span class="math inline">\(\gamma=\text{const}\)</span>) нумын хүндийн төвийн координатыг ол. <a href="./ans-9.html#h9-3-265" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-266"><strong>9.3.266.</strong></span> <span class="math inline">\(m\)</span> масстай <span class="math inline">\(x^2+y^2=R^2\)</span> тойргийн <span class="math inline">\(Oy\)</span> тэнхлэгтэй харьцангуй инерцийн моментыг бод. <a href="./ans-9.html#h9-3-266" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-267"><strong>9.3.267.</strong></span> <span class="math inline">\(x=\cos^3t\)</span>, <span class="math inline">\(y=\sin^3t\)</span> астроидын <span class="math inline">\(Oy\)</span> тэнхлэгийн зүүн талд орших нэгэн төрлийн нумын хүндийн төвийн координатыг ол. <a href="./ans-9.html#h9-3-267" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого-2" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого-2">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-9.html#ans-9-3">Хариу →</a></p>
 </div>
-<p><span id="p9-3-268"><strong>9.3.268.</strong></span> Агаарын эсэргүүцлийг тооцохгүй бол <span class="math inline">\(v_0\)</span> анхны хурдтайгаар босоо дээш шидсэн биеийн хурд <span class="math inline">\(v=v_0-gt\)</span>, энд <span class="math inline">\(t\)</span> — өнгөрсөн хугацаа, <span class="math inline">\(g\)</span> — чөлөөт уналтын хурдатгал. Шидсэн мөчөөс <span class="math inline">\(t\)</span> секундийн дараа бие анхны байрлалаасаа ямар зайд байх вэ? Бие хамгийн ихдээ ямар өндөрт хүрэх вэ?</p>
-<p><span id="p9-3-269"><strong>9.3.269.</strong></span> Цэгийн хөдөлгөөний хурд <span class="math inline">\(v=te^{-0{,}05t}\)</span> м/с. Хөдөлгөөн эхэлснээс бүрэн зогсох хүртэл цэгийн явсан замыг ол.</p>
-<p><span id="p9-3-270"><strong>9.3.270.</strong></span> <span class="math inline">\(H\)</span> өндөртэй, <span class="math inline">\(R\)</span> суурийн радиустай босоо цилиндр савнаас шингэнийг (<span class="math inline">\(\gamma\)</span> нягттай) соруулан гаргахад зарцуулах ажлыг ол.</p>
-<p><span id="p9-3-271"><strong>9.3.271.</strong></span> <span class="math inline">\(H\)</span> урт, <span class="math inline">\(R\)</span> радиустай хагас цилиндр хэлбэрийн тэвшнээс шингэнийг (<span class="math inline">\(\gamma\)</span> нягттай) соруулан гаргахад зарцуулсан ажлыг ол.</p>
-<p><span id="p9-3-272"><strong>9.3.272.</strong></span> Огтлол нь адил хажуут трапец хэлбэртэй далан дээрх усны даралтын хүчийг бод. Трапецын (далангийн) хэмжээ: <span class="math inline">\(a=7\)</span> м (доод), <span class="math inline">\(b=12\)</span> м (дээд), <span class="math inline">\(h=5\)</span> м. Усны нягтыг <span class="math inline">\(\gamma=1000\)</span> кг/м³, чөлөөт уналтын хурдатгалыг <span class="math inline">\(g=10\)</span> м/с² гэж үз.</p>
-<p><span id="p9-3-273"><strong>9.3.273.</strong></span> <span class="math inline">\(a\)</span> суурьтай, <span class="math inline">\(h\)</span> өндөртэй гурвалжин хэлбэрийн ялтсыг оройгоор нь доош харуулан усанд босоогоор живүүлэхэд суурь нь усны гадаргуу дээр байв. Усны даралтын хүчийг бод.</p>
-<p><span id="p9-3-274"><strong>9.3.274.</strong></span> 3 м өндөртэй, 4 м радиустай цилиндр саванд байгаа спиртийн (<span class="math inline">\(\gamma=830\)</span> кг/м³) савны хажуугийн хананд үзүүлэх даралтыг ол.</p>
-<p><span id="p9-3-275"><strong>9.3.275.</strong></span> <span class="math inline">\(x=2\cos^3t\)</span>, <span class="math inline">\(y=2\sin^3t\)</span> астроидын нэгдүгээр мөчид орших нэгэн төрлийн (<span class="math inline">\(\gamma=\text{const}\)</span>) нумын статик момент ба инерцийн моментыг ол.</p>
-<p><span id="p9-3-276"><strong>9.3.276.</strong></span> <span class="math inline">\(R\)</span> радиустай тойргийн (<span class="math inline">\(\gamma=1\)</span>) диаметртэй нь харьцангуй инерцийн моментыг ол.</p>
-<p><span id="p9-3-277"><strong>9.3.277.</strong></span> <span class="math inline">\(x^2+y^2=R^2\)</span> тойргийн нэгдүгээр координатын өнцөгт орших дөрөвний нэг нумын цэг бүр дэх шугаман нягт нь цэгийн координатуудын үржвэртэй пропорционал бол хүндийн төвийг нь ол.</p>
-<p><span id="p9-3-278"><strong>9.3.278.</strong></span> <span class="math inline">\(x^2+y^2=R^2\)</span> тойргийн <span class="math inline">\(\alpha\)</span> өнцөг татсан нэгэн төрлийн (<span class="math inline">\(\gamma=\text{const}\)</span>) нумын хүндийн төвийг ол.</p>
-<p><span id="p9-3-279"><strong>9.3.279.</strong></span> <span class="math inline">\(x^{\frac23}+y^{\frac23}=a^{\frac23}\)</span> астроидын нэгдүгээр мөчид орших нумын цэг бүр дэх шугаман нягт <span class="math inline">\(\gamma=x\)</span> бол түүний масс ба <span class="math inline">\(Ox\)</span>, <span class="math inline">\(Oy\)</span> координатын тэнхлэгтэй харьцангуй статик моментуудыг ол.</p>
-<p><span id="p9-3-280"><strong>9.3.280.</strong></span> <span class="math inline">\(r=4\sin\varphi\)</span> тойргийн туйлын тэнхлэгтэй харьцангуй статик моментыг ол.</p>
+<p><span id="p9-3-268"><strong>9.3.268.</strong></span> Агаарын эсэргүүцлийг тооцохгүй бол <span class="math inline">\(v_0\)</span> анхны хурдтайгаар босоо дээш шидсэн биеийн хурд <span class="math inline">\(v=v_0-gt\)</span>, энд <span class="math inline">\(t\)</span> — өнгөрсөн хугацаа, <span class="math inline">\(g\)</span> — чөлөөт уналтын хурдатгал. Шидсэн мөчөөс <span class="math inline">\(t\)</span> секундийн дараа бие анхны байрлалаасаа ямар зайд байх вэ? Бие хамгийн ихдээ ямар өндөрт хүрэх вэ? <a href="./ans-9.html#h9-3-268" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-269"><strong>9.3.269.</strong></span> Цэгийн хөдөлгөөний хурд <span class="math inline">\(v=te^{-0{,}05t}\)</span> м/с. Хөдөлгөөн эхэлснээс бүрэн зогсох хүртэл цэгийн явсан замыг ол. <a href="./ans-9.html#h9-3-269" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-270"><strong>9.3.270.</strong></span> <span class="math inline">\(H\)</span> өндөртэй, <span class="math inline">\(R\)</span> суурийн радиустай босоо цилиндр савнаас шингэнийг (<span class="math inline">\(\gamma\)</span> нягттай) соруулан гаргахад зарцуулах ажлыг ол. <a href="./ans-9.html#h9-3-270" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-271"><strong>9.3.271.</strong></span> <span class="math inline">\(H\)</span> урт, <span class="math inline">\(R\)</span> радиустай хагас цилиндр хэлбэрийн тэвшнээс шингэнийг (<span class="math inline">\(\gamma\)</span> нягттай) соруулан гаргахад зарцуулсан ажлыг ол. <a href="./ans-9.html#h9-3-271" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-272"><strong>9.3.272.</strong></span> Огтлол нь адил хажуут трапец хэлбэртэй далан дээрх усны даралтын хүчийг бод. Трапецын (далангийн) хэмжээ: <span class="math inline">\(a=7\)</span> м (доод), <span class="math inline">\(b=12\)</span> м (дээд), <span class="math inline">\(h=5\)</span> м. Усны нягтыг <span class="math inline">\(\gamma=1000\)</span> кг/м³, чөлөөт уналтын хурдатгалыг <span class="math inline">\(g=10\)</span> м/с² гэж үз. <a href="./ans-9.html#h9-3-272" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-273"><strong>9.3.273.</strong></span> <span class="math inline">\(a\)</span> суурьтай, <span class="math inline">\(h\)</span> өндөртэй гурвалжин хэлбэрийн ялтсыг оройгоор нь доош харуулан усанд босоогоор живүүлэхэд суурь нь усны гадаргуу дээр байв. Усны даралтын хүчийг бод. <a href="./ans-9.html#h9-3-273" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-274"><strong>9.3.274.</strong></span> 3 м өндөртэй, 4 м радиустай цилиндр саванд байгаа спиртийн (<span class="math inline">\(\gamma=830\)</span> кг/м³) савны хажуугийн хананд үзүүлэх даралтыг ол. <a href="./ans-9.html#h9-3-274" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-275"><strong>9.3.275.</strong></span> <span class="math inline">\(x=2\cos^3t\)</span>, <span class="math inline">\(y=2\sin^3t\)</span> астроидын нэгдүгээр мөчид орших нэгэн төрлийн (<span class="math inline">\(\gamma=\text{const}\)</span>) нумын статик момент ба инерцийн моментыг ол. <a href="./ans-9.html#h9-3-275" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-276"><strong>9.3.276.</strong></span> <span class="math inline">\(R\)</span> радиустай тойргийн (<span class="math inline">\(\gamma=1\)</span>) диаметртэй нь харьцангуй инерцийн моментыг ол. <a href="./ans-9.html#h9-3-276" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-277"><strong>9.3.277.</strong></span> <span class="math inline">\(x^2+y^2=R^2\)</span> тойргийн нэгдүгээр координатын өнцөгт орших дөрөвний нэг нумын цэг бүр дэх шугаман нягт нь цэгийн координатуудын үржвэртэй пропорционал бол хүндийн төвийг нь ол. <a href="./ans-9.html#h9-3-277" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-278"><strong>9.3.278.</strong></span> <span class="math inline">\(x^2+y^2=R^2\)</span> тойргийн <span class="math inline">\(\alpha\)</span> өнцөг татсан нэгэн төрлийн (<span class="math inline">\(\gamma=\text{const}\)</span>) нумын хүндийн төвийг ол. <a href="./ans-9.html#h9-3-278" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-279"><strong>9.3.279.</strong></span> <span class="math inline">\(x^{\frac23}+y^{\frac23}=a^{\frac23}\)</span> астроидын нэгдүгээр мөчид орших нумын цэг бүр дэх шугаман нягт <span class="math inline">\(\gamma=x\)</span> бол түүний масс ба <span class="math inline">\(Ox\)</span>, <span class="math inline">\(Oy\)</span> координатын тэнхлэгтэй харьцангуй статик моментуудыг ол. <a href="./ans-9.html#h9-3-279" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-280"><strong>9.3.280.</strong></span> <span class="math inline">\(r=4\sin\varphi\)</span> тойргийн туйлын тэнхлэгтэй харьцангуй статик моментыг ол. <a href="./ans-9.html#h9-3-280" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хүндэвтэр-бодлого-2" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хүндэвтэр-бодлого-2">Хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-9.html#ans-9-3">Хариу →</a></p>
 </div>
-<p><span id="p9-3-281"><strong>9.3.281.</strong></span> Тэнхлэгийн цэг координатын эхийн орчимд <span class="math inline">\(v=v_0\cos\omega t\)</span> хурдтайгаар гармоник хэлбэлзэл хийнэ, энд <span class="math inline">\(t\)</span> — хугацаа, <span class="math inline">\(\omega\)</span> — өнцөг хурд, <span class="math inline">\(v_0\)</span> — анхны хурд. Цэгийн хэлбэлзлийн хууль ба хэлбэлзлийн нэг үе дэх хурдны абсолют хэмжигдэхүүний дундаж утгыг ол.</p>
-<p><span id="p9-3-282"><strong>9.3.282.</strong></span> Цэгийн хөдөлгөөний хурд <span class="math inline">\(v=12t-3t^2\)</span> м/с хуулиар өөрчлөгдөнө, энд <span class="math inline">\(t\)</span> — хугацаа. Цэгийн хоёр дахь секундэд явсан зам; <span class="math inline">\([0;2]\)</span> хугацааны завсар дахь хөдөлгөөний дундаж хурд; хөдөлгөөний эхний 6 секунд дэх цэгийн шилжилтийг ол.</p>
-<p><span id="p9-3-283"><strong>9.3.283.</strong></span> Хоёр бие нэг цэгээс нэг чиглэлд зэрэг хөдөлж эхлэв. Тэдгээрийн хурд харгалзан <span class="math inline">\(v=3t^2-4t\)</span> м/с ба <span class="math inline">\(5t+\dfrac52\)</span> м/с. Хэдэн секундийн дараа, ямар зайд хоёр бие дахин уулзах вэ?<a href="#fn15" class="footnote-ref" id="fnref15" role="doc-noteref"><sup>15</sup></a></p>
+<p><span id="p9-3-281"><strong>9.3.281.</strong></span> Тэнхлэгийн цэг координатын эхийн орчимд <span class="math inline">\(v=v_0\cos\omega t\)</span> хурдтайгаар гармоник хэлбэлзэл хийнэ, энд <span class="math inline">\(t\)</span> — хугацаа, <span class="math inline">\(\omega\)</span> — өнцөг хурд, <span class="math inline">\(v_0\)</span> — анхны хурд. Цэгийн хэлбэлзлийн хууль ба хэлбэлзлийн нэг үе дэх хурдны абсолют хэмжигдэхүүний дундаж утгыг ол. <a href="./ans-9.html#h9-3-281" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-282"><strong>9.3.282.</strong></span> Цэгийн хөдөлгөөний хурд <span class="math inline">\(v=12t-3t^2\)</span> м/с хуулиар өөрчлөгдөнө, энд <span class="math inline">\(t\)</span> — хугацаа. Цэгийн хоёр дахь секундэд явсан зам; <span class="math inline">\([0;2]\)</span> хугацааны завсар дахь хөдөлгөөний дундаж хурд; хөдөлгөөний эхний 6 секунд дэх цэгийн шилжилтийг ол. <a href="./ans-9.html#h9-3-282" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-283"><strong>9.3.283.</strong></span> Хоёр бие нэг цэгээс нэг чиглэлд зэрэг хөдөлж эхлэв. Тэдгээрийн хурд харгалзан <span class="math inline">\(v=3t^2-4t\)</span> м/с ба <span class="math inline">\(5t+\dfrac52\)</span> м/с. Хэдэн секундийн дараа, ямар зайд хоёр бие дахин уулзах вэ?<a href="#fn15" class="footnote-ref" id="fnref15" role="doc-noteref"><sup>15</sup></a> <a href="./ans-9.html#h9-3-283" class="ans-btn">Хариу</a></p>
 <p><span id="p9-3-284"><strong>9.3.284.</strong></span> <span class="math inline">\(a\)</span> суурь, <span class="math inline">\(h\)</span> өндөр, <span class="math inline">\(d\)</span> зузаантай параболын сегмент хэлбэрийн ялтас параболын тэнхлэгийг тойрон <span class="math inline">\(\omega\)</span> тогтмол өнцөг хурдтай эргэнэ. Ялтасны материалын нягт <span class="math inline">\(\gamma\)</span>. Ялтасны кинетик энергийг ол.</p>
-<p><em>Заавар.</em> Хөдөлгөөнгүй тэнхлэгийг тойрон эргэх биеийн кинетик энерги <span class="math inline">\(K=\dfrac12\omega^2J\)</span>, энд <span class="math inline">\(\omega\)</span> — өнцөг хурд, <span class="math inline">\(J\)</span> — инерцийн момент; материал цэгийн тэнхлэгтэй харьцангуй инерцийн момент нь цэгийн массыг тэнхлэг хүртэлх зайн квадратаар үржүүлсэнтэй тэнцүү.</p>
-<p><span id="p9-3-285"><strong>9.3.285.</strong></span> Тэгш өнцөгт царсан дүнз усанд хөвж байна. Хэмжээ нь: <span class="math inline">\(a=4\)</span> м, <span class="math inline">\(b=2\)</span> м, <span class="math inline">\(c=0{,}5\)</span> м; нягт нь <span class="math inline">\(\gamma=0{,}8\)</span> кг/дм³. Дүнзийг уснаас гаргахад шаардагдах ажлыг бод.</p>
-<p><span id="p9-3-286"><strong>9.3.286.</strong></span> Диаметрээ тойрон <span class="math inline">\(\omega\)</span> өнцөг хурдтай эргэж байгаа <span class="math inline">\(R\)</span> радиустай төмөр бөмбөлгийг зогсоохын тулд ямар ажил хийх вэ? (Төмрийн нягт <span class="math inline">\(\gamma\)</span>. Ажил нь бөмбөлгийн кинетик энергитэй тэнцүү.)</p>
-<p><span id="p9-3-287"><strong>9.3.287.</strong></span> Далайн уснаас зэс конусыг гаргахад өргөгч кран ямар ажил хийх вэ? Конус босоо тэнхлэгтэй, орой нь усны гадаргуу дээр байхаар живсэн. Конусын өндөр <span class="math inline">\(H=1\)</span> м, суурийн радиус <span class="math inline">\(R=1\)</span> м, зэсийн нягт <span class="math inline">\(\gamma_1=8900\)</span> кг/м³, далайн усны нягт <span class="math inline">\(\gamma_2=1020\)</span> кг/м³.</p>
+<p><em>Заавар.</em> Хөдөлгөөнгүй тэнхлэгийг тойрон эргэх биеийн кинетик энерги <span class="math inline">\(K=\dfrac12\omega^2J\)</span>, энд <span class="math inline">\(\omega\)</span> — өнцөг хурд, <span class="math inline">\(J\)</span> — инерцийн момент; материал цэгийн тэнхлэгтэй харьцангуй инерцийн момент нь цэгийн массыг тэнхлэг хүртэлх зайн квадратаар үржүүлсэнтэй тэнцүү. <a href="./ans-9.html#h9-3-284" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-285"><strong>9.3.285.</strong></span> Тэгш өнцөгт царсан дүнз усанд хөвж байна. Хэмжээ нь: <span class="math inline">\(a=4\)</span> м, <span class="math inline">\(b=2\)</span> м, <span class="math inline">\(c=0{,}5\)</span> м; нягт нь <span class="math inline">\(\gamma=0{,}8\)</span> кг/дм³. Дүнзийг уснаас гаргахад шаардагдах ажлыг бод. <a href="./ans-9.html#h9-3-285" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-286"><strong>9.3.286.</strong></span> Диаметрээ тойрон <span class="math inline">\(\omega\)</span> өнцөг хурдтай эргэж байгаа <span class="math inline">\(R\)</span> радиустай төмөр бөмбөлгийг зогсоохын тулд ямар ажил хийх вэ? (Төмрийн нягт <span class="math inline">\(\gamma\)</span>. Ажил нь бөмбөлгийн кинетик энергитэй тэнцүү.) <a href="./ans-9.html#h9-3-286" class="ans-btn">Хариу</a></p>
+<p><span id="p9-3-287"><strong>9.3.287.</strong></span> Далайн уснаас зэс конусыг гаргахад өргөгч кран ямар ажил хийх вэ? Конус босоо тэнхлэгтэй, орой нь усны гадаргуу дээр байхаар живсэн. Конусын өндөр <span class="math inline">\(H=1\)</span> м, суурийн радиус <span class="math inline">\(R=1\)</span> м, зэсийн нягт <span class="math inline">\(\gamma_1=8900\)</span> кг/м³, далайн усны нягт <span class="math inline">\(\gamma_2=1020\)</span> кг/м³. <a href="./ans-9.html#h9-3-287" class="ans-btn">Хариу</a></p>
 <p><span id="p9-3-288"><strong>9.3.288.</strong></span> <span class="math inline">\(30^\circ\)</span> температуртай биеийг термостатад (<span class="math inline">\(0^\circ\)</span> температурыг барьдаг) хийв. Бие 20 минутад <span class="math inline">\(20^\circ\)</span> хүртэл хөрдөг бол ямар хугацаанд <span class="math inline">\(10^\circ\)</span> хүртэл хөрөх вэ?</p>
-<p><em>Заавар.</em> Биеийн хөрөх хурд нь биеийн температур ба орчны температурын ялгавартай пропорционал.</p>
+<p><em>Заавар.</em> Биеийн хөрөх хурд нь биеийн температур ба орчны температурын ялгавартай пропорционал. <a href="./ans-9.html#h9-3-288" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -2163,7 +2169,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -2179,13 +2185,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -2198,9 +2204,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -2212,12 +2232,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -2227,7 +2248,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -2237,8 +2258,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -2246,6 +2272,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

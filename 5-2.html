@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1388,8 +1393,8 @@ x\cos\alpha+y\cos\beta+z\cos\gamma-p=0, \tag{2.7}
 <p>Зураг 54</p>
 </div>
 </div>
-<p><span id="p5-2-2"><strong>5.2.2.</strong></span> Дараах хавтгайн тэгшитгэлийг зохио: <strong>1)</strong> <span class="math inline">\(M(-2;3;1)\)</span> цэгийг дайрсан, <span class="math inline">\(Oxy\)</span> хавтгайтай параллель; <strong>2)</strong> <span class="math inline">\(M\)</span> цэг ба <span class="math inline">\(Oy\)</span> тэнхлэгийг дайрсан. Эдгээр хавтгайг байгуул.</p>
-<p><span id="p5-2-3"><strong>5.2.3.</strong></span> Дараах хавтгайн тэгшитгэлийг зохио: <strong>1)</strong> <span class="math inline">\(A(5;-4;6)\)</span> цэгийг дайрсан, <span class="math inline">\(Ox\)</span> тэнхлэгт перпендикуляр; <strong>2)</strong> <span class="math inline">\(A\)</span> цэгийг дайрсан, координатын эерэг хагас тэнхлэгүүдээс тэнцүү хэрчим таслах. Эдгээр хавтгайг байгуул.</p>
+<p><span id="p5-2-2"><strong>5.2.2.</strong></span> Дараах хавтгайн тэгшитгэлийг зохио: <strong>1)</strong> <span class="math inline">\(M(-2;3;1)\)</span> цэгийг дайрсан, <span class="math inline">\(Oxy\)</span> хавтгайтай параллель; <strong>2)</strong> <span class="math inline">\(M\)</span> цэг ба <span class="math inline">\(Oy\)</span> тэнхлэгийг дайрсан. Эдгээр хавтгайг байгуул. <a href="./ans-5.html#h5-2-2" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-3"><strong>5.2.3.</strong></span> Дараах хавтгайн тэгшитгэлийг зохио: <strong>1)</strong> <span class="math inline">\(A(5;-4;6)\)</span> цэгийг дайрсан, <span class="math inline">\(Ox\)</span> тэнхлэгт перпендикуляр; <strong>2)</strong> <span class="math inline">\(A\)</span> цэгийг дайрсан, координатын эерэг хагас тэнхлэгүүдээс тэнцүү хэрчим таслах. Эдгээр хавтгайг байгуул. <a href="./ans-5.html#h5-2-3" class="ans-btn">Хариу</a></p>
 <div id="p5-2-4" class="book-example">
 <p><strong>5.2.4.</strong> <span class="math inline">\(2x-6y+3z-14=0\)</span> хавтгайн тэгшитгэлийг нормал хэлбэрт шилжүүл.</p>
 <p><strong>Бодолт.</strong> Тэгшитгэлийн хоёр талыг <a href="#e5-2-9">(2.9)</a> нормчлох үржигдэхүүнээр үржүүлье: <span class="math display">\[
@@ -1402,7 +1407,7 @@ x\cos\alpha+y\cos\beta+z\cos\gamma-p=0, \tag{2.7}
 \begin{gathered}\cos\alpha=\frac27,\quad\cos\beta=-\frac67,\quad\cos\gamma=\frac37\\ \left(\cos^2\alpha+\cos^2\beta+\cos^2\gamma=\frac{4}{49}+\frac{36}{49}+\frac{9}{49}=1\right).\end{gathered}
 \]</span></p>
 </div>
-<p><span id="p5-2-5"><strong>5.2.5.</strong></span> <span class="math inline">\(3x-4y+5z-10=0\)</span> хавтгайд перпендикуляр радиус векторын чиглүүлэгч косинусуудыг тодорхойл.</p>
+<p><span id="p5-2-5"><strong>5.2.5.</strong></span> <span class="math inline">\(3x-4y+5z-10=0\)</span> хавтгайд перпендикуляр радиус векторын чиглүүлэгч косинусуудыг тодорхойл. <a href="./ans-5.html#h5-2-5" class="ans-btn">Хариу</a></p>
 <div id="p5-2-6" class="book-example">
 <p><strong>5.2.6.</strong> Дараах хавтгайн тэгшитгэлийг бич: <strong>1)</strong> <span class="math inline">\(Oz\)</span> тэнхлэгтэй параллель, <span class="math inline">\(M_1(3;-1;2)\)</span> ба <span class="math inline">\(M_2(-1;2;5)\)</span> цэгийг дайрсан; <strong>2)</strong> <span class="math inline">\(M_1\)</span> цэгийг дайрсан, <span class="math inline">\(\overline{M_1M_2}\)</span> векторт перпендикуляр.</p>
 <p><strong>Бодолт.</strong> 1) <span class="math inline">\(Oz\)</span> тэнхлэгтэй параллель хавтгайн тэгшитгэл <span class="math inline">\(Ax+By+D=0\)</span> хэлбэртэй (<a href="#e5-2-3">(2.3)</a>-ийн тухайн тохиолдлуудыг үз). Хавтгай <span class="math inline">\(M_1\)</span> ба <span class="math inline">\(M_2\)</span> цэгийг дайрах тул эдгээр цэгийн координат хавтгайн тэгшитгэлийг хангана. Тэдгээрийг <span class="math inline">\(Ax+By+D=0\)</span> тэгшитгэлд орлуулбал <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(D\)</span> гурван үл мэдэгдэгчтэй хоёр тэгшитгэл гарна: <span class="math display">\[
@@ -1435,8 +1440,8 @@ A(x-2)+B(y-3)+C(z+4)=0.
 \]</span></p>
 <p>Тодорхойлогчийг задалбал <span class="math inline">\(5x+3y-9z-55=0\)</span> гарна.</p>
 </div>
-<p><span id="p5-2-8"><strong>5.2.8.</strong></span> <span class="math inline">\(M_1(2;0;-1)\)</span>, <span class="math inline">\(M_2(-3;1;3)\)</span> цэгийг дайрсан, <span class="math inline">\(\bar s=(1;2;-1)\)</span> вектортой параллель хавтгайн тэгшитгэлийг бич.</p>
-<p><span id="p5-2-9"><strong>5.2.9.</strong></span> <span class="math inline">\(M(1;-1;0)\)</span> цэгийг дайрсан, <span class="math inline">\(\bar a=(0;2;3)\)</span> ба <span class="math inline">\(\bar b=(-1;4;2)\)</span> вектортой параллель хавтгайн тэгшитгэлийг бич.</p>
+<p><span id="p5-2-8"><strong>5.2.8.</strong></span> <span class="math inline">\(M_1(2;0;-1)\)</span>, <span class="math inline">\(M_2(-3;1;3)\)</span> цэгийг дайрсан, <span class="math inline">\(\bar s=(1;2;-1)\)</span> вектортой параллель хавтгайн тэгшитгэлийг бич. <a href="./ans-5.html#h5-2-8" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-9"><strong>5.2.9.</strong></span> <span class="math inline">\(M(1;-1;0)\)</span> цэгийг дайрсан, <span class="math inline">\(\bar a=(0;2;3)\)</span> ба <span class="math inline">\(\bar b=(-1;4;2)\)</span> вектортой параллель хавтгайн тэгшитгэлийг бич. <a href="./ans-5.html#h5-2-9" class="ans-btn">Хариу</a></p>
 <div id="p5-2-10" class="book-example">
 <p><strong>5.2.10.</strong> Өгөгдсөн <span class="math inline">\(M_1(1;0;-1)\)</span>, <span class="math inline">\(M_2(2;2;3)\)</span>, <span class="math inline">\(M_3(0;-3;1)\)</span> гурван цэгийг дайрсан хавтгайн тэгшитгэлийг бич.</p>
 <p><strong>Бодолт.</strong> Нэг шулуун дээр оршдоггүй гурван цэг огторгуйд цор ганц хавтгай тодорхойлно. Тэгшитгэлийг нь <a href="#e5-2-3">(2.3)</a> хэлбэрээр хайя. <span class="math inline">\(M_1\)</span>, <span class="math inline">\(M_2\)</span>, <span class="math inline">\(M_3\)</span> цэг нэг хавтгайд орших тул <span class="math inline">\(\overline{M_1M_2}\)</span> ба <span class="math inline">\(\overline{M_1M_3}\)</span> вектор ч түүнд оршино (зураг 55-ыг үз).</p>
@@ -1458,7 +1463,7 @@ A(x-2)+B(y-3)+C(z+4)=0.
 <p>Эндээс <span class="math inline">\(D=-17\)</span>. Өгөгдсөн <span class="math inline">\(M_1\)</span>, <span class="math inline">\(M_2\)</span>, <span class="math inline">\(M_3\)</span> цэгийг дайрсан хавтгайн тэгшитгэл <span class="math inline">\(16x-6y-z-17=0\)</span> хэлбэртэй.</p>
 <p><em>Тэмдэглэл.</em> Бодлогын энэ бодолт нь мөн чанартаа <a href="#e5-2-5">(2.5)</a> томьёоны үндэслэл болно.</p>
 </div>
-<p><span id="p5-2-11"><strong>5.2.11.</strong></span> <span class="math inline">\(M_1(-2;0;0)\)</span>, <span class="math inline">\(M_2(0;4;0)\)</span>, <span class="math inline">\(M_3(0;0;5)\)</span> цэгийг дайрсан хавтгайн тэгшитгэлийг зохио.</p>
+<p><span id="p5-2-11"><strong>5.2.11.</strong></span> <span class="math inline">\(M_1(-2;0;0)\)</span>, <span class="math inline">\(M_2(0;4;0)\)</span>, <span class="math inline">\(M_3(0;0;5)\)</span> цэгийг дайрсан хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-11" class="ans-btn">Хариу</a></p>
 <div id="p5-2-12" class="book-example">
 <p><strong>5.2.12.</strong> <span class="math inline">\(M(1;-2;3)\)</span> цэг ба <span class="math inline">\(2x-y+2z-6=0\)</span>, <span class="math inline">\(3x+2y-z+3=0\)</span> хавтгайн огтлолцлын шугамыг дайрсан хавтгайн тэгшитгэлийг зохио.</p>
 <p><strong>Бодолт.</strong> Хавтгайнуудын огтлолцлын шугам нь шулуун. Түүн дээр дурын (давхцдаггүй) хоёр цэг сонгож, бодлогыг өмнөх бодлогод — өгөгдсөн гурван цэгийг дайрсан хавтгайн тэгшитгэл тодорхойлоход шилжүүлье.</p>
@@ -1474,27 +1479,27 @@ A(x-2)+B(y-3)+C(z+4)=0.
 \]</span></p>
 <p>шийд нь <span class="math inline">\(y=-8\)</span>; <span class="math inline">\(z=-4\)</span>. Шулуун дээрх хоёр дахь цэг олдлоо (түүнийг <span class="math inline">\(M_3\)</span> гэж тэмдэглэе), координат нь <span class="math inline">\(M_3(3;-8;-4)\)</span>. Одоо огторгуйд хавтгай тодорхойлох <span class="math inline">\(M_1(1;-2;3)\)</span>, <span class="math inline">\(M_2(0;0;3)\)</span>, <span class="math inline">\(M_3(3;-8;-4)\)</span> гурван цэгтэй боллоо. Тэгшитгэлийг нь <a href="#p5-2-10">5.2.10</a>-ын<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> бодолтод үзүүлсэн аргаар олно. Хайж буй хавтгайн тэгшитгэл: <span class="math inline">\(14x+7y-2z+6=0\)</span>.</p>
 </div>
-<p><span id="p5-2-13"><strong>5.2.13.</strong></span> <span class="math inline">\(M(1;1;1)\)</span> цэгийг дайрсан, <span class="math inline">\(x-y+2z-3=0\)</span> ба <span class="math inline">\(2x-z+4=0\)</span> хоёр хавтгайн огтлолцлын шугамд перпендикуляр хавтгайн тэгшитгэлийг ол.</p>
-<p><span id="p5-2-14"><strong>5.2.14.</strong></span> <span class="math inline">\(x-2y+3z-4=0\)</span> ба <span class="math inline">\(x+y-5z+9=0\)</span> хоёр хавтгайн огтлолцлын шугамыг дайрсан, <span class="math inline">\(Ox\)</span> тэнхлэгтэй параллель хавтгайн тэгшитгэлийг ол.</p>
+<p><span id="p5-2-13"><strong>5.2.13.</strong></span> <span class="math inline">\(M(1;1;1)\)</span> цэгийг дайрсан, <span class="math inline">\(x-y+2z-3=0\)</span> ба <span class="math inline">\(2x-z+4=0\)</span> хоёр хавтгайн огтлолцлын шугамд перпендикуляр хавтгайн тэгшитгэлийг ол. <a href="./ans-5.html#h5-2-13" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-14"><strong>5.2.14.</strong></span> <span class="math inline">\(x-2y+3z-4=0\)</span> ба <span class="math inline">\(x+y-5z+9=0\)</span> хоёр хавтгайн огтлолцлын шугамыг дайрсан, <span class="math inline">\(Ox\)</span> тэнхлэгтэй параллель хавтгайн тэгшитгэлийг ол. <a href="./ans-5.html#h5-2-14" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-5.html#ans-5-2">Хариу →</a></p>
 </div>
-<p><span id="p5-2-15"><strong>5.2.15.</strong></span> <span class="math inline">\(x+3y-5z-15=0\)</span> хавтгай ба координатын хавтгайнуудаар хязгаарлагдсан пирамидын эзлэхүүнийг ол.</p>
-<p><span id="p5-2-16"><strong>5.2.16.</strong></span> Координатын эхээс <span class="math inline">\(20x-5y+4z-210=0\)</span> хавтгайд буулгасан перпендикулярын урт ба энэ перпендикулярын <span class="math inline">\(Oz\)</span> тэнхлэгтэй үүсгэх өнцгийг ол.</p>
-<p><span id="p5-2-17"><strong>5.2.17.</strong></span> <span class="math inline">\(M(2;-4;4)\)</span> цэг координатын эхээс хавтгайд буулгасан перпендикулярын суурь бол энэ хавтгайг ол.</p>
-<p><span id="p5-2-18"><strong>5.2.18.</strong></span> <span class="math inline">\(M_1(2;1;-2)\)</span> ба <span class="math inline">\(M_2(-2;3;4)\)</span> цэгээс ижил зайд орших цэгүүдийн геометр байрыг ол.</p>
-<p><span id="p5-2-19"><strong>5.2.19.</strong></span> <span class="math inline">\(Oy\)</span> сөрөг хагас тэнхлэгээс 4-тэй тэнцүү хэрчим таслах, <span class="math inline">\(\bar n=(3;-2;4)\)</span> векторт перпендикуляр хавтгайн тэгшитгэлийг ол.</p>
-<p><span id="p5-2-20"><strong>5.2.20.</strong></span> <span class="math inline">\(M_1(4;2;3)\)</span> ба <span class="math inline">\(M_2(2;0;1)\)</span> цэгийг дайрсан, <span class="math inline">\(x+2y+3z+4=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг зохио.</p>
-<p><span id="p5-2-21"><strong>5.2.21.</strong></span> <span class="math inline">\(M(1;0;3)\)</span> цэгийг дайрсан, <span class="math inline">\(x+y+z-8=0\)</span> ба <span class="math inline">\(2x-y+4z+5=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг зохио.</p>
-<p><span id="p5-2-22"><strong>5.2.22.</strong></span> <span class="math inline">\(M_1(1;2;3)\)</span> ба <span class="math inline">\(M_2(-2;-3;4)\)</span> цэгийг дайрсан, <span class="math inline">\(Ox\)</span> ба <span class="math inline">\(Oz\)</span> тэнхлэгийг тэнцүү, эерэг координаттай цэгт огтлох хавтгайн тэгшитгэлийг зохио.</p>
-<p><span id="p5-2-23"><strong>5.2.23.</strong></span> Координатын эхээс <span class="math inline">\(Ox\)</span>, <span class="math inline">\(Oy\)</span>, <span class="math inline">\(Oz\)</span> тэнхлэгийг <span class="math inline">\(a=-6\)</span>, <span class="math inline">\(b=3\)</span>, <span class="math inline">\(c=3\)</span> координаттай цэгт огтлох хавтгай хүртэлх зайг ол.</p>
-<p><span id="p5-2-24"><strong>5.2.24.</strong></span> <span class="math inline">\(M(2;2;2)\)</span> цэгээс координатын хавтгайнуудад буулгасан перпендикуляруудын суурийг дайрсан хавтгайн тэгшитгэлийг ол.</p>
-<p><span id="p5-2-25"><strong>5.2.25.</strong></span> <span class="math inline">\(M(2;-2;5)\)</span> цэгийг дайрсан, <span class="math inline">\(Ox\)</span> ба <span class="math inline">\(Oy\)</span> тэнхлэгээс <span class="math inline">\(Oz\)</span> тэнхлэгийнхээс гурав дахин их хэрчим таслах хавтгайн тэгшитгэлийг зохио.</p>
-<p><span id="p5-2-26"><strong>5.2.26.</strong></span> <span class="math inline">\(M_2(2;-8;-1)\)</span> цэг мэдэгдэж байгаа бол <span class="math inline">\(M_1\)</span> цэгийг дайрсан, <span class="math inline">\(\overline{M_1M_2}=\bar i-\bar j-3\bar k\)</span> векторт перпендикуляр хавтгайн тэгшитгэлийг зохио.</p>
-<p><span id="p5-2-27"><strong>5.2.27.</strong></span> Дараах хавтгайнуудын огтлолцлын цэгийг ол: <strong>1)</strong> <span class="math inline">\(x-3y+2z-11=0\)</span>, <span class="math inline">\(x-2y+z-7=0\)</span>, <span class="math inline">\(2x+y-z+2=0\)</span>; <strong>2)</strong> <span class="math inline">\(3x+y+z-5=0\)</span>, <span class="math inline">\(x-4y-2z+3=0\)</span>, <span class="math inline">\(3x-12y-6z+7=0\)</span>.</p>
+<p><span id="p5-2-15"><strong>5.2.15.</strong></span> <span class="math inline">\(x+3y-5z-15=0\)</span> хавтгай ба координатын хавтгайнуудаар хязгаарлагдсан пирамидын эзлэхүүнийг ол. <a href="./ans-5.html#h5-2-15" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-16"><strong>5.2.16.</strong></span> Координатын эхээс <span class="math inline">\(20x-5y+4z-210=0\)</span> хавтгайд буулгасан перпендикулярын урт ба энэ перпендикулярын <span class="math inline">\(Oz\)</span> тэнхлэгтэй үүсгэх өнцгийг ол. <a href="./ans-5.html#h5-2-16" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-17"><strong>5.2.17.</strong></span> <span class="math inline">\(M(2;-4;4)\)</span> цэг координатын эхээс хавтгайд буулгасан перпендикулярын суурь бол энэ хавтгайг ол. <a href="./ans-5.html#h5-2-17" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-18"><strong>5.2.18.</strong></span> <span class="math inline">\(M_1(2;1;-2)\)</span> ба <span class="math inline">\(M_2(-2;3;4)\)</span> цэгээс ижил зайд орших цэгүүдийн геометр байрыг ол. <a href="./ans-5.html#h5-2-18" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-19"><strong>5.2.19.</strong></span> <span class="math inline">\(Oy\)</span> сөрөг хагас тэнхлэгээс 4-тэй тэнцүү хэрчим таслах, <span class="math inline">\(\bar n=(3;-2;4)\)</span> векторт перпендикуляр хавтгайн тэгшитгэлийг ол. <a href="./ans-5.html#h5-2-19" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-20"><strong>5.2.20.</strong></span> <span class="math inline">\(M_1(4;2;3)\)</span> ба <span class="math inline">\(M_2(2;0;1)\)</span> цэгийг дайрсан, <span class="math inline">\(x+2y+3z+4=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-20" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-21"><strong>5.2.21.</strong></span> <span class="math inline">\(M(1;0;3)\)</span> цэгийг дайрсан, <span class="math inline">\(x+y+z-8=0\)</span> ба <span class="math inline">\(2x-y+4z+5=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-21" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-22"><strong>5.2.22.</strong></span> <span class="math inline">\(M_1(1;2;3)\)</span> ба <span class="math inline">\(M_2(-2;-3;4)\)</span> цэгийг дайрсан, <span class="math inline">\(Ox\)</span> ба <span class="math inline">\(Oz\)</span> тэнхлэгийг тэнцүү, эерэг координаттай цэгт огтлох хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-22" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-23"><strong>5.2.23.</strong></span> Координатын эхээс <span class="math inline">\(Ox\)</span>, <span class="math inline">\(Oy\)</span>, <span class="math inline">\(Oz\)</span> тэнхлэгийг <span class="math inline">\(a=-6\)</span>, <span class="math inline">\(b=3\)</span>, <span class="math inline">\(c=3\)</span> координаттай цэгт огтлох хавтгай хүртэлх зайг ол. <a href="./ans-5.html#h5-2-23" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-24"><strong>5.2.24.</strong></span> <span class="math inline">\(M(2;2;2)\)</span> цэгээс координатын хавтгайнуудад буулгасан перпендикуляруудын суурийг дайрсан хавтгайн тэгшитгэлийг ол. <a href="./ans-5.html#h5-2-24" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-25"><strong>5.2.25.</strong></span> <span class="math inline">\(M(2;-2;5)\)</span> цэгийг дайрсан, <span class="math inline">\(Ox\)</span> ба <span class="math inline">\(Oy\)</span> тэнхлэгээс <span class="math inline">\(Oz\)</span> тэнхлэгийнхээс гурав дахин их хэрчим таслах хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-25" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-26"><strong>5.2.26.</strong></span> <span class="math inline">\(M_2(2;-8;-1)\)</span> цэг мэдэгдэж байгаа бол <span class="math inline">\(M_1\)</span> цэгийг дайрсан, <span class="math inline">\(\overline{M_1M_2}=\bar i-\bar j-3\bar k\)</span> векторт перпендикуляр хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-26" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-27"><strong>5.2.27.</strong></span> Дараах хавтгайнуудын огтлолцлын цэгийг ол: <strong>1)</strong> <span class="math inline">\(x-3y+2z-11=0\)</span>, <span class="math inline">\(x-2y+z-7=0\)</span>, <span class="math inline">\(2x+y-z+2=0\)</span>; <strong>2)</strong> <span class="math inline">\(3x+y+z-5=0\)</span>, <span class="math inline">\(x-4y-2z+3=0\)</span>, <span class="math inline">\(3x-12y-6z+7=0\)</span>. <a href="./ans-5.html#h5-2-27" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1502,15 +1507,15 @@ A(x-2)+B(y-3)+C(z+4)=0.
 <p><a href="./ans-5.html#ans-5-2">Хариу →</a></p>
 </div>
 <p><span id="p5-2-28"><strong>5.2.28.</strong></span> <span class="math inline">\(M_0(x_0;y_0;z_0)\)</span> цэгийг дайрсан, <span class="math inline">\(\bar a=(m_1;n_1;p_1)\)</span> ба <span class="math inline">\(\bar b=(m_2;n_2;p_2)\)</span> хоёр вектортой параллель хавтгайн тэгшитгэлийг <span class="math inline">\(\begin{vmatrix}x-x_0 &amp; y-y_0 &amp; z-z_0 \\ m_1 &amp; n_1 &amp; p_1 \\ m_2 &amp; n_2 &amp; p_2\end{vmatrix}=0\)</span> хэлбэрт бичиж болохыг батал.</p>
-<p><span id="p5-2-29"><strong>5.2.29.</strong></span> <span class="math inline">\(M_0(x_0;y_0;z_0)\)</span> цэгийг дайрсан, <span class="math inline">\(\bar a=(a_x;a_y;a_z)\)</span> вектортой параллель, <span class="math inline">\(Ax+By+Cz+D=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг зохио.</p>
-<p><span id="p5-2-30"><strong>5.2.30.</strong></span> Координатын эх, <span class="math inline">\(M_0(-1;2;1)\)</span> цэг ба <span class="math inline">\(2x-4y+5z=21\)</span>, <span class="math inline">\(x-3z+18=0\)</span>, <span class="math inline">\(6x+y+z-30=0\)</span> хавтгайнуудын огтлолцлын цэгийг дайрсан хавтгайн тэгшитгэлийг зохио.</p>
-<p><span id="p5-2-31"><strong>5.2.31.</strong></span> <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> ба <span class="math inline">\(3x+y-2z-18=0\)</span> хавтгайнууд гурвалжин пирамид үүсгэнэ. Гурван талс нь координатын хавтгайнууд дээр, нэг орой нь сүүлийн (<span class="math inline">\(3x+y-2z-18=0\)</span>) хавтгай дээр орших, пирамидад багтсан кубын эзлэхүүнийг ол.</p>
-<p><span id="p5-2-32"><strong>5.2.32.</strong></span> Координатын эхтэй <span class="math inline">\(10x+2y-11z+450=0\)</span> хавтгайн хувьд тэгш хэмтэй цэгийг ол.</p>
-<p><span id="p5-2-33"><strong>5.2.33.</strong></span> <span class="math inline">\(2x-9y+6z-12=0\)</span> хавтгайн <span class="math inline">\(Oxz\)</span> координатын өнцгөөс таслах гурвалжны талбай хэдтэй тэнцүү вэ?</p>
-<p><span id="p5-2-34"><strong>5.2.34.</strong></span> <span class="math inline">\((1;2;3)\)</span> цэгийг дайрсан, <span class="math inline">\(\bar a=(3;2;1)\)</span> векторт перпендикуляр хавтгайн тэгшитгэл ямар вэ?</p>
-<p><span id="p5-2-35"><strong>5.2.35.</strong></span> Хавтгайн дараах тэгшитгэлүүдийн аль нь нормал тэгшитгэл вэ: 1) <span class="math inline">\(\frac45x-\frac35z-6=0\)</span>; 2) <span class="math inline">\(x+y-2=0\)</span>; 3) <span class="math inline">\(y+1=0\)</span>; 4) <span class="math inline">\(x-1=0\)</span>; 5) <span class="math inline">\(\frac37x+\frac67y-\frac27z+2=0\)</span>?</p>
-<p><span id="p5-2-36"><strong>5.2.36.</strong></span> <span class="math inline">\(2x-4y+z-3=0\)</span> хавтгай <span class="math inline">\(A(2;1;3)\)</span>, <span class="math inline">\(B(0;2;10)\)</span>, <span class="math inline">\(C(-3;-3;-3)\)</span> цэгүүдийн аль нэгийг дайрах уу?</p>
-<p><span id="p5-2-37"><strong>5.2.37.</strong></span> <span class="math inline">\(x+2y-3z+6=0\)</span> хавтгайн координатын тэнхлэгүүдтэй огтлолцох цэгүүдийг ол.</p>
+<p><span id="p5-2-29"><strong>5.2.29.</strong></span> <span class="math inline">\(M_0(x_0;y_0;z_0)\)</span> цэгийг дайрсан, <span class="math inline">\(\bar a=(a_x;a_y;a_z)\)</span> вектортой параллель, <span class="math inline">\(Ax+By+Cz+D=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-29" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-30"><strong>5.2.30.</strong></span> Координатын эх, <span class="math inline">\(M_0(-1;2;1)\)</span> цэг ба <span class="math inline">\(2x-4y+5z=21\)</span>, <span class="math inline">\(x-3z+18=0\)</span>, <span class="math inline">\(6x+y+z-30=0\)</span> хавтгайнуудын огтлолцлын цэгийг дайрсан хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-30" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-31"><strong>5.2.31.</strong></span> <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> ба <span class="math inline">\(3x+y-2z-18=0\)</span> хавтгайнууд гурвалжин пирамид үүсгэнэ. Гурван талс нь координатын хавтгайнууд дээр, нэг орой нь сүүлийн (<span class="math inline">\(3x+y-2z-18=0\)</span>) хавтгай дээр орших, пирамидад багтсан кубын эзлэхүүнийг ол. <a href="./ans-5.html#h5-2-31" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-32"><strong>5.2.32.</strong></span> Координатын эхтэй <span class="math inline">\(10x+2y-11z+450=0\)</span> хавтгайн хувьд тэгш хэмтэй цэгийг ол. <a href="./ans-5.html#h5-2-32" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-33"><strong>5.2.33.</strong></span> <span class="math inline">\(2x-9y+6z-12=0\)</span> хавтгайн <span class="math inline">\(Oxz\)</span> координатын өнцгөөс таслах гурвалжны талбай хэдтэй тэнцүү вэ? <a href="./ans-5.html#h5-2-33" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-34"><strong>5.2.34.</strong></span> <span class="math inline">\((1;2;3)\)</span> цэгийг дайрсан, <span class="math inline">\(\bar a=(3;2;1)\)</span> векторт перпендикуляр хавтгайн тэгшитгэл ямар вэ? <a href="./ans-5.html#h5-2-34" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-35"><strong>5.2.35.</strong></span> Хавтгайн дараах тэгшитгэлүүдийн аль нь нормал тэгшитгэл вэ: 1) <span class="math inline">\(\frac45x-\frac35z-6=0\)</span>; 2) <span class="math inline">\(x+y-2=0\)</span>; 3) <span class="math inline">\(y+1=0\)</span>; 4) <span class="math inline">\(x-1=0\)</span>; 5) <span class="math inline">\(\frac37x+\frac67y-\frac27z+2=0\)</span>? <a href="./ans-5.html#h5-2-35" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-36"><strong>5.2.36.</strong></span> <span class="math inline">\(2x-4y+z-3=0\)</span> хавтгай <span class="math inline">\(A(2;1;3)\)</span>, <span class="math inline">\(B(0;2;10)\)</span>, <span class="math inline">\(C(-3;-3;-3)\)</span> цэгүүдийн аль нэгийг дайрах уу? <a href="./ans-5.html#h5-2-36" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-37"><strong>5.2.37.</strong></span> <span class="math inline">\(x+2y-3z+6=0\)</span> хавтгайн координатын тэнхлэгүүдтэй огтлолцох цэгүүдийг ол. <a href="./ans-5.html#h5-2-37" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хоёр-хавтгайн-хоорондох-өнцөг-хоёр-хавтгай-параллель-ба-перпендикуляр-байх-нөхцөл-өгөгдсөн-цэгээс-өгөгдсөн-хавтгай-хүртэлх-зай" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хоёр-хавтгайн-хоорондох-өнцөг-хоёр-хавтгай-параллель-ба-перпендикуляр-байх-нөхцөл-өгөгдсөн-цэгээс-өгөгдсөн-хавтгай-хүртэлх-зай">Хоёр хавтгайн хоорондох өнцөг, хоёр хавтгай параллель ба перпендикуляр байх нөхцөл; өгөгдсөн цэгээс өгөгдсөн хавтгай хүртэлх зай</h2>
@@ -1553,8 +1558,8 @@ d=|x_0\cos\alpha+y_0\cos\beta+z_0\cos\gamma-p|. \tag{2.16}
 <p><strong>Бодолт.</strong> Хавтгайн тэгшитгэлийг <span class="math inline">\(Ax+By+Cz+D=0\)</span> хэлбэрээр хайя (<a href="#e5-2-3">(2.3)</a> хэлбэр). Параллель хоёр хавтгай ерөнхий нормалтай. Өгөгдсөн хавтгайн нормалын координат <span class="math inline">\(\bar n=(3;-2;4)\)</span>. Иймд хайж буй хавтгайн тэгшитгэл <span class="math inline">\(3x-2y+4z+D=0\)</span> хэлбэртэй.</p>
 <p><span class="math inline">\(M(1;-3;-2)\)</span> цэг нөхцөлөөр хайж буй хавтгайд оршино. Иймд <span class="math inline">\(M\)</span>-ийн координатыг хавтгайн тэгшитгэлд орлуулбал <span class="math inline">\(3\cdot1-2\cdot(-3)+4\cdot(-2)+D=0\)</span> адилтгал гарна. Эндээс <span class="math inline">\(D=-1\)</span>. Хайж буй хавтгайн тэгшитгэл <span class="math inline">\(3x-2y+4z-1=0\)</span>.</p>
 </div>
-<p><span id="p5-2-39"><strong>5.2.39.</strong></span> <span class="math inline">\(M(-4;-3;-2)\)</span> цэгийг дайрсан, <span class="math inline">\(x+2y-3z-6=0\)</span> хавтгайтай параллель хавтгайн тэгшитгэлийг зохио.</p>
-<p><span id="p5-2-40"><strong>5.2.40.</strong></span> <span class="math inline">\(M(0;-3;2)\)</span> цэгийг дайрсан, <span class="math inline">\(M_1(0;-2;-1)\)</span>, <span class="math inline">\(M_2(1;-3;4)\)</span>, <span class="math inline">\(M_3(1;1;-1)\)</span> гурван цэгийг дайрсан хавтгайтай параллель хавтгайн тэгшитгэлийг зохио.</p>
+<p><span id="p5-2-39"><strong>5.2.39.</strong></span> <span class="math inline">\(M(-4;-3;-2)\)</span> цэгийг дайрсан, <span class="math inline">\(x+2y-3z-6=0\)</span> хавтгайтай параллель хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-39" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-40"><strong>5.2.40.</strong></span> <span class="math inline">\(M(0;-3;2)\)</span> цэгийг дайрсан, <span class="math inline">\(M_1(0;-2;-1)\)</span>, <span class="math inline">\(M_2(1;-3;4)\)</span>, <span class="math inline">\(M_3(1;1;-1)\)</span> гурван цэгийг дайрсан хавтгайтай параллель хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-40" class="ans-btn">Хариу</a></p>
 <div id="p5-2-41" class="book-example">
 <p><strong>5.2.41.</strong> Хавтгайнуудын хоорондох хурц өнцгийн хэмжээг ол: <strong>1)</strong> <span class="math inline">\(11x-8y-7z-15=0\)</span> ба <span class="math inline">\(4x-10y+z-2=0\)</span>; <strong>2)</strong> <span class="math inline">\(2x+3y-4z+4=0\)</span> ба <span class="math inline">\(5x-2y+z-3=0\)</span>.</p>
 <p><strong>Бодолт.</strong> 1) <a href="#e5-2-11">(2.11)</a> томьёог ашиглавал <span class="math display">\[
@@ -1564,7 +1569,7 @@ d=|x_0\cos\alpha+y_0\cos\beta+z_0\cos\gamma-p|. \tag{2.16}
 <li>Хавтгайнууд перпендикуляр байх <a href="#e5-2-13">(2.13)</a> нөхцөл биелэхийг анзаарч болно, учир нь <span class="math inline">\(2\cdot5+3\cdot(-2)-4\cdot1=0\)</span>. Иймд хавтгайнууд харилцан перпендикуляр; <span class="math inline">\(\varphi=\frac\pi2\)</span>.</li>
 </ol>
 </div>
-<p><span id="p5-2-42"><strong>5.2.42.</strong></span> Хавтгайнуудын хоорондох хурц өнцгийн хэмжээг ол: <strong>1)</strong> <span class="math inline">\(x+y-2z+5=0\)</span> ба <span class="math inline">\(2x+3y+z-2=0\)</span>; <strong>2)</strong> <span class="math inline">\(2x-2y+z=0\)</span> ба <span class="math inline">\(z=0\)</span>.</p>
+<p><span id="p5-2-42"><strong>5.2.42.</strong></span> Хавтгайнуудын хоорондох хурц өнцгийн хэмжээг ол: <strong>1)</strong> <span class="math inline">\(x+y-2z+5=0\)</span> ба <span class="math inline">\(2x+3y+z-2=0\)</span>; <strong>2)</strong> <span class="math inline">\(2x-2y+z=0\)</span> ба <span class="math inline">\(z=0\)</span>. <a href="./ans-5.html#h5-2-42" class="ans-btn">Хариу</a></p>
 <div id="p5-2-43" class="book-example">
 <p><strong>5.2.43.</strong> <span class="math inline">\(x-2y+2z+5=0\)</span> хавтгайтай параллель, <span class="math inline">\(M(3;4;-2)\)</span> цэгээс <span class="math inline">\(d=5\)</span> зайд орших хавтгайн тэгшитгэлийг бич.</p>
 <p><strong>Бодолт.</strong> Хайж буй хавтгайн тэгшитгэлийг <span class="math inline">\(x-2y+2z+D=0\)</span> хэлбэрээр хайя. <span class="math inline">\(D\)</span>-ийн утгыг олъё. <span class="math inline">\(M\)</span> цэг хайж буй хавтгайгаас <span class="math inline">\(d=5\)</span> зайд орших тул <a href="#e5-2-15">(2.15)</a> томьёогоор <span class="math display">\[
@@ -1572,8 +1577,8 @@ d=|x_0\cos\alpha+y_0\cos\beta+z_0\cos\gamma-p|. \tag{2.16}
 \]</span></p>
 <p>өөрөөр хэлбэл <span class="math inline">\(15=\pm(D-9)\)</span>, эндээс <span class="math inline">\(D=24\)</span> ба <span class="math inline">\(D=-6\)</span>. Бодлогын нөхцөлийг <span class="math inline">\(x-2y+2z+24=0\)</span> ба <span class="math inline">\(x-2y+2z-6=0\)</span> хоёр хавтгай хангана.</p>
 </div>
-<p><span id="p5-2-44"><strong>5.2.44.</strong></span> Параллель хавтгайнуудын хоорондох зайг ол: <strong>1)</strong> <span class="math inline">\(x+y-z-2=0\)</span> ба <span class="math inline">\(2x+2y-2z+5=0\)</span>; <strong>2)</strong> <span class="math inline">\(2x-3y+6z-14=0\)</span> ба <span class="math inline">\(2x-3y+6z+42=0\)</span>.</p>
-<p><span id="p5-2-45"><strong>5.2.45.</strong></span> <span class="math inline">\(M_0(5;4;-1)\)</span> цэгээс <span class="math inline">\(M_1(0;4;0)\)</span>, <span class="math inline">\(M_2(0;4;-3)\)</span>, <span class="math inline">\(M_3(3;0;3)\)</span> цэгийг дайрсан хавтгай хүртэлх зайг ол.</p>
+<p><span id="p5-2-44"><strong>5.2.44.</strong></span> Параллель хавтгайнуудын хоорондох зайг ол: <strong>1)</strong> <span class="math inline">\(x+y-z-2=0\)</span> ба <span class="math inline">\(2x+2y-2z+5=0\)</span>; <strong>2)</strong> <span class="math inline">\(2x-3y+6z-14=0\)</span> ба <span class="math inline">\(2x-3y+6z+42=0\)</span>. <a href="./ans-5.html#h5-2-44" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-45"><strong>5.2.45.</strong></span> <span class="math inline">\(M_0(5;4;-1)\)</span> цэгээс <span class="math inline">\(M_1(0;4;0)\)</span>, <span class="math inline">\(M_2(0;4;-3)\)</span>, <span class="math inline">\(M_3(3;0;3)\)</span> цэгийг дайрсан хавтгай хүртэлх зайг ол. <a href="./ans-5.html#h5-2-45" class="ans-btn">Хариу</a></p>
 <div id="p5-2-46" class="book-example">
 <p><strong>5.2.46.</strong> <span class="math inline">\(M_1(-1;3;0)\)</span> ба <span class="math inline">\(M_2(2;4;-1)\)</span> цэгийг дайрсан, <span class="math inline">\(x-2y+3z-10=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг зохио.</p>
 <p><strong>Бодолт.</strong> Хавтгайн тэгшитгэлийг <span class="math inline">\(Ax+By+Cz+D=0\)</span> хэлбэрээр хайя. <span class="math inline">\(M_1\)</span> ба <span class="math inline">\(M_2\)</span> цэг хайж буй хавтгайд орших тул <span class="math inline">\(\overline{M_1M_2}\)</span> вектор ч түүнд оршино. Координат нь <span class="math inline">\(\overline{M_1M_2}=(2-(-1);4-3;-1-0)=(3;1;-1)\)</span>.</p>
@@ -1583,37 +1588,37 @@ d=|x_0\cos\alpha+y_0\cos\beta+z_0\cos\gamma-p|. \tag{2.16}
 \]</span></p>
 <p><span class="math inline">\(\bar n_1=(1;-10;-7)\)</span>. Хайж буй хавтгайн тэгшитгэл <span class="math inline">\(x-10y-7z+D=0\)</span> хэлбэртэй. Хавтгайд орших <span class="math inline">\(M_1(-1;3;0)\)</span> (эсвэл <span class="math inline">\(M_2\)</span>) цэгийн координатыг энэ тэгшитгэлд орлуулбал <span class="math inline">\(D=31\)</span>. Хайж буй хавтгайн тэгшитгэл <span class="math inline">\(x-10y-7z+31=0\)</span>.</p>
 </div>
-<p><span id="p5-2-47"><strong>5.2.47.</strong></span> Координатын эх ба <span class="math inline">\(M(2;1;-1)\)</span> цэгийг дайрсан, <span class="math inline">\(2x-3z=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг зохио.</p>
+<p><span id="p5-2-47"><strong>5.2.47.</strong></span> Координатын эх ба <span class="math inline">\(M(2;1;-1)\)</span> цэгийг дайрсан, <span class="math inline">\(2x-3z=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-47" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого-1" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого-1">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-5.html#ans-5-2">Хариу →</a></p>
 </div>
-<p><span id="p5-2-48"><strong>5.2.48.</strong></span> Дараах хос хавтгайнуудын аль нь параллель, аль нь перпендикуляр болохыг тогтоо: <strong>1)</strong> <span class="math inline">\(3x+4y-z+8=0\)</span> ба <span class="math inline">\(6x+8y-2z-3=0\)</span>; <strong>2)</strong> <span class="math inline">\(3x-6y+3z-12=0\)</span> ба <span class="math inline">\(-x+2y-z+4=0\)</span>; <strong>3)</strong> <span class="math inline">\(x+2y-5z+1=0\)</span> ба <span class="math inline">\(2x+4y+2z-7=0\)</span>.</p>
-<p><span id="p5-2-49"><strong>5.2.49.</strong></span> <span class="math inline">\(M(4;0;2)\)</span> цэгийг дайрсан, <span class="math inline">\(x+y+z=0\)</span> ба <span class="math inline">\(y-z=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг зохио.</p>
-<p><span id="p5-2-50"><strong>5.2.50.</strong></span> <span class="math inline">\(x+2y-2z+6=0\)</span> ба <span class="math inline">\(2x+y+2z-9=0\)</span> хоёр хавтгайгаас ижил зайд орших <span class="math inline">\(Oy\)</span> тэнхлэг дээрх цэгийн координатыг ол.</p>
-<p><span id="p5-2-51"><strong>5.2.51.</strong></span> <span class="math inline">\(A(2;2;-3)\)</span>, <span class="math inline">\(B(3;1;1)\)</span>, <span class="math inline">\(C(-1;0;-5)\)</span>, <span class="math inline">\(D(4;-2;-3)\)</span> оройтой пирамид өгөгдөв. <span class="math inline">\(D\)</span> оройгоос <span class="math inline">\(ABC\)</span> талст буулгасан өндрийн уртыг ол.</p>
-<p><span id="p5-2-52"><strong>5.2.52.</strong></span> <span class="math inline">\(3x-6y-2z+8=0\)</span> хавтгайгаас дөрвөн нэгж зайд, түүнтэй параллель орших хавтгайн тэгшитгэлийг зохио.</p>
+<p><span id="p5-2-48"><strong>5.2.48.</strong></span> Дараах хос хавтгайнуудын аль нь параллель, аль нь перпендикуляр болохыг тогтоо: <strong>1)</strong> <span class="math inline">\(3x+4y-z+8=0\)</span> ба <span class="math inline">\(6x+8y-2z-3=0\)</span>; <strong>2)</strong> <span class="math inline">\(3x-6y+3z-12=0\)</span> ба <span class="math inline">\(-x+2y-z+4=0\)</span>; <strong>3)</strong> <span class="math inline">\(x+2y-5z+1=0\)</span> ба <span class="math inline">\(2x+4y+2z-7=0\)</span>. <a href="./ans-5.html#h5-2-48" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-49"><strong>5.2.49.</strong></span> <span class="math inline">\(M(4;0;2)\)</span> цэгийг дайрсан, <span class="math inline">\(x+y+z=0\)</span> ба <span class="math inline">\(y-z=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-49" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-50"><strong>5.2.50.</strong></span> <span class="math inline">\(x+2y-2z+6=0\)</span> ба <span class="math inline">\(2x+y+2z-9=0\)</span> хоёр хавтгайгаас ижил зайд орших <span class="math inline">\(Oy\)</span> тэнхлэг дээрх цэгийн координатыг ол. <a href="./ans-5.html#h5-2-50" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-51"><strong>5.2.51.</strong></span> <span class="math inline">\(A(2;2;-3)\)</span>, <span class="math inline">\(B(3;1;1)\)</span>, <span class="math inline">\(C(-1;0;-5)\)</span>, <span class="math inline">\(D(4;-2;-3)\)</span> оройтой пирамид өгөгдөв. <span class="math inline">\(D\)</span> оройгоос <span class="math inline">\(ABC\)</span> талст буулгасан өндрийн уртыг ол. <a href="./ans-5.html#h5-2-51" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-52"><strong>5.2.52.</strong></span> <span class="math inline">\(3x-6y-2z+8=0\)</span> хавтгайгаас дөрвөн нэгж зайд, түүнтэй параллель орших хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-52" class="ans-btn">Хариу</a></p>
 <p><span id="p5-2-53"><strong>5.2.53.</strong></span> Талсууд нь <span class="math inline">\(8x-4y+5z-7=0\)</span>, <span class="math inline">\(3x+y-4z+13=0\)</span>, <span class="math inline">\(11x+47y+20z+2=0\)</span> хавтгайд орших параллелепипед тэгш өнцөгт болохыг батал.</p>
-<p><span id="p5-2-54"><strong>5.2.54.</strong></span> Хоёр талс нь <span class="math inline">\(13x+5y+\sqrt2z-5=0\)</span> ба <span class="math inline">\(13x+5y+\sqrt2z+23=0\)</span> хавтгайд орших кубын эзлэхүүнийг ол.</p>
-<p><span id="p5-2-55"><strong>5.2.55.</strong></span> Параллелепипедийн гурван талсын <span class="math inline">\(x+4=0\)</span>, <span class="math inline">\(y+2z-5=0\)</span>, <span class="math inline">\(x-3y+4z-12=0\)</span> тэгшитгэл ба нэг орой <span class="math inline">\((4;-3;2)\)</span> өгөгдөв. Нөгөө гурван талсын тэгшитгэлийг ол.</p>
-<p><span id="p5-2-56"><strong>5.2.56.</strong></span> <span class="math inline">\(2x-y-12z-3=0\)</span> ба <span class="math inline">\(3x+y-7z-2=0\)</span> хавтгайн огтлолцлын шугамыг дайрсан, <span class="math inline">\(4x-2y+25=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг зохио.</p>
-<p><span id="p5-2-57"><strong>5.2.57.</strong></span> <span class="math inline">\(Oy\)</span> тэнхлэгийг дайрсан, <span class="math inline">\(x+\sqrt6y-z-3=0\)</span> хавтгайтай <span class="math inline">\(60^\circ\)</span> өнцөг үүсгэх хавтгайн тэгшитгэлийг тодорхойл.</p>
+<p><span id="p5-2-54"><strong>5.2.54.</strong></span> Хоёр талс нь <span class="math inline">\(13x+5y+\sqrt2z-5=0\)</span> ба <span class="math inline">\(13x+5y+\sqrt2z+23=0\)</span> хавтгайд орших кубын эзлэхүүнийг ол. <a href="./ans-5.html#h5-2-54" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-55"><strong>5.2.55.</strong></span> Параллелепипедийн гурван талсын <span class="math inline">\(x+4=0\)</span>, <span class="math inline">\(y+2z-5=0\)</span>, <span class="math inline">\(x-3y+4z-12=0\)</span> тэгшитгэл ба нэг орой <span class="math inline">\((4;-3;2)\)</span> өгөгдөв. Нөгөө гурван талсын тэгшитгэлийг ол. <a href="./ans-5.html#h5-2-55" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-56"><strong>5.2.56.</strong></span> <span class="math inline">\(2x-y-12z-3=0\)</span> ба <span class="math inline">\(3x+y-7z-2=0\)</span> хавтгайн огтлолцлын шугамыг дайрсан, <span class="math inline">\(4x-2y+25=0\)</span> хавтгайд перпендикуляр хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-56" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-57"><strong>5.2.57.</strong></span> <span class="math inline">\(Oy\)</span> тэнхлэгийг дайрсан, <span class="math inline">\(x+\sqrt6y-z-3=0\)</span> хавтгайтай <span class="math inline">\(60^\circ\)</span> өнцөг үүсгэх хавтгайн тэгшитгэлийг тодорхойл. <a href="./ans-5.html#h5-2-57" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-1" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-1">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-5.html#ans-5-2">Хариу →</a></p>
 </div>
-<p><span id="p5-2-58"><strong>5.2.58.</strong></span> <span class="math inline">\(2x-2y+z+5=0\)</span> ба <span class="math inline">\(x+2y-2z-3=0\)</span> хавтгайн үүсгэх хоёр талст өнцгүүдийг таллан хуваах хавтгайнуудын тэгшитгэлийг зохио.</p>
-<p><span id="p5-2-59"><strong>5.2.59.</strong></span> Өгөгдсөн <span class="math inline">\(4x-3y+z-2=0\)</span> ба <span class="math inline">\(4x-3y+z+8=0\)</span> хоёр параллель хавтгайгаас ижил зайд байрлах хавтгайн тэгшитгэлийг бич.</p>
-<p><span id="p5-2-60"><strong>5.2.60.</strong></span> <span class="math inline">\(M_1(0;0;2)\)</span> ба <span class="math inline">\(M_2(0;1;0)\)</span> хоёр цэгийг дайрсан, <span class="math inline">\(Oyz\)</span> хавтгайтай <span class="math inline">\(45^\circ\)</span> өнцөг үүсгэх хавтгайн тэгшитгэлийг бич.</p>
-<p><span id="p5-2-61"><strong>5.2.61.</strong></span> <span class="math inline">\(A_1x+B_1y+C_1z+D_1=0\)</span> ба <span class="math inline">\(A_2x+B_2y+C_2z+D_2=0\)</span> хавтгайн огтлолцлын шугам ба координатын эхийг дайрсан хавтгайн тэгшитгэлийг зохио.</p>
-<p><span id="p5-2-62"><strong>5.2.62.</strong></span> <span class="math inline">\(Oy\)</span> тэнхлэгтэй параллель, <span class="math inline">\(M_1(a_1;b_1;c_1)\)</span> ба <span class="math inline">\(M_2(a_2;b_2;c_2)\)</span> цэгийг дайрсан хавтгайн тэгшитгэлийг ол.</p>
-<p><span id="p5-2-63"><strong>5.2.63.</strong></span> <span class="math inline">\(\alpha\)</span> ба <span class="math inline">\(\beta\)</span>-гийн ямар утганд дараах тэгшитгэлүүд параллель хавтгайнууд тодорхойлох вэ: <strong>1)</strong> <span class="math inline">\(2x+\alpha y+3z-8=0\)</span> ба <span class="math inline">\(\beta x-6y-6z+4=0\)</span>; <strong>2)</strong> <span class="math inline">\(\alpha x+2y-3z+11=0\)</span> ба <span class="math inline">\(3x-5y-\beta z-2=0\)</span>?</p>
-<p><span id="p5-2-64"><strong>5.2.64.</strong></span> <span class="math inline">\(\gamma\)</span>-гийн ямар утганд дараах хос тэгшитгэлүүд перпендикуляр хавтгайнууд тодорхойлохыг ол: <strong>1)</strong> <span class="math inline">\(4x-7y+2z-3=0\)</span> ба <span class="math inline">\(-3x+2y+\gamma z+5=0\)</span>; <strong>2)</strong> <span class="math inline">\(x-\gamma y+z=0\)</span> ба <span class="math inline">\(2x+3y+\gamma z-1{,}2=0\)</span>.</p>
-<p><span id="p5-2-65"><strong>5.2.65.</strong></span> <span class="math inline">\(2x-y+z-140=0\)</span>, <span class="math inline">\(x-z=0\)</span>, <span class="math inline">\(x+5y-2z+1=0\)</span> хавтгайнууд огтлолцох уу?</p>
+<p><span id="p5-2-58"><strong>5.2.58.</strong></span> <span class="math inline">\(2x-2y+z+5=0\)</span> ба <span class="math inline">\(x+2y-2z-3=0\)</span> хавтгайн үүсгэх хоёр талст өнцгүүдийг таллан хуваах хавтгайнуудын тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-58" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-59"><strong>5.2.59.</strong></span> Өгөгдсөн <span class="math inline">\(4x-3y+z-2=0\)</span> ба <span class="math inline">\(4x-3y+z+8=0\)</span> хоёр параллель хавтгайгаас ижил зайд байрлах хавтгайн тэгшитгэлийг бич. <a href="./ans-5.html#h5-2-59" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-60"><strong>5.2.60.</strong></span> <span class="math inline">\(M_1(0;0;2)\)</span> ба <span class="math inline">\(M_2(0;1;0)\)</span> хоёр цэгийг дайрсан, <span class="math inline">\(Oyz\)</span> хавтгайтай <span class="math inline">\(45^\circ\)</span> өнцөг үүсгэх хавтгайн тэгшитгэлийг бич. <a href="./ans-5.html#h5-2-60" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-61"><strong>5.2.61.</strong></span> <span class="math inline">\(A_1x+B_1y+C_1z+D_1=0\)</span> ба <span class="math inline">\(A_2x+B_2y+C_2z+D_2=0\)</span> хавтгайн огтлолцлын шугам ба координатын эхийг дайрсан хавтгайн тэгшитгэлийг зохио. <a href="./ans-5.html#h5-2-61" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-62"><strong>5.2.62.</strong></span> <span class="math inline">\(Oy\)</span> тэнхлэгтэй параллель, <span class="math inline">\(M_1(a_1;b_1;c_1)\)</span> ба <span class="math inline">\(M_2(a_2;b_2;c_2)\)</span> цэгийг дайрсан хавтгайн тэгшитгэлийг ол. <a href="./ans-5.html#h5-2-62" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-63"><strong>5.2.63.</strong></span> <span class="math inline">\(\alpha\)</span> ба <span class="math inline">\(\beta\)</span>-гийн ямар утганд дараах тэгшитгэлүүд параллель хавтгайнууд тодорхойлох вэ: <strong>1)</strong> <span class="math inline">\(2x+\alpha y+3z-8=0\)</span> ба <span class="math inline">\(\beta x-6y-6z+4=0\)</span>; <strong>2)</strong> <span class="math inline">\(\alpha x+2y-3z+11=0\)</span> ба <span class="math inline">\(3x-5y-\beta z-2=0\)</span>? <a href="./ans-5.html#h5-2-63" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-64"><strong>5.2.64.</strong></span> <span class="math inline">\(\gamma\)</span>-гийн ямар утганд дараах хос тэгшитгэлүүд перпендикуляр хавтгайнууд тодорхойлохыг ол: <strong>1)</strong> <span class="math inline">\(4x-7y+2z-3=0\)</span> ба <span class="math inline">\(-3x+2y+\gamma z+5=0\)</span>; <strong>2)</strong> <span class="math inline">\(x-\gamma y+z=0\)</span> ба <span class="math inline">\(2x+3y+\gamma z-1{,}2=0\)</span>. <a href="./ans-5.html#h5-2-64" class="ans-btn">Хариу</a></p>
+<p><span id="p5-2-65"><strong>5.2.65.</strong></span> <span class="math inline">\(2x-y+z-140=0\)</span>, <span class="math inline">\(x-z=0\)</span>, <span class="math inline">\(x+5y-2z+1=0\)</span> хавтгайнууд огтлолцох уу? <a href="./ans-5.html#h5-2-65" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1644,7 +1649,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1660,13 +1665,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1679,9 +1684,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1693,12 +1712,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1708,7 +1728,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1718,8 +1738,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1727,6 +1752,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

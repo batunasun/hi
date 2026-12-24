@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1418,30 +1423,30 @@ a_n=\frac1{2n-\ln n}&gt;\frac1{2(n+1)-\ln(n+1)}=a_{n+1}.
 <p>Иймд цуваа сарнина.</p>
 </div>
 <p><em>Цуваа нөхцөлт нийлдгийг батал:</em></p>
-<p><span id="p12-2-7"><strong>12.2.7.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^{n-1}}{\ln(n+1)}\)</span>.</p>
-<p><span id="p12-2-8"><strong>12.2.8.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^n(2n+1)}{n(n+2)}\)</span>.</p>
-<p><span id="p12-2-9"><strong>12.2.9.</strong></span> <span class="math inline">\(\displaystyle \sum\limits_{n=3}^{\infty}\dfrac{(-1)^n}{n\ln n\sqrt{\ln\ln n}}\)</span>.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
-<p><span id="p12-2-10"><strong>12.2.10.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n+1}\dfrac1{2n-\sqrt n}\)</span>.</p>
+<p><span id="p12-2-7"><strong>12.2.7.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^{n-1}}{\ln(n+1)}\)</span>. <a href="./ans-12.html#h12-2-7" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-8"><strong>12.2.8.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^n(2n+1)}{n(n+2)}\)</span>. <a href="./ans-12.html#h12-2-8" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-9"><strong>12.2.9.</strong></span> <span class="math inline">\(\displaystyle \sum\limits_{n=3}^{\infty}\dfrac{(-1)^n}{n\ln n\sqrt{\ln\ln n}}\)</span>.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> <a href="./ans-12.html#h12-2-9" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-10"><strong>12.2.10.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n+1}\dfrac1{2n-\sqrt n}\)</span>. <a href="./ans-12.html#h12-2-10" class="ans-btn">Хариу</a></p>
 <p><em>Цуваа абсолют нийлдгийг батал:</em></p>
-<p><span id="p12-2-11"><strong>12.2.11.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac1{n^2}\)</span>.</p>
-<p><span id="p12-2-12"><strong>12.2.12.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^n}{(3n-2)!}\)</span>.</p>
-<p><span id="p12-2-13"><strong>12.2.13.</strong></span> <span class="math inline">\(\sum\limits_{n=2}^{\infty}(-1)^{n+1}\cdot\dfrac1{n\ln^2n}\)</span>.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
-<p><span id="p12-2-14"><strong>12.2.14.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{n!}{3\cdot5\cdot7\cdot\ldots\cdot(2n+1)}\)</span>.</p>
+<p><span id="p12-2-11"><strong>12.2.11.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac1{n^2}\)</span>. <a href="./ans-12.html#h12-2-11" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-12"><strong>12.2.12.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^n}{(3n-2)!}\)</span>. <a href="./ans-12.html#h12-2-12" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-13"><strong>12.2.13.</strong></span> <span class="math inline">\(\sum\limits_{n=2}^{\infty}(-1)^{n+1}\cdot\dfrac1{n\ln^2n}\)</span>.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> <a href="./ans-12.html#h12-2-13" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-14"><strong>12.2.14.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{n!}{3\cdot5\cdot7\cdot\ldots\cdot(2n+1)}\)</span>. <a href="./ans-12.html#h12-2-14" class="ans-btn">Хариу</a></p>
 <p><em>Цуваа сарнидгийг батал:</em></p>
-<p><span id="p12-2-15"><strong>12.2.15.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\cdot n\)</span>.</p>
-<p><span id="p12-2-16"><strong>12.2.16.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n+1}\dfrac{3\cdot7\cdot\ldots\cdot(4n-1)}{5\cdot8\cdot\ldots\cdot(3n+2)}\)</span>.</p>
-<p><span id="p12-2-17"><strong>12.2.17.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{3n^2-1}{5+2n^2}\)</span>.</p>
-<p><span id="p12-2-18"><strong>12.2.18.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac1{2^n}\left(1+\dfrac1n\right)^{n^2}\)</span>.</p>
+<p><span id="p12-2-15"><strong>12.2.15.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\cdot n\)</span>. <a href="./ans-12.html#h12-2-15" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-16"><strong>12.2.16.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n+1}\dfrac{3\cdot7\cdot\ldots\cdot(4n-1)}{5\cdot8\cdot\ldots\cdot(3n+2)}\)</span>. <a href="./ans-12.html#h12-2-16" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-17"><strong>12.2.17.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{3n^2-1}{5+2n^2}\)</span>. <a href="./ans-12.html#h12-2-17" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-18"><strong>12.2.18.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac1{2^n}\left(1+\dfrac1n\right)^{n^2}\)</span>. <a href="./ans-12.html#h12-2-18" class="ans-btn">Хариу</a></p>
 <p><em>Цувааны нийлэлтийг судал. Хэрэглэсэн шинжүүрээ заа. Нэмж заах зүйл: 1) зайлшгүй шинжүүрийн хувьд — <span class="math inline">\(\lim\limits_{n\to\infty} a_n\)</span>; 2) жиших 1 ба 2-р шинжүүрийн хувьд — өгсөн цуваатай жишиж буй цувааны ерөнхий гишүүн; 3) Даламберын шинжүүрийн хувьд — <span class="math inline">\(\lim\limits_{n\to\infty}\dfrac{a_{n+1}}{a_n}\)</span>; 4) Кошийн шинжүүрийн хувьд — <span class="math inline">\(\lim\limits_{n\to\infty}\sqrt[n]{|a_n|}\)</span>.</em></p>
-<p><span id="p12-2-19"><strong>12.2.19.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^{n-1}}{e^{n+1}}\)</span>.</p>
-<p><span id="p12-2-20"><strong>12.2.20.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{3n+1}{3n-1}\)</span>.</p>
-<p><span id="p12-2-21"><strong>12.2.21.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{(2n)!}{4^nn!}\)</span>.</p>
-<p><span id="p12-2-22"><strong>12.2.22.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac1{3n-1}\)</span>.</p>
-<p><span id="p12-2-23"><strong>12.2.23.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\ln^n\left(\dfrac{2n}{n+2}\right)\)</span>.</p>
-<p><span id="p12-2-24"><strong>12.2.24.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{\sin n}{n^2}\)</span>.</p>
-<p><span id="p12-2-25"><strong>12.2.25.</strong></span> <span class="math inline">\(\sum\limits_{n=2}^{\infty}(-1)^{n+1}\dfrac1{n\sqrt{\ln n}}\)</span>.</p>
-<p><span id="p12-2-26"><strong>12.2.26.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\ln2\)</span>.</p>
-<p><span id="p12-2-27"><strong>12.2.27.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{n^2}{2^n}\)</span>.</p>
+<p><span id="p12-2-19"><strong>12.2.19.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^{n-1}}{e^{n+1}}\)</span>. <a href="./ans-12.html#h12-2-19" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-20"><strong>12.2.20.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{3n+1}{3n-1}\)</span>. <a href="./ans-12.html#h12-2-20" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-21"><strong>12.2.21.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{(2n)!}{4^nn!}\)</span>. <a href="./ans-12.html#h12-2-21" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-22"><strong>12.2.22.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac1{3n-1}\)</span>. <a href="./ans-12.html#h12-2-22" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-23"><strong>12.2.23.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\ln^n\left(\dfrac{2n}{n+2}\right)\)</span>. <a href="./ans-12.html#h12-2-23" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-24"><strong>12.2.24.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{\sin n}{n^2}\)</span>. <a href="./ans-12.html#h12-2-24" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-25"><strong>12.2.25.</strong></span> <span class="math inline">\(\sum\limits_{n=2}^{\infty}(-1)^{n+1}\dfrac1{n\sqrt{\ln n}}\)</span>. <a href="./ans-12.html#h12-2-25" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-26"><strong>12.2.26.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\ln2\)</span>. <a href="./ans-12.html#h12-2-26" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-27"><strong>12.2.27.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{n^2}{2^n}\)</span>. <a href="./ans-12.html#h12-2-27" class="ans-btn">Хариу</a></p>
 <div id="p12-2-28" class="book-example">
 <p><strong>12.2.28.</strong> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(3+i)^n}{n\cdot2^n}\)</span> цувааны нийлэлтийг судал.</p>
 <p><strong>Бодолт.</strong> Өгсөн цувааны гишүүдийн абсолют хэмжигдэхүүнээс зохиосон <span class="math inline">\(\sum\limits_{n=1}^{\infty}|a_n|\)</span> цуваанд Даламберын шинжүүрийг хэрэглэе: <span class="math display">\[
@@ -1479,13 +1484,13 @@ a_n=\frac1{2n-\ln n}&gt;\frac1{2(n+1)-\ln(n+1)}=a_{n+1}.
 <p>Иймд <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^nb'_n\)</span> ба <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}c'_n\)</span> цуваа нийлнэ, өөрөөр хэлбэл <span class="math inline">\(\sum\limits_{n=1}^{\infty} b_n\)</span> ба <span class="math inline">\(\sum\limits_{n=1}^{\infty} c_n\)</span> цуваа нийлнэ. Эндээс <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{i^n}{\sqrt n}=\sum\limits_{n=1}^{\infty} b_n+i\sum\limits_{n=1}^{\infty} c_n\)</span> цуваа нийлнэ гэж мөрдөнө. Бодлогын 1-р хэсэгт анхны цуваа абсолют нийлэхгүйг тогтоосон тул цуваа нөхцөлт нийлнэ.</p>
 </div>
 <p><em>Цувааны нийлэлтийг судал. Хэрэглэсэн шинжүүрээ заа. Нэмж заах зүйл: 1) зайлшгүй шинжүүрийн хувьд — <span class="math inline">\(\lim\limits_{n\to\infty} a_n\)</span>; 2) жиших 1 ба 2-р шинжүүрийн хувьд — өгсөн цуваатай жишиж буй цувааны ерөнхий гишүүн; 3) Даламберын шинжүүрийн хувьд — <span class="math inline">\(\lim\limits_{n\to\infty}\dfrac{a_{n+1}}{a_n}\)</span>; 4) Кошийн шинжүүрийн хувьд — <span class="math inline">\(\lim\limits_{n\to\infty}\sqrt[n]{|a_n|}\)</span>.</em></p>
-<p><span id="p12-2-31"><strong>12.2.31.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac n{2n+i\sqrt n}\)</span>.</p>
-<p><span id="p12-2-32"><strong>12.2.32.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\left(\dfrac{2+i}3\right)^n\)</span>.</p>
-<p><span id="p12-2-33"><strong>12.2.33.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac1{n(2+i)^n}\)</span>.</p>
-<p><span id="p12-2-34"><strong>12.2.34.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{i^{2n}}{\sqrt n}\)</span>.</p>
-<p><span id="p12-2-35"><strong>12.2.35.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\left(\dfrac{2n+i}{3ni-2}\right)^n\)</span>.</p>
-<p><span id="p12-2-36"><strong>12.2.36.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\left(\dfrac{3-i}2\right)^n\)</span>.</p>
-<p><span id="p12-2-37"><strong>12.2.37.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{\cos n+i\sin n}{n^2}\)</span>.</p>
+<p><span id="p12-2-31"><strong>12.2.31.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac n{2n+i\sqrt n}\)</span>. <a href="./ans-12.html#h12-2-31" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-32"><strong>12.2.32.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\left(\dfrac{2+i}3\right)^n\)</span>. <a href="./ans-12.html#h12-2-32" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-33"><strong>12.2.33.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac1{n(2+i)^n}\)</span>. <a href="./ans-12.html#h12-2-33" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-34"><strong>12.2.34.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{i^{2n}}{\sqrt n}\)</span>. <a href="./ans-12.html#h12-2-34" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-35"><strong>12.2.35.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\left(\dfrac{2n+i}{3ni-2}\right)^n\)</span>. <a href="./ans-12.html#h12-2-35" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-36"><strong>12.2.36.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\left(\dfrac{3-i}2\right)^n\)</span>. <a href="./ans-12.html#h12-2-36" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-37"><strong>12.2.37.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{\cos n+i\sin n}{n^2}\)</span>. <a href="./ans-12.html#h12-2-37" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1493,59 +1498,59 @@ a_n=\frac1{2n-\ln n}&gt;\frac1{2(n+1)-\ln(n+1)}=a_{n+1}.
 <p><a href="./ans-12.html#ans-12-2">Хариу →</a></p>
 </div>
 <p><em>Цуваа нөхцөлт нийлдгийг батал:</em></p>
-<p><span id="p12-2-38"><strong>12.2.38.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^n}{\sqrt n+2}\)</span>.</p>
-<p><span id="p12-2-39"><strong>12.2.39.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac1{n\sqrt[3]{\ln n+2}}\)</span>.</p>
-<p><span id="p12-2-40"><strong>12.2.40.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{\ln n}{\sqrt n}\)</span>.</p>
-<p><span id="p12-2-41"><strong>12.2.41.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n+1}\dfrac{n+3}{n^2+4}\)</span>.</p>
+<p><span id="p12-2-38"><strong>12.2.38.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^n}{\sqrt n+2}\)</span>. <a href="./ans-12.html#h12-2-38" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-39"><strong>12.2.39.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac1{n\sqrt[3]{\ln n+2}}\)</span>. <a href="./ans-12.html#h12-2-39" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-40"><strong>12.2.40.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{\ln n}{\sqrt n}\)</span>. <a href="./ans-12.html#h12-2-40" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-41"><strong>12.2.41.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n+1}\dfrac{n+3}{n^2+4}\)</span>. <a href="./ans-12.html#h12-2-41" class="ans-btn">Хариу</a></p>
 <p><em>Цуваа абсолют нийлдгийг батал:</em></p>
-<p><span id="p12-2-42"><strong>12.2.42.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{n+1}{1\cdot3\cdot5\cdot\ldots\cdot(2n-1)}\)</span>.</p>
-<p><span id="p12-2-43"><strong>12.2.43.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n+1}\operatorname{tg}\dfrac1{n\sqrt n}\)</span>.</p>
-<p><span id="p12-2-44"><strong>12.2.44.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n2^n\left(\dfrac n{n+1}\right)^{n^2}\)</span>.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
-<p><span id="p12-2-45"><strong>12.2.45.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{\cos3n}{2^n}\)</span>.</p>
+<p><span id="p12-2-42"><strong>12.2.42.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{n+1}{1\cdot3\cdot5\cdot\ldots\cdot(2n-1)}\)</span>. <a href="./ans-12.html#h12-2-42" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-43"><strong>12.2.43.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n+1}\operatorname{tg}\dfrac1{n\sqrt n}\)</span>. <a href="./ans-12.html#h12-2-43" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-44"><strong>12.2.44.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n2^n\left(\dfrac n{n+1}\right)^{n^2}\)</span>.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> <a href="./ans-12.html#h12-2-44" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-45"><strong>12.2.45.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{\cos3n}{2^n}\)</span>. <a href="./ans-12.html#h12-2-45" class="ans-btn">Хариу</a></p>
 <p><em>Цуваа сарнидгийг батал:</em></p>
-<p><span id="p12-2-46"><strong>12.2.46.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\ln(n+1)\)</span>.</p>
-<p><span id="p12-2-47"><strong>12.2.47.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{n!}{2n^2}\)</span>.</p>
-<p><span id="p12-2-48"><strong>12.2.48.</strong></span> <span class="math inline">\(\sum\limits_{n=2}^{\infty}(-1)^n\left(\dfrac{n+1}{n-1}\right)^{n(n-1)}\)</span>.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
-<p><span id="p12-2-49"><strong>12.2.49.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\ln\dfrac{n+3}{2n+1}\)</span>.</p>
+<p><span id="p12-2-46"><strong>12.2.46.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\ln(n+1)\)</span>. <a href="./ans-12.html#h12-2-46" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-47"><strong>12.2.47.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{n!}{2n^2}\)</span>. <a href="./ans-12.html#h12-2-47" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-48"><strong>12.2.48.</strong></span> <span class="math inline">\(\sum\limits_{n=2}^{\infty}(-1)^n\left(\dfrac{n+1}{n-1}\right)^{n(n-1)}\)</span>.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> <a href="./ans-12.html#h12-2-48" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-49"><strong>12.2.49.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\ln\dfrac{n+3}{2n+1}\)</span>. <a href="./ans-12.html#h12-2-49" class="ans-btn">Хариу</a></p>
 <p><em>Цувааны нийлэлтийг судал:</em></p>
-<p><span id="p12-2-50"><strong>12.2.50.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n+1}\dfrac{n+2}{2n+5}\)</span>.</p>
-<p><span id="p12-2-51"><strong>12.2.51.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^{n-1}n}{(2n+1)\cdot3^n}\)</span>.</p>
-<p><span id="p12-2-52"><strong>12.2.52.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{n+2}{3n^2\sqrt n+1}\)</span>.</p>
-<p><span id="p12-2-53"><strong>12.2.53.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n+1}\dfrac{3^{n^2}}{n^n}\)</span>.</p>
-<p><span id="p12-2-54"><strong>12.2.54.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n+1}\dfrac{3n}{n(n+1)}\)</span>.</p>
-<p><span id="p12-2-55"><strong>12.2.55.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{\cos(n+2)}{3^n}\)</span>.</p>
-<p><span id="p12-2-56"><strong>12.2.56.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^{n-1}}{n(2+\ln n)^3}\)</span>.</p>
-<p><span id="p12-2-57"><strong>12.2.57.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^nn^2}{n\sqrt n+3n}\)</span>.</p>
-<p><span id="p12-2-58"><strong>12.2.58.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{\ln(n+1)}n\)</span>.</p>
-<p><span id="p12-2-59"><strong>12.2.59.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\left(\dfrac{i(n+2i)}{3n}\right)^n\)</span>.</p>
-<p><span id="p12-2-60"><strong>12.2.60.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{n(2+i)^n}{3^n}\)</span>.</p>
-<p><span id="p12-2-61"><strong>12.2.61.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{i+(-1)^n\cdot n}{n^2}\)</span>.</p>
-<p><span id="p12-2-62"><strong>12.2.62.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{n(1+i)^n}{3^n}\)</span>.</p>
-<p><span id="p12-2-63"><strong>12.2.63.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac1{(n+i)\sqrt n}\)</span>.</p>
-<p><span id="p12-2-64"><strong>12.2.64.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{i^n}n\)</span>.</p>
-<p><span id="p12-2-65"><strong>12.2.65.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{\cos in}{3^n}\)</span>.</p>
-<p><span id="p12-2-66"><strong>12.2.66.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac n{\sqrt n+in}\)</span>.</p>
+<p><span id="p12-2-50"><strong>12.2.50.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n+1}\dfrac{n+2}{2n+5}\)</span>. <a href="./ans-12.html#h12-2-50" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-51"><strong>12.2.51.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^{n-1}n}{(2n+1)\cdot3^n}\)</span>. <a href="./ans-12.html#h12-2-51" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-52"><strong>12.2.52.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{n+2}{3n^2\sqrt n+1}\)</span>. <a href="./ans-12.html#h12-2-52" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-53"><strong>12.2.53.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n+1}\dfrac{3^{n^2}}{n^n}\)</span>. <a href="./ans-12.html#h12-2-53" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-54"><strong>12.2.54.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n+1}\dfrac{3n}{n(n+1)}\)</span>. <a href="./ans-12.html#h12-2-54" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-55"><strong>12.2.55.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{\cos(n+2)}{3^n}\)</span>. <a href="./ans-12.html#h12-2-55" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-56"><strong>12.2.56.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^{n-1}}{n(2+\ln n)^3}\)</span>. <a href="./ans-12.html#h12-2-56" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-57"><strong>12.2.57.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{(-1)^nn^2}{n\sqrt n+3n}\)</span>. <a href="./ans-12.html#h12-2-57" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-58"><strong>12.2.58.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{n-1}\dfrac{\ln(n+1)}n\)</span>. <a href="./ans-12.html#h12-2-58" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-59"><strong>12.2.59.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\left(\dfrac{i(n+2i)}{3n}\right)^n\)</span>. <a href="./ans-12.html#h12-2-59" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-60"><strong>12.2.60.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{n(2+i)^n}{3^n}\)</span>. <a href="./ans-12.html#h12-2-60" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-61"><strong>12.2.61.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{i+(-1)^n\cdot n}{n^2}\)</span>. <a href="./ans-12.html#h12-2-61" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-62"><strong>12.2.62.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{n(1+i)^n}{3^n}\)</span>. <a href="./ans-12.html#h12-2-62" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-63"><strong>12.2.63.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac1{(n+i)\sqrt n}\)</span>. <a href="./ans-12.html#h12-2-63" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-64"><strong>12.2.64.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{i^n}n\)</span>. <a href="./ans-12.html#h12-2-64" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-65"><strong>12.2.65.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{\cos in}{3^n}\)</span>. <a href="./ans-12.html#h12-2-65" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-66"><strong>12.2.66.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac n{\sqrt n+in}\)</span>. <a href="./ans-12.html#h12-2-66" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-12.html#ans-12-2">Хариу →</a></p>
 </div>
-<p><span id="p12-2-67"><strong>12.2.67.</strong></span> Дараах нь үнэн үү: <strong>а)</strong> цуваа абсолют нийлдэг бол нөхцөлт мөн нийлнэ; <strong>б)</strong> цуваа нөхцөлт нийлдэг бол абсолют нийлэхгүй?</p>
-<p><span id="p12-2-68"><strong>12.2.68.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{\frac{n^2+n}2}\cdot\dfrac n{2^n}\)</span> цувааны нийлэлтийг судал.</p>
-<p><span id="p12-2-69"><strong>12.2.69.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{\operatorname{sh} n}{\sqrt{\operatorname{ch}^2n+1}}\)</span> цувааны нийлэлтийг судал.</p>
-<p><span id="p12-2-70"><strong>12.2.70.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^na_n\)</span> тэмдэг хувьсах цуваа нийлдэг бол <span class="math inline">\(a_n\to0\)</span> <span class="math inline">\((n\to\infty)\)</span> монотоноор тэмүүлнэ гэдэг үнэн үү?</p>
-<p><span id="p12-2-71"><strong>12.2.71.</strong></span> Тэмдэг хувьсах цувааны хувьд дараах нь үнэн үү: <strong>а)</strong> <span class="math inline">\(a_n\)</span> дараалал монотон бол <span class="math inline">\(\sum\limits_{n=1}^{\infty} a_n\cdot(-1)^n\)</span> цуваа нийлнэ; <strong>б)</strong> <span class="math inline">\(a_n\to0\)</span> <span class="math inline">\((n\to\infty)\)</span> бол <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^na_n\)</span> цуваа нийлнэ; <strong>в)</strong> <span class="math inline">\(a_n\to0\)</span> <span class="math inline">\((n\to\infty)\)</span> монотоноор бол <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^na_n\)</span> цуваа нөхцөлт нийлнэ; <strong>г)</strong> <span class="math inline">\(a_n\to0\)</span> <span class="math inline">\((n\to\infty)\)</span> монотоноор бол <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^na_n\)</span> цуваа нийлнэ.</p>
+<p><span id="p12-2-67"><strong>12.2.67.</strong></span> Дараах нь үнэн үү: <strong>а)</strong> цуваа абсолют нийлдэг бол нөхцөлт мөн нийлнэ; <strong>б)</strong> цуваа нөхцөлт нийлдэг бол абсолют нийлэхгүй? <a href="./ans-12.html#h12-2-67" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-68"><strong>12.2.68.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^{\frac{n^2+n}2}\cdot\dfrac n{2^n}\)</span> цувааны нийлэлтийг судал. <a href="./ans-12.html#h12-2-68" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-69"><strong>12.2.69.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^n\dfrac{\operatorname{sh} n}{\sqrt{\operatorname{ch}^2n+1}}\)</span> цувааны нийлэлтийг судал. <a href="./ans-12.html#h12-2-69" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-70"><strong>12.2.70.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^na_n\)</span> тэмдэг хувьсах цуваа нийлдэг бол <span class="math inline">\(a_n\to0\)</span> <span class="math inline">\((n\to\infty)\)</span> монотоноор тэмүүлнэ гэдэг үнэн үү? <a href="./ans-12.html#h12-2-70" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-71"><strong>12.2.71.</strong></span> Тэмдэг хувьсах цувааны хувьд дараах нь үнэн үү: <strong>а)</strong> <span class="math inline">\(a_n\)</span> дараалал монотон бол <span class="math inline">\(\sum\limits_{n=1}^{\infty} a_n\cdot(-1)^n\)</span> цуваа нийлнэ; <strong>б)</strong> <span class="math inline">\(a_n\to0\)</span> <span class="math inline">\((n\to\infty)\)</span> бол <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^na_n\)</span> цуваа нийлнэ; <strong>в)</strong> <span class="math inline">\(a_n\to0\)</span> <span class="math inline">\((n\to\infty)\)</span> монотоноор бол <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^na_n\)</span> цуваа нөхцөлт нийлнэ; <strong>г)</strong> <span class="math inline">\(a_n\to0\)</span> <span class="math inline">\((n\to\infty)\)</span> монотоноор бол <span class="math inline">\(\sum\limits_{n=1}^{\infty}(-1)^na_n\)</span> цуваа нийлнэ. <a href="./ans-12.html#h12-2-71" class="ans-btn">Хариу</a></p>
 <p><span id="p12-2-72"><strong>12.2.72.</strong></span> Тэмдэг хувьсах цувааны хувьд дараах өгүүлбэрүүдийг батал: <strong>а)</strong> цуваа абсолют нийлэх зайлшгүй бөгөөд хүрэлцээтэй нөхцөл нь эерэг гишүүдийн цуваа ба сөрөг гишүүдийн цуваа хоёулаа нийлэх явдал; <strong>б)</strong> цуваа нөхцөлт нийлдэг бол эерэг гишүүдийн цуваа ба сөрөг гишүүдийн цуваа хоёулаа сарнина; <strong>в)</strong> (эерэг гишүүдтэй ба сөрөг гишүүдтэй) хоёр цувааны нэг нь нийлж, нөгөө нь сарнидаг бол анхны цуваа сарнина.</p>
-<p><span id="p12-2-73"><strong>12.2.73.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty} a_n\)</span> цуваа нөхцөлт нийлдэг бол эерэг гишүүдийнх нь цувааны нийлэлтийн тухай юу хэлж болох вэ?</p>
+<p><span id="p12-2-73"><strong>12.2.73.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty} a_n\)</span> цуваа нөхцөлт нийлдэг бол эерэг гишүүдийнх нь цувааны нийлэлтийн тухай юу хэлж болох вэ? <a href="./ans-12.html#h12-2-73" class="ans-btn">Хариу</a></p>
 <p><span id="p12-2-74"><strong>12.2.74.</strong></span> Цувааны нийлэлтийг судал:<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a></p>
 <p><strong>а)</strong> <span class="math inline">\(1-\dfrac12+\dfrac1{3^2}-\dfrac14+\dfrac1{5^2}-\ldots\)</span>, <span class="math inline">\(a_n=\begin{cases}-\dfrac1n,&amp;n\text{ — тэгш};\\[2mm] \dfrac1{n^2},&amp;n\text{ — сондгой};\end{cases}\)</span></p>
 <p><strong>б)</strong> <span class="math inline">\(1-\dfrac13+\dfrac12-\dfrac1{3^3}+\dfrac1{2^2}-\dfrac1{3^5}+\ldots\)</span>, <span class="math inline">\(a_n=\begin{cases}\dfrac1{2^{k-1}},&amp;n=2k-1;\\[2mm] -\dfrac1{3^{2k-1}},&amp;n=2k;\end{cases}\)</span></p>
 <p><strong>в)</strong> <span class="math inline">\(1-\dfrac13+\dfrac13-\dfrac1{3^2}+\dfrac15-\dfrac1{3^3}+\ldots\)</span>, <span class="math inline">\(a_{2k-1}=\dfrac1{2k-1}\)</span>, <span class="math inline">\(a_{2k}=-\dfrac1{3^k}\)</span>;</p>
 <p><strong>г)</strong> <span class="math inline">\(\dfrac13-1+\dfrac17-\dfrac15+\dfrac1{11}-\dfrac19+\ldots\)</span>, <span class="math inline">\(a_{2k-1}=\dfrac1{4k-1}\)</span>, <span class="math inline">\(a_{2k}=-\dfrac1{4k-3}\)</span>;</p>
-<p><strong>д)</strong> <span class="math inline">\(\dfrac1{\sqrt2-1}-\dfrac1{\sqrt2+1}+\dfrac1{\sqrt3-1}-\dfrac1{\sqrt3+1}+\ldots\)</span>, <span class="math inline">\(a_{2k-1}=\dfrac1{\sqrt{k+1}-1}\)</span>, <span class="math inline">\(a_{2k}=-\dfrac1{\sqrt{k+1}+1}\)</span>.</p>
-<p><span id="p12-2-75"><strong>12.2.75.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty} a_n\)</span> цуваа абсолют нийлдэг бол <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{n+1}na_n\)</span> цуваа абсолют нийлдгийг батал.</p>
-<p><span id="p12-2-76"><strong>12.2.76.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty} a_n^2\)</span> ба <span class="math inline">\(\sum\limits_{n=1}^{\infty} b_n^2\)</span> цуваа абсолют нийлдэг бол <span class="math inline">\(\sum\limits_{n=1}^{\infty} a_nb_n\)</span> цуваа абсолют нийлдгийг батал.</p>
+<p><strong>д)</strong> <span class="math inline">\(\dfrac1{\sqrt2-1}-\dfrac1{\sqrt2+1}+\dfrac1{\sqrt3-1}-\dfrac1{\sqrt3+1}+\ldots\)</span>, <span class="math inline">\(a_{2k-1}=\dfrac1{\sqrt{k+1}-1}\)</span>, <span class="math inline">\(a_{2k}=-\dfrac1{\sqrt{k+1}+1}\)</span>. <a href="./ans-12.html#h12-2-74" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-75"><strong>12.2.75.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty} a_n\)</span> цуваа абсолют нийлдэг бол <span class="math inline">\(\sum\limits_{n=1}^{\infty}\dfrac{n+1}na_n\)</span> цуваа абсолют нийлдгийг батал. <a href="./ans-12.html#h12-2-75" class="ans-btn">Хариу</a></p>
+<p><span id="p12-2-76"><strong>12.2.76.</strong></span> <span class="math inline">\(\sum\limits_{n=1}^{\infty} a_n^2\)</span> ба <span class="math inline">\(\sum\limits_{n=1}^{\infty} b_n^2\)</span> цуваа абсолют нийлдэг бол <span class="math inline">\(\sum\limits_{n=1}^{\infty} a_nb_n\)</span> цуваа абсолют нийлдгийг батал. <a href="./ans-12.html#h12-2-76" class="ans-btn">Хариу</a></p>
 <p><span id="p12-2-77"><strong>12.2.77.</strong></span> Цуваа абсолют нийлдэг бол гишүүдийнх нь байрыг дурын байдлаар сэлгэхэд гарсан цуваа мөн абсолют нийлэх бөгөөд нийлбэр нь анхны цувааны нийлбэртэй тэнцүү болохыг батал.</p>
 <p><span id="p12-2-78"><strong>12.2.78.</strong></span> <em>Риманы теорем.</em> Цуваа нөхцөлт нийлдэг бол гишүүдийнх нь байрыг сэлгэж, гарсан цувааг урьдаас өгсөн дурын тоо руу нийлдэг эсвэл өгсөн байдлаар (<span class="math inline">\(+\infty\)</span>, <span class="math inline">\(-\infty\)</span> эсвэл <span class="math inline">\(\infty\)</span> рүү) сарнидаг болгож болохыг батал.</p>
 
@@ -1582,7 +1587,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1598,13 +1603,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1617,9 +1622,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1631,12 +1650,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1646,7 +1666,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1656,8 +1676,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1665,6 +1690,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

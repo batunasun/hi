@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1410,8 +1415,8 @@ f(x)\le f(x_0)\quad\forall x\in U(x_0),\ x\ne x_0
 <p>Иймд <span class="math inline">\(f(x)\)</span> функц <span class="math inline">\((-\infty;-2)\)</span> ба <span class="math inline">\((2;+\infty)\)</span> интервал дээр өсөж, <span class="math inline">\((-2;2)\)</span> интервал дээр буурна.</p>
 </div>
 <p><em><span class="math inline">\(f(x)\)</span> функцийн өсөх, буурах интервалыг ол:</em></p>
-<p><span id="p7-4-2"><strong>7.4.2.</strong></span> <span class="math inline">\(f(x)=(x-2)^2\cdot(x+2)\)</span>.</p>
-<p><span id="p7-4-3"><strong>7.4.3.</strong></span> <span class="math inline">\(f(x)=\ln(x^2-2x+4)\)</span>.</p>
+<p><span id="p7-4-2"><strong>7.4.2.</strong></span> <span class="math inline">\(f(x)=(x-2)^2\cdot(x+2)\)</span>. <a href="./ans-7.html#h7-4-2" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-3"><strong>7.4.3.</strong></span> <span class="math inline">\(f(x)=\ln(x^2-2x+4)\)</span>. <a href="./ans-7.html#h7-4-3" class="ans-btn">Хариу</a></p>
 <div id="p7-4-4" class="book-example">
 <p><strong>7.4.4.</strong> <span class="math inline">\(f(x)=x^3-9x^2+15x\)</span> функцийн экстремумыг ол.</p>
 <p><strong>Бодолт.</strong> Функц бүх тоон шулуун дээр тодорхойлогдсон, дифференциалчлагддаг бөгөөд <span class="math inline">\(f'(x)=3x^2-18x+15=3(x-1)(x-5)\)</span>. Сэжигтэй цэгүүд нь <span class="math inline">\(x_1=1\)</span>, <span class="math inline">\(x_2=5\)</span>. Экстремум байх хоёрдугаар хүрэлцээтэй нөхцөлийг ашиглахын тулд <span class="math inline">\(f''(1)\)</span> ба <span class="math inline">\(f''(5)\)</span>-ыг олъё: <span class="math display">\[
@@ -1420,8 +1425,8 @@ f''(x)=6x-18\ \Rightarrow\ f''(1)=-12,\ f''(5)=12.
 <p><span class="math inline">\(f'(1)=0\)</span>, <span class="math inline">\(f''(1)&lt;0\)</span> тул <span class="math inline">\(x=1\)</span> нь локаль максимумын цэг бөгөөд <span class="math inline">\(f(1)=7\)</span>. Үүнтэй адилаар <span class="math inline">\(f'(5)=0\)</span>, <span class="math inline">\(f''(5)&gt;0\)</span> тул <span class="math inline">\(x=5\)</span> нь локаль минимумын цэг, <span class="math inline">\(f(5)=-25\)</span>.</p>
 </div>
 <p><em>Функцийн экстремумыг ол:</em></p>
-<p><span id="p7-4-5"><strong>7.4.5.</strong></span> <span class="math inline">\(f(x)=\dfrac{\ln x}x\)</span>.</p>
-<p><span id="p7-4-6"><strong>7.4.6.</strong></span> <span class="math inline">\(f(x)=\dfrac x{1+x^2}\)</span>.</p>
+<p><span id="p7-4-5"><strong>7.4.5.</strong></span> <span class="math inline">\(f(x)=\dfrac{\ln x}x\)</span>. <a href="./ans-7.html#h7-4-5" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-6"><strong>7.4.6.</strong></span> <span class="math inline">\(f(x)=\dfrac x{1+x^2}\)</span>. <a href="./ans-7.html#h7-4-6" class="ans-btn">Хариу</a></p>
 <div id="p7-4-7" class="book-example">
 <p><strong>7.4.7.</strong> <span class="math inline">\(f(x)=\dfrac1{x^2+1}\)</span> функцийн гүдгэр, хотгор байх интервал ба нугаралтын цэгийг ол.</p>
 <p><strong>Бодолт.</strong> Функц бүх бодит тэнхлэг дээр тодорхойлогдсон, хоёр удаа дифференциалчлагддаг. Хоёрдугаар уламжлалыг олъё: <span class="math display">\[
@@ -1431,8 +1436,8 @@ f''(x)=\frac{6\left(x^2-\frac13\right)}{(x^2+1)^3}.
 <p>Иймд функц <span class="math inline">\(\left(-\dfrac1{\sqrt3};\dfrac1{\sqrt3}\right)\)</span> дээр гүдгэр, <span class="math inline">\(\left(-\infty;-\dfrac1{\sqrt3}\right)\)</span> ба <span class="math inline">\(\left(\dfrac1{\sqrt3};+\infty\right)\)</span> дээр хотгор байна. Эндээс <span class="math inline">\(x_1=-\dfrac1{\sqrt3}\)</span> ба <span class="math inline">\(x_2=\dfrac1{\sqrt3}\)</span> цэг нь өгөгдсөн функцийн нугаралтын цэг болох нь тодорхой.</p>
 </div>
 <p><em>Функцийн гүдгэр, хотгор байх интервал ба нугаралтын цэгийг ол:</em></p>
-<p><span id="p7-4-8"><strong>7.4.8.</strong></span> <span class="math inline">\(f(x)=\dfrac{x^3}{4-x^2}\)</span>.</p>
-<p><span id="p7-4-9"><strong>7.4.9.</strong></span> <span class="math inline">\(f(x)=x^4-4x^3-48x^2+6x-9\)</span>.</p>
+<p><span id="p7-4-8"><strong>7.4.8.</strong></span> <span class="math inline">\(f(x)=\dfrac{x^3}{4-x^2}\)</span>. <a href="./ans-7.html#h7-4-8" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-9"><strong>7.4.9.</strong></span> <span class="math inline">\(f(x)=x^4-4x^3-48x^2+6x-9\)</span>. <a href="./ans-7.html#h7-4-9" class="ans-btn">Хариу</a></p>
 <div id="p7-4-10" class="book-example">
 <p><strong>7.4.10.</strong> <span class="math inline">\(f(x)=\dfrac{x^2}{x-1}\)</span> функцийн графикийн асимптотыг ол.</p>
 <p><strong>Бодолт.</strong> Функц 2-р төрлийн тасралттай <span class="math inline">\(x=1\)</span> цэгээс бусад газар тасралтгүй бөгөөд <span class="math inline">\(\lim\limits_{x\to1-0}\dfrac{x^2}{x-1}=-\infty\)</span>, <span class="math inline">\(\lim\limits_{x\to1+0}\dfrac{x^2}{x-1}=+\infty\)</span>. Эндээс <span class="math inline">\(x=1\)</span> шулуун нь босоо асимптот бөгөөд өөр босоо асимптот байхгүй.</p>
@@ -1445,8 +1450,8 @@ b=\lim_{x\to+\infty}(f(x)-kx)=\lim_{x\to+\infty}\left(\frac{x^2}{x-1}-x\right)=\
 <p>Налуу асимптотын <span class="math inline">\(k\)</span> өнцгийн коэффициент тэгтэй тэнцүү биш тул функцийн график хэвтээ асимптотгүй.</p>
 </div>
 <p><em><span class="math inline">\(f(x)\)</span> функцийн графикийн асимптотыг ол:</em></p>
-<p><span id="p7-4-11"><strong>7.4.11.</strong></span> <span class="math inline">\(f(x)=\dfrac{x^2+3}{x^2-9}\)</span>.</p>
-<p><span id="p7-4-12"><strong>7.4.12.</strong></span> <span class="math inline">\(f(x)=x\cdot e^x\)</span>.</p>
+<p><span id="p7-4-11"><strong>7.4.11.</strong></span> <span class="math inline">\(f(x)=\dfrac{x^2+3}{x^2-9}\)</span>. <a href="./ans-7.html#h7-4-11" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-12"><strong>7.4.12.</strong></span> <span class="math inline">\(f(x)=x\cdot e^x\)</span>. <a href="./ans-7.html#h7-4-12" class="ans-btn">Хариу</a></p>
 <div id="p7-4-13" class="book-example">
 <p><strong>7.4.13.</strong> <span class="math inline">\(y=\dfrac{x^3}{4-x^2}\)</span> функцийг бүрэн судалж, графикийг байгуул.</p>
 <p><strong>Бодолт.</strong> Функцийн <span class="math inline">\(D(f)\)</span> тодорхойлогдох муж нь <span class="math inline">\(x=-2\)</span> ба <span class="math inline">\(x=2\)</span> цэгээс бусад бүх тоон тэнхлэг, өөрөөр хэлбэл <span class="math display">\[
@@ -1499,26 +1504,26 @@ f''(x)=\frac{8x(12+x^2)}{(4-x^2)^3}.
 <p><a href="./ans-7.html#ans-7-4">Хариу →</a></p>
 </div>
 <p><em>Функцийн өсөх, буурах интервалыг ол:</em></p>
-<p><span id="p7-4-16"><strong>7.4.16.</strong></span> <span class="math inline">\(f(x)=x+e^{-x}\)</span>.</p>
-<p><span id="p7-4-17"><strong>7.4.17.</strong></span> <span class="math inline">\(f(x)=x\ln x\)</span>.</p>
-<p><span id="p7-4-18"><strong>7.4.18.</strong></span> <span class="math inline">\(y=\dfrac1{1-x^2}\)</span>.</p>
-<p><span id="p7-4-19"><strong>7.4.19.</strong></span> <span class="math inline">\(S(t)=t+\cos t\)</span>.</p>
+<p><span id="p7-4-16"><strong>7.4.16.</strong></span> <span class="math inline">\(f(x)=x+e^{-x}\)</span>. <a href="./ans-7.html#h7-4-16" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-17"><strong>7.4.17.</strong></span> <span class="math inline">\(f(x)=x\ln x\)</span>. <a href="./ans-7.html#h7-4-17" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-18"><strong>7.4.18.</strong></span> <span class="math inline">\(y=\dfrac1{1-x^2}\)</span>. <a href="./ans-7.html#h7-4-18" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-19"><strong>7.4.19.</strong></span> <span class="math inline">\(S(t)=t+\cos t\)</span>. <a href="./ans-7.html#h7-4-19" class="ans-btn">Хариу</a></p>
 <p><em>Функцийн экстремумыг ол:</em></p>
-<p><span id="p7-4-20"><strong>7.4.20.</strong></span> <span class="math inline">\(f(x)=x^3-3x+1\)</span>.</p>
-<p><span id="p7-4-21"><strong>7.4.21.</strong></span> <span class="math inline">\(y=e^{x^2-4x+5}\)</span>.</p>
-<p><span id="p7-4-22"><strong>7.4.22.</strong></span> <span class="math inline">\(y=x-\operatorname{arctg} x\)</span>.</p>
-<p><span id="p7-4-23"><strong>7.4.23.</strong></span> <span class="math inline">\(r=\sqrt{5-2\varphi}+\varphi\)</span>.</p>
+<p><span id="p7-4-20"><strong>7.4.20.</strong></span> <span class="math inline">\(f(x)=x^3-3x+1\)</span>. <a href="./ans-7.html#h7-4-20" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-21"><strong>7.4.21.</strong></span> <span class="math inline">\(y=e^{x^2-4x+5}\)</span>. <a href="./ans-7.html#h7-4-21" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-22"><strong>7.4.22.</strong></span> <span class="math inline">\(y=x-\operatorname{arctg} x\)</span>. <a href="./ans-7.html#h7-4-22" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-23"><strong>7.4.23.</strong></span> <span class="math inline">\(r=\sqrt{5-2\varphi}+\varphi\)</span>. <a href="./ans-7.html#h7-4-23" class="ans-btn">Хариу</a></p>
 <p><em>Функцийн гүдгэр, хотгор байх интервал ба нугаралтын цэгийг ол:</em></p>
-<p><span id="p7-4-24"><strong>7.4.24.</strong></span> <span class="math inline">\(f(x)=e^{-x^2}\)</span>.</p>
-<p><span id="p7-4-25"><strong>7.4.25.</strong></span> <span class="math inline">\(y=x^5-10x^2+7x-9\)</span>.</p>
-<p><span id="p7-4-26"><strong>7.4.26.</strong></span> <span class="math inline">\(y=\cos x\)</span>.</p>
-<p><span id="p7-4-27"><strong>7.4.27.</strong></span> <span class="math inline">\(x=t\cdot\operatorname{arctg} t\)</span>.</p>
-<p><span id="p7-4-28"><strong>7.4.28.</strong></span> <span class="math inline">\(\alpha\)</span>-гийн ямар утганд <span class="math inline">\(y=x^4+\alpha\ln x\)</span> функц <span class="math inline">\(x=1\)</span> үед цорын ганц нугаралтын цэгтэй байх вэ?</p>
+<p><span id="p7-4-24"><strong>7.4.24.</strong></span> <span class="math inline">\(f(x)=e^{-x^2}\)</span>. <a href="./ans-7.html#h7-4-24" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-25"><strong>7.4.25.</strong></span> <span class="math inline">\(y=x^5-10x^2+7x-9\)</span>. <a href="./ans-7.html#h7-4-25" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-26"><strong>7.4.26.</strong></span> <span class="math inline">\(y=\cos x\)</span>. <a href="./ans-7.html#h7-4-26" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-27"><strong>7.4.27.</strong></span> <span class="math inline">\(x=t\cdot\operatorname{arctg} t\)</span>. <a href="./ans-7.html#h7-4-27" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-28"><strong>7.4.28.</strong></span> <span class="math inline">\(\alpha\)</span>-гийн ямар утганд <span class="math inline">\(y=x^4+\alpha\ln x\)</span> функц <span class="math inline">\(x=1\)</span> үед цорын ганц нугаралтын цэгтэй байх вэ? <a href="./ans-7.html#h7-4-28" class="ans-btn">Хариу</a></p>
 <p><em>Функцийн графикийн асимптотыг ол:</em></p>
-<p><span id="p7-4-29"><strong>7.4.29.</strong></span> <span class="math inline">\(y=\dfrac{3x}{x+2}\)</span>.</p>
-<p><span id="p7-4-30"><strong>7.4.30.</strong></span> <span class="math inline">\(y=e^{-\frac1x}\)</span>.</p>
-<p><span id="p7-4-31"><strong>7.4.31.</strong></span> <span class="math inline">\(f(x)=\dfrac1{x^2+5x-6}\)</span>.</p>
-<p><span id="p7-4-32"><strong>7.4.32.</strong></span> <span class="math inline">\(f(x)=x-\operatorname{arctg} x\)</span>.</p>
+<p><span id="p7-4-29"><strong>7.4.29.</strong></span> <span class="math inline">\(y=\dfrac{3x}{x+2}\)</span>. <a href="./ans-7.html#h7-4-29" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-30"><strong>7.4.30.</strong></span> <span class="math inline">\(y=e^{-\frac1x}\)</span>. <a href="./ans-7.html#h7-4-30" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-31"><strong>7.4.31.</strong></span> <span class="math inline">\(f(x)=\dfrac1{x^2+5x-6}\)</span>. <a href="./ans-7.html#h7-4-31" class="ans-btn">Хариу</a></p>
+<p><span id="p7-4-32"><strong>7.4.32.</strong></span> <span class="math inline">\(f(x)=x-\operatorname{arctg} x\)</span>. <a href="./ans-7.html#h7-4-32" class="ans-btn">Хариу</a></p>
 <p><em>Функцийг бүрэн судалж, графикийг байгуул:</em></p>
 <p><span id="p7-4-33"><strong>7.4.33.</strong></span> <span class="math inline">\(y=e^{\frac1{x+2}}\)</span>.</p>
 <p><span id="p7-4-34"><strong>7.4.34.</strong></span> <span class="math inline">\(y=\ln(1-x^2)\)</span>.</p>
@@ -1536,11 +1541,11 @@ f''(x)=\frac{8x(12+x^2)}{(4-x^2)^3}.
 <div class="to-ans">
 <p><a href="./ans-7.html#ans-7-4">Хариу →</a></p>
 </div>
-<p><span id="p7-4-43"><strong>7.4.43.</strong></span> Зөвхөн <span class="math inline">\(x=0,\pm1,\pm2,\ldots\)</span> цэгүүдэд экстремумтай, дифференциалчлагддаг функцийн жишээ гарга.</p>
+<p><span id="p7-4-43"><strong>7.4.43.</strong></span> Зөвхөн <span class="math inline">\(x=0,\pm1,\pm2,\ldots\)</span> цэгүүдэд экстремумтай, дифференциалчлагддаг функцийн жишээ гарга. <a href="./ans-7.html#h7-4-43" class="ans-btn">Хариу</a></p>
 <p><span id="p7-4-44"><strong>7.4.44.</strong></span> Функцийн нугаралтын цэг нэгэн зэрэг экстремумын цэг нь байж чадахгүйг батал.</p>
 <p><span id="p7-4-45"><strong>7.4.45.</strong></span> Сондгой <span class="math inline">\(n\)</span> (<span class="math inline">\(n\ge3\)</span>) зэргийн олон гишүүнт бүр ядаж нэг нугаралтын цэгтэй болохыг батал.</p>
 <p><span id="p7-4-46"><strong>7.4.46.</strong></span> Эерэг коэффициенттэй тэгш олон гишүүнт бүр нугаралтын цэггүй, харин цорын ганц минимумын цэгтэй болохыг батал.</p>
-<p><span id="p7-4-47"><strong>7.4.47.</strong></span> 2-р төрлийн сэжигтэй цэг функцийн нугаралтын цэг байх албагүйг харуул.</p>
+<p><span id="p7-4-47"><strong>7.4.47.</strong></span> 2-р төрлийн сэжигтэй цэг функцийн нугаралтын цэг байх албагүйг харуул. <a href="./ans-7.html#h7-4-47" class="ans-btn">Хариу</a></p>
 <p><span id="p7-4-48"><strong>7.4.48.</strong></span> <span class="math inline">\(f(x)\)</span> функц <span class="math inline">\((a;b)\)</span> интервал дээр хоёр удаа дифференциалчлагддаг, гүдгэр (хотгор) байг. <span class="math inline">\(f'(x)\)</span> функц энэ интервал дээр эрс буурдаг (харгалзан өсдөг) болохыг батал.</p>
 
 
@@ -1573,7 +1578,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1589,13 +1594,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1608,9 +1613,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1622,12 +1641,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1637,7 +1657,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1647,8 +1667,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1656,6 +1681,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

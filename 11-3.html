@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1365,14 +1370,14 @@ f(x_0+\Delta x;y_0+\Delta y)\approx f(x_0;y_0)+f'_x(x_0;y_0)\Delta x+f'_y(x_0;y_
 <p><span class="math inline">\(\Delta z=1{,}04\ne0{,}45+0{,}57=1{,}02=\Delta_xz+\Delta_yz\)</span> нь илэрхий.</p>
 </div>
 <p><em>Дараах функцийн өгсөн цэг дээрх, аргументын өгсөн өөрчлөлтөд харгалзах тухайн ба бүтэн өөрчлөлтийг ол:</em></p>
-<p><span id="p11-3-2"><strong>11.3.2.</strong></span> <span class="math inline">\(z=x^2y\)</span>; <span class="math inline">\(M_0(1;2)\)</span>; <span class="math inline">\(\Delta x=0{,}1\)</span>; <span class="math inline">\(\Delta y=-0{,}2\)</span>.</p>
-<p><span id="p11-3-3"><strong>11.3.3.</strong></span> <span class="math inline">\(z=\dfrac{x^2y^2}{x^2y^2-(x-y)^2}\)</span>; <span class="math inline">\(M_0(2;2)\)</span>; <span class="math inline">\(\Delta x=-0{,}2\)</span>; <span class="math inline">\(\Delta y=0{,}1\)</span>.</p>
-<p><span id="p11-3-4"><strong>11.3.4.</strong></span> <span class="math inline">\(z=\left(\dfrac{x^2+y^2}{xy}\right)^2\)</span>; <span class="math inline">\(M_0(1;1)\)</span>; <span class="math inline">\(\Delta x=-0{,}1\)</span>; <span class="math inline">\(\Delta y=-0{,}1\)</span>.</p>
+<p><span id="p11-3-2"><strong>11.3.2.</strong></span> <span class="math inline">\(z=x^2y\)</span>; <span class="math inline">\(M_0(1;2)\)</span>; <span class="math inline">\(\Delta x=0{,}1\)</span>; <span class="math inline">\(\Delta y=-0{,}2\)</span>. <a href="./ans-11.html#h11-3-2" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-3"><strong>11.3.3.</strong></span> <span class="math inline">\(z=\dfrac{x^2y^2}{x^2y^2-(x-y)^2}\)</span>; <span class="math inline">\(M_0(2;2)\)</span>; <span class="math inline">\(\Delta x=-0{,}2\)</span>; <span class="math inline">\(\Delta y=0{,}1\)</span>. <a href="./ans-11.html#h11-3-3" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-4"><strong>11.3.4.</strong></span> <span class="math inline">\(z=\left(\dfrac{x^2+y^2}{xy}\right)^2\)</span>; <span class="math inline">\(M_0(1;1)\)</span>; <span class="math inline">\(\Delta x=-0{,}1\)</span>; <span class="math inline">\(\Delta y=-0{,}1\)</span>. <a href="./ans-11.html#h11-3-4" class="ans-btn">Хариу</a></p>
 <p><em>Дараах функцийн өгсөн цэг дээрх (эсвэл <span class="math inline">\(M_0\)</span> цэгээс <span class="math inline">\(M_1\)</span> цэгт шилжих үеийн) бүтэн өөрчлөлтийг ол:</em></p>
-<p><span id="p11-3-5"><strong>11.3.5.</strong></span> <span class="math inline">\(z=3x^2+xy-y^2+1\)</span>; <span class="math inline">\(M_0(2;1)\)</span>; <span class="math inline">\(\Delta x=0{,}1\)</span>; <span class="math inline">\(\Delta y=0{,}2\)</span>.</p>
-<p><span id="p11-3-6"><strong>11.3.6.</strong></span> <span class="math inline">\(z=3x^2+xy-y^2+1\)</span>; <span class="math inline">\(M_0(2;1)\)</span>; <span class="math inline">\(\Delta x=0{,}01\)</span>; <span class="math inline">\(\Delta y=0{,}02\)</span>.</p>
-<p><span id="p11-3-7"><strong>11.3.7.</strong></span> <span class="math inline">\(z=x^2-xy+y^2\)</span>; <span class="math inline">\(M_0(2;1)\)</span>; <span class="math inline">\(M_1(2{,}1;1{,}2)\)</span>.</p>
-<p><span id="p11-3-8"><strong>11.3.8.</strong></span> <span class="math inline">\(z=\lg(x^2+y^2)\)</span>; <span class="math inline">\(M_0(2;1)\)</span>; <span class="math inline">\(M_1(2{,}1;0{,}9)\)</span>.</p>
+<p><span id="p11-3-5"><strong>11.3.5.</strong></span> <span class="math inline">\(z=3x^2+xy-y^2+1\)</span>; <span class="math inline">\(M_0(2;1)\)</span>; <span class="math inline">\(\Delta x=0{,}1\)</span>; <span class="math inline">\(\Delta y=0{,}2\)</span>. <a href="./ans-11.html#h11-3-5" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-6"><strong>11.3.6.</strong></span> <span class="math inline">\(z=3x^2+xy-y^2+1\)</span>; <span class="math inline">\(M_0(2;1)\)</span>; <span class="math inline">\(\Delta x=0{,}01\)</span>; <span class="math inline">\(\Delta y=0{,}02\)</span>. <a href="./ans-11.html#h11-3-6" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-7"><strong>11.3.7.</strong></span> <span class="math inline">\(z=x^2-xy+y^2\)</span>; <span class="math inline">\(M_0(2;1)\)</span>; <span class="math inline">\(M_1(2{,}1;1{,}2)\)</span>. <a href="./ans-11.html#h11-3-7" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-8"><strong>11.3.8.</strong></span> <span class="math inline">\(z=\lg(x^2+y^2)\)</span>; <span class="math inline">\(M_0(2;1)\)</span>; <span class="math inline">\(M_1(2{,}1;0{,}9)\)</span>. <a href="./ans-11.html#h11-3-8" class="ans-btn">Хариу</a></p>
 <div id="p11-3-9" class="book-example">
 <p><strong>11.3.9.</strong> <span class="math inline">\(z=\dfrac x{y^3}+\dfrac y{x^3}-\dfrac1{6x^2y}\)</span> функцийн тухайн уламжлалуудыг ол.</p>
 <p><strong>Бодолт.</strong> Хоёр ба түүнээс олон хувьсагчийн функцийн тухайн уламжлал нэг хувьсагчийн функцийнхтэй ижил томьёо, дүрмээр тодорхойлогдоно. Ганцхан дүрмийг санах хэрэгтэй: нэг хувьсагчаар дифференциалчилж байгаа бол бусдыг нь тогтмол гэж үзнэ.</p>
@@ -1387,11 +1392,11 @@ f(x_0+\Delta x;y_0+\Delta y)\approx f(x_0;y_0)+f'_x(x_0;y_0)\Delta x+f'_y(x_0;y_
 \]</span></p>
 </div>
 <p><em>Дараах функцийн тухайн уламжлалуудыг ол:</em></p>
-<p><span id="p11-3-11"><strong>11.3.11.</strong></span> <span class="math inline">\(z=e^{x^2+y^2}\)</span>.</p>
-<p><span id="p11-3-12"><strong>11.3.12.</strong></span> <span class="math inline">\(u=t^5\sin^3z\)</span>.</p>
-<p><span id="p11-3-13"><strong>11.3.13.</strong></span> <span class="math inline">\(v=x^4\cos^2y-y^4\sin^3x^5\)</span>.</p>
-<p><span id="p11-3-14"><strong>11.3.14.</strong></span> <span class="math inline">\(z=x^2\cos2xy-y^2\sin(x+y)\)</span>.</p>
-<p><span id="p11-3-15"><strong>11.3.15.</strong></span> <span class="math inline">\(u=x^y+(xy)^z+z^{xy}\)</span>.</p>
+<p><span id="p11-3-11"><strong>11.3.11.</strong></span> <span class="math inline">\(z=e^{x^2+y^2}\)</span>. <a href="./ans-11.html#h11-3-11" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-12"><strong>11.3.12.</strong></span> <span class="math inline">\(u=t^5\sin^3z\)</span>. <a href="./ans-11.html#h11-3-12" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-13"><strong>11.3.13.</strong></span> <span class="math inline">\(v=x^4\cos^2y-y^4\sin^3x^5\)</span>. <a href="./ans-11.html#h11-3-13" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-14"><strong>11.3.14.</strong></span> <span class="math inline">\(z=x^2\cos2xy-y^2\sin(x+y)\)</span>. <a href="./ans-11.html#h11-3-14" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-15"><strong>11.3.15.</strong></span> <span class="math inline">\(u=x^y+(xy)^z+z^{xy}\)</span>. <a href="./ans-11.html#h11-3-15" class="ans-btn">Хариу</a></p>
 <div id="p11-3-16" class="book-example">
 <p><strong>11.3.16.</strong> <span class="math inline">\(z=\cos\dfrac{x^2+y^2}{x^3+y^3}\)</span> функцийн тухайн уламжлал, тухайн дифференциал ба бүтэн дифференциалыг ол.</p>
 <p><strong>Бодолт.</strong> Энд давхар функц ба бутархайн уламжлалтай тулгарч байна. <span class="math display">\[
@@ -1419,9 +1424,9 @@ du=\frac{dx}{\sqrt{y^2+z^2}}-\frac{xy\,dy+xz\,dz}{\sqrt{(y^2+z^2)^3}}.
 <p>Иймд <span class="math inline">\(1{,}07^{3{,}97}\approx1+0{,}28=1{,}28\)</span>.</p>
 </div>
 <p><em>Ойролцоогоор бод:</em></p>
-<p><span id="p11-3-19"><strong>11.3.19.</strong></span> <span class="math inline">\(1{,}04^{2{,}03}\)</span>.</p>
-<p><span id="p11-3-20"><strong>11.3.20.</strong></span> <span class="math inline">\(\sqrt{(1{,}04)^2+(3{,}01)^2}\)</span>.</p>
-<p><span id="p11-3-21"><strong>11.3.21.</strong></span> <span class="math inline">\(\sin28^\circ\cdot\cos61^\circ\)</span>.</p>
+<p><span id="p11-3-19"><strong>11.3.19.</strong></span> <span class="math inline">\(1{,}04^{2{,}03}\)</span>. <a href="./ans-11.html#h11-3-19" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-20"><strong>11.3.20.</strong></span> <span class="math inline">\(\sqrt{(1{,}04)^2+(3{,}01)^2}\)</span>. <a href="./ans-11.html#h11-3-20" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-21"><strong>11.3.21.</strong></span> <span class="math inline">\(\sin28^\circ\cdot\cos61^\circ\)</span>. <a href="./ans-11.html#h11-3-21" class="ans-btn">Хариу</a></p>
 <div id="p11-3-22" class="book-example">
 <p><strong>11.3.22.</strong> <span class="math inline">\(\sqrt{(\sin^21{,}55+8e^{0{,}015})^5}\)</span>-г ойролцоогоор бод.</p>
 <p><strong>Бодолт.</strong> 1) <span class="math inline">\(f(x;y)=(\sin^2x+8e^y)^{\frac52}\)</span>, <span class="math inline">\(x_0=1{,}571=\dfrac\pi2\)</span>, <span class="math inline">\(y_0=0\)</span>, <span class="math inline">\(x=1{,}55\)</span>, <span class="math inline">\(\Delta x=x-x_0=1{,}55-1{,}571=-0{,}021\)</span>, <span class="math inline">\(y=0{,}015\)</span>, <span class="math inline">\(\Delta y=0{,}015\)</span> гэж авна.</p>
@@ -1432,9 +1437,9 @@ du=\frac{dx}{\sqrt{y^2+z^2}}-\frac{xy\,dy+xz\,dz}{\sqrt{(y^2+z^2)^3}}.
 \]</span></p>
 </div>
 <p><em>Ойролцоогоор бод:</em></p>
-<p><span id="p11-3-23"><strong>11.3.23.</strong></span> <span class="math inline">\(\operatorname{arctg}\dfrac{1{,}02}{0{,}95}\)</span>.</p>
-<p><span id="p11-3-24"><strong>11.3.24.</strong></span> <span class="math inline">\(\sqrt{5e^{0{,}02}+2{,}03^2}\)</span>.</p>
-<p><span id="p11-3-25"><strong>11.3.25.</strong></span> <span class="math inline">\(\ln(0{,}09^3+0{,}99^3)\)</span>.</p>
+<p><span id="p11-3-23"><strong>11.3.23.</strong></span> <span class="math inline">\(\operatorname{arctg}\dfrac{1{,}02}{0{,}95}\)</span>. <a href="./ans-11.html#h11-3-23" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-24"><strong>11.3.24.</strong></span> <span class="math inline">\(\sqrt{5e^{0{,}02}+2{,}03^2}\)</span>. <a href="./ans-11.html#h11-3-24" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-25"><strong>11.3.25.</strong></span> <span class="math inline">\(\ln(0{,}09^3+0{,}99^3)\)</span>. <a href="./ans-11.html#h11-3-25" class="ans-btn">Хариу</a></p>
 <div id="p11-3-26" class="book-example">
 <p><strong>11.3.26.</strong> <span class="math inline">\(\cos2{,}36\cdot\operatorname{arctg}0{,}97\cdot3^{2{,}05}\)</span>-г ойролцоогоор бод.</p>
 <p><strong>Бодолт.</strong> Гурван хувьсагчийн <span class="math inline">\(f(x;y;z)=\cos x\cdot\operatorname{arctg} y\cdot3^z\)</span> функцтэй тулгарч байна. <span class="math inline">\(x_0=\dfrac{3\pi}4=2{,}356\)</span>, <span class="math inline">\(x=2{,}36\)</span>, <span class="math inline">\(\Delta x=0{,}004\)</span>, <span class="math inline">\(y_0=1\)</span>, <span class="math inline">\(y=0{,}97\)</span>, <span class="math inline">\(\Delta y=-0{,}03\)</span>, <span class="math inline">\(z_0=2\)</span>, <span class="math inline">\(z=2{,}05\)</span>, <span class="math inline">\(\Delta z=0{,}05\)</span>. Эцэст нь <span class="math display">\[
@@ -1451,8 +1456,8 @@ df=-\sin x\cdot\operatorname{arctg} y\cdot3^z\Delta x+\frac{\cos x\cdot3^z}{1+y^
 \]</span></p>
 </div>
 <p><em>Ойролцоогоор бод:</em></p>
-<p><span id="p11-3-27"><strong>11.3.27.</strong></span> <span class="math inline">\(1{,}002\cdot2{,}003^2\cdot3{,}004^3\)</span>.</p>
-<p><span id="p11-3-28"><strong>11.3.28.</strong></span> <span class="math inline">\(\dfrac{1{,}03^2}{\sqrt[3]{0{,}98\cdot\sqrt[4]{1{,}05^3}}}\)</span>.</p>
+<p><span id="p11-3-27"><strong>11.3.27.</strong></span> <span class="math inline">\(1{,}002\cdot2{,}003^2\cdot3{,}004^3\)</span>. <a href="./ans-11.html#h11-3-27" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-28"><strong>11.3.28.</strong></span> <span class="math inline">\(\dfrac{1{,}03^2}{\sqrt[3]{0{,}98\cdot\sqrt[4]{1{,}05^3}}}\)</span>. <a href="./ans-11.html#h11-3-28" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1460,32 +1465,32 @@ df=-\sin x\cdot\operatorname{arctg} y\cdot3^z\Delta x+\frac{\cos x\cdot3^z}{1+y^
 <p><a href="./ans-11.html#ans-11-3">Хариу →</a></p>
 </div>
 <p><em>Дараах функцийн үл хамаарах хувьсагч <span class="math inline">\((x,y,z,t,\ldots)\)</span> бүрээрх тухайн уламжлал, тухайн дифференциал ба бүтэн дифференциалыг ол:</em></p>
-<p><span id="p11-3-29"><strong>11.3.29.</strong></span> <span class="math inline">\(z=(5x^2y-y^3+7)^3\)</span>.</p>
-<p><span id="p11-3-30"><strong>11.3.30.</strong></span> <span class="math inline">\(v=\operatorname{arctg}\dfrac ut\)</span>.</p>
-<p><span id="p11-3-31"><strong>11.3.31.</strong></span> <span class="math inline">\(z=x\sqrt y+\dfrac y{\sqrt[3]x}\)</span>.</p>
-<p><span id="p11-3-32"><strong>11.3.32.</strong></span> <span class="math inline">\(z=\ln\operatorname{tg}\dfrac xy\)</span>.</p>
-<p><span id="p11-3-33"><strong>11.3.33.</strong></span> <span class="math inline">\(z=\sqrt{u+\sqrt{u^2+v^2}}\)</span>.</p>
-<p><span id="p11-3-34"><strong>11.3.34.</strong></span> <span class="math inline">\(z=\ln\dfrac{\sqrt{x^2+y^2}-x}{\sqrt{x^2+y^2}+x}\)</span>.</p>
-<p><span id="p11-3-35"><strong>11.3.35.</strong></span> <span class="math inline">\(z=\arccos\dfrac{\sqrt{x^2-y^2}}{\sqrt{x^2+y^2}}\)</span>.</p>
-<p><span id="p11-3-36"><strong>11.3.36.</strong></span> <span class="math inline">\(z=\sin\dfrac xy\cdot\cos\dfrac yx\)</span>.</p>
-<p><span id="p11-3-37"><strong>11.3.37.</strong></span> <span class="math inline">\(z=(x^2+y^2)\dfrac{1-\sqrt{x^2+y^2}}{1+\sqrt{x^2+y^2}}\)</span>.</p>
-<p><span id="p11-3-38"><strong>11.3.38.</strong></span> <span class="math inline">\(u=x^3+yz^2+3yx-x+z\)</span>.</p>
-<p><span id="p11-3-39"><strong>11.3.39.</strong></span> <span class="math inline">\(u=x^{\frac yz}\)</span>.</p>
-<p><span id="p11-3-40"><strong>11.3.40.</strong></span> <span class="math inline">\(u=x^{y^z}\)</span>.</p>
-<p><span id="p11-3-41"><strong>11.3.41.</strong></span> <span class="math inline">\(u=\ln(1+x+y^2+z^3)\)</span> бол <span class="math inline">\(x=y=z=1\)</span> үед <span class="math inline">\(u'_x+u'_y+u'_z\)</span>-ийг ол.</p>
-<p><span id="p11-3-42"><strong>11.3.42.</strong></span> <span class="math inline">\(z=x^3y-xy^3\)</span> бол <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=2\)</span> үед <span class="math inline">\(\dfrac{z'_x+z'_y}{z'_xz'_y}\)</span>-ийг ол.</p>
-<p><span id="p11-3-43"><strong>11.3.43.</strong></span> <span class="math inline">\(u=\sqrt{\sin^2x+\sin^2y+\sin^2z}\)</span> бол <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=\dfrac\pi4\)</span> үед <span class="math inline">\(\dfrac{\partial u}{\partial z}\)</span>-ийг ол.</p>
-<p><span id="p11-3-44"><strong>11.3.44.</strong></span> <span class="math inline">\(z=x+y-\sqrt{x^2+y^2}\)</span> функцийн <span class="math inline">\(x=3\)</span>, <span class="math inline">\(y=4\)</span>, <span class="math inline">\(\Delta x=0{,}1\)</span>, <span class="math inline">\(\Delta y=0{,}2\)</span> үеийн бүтэн дифференциалын утгыг ол.</p>
-<p><span id="p11-3-45"><strong>11.3.45.</strong></span> <span class="math inline">\(z=e^{xy}\)</span> функцийн <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=1\)</span>, <span class="math inline">\(\Delta x=0{,}15\)</span>, <span class="math inline">\(\Delta y=0{,}1\)</span> үеийн бүтэн дифференциалын утгыг ол.</p>
-<p><span id="p11-3-46"><strong>11.3.46.</strong></span> <span class="math inline">\(x\)</span> нь <span class="math inline">\(x_1=2\)</span>-оос <span class="math inline">\(x_2=2{,}5\)</span> хүртэл, <span class="math inline">\(y\)</span> нь <span class="math inline">\(y_1=4\)</span>-өөс <span class="math inline">\(y_2=3{,}5\)</span> хүртэл шилжихэд <span class="math inline">\(z=\dfrac{x+3y}{y-3x}\)</span> функцийн өөрчлөлтийг ойролцоогоор бод.</p>
+<p><span id="p11-3-29"><strong>11.3.29.</strong></span> <span class="math inline">\(z=(5x^2y-y^3+7)^3\)</span>. <a href="./ans-11.html#h11-3-29" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-30"><strong>11.3.30.</strong></span> <span class="math inline">\(v=\operatorname{arctg}\dfrac ut\)</span>. <a href="./ans-11.html#h11-3-30" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-31"><strong>11.3.31.</strong></span> <span class="math inline">\(z=x\sqrt y+\dfrac y{\sqrt[3]x}\)</span>. <a href="./ans-11.html#h11-3-31" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-32"><strong>11.3.32.</strong></span> <span class="math inline">\(z=\ln\operatorname{tg}\dfrac xy\)</span>. <a href="./ans-11.html#h11-3-32" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-33"><strong>11.3.33.</strong></span> <span class="math inline">\(z=\sqrt{u+\sqrt{u^2+v^2}}\)</span>. <a href="./ans-11.html#h11-3-33" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-34"><strong>11.3.34.</strong></span> <span class="math inline">\(z=\ln\dfrac{\sqrt{x^2+y^2}-x}{\sqrt{x^2+y^2}+x}\)</span>. <a href="./ans-11.html#h11-3-34" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-35"><strong>11.3.35.</strong></span> <span class="math inline">\(z=\arccos\dfrac{\sqrt{x^2-y^2}}{\sqrt{x^2+y^2}}\)</span>. <a href="./ans-11.html#h11-3-35" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-36"><strong>11.3.36.</strong></span> <span class="math inline">\(z=\sin\dfrac xy\cdot\cos\dfrac yx\)</span>. <a href="./ans-11.html#h11-3-36" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-37"><strong>11.3.37.</strong></span> <span class="math inline">\(z=(x^2+y^2)\dfrac{1-\sqrt{x^2+y^2}}{1+\sqrt{x^2+y^2}}\)</span>. <a href="./ans-11.html#h11-3-37" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-38"><strong>11.3.38.</strong></span> <span class="math inline">\(u=x^3+yz^2+3yx-x+z\)</span>. <a href="./ans-11.html#h11-3-38" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-39"><strong>11.3.39.</strong></span> <span class="math inline">\(u=x^{\frac yz}\)</span>. <a href="./ans-11.html#h11-3-39" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-40"><strong>11.3.40.</strong></span> <span class="math inline">\(u=x^{y^z}\)</span>. <a href="./ans-11.html#h11-3-40" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-41"><strong>11.3.41.</strong></span> <span class="math inline">\(u=\ln(1+x+y^2+z^3)\)</span> бол <span class="math inline">\(x=y=z=1\)</span> үед <span class="math inline">\(u'_x+u'_y+u'_z\)</span>-ийг ол. <a href="./ans-11.html#h11-3-41" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-42"><strong>11.3.42.</strong></span> <span class="math inline">\(z=x^3y-xy^3\)</span> бол <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=2\)</span> үед <span class="math inline">\(\dfrac{z'_x+z'_y}{z'_xz'_y}\)</span>-ийг ол. <a href="./ans-11.html#h11-3-42" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-43"><strong>11.3.43.</strong></span> <span class="math inline">\(u=\sqrt{\sin^2x+\sin^2y+\sin^2z}\)</span> бол <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=\dfrac\pi4\)</span> үед <span class="math inline">\(\dfrac{\partial u}{\partial z}\)</span>-ийг ол. <a href="./ans-11.html#h11-3-43" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-44"><strong>11.3.44.</strong></span> <span class="math inline">\(z=x+y-\sqrt{x^2+y^2}\)</span> функцийн <span class="math inline">\(x=3\)</span>, <span class="math inline">\(y=4\)</span>, <span class="math inline">\(\Delta x=0{,}1\)</span>, <span class="math inline">\(\Delta y=0{,}2\)</span> үеийн бүтэн дифференциалын утгыг ол. <a href="./ans-11.html#h11-3-44" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-45"><strong>11.3.45.</strong></span> <span class="math inline">\(z=e^{xy}\)</span> функцийн <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=1\)</span>, <span class="math inline">\(\Delta x=0{,}15\)</span>, <span class="math inline">\(\Delta y=0{,}1\)</span> үеийн бүтэн дифференциалын утгыг ол. <a href="./ans-11.html#h11-3-45" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-46"><strong>11.3.46.</strong></span> <span class="math inline">\(x\)</span> нь <span class="math inline">\(x_1=2\)</span>-оос <span class="math inline">\(x_2=2{,}5\)</span> хүртэл, <span class="math inline">\(y\)</span> нь <span class="math inline">\(y_1=4\)</span>-өөс <span class="math inline">\(y_2=3{,}5\)</span> хүртэл шилжихэд <span class="math inline">\(z=\dfrac{x+3y}{y-3x}\)</span> функцийн өөрчлөлтийг ойролцоогоор бод. <a href="./ans-11.html#h11-3-46" class="ans-btn">Хариу</a></p>
 <p><em>Ойролцоогоор бод:</em></p>
-<p><span id="p11-3-47"><strong>11.3.47.</strong></span> <span class="math inline">\(\sqrt{1{,}02^3+1{,}97^3}\)</span>.</p>
-<p><span id="p11-3-48"><strong>11.3.48.</strong></span> <span class="math inline">\(\sin29^\circ\sin46^\circ\)</span>.</p>
-<p><span id="p11-3-49"><strong>11.3.49.</strong></span> <span class="math inline">\(\operatorname{arctg}\left(\dfrac{1{,}97}{1{,}02}-1\right)\)</span>.</p>
-<p><span id="p11-3-50"><strong>11.3.50.</strong></span> <span class="math inline">\(2{,}003^2\cdot3{,}998^3\cdot1{,}002^2\)</span>.</p>
-<p><span id="p11-3-51"><strong>11.3.51.</strong></span> Конусын өндөр <span class="math inline">\(H=10\)</span> см, суурийн радиус <span class="math inline">\(R=5\)</span> см. Өндрийг 2 мм ихэсгэж, радиусыг 2 мм багасгахад конусын эзлэхүүн хэрхэн өөрчлөгдөх вэ?</p>
-<p><span id="p11-3-52"><strong>11.3.52.</strong></span> Тэгш өнцөгтийн нэг тал <span class="math inline">\(a=6\)</span> дм, нөгөө тал <span class="math inline">\(b=8\)</span> дм. <span class="math inline">\(a\)</span>-г 4 см, <span class="math inline">\(b\)</span>-г 1 см богиносговол тэгш өнцөгтийн диагональ хэрхэн өөрчлөгдөх вэ?</p>
-<p><span id="p11-3-53"><strong>11.3.53.</strong></span> Конусын суурийн радиус <span class="math inline">\(10{,}2\pm0{,}1\)</span> см, байгуулагч <span class="math inline">\(44{,}6\pm0{,}1\)</span> см. Конусын эзлэхүүнийг олж, өгөгдлийн нарийвчлалгүйгээс үүсэх алдааг заа.</p>
+<p><span id="p11-3-47"><strong>11.3.47.</strong></span> <span class="math inline">\(\sqrt{1{,}02^3+1{,}97^3}\)</span>. <a href="./ans-11.html#h11-3-47" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-48"><strong>11.3.48.</strong></span> <span class="math inline">\(\sin29^\circ\sin46^\circ\)</span>. <a href="./ans-11.html#h11-3-48" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-49"><strong>11.3.49.</strong></span> <span class="math inline">\(\operatorname{arctg}\left(\dfrac{1{,}97}{1{,}02}-1\right)\)</span>. <a href="./ans-11.html#h11-3-49" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-50"><strong>11.3.50.</strong></span> <span class="math inline">\(2{,}003^2\cdot3{,}998^3\cdot1{,}002^2\)</span>. <a href="./ans-11.html#h11-3-50" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-51"><strong>11.3.51.</strong></span> Конусын өндөр <span class="math inline">\(H=10\)</span> см, суурийн радиус <span class="math inline">\(R=5\)</span> см. Өндрийг 2 мм ихэсгэж, радиусыг 2 мм багасгахад конусын эзлэхүүн хэрхэн өөрчлөгдөх вэ? <a href="./ans-11.html#h11-3-51" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-52"><strong>11.3.52.</strong></span> Тэгш өнцөгтийн нэг тал <span class="math inline">\(a=6\)</span> дм, нөгөө тал <span class="math inline">\(b=8\)</span> дм. <span class="math inline">\(a\)</span>-г 4 см, <span class="math inline">\(b\)</span>-г 1 см богиносговол тэгш өнцөгтийн диагональ хэрхэн өөрчлөгдөх вэ? <a href="./ans-11.html#h11-3-52" class="ans-btn">Хариу</a></p>
+<p><span id="p11-3-53"><strong>11.3.53.</strong></span> Конусын суурийн радиус <span class="math inline">\(10{,}2\pm0{,}1\)</span> см, байгуулагч <span class="math inline">\(44{,}6\pm0{,}1\)</span> см. Конусын эзлэхүүнийг олж, өгөгдлийн нарийвчлалгүйгээс үүсэх алдааг заа. <a href="./ans-11.html#h11-3-53" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1514,7 +1519,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1530,13 +1535,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1549,9 +1554,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1563,12 +1582,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1578,7 +1598,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1588,8 +1608,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1597,6 +1622,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

@@ -99,7 +99,7 @@ main a[href*="//media.pearsoncmg.com/"]::before {
 }
 
 /* Холбоосын агуулгыг харуулах цонх (xref-hover.html) */
-.xref-preview { max-height: 45vh; overflow: auto; padding: 2px 4px 6px 2px; }
+.xref-preview { max-height: 45vh; overflow: auto; padding: 2px 4px 8px 2px; }
 .xref-preview .book-figure img { max-width: min(100%, 320px); max-height: 32vh; width: auto; }
 .xref-preview > * { margin-top: 0; margin-bottom: 0; }
 .xref-preview > .book-example { border-top: 0; padding-top: 0; }
@@ -154,3 +154,17 @@ main h1 + section.level2 > h2 { margin-top: 1.2rem; }
 
 /* Зүүлт тайлбарын нийтлэг гарчиг (xref-hover.html тавина) */
 .footnotes-title { font-weight: 700; margin: 0 0 .6em; }
+
+/* Дэлгэц уншигчийн нуугдмал MathML хуудас, цонхны хэмжээг ихэсгэхгүй */
+mjx-container mjx-assistive-mml { width: 1px !important; height: 1px !important; overflow: hidden !important; }
+.xref-preview mjx-assistive-mml { display: none !important; }
+.xref-preview mjx-stretchy-v { overflow-x: visible; overflow-y: clip; }
+.xref-preview > p + p { margin-top: .45em; }
+
+/* Бодлогын төгсгөл дэх «Хариу» (хулгана очиход хариу нь цонхонд гарна) */
+.ans-btn { font-size: .78em; white-space: nowrap; margin-left: .35em; padding: 0 .45em; border: 1px solid #c9d3d1; border-radius: .7em; color: #5b6b68 !important; text-decoration: none !important; }
+.ans-btn:hover, .ans-btn:focus { border-color: #237a70; color: #237a70 !important; }
+body.quarto-dark .ans-btn { border-color: #4b5a57; color: #a5b5b2 !important; }
+body.quarto-dark .ans-btn:hover, body.quarto-dark .ans-btn:focus { border-color: #5cc4b7; color: #5cc4b7 !important; }
+.xref-note { font-size: .88em; opacity: .85; margin-top: .5em; padding-top: .35em; border-top: 1px solid rgba(128, 128, 128, .3); }
+@media print { .ans-btn { display: none; } }

@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1346,13 +1351,13 @@ P\{X\in[3,4)\}=P\{3\le X&lt;4\}=\int\limits_{3}^{4}\frac12(x-3)\,dx=\frac14.
 </div>
 <p><span id="p17-9-2"><strong>17.9.2.</strong></span> <span class="math inline">\(k\)</span> ба <span class="math inline">\(b\)</span> параметрийн ямар утганд <span class="math display">\[
 F(x)=\begin{cases}0,&amp;x\le-1,\\ kx+b,&amp;-1&lt;x\le2,\\ 1,&amp;2&lt;x\end{cases}
-\]</span> функц ямар нэг <span class="math inline">\(X\)</span> тасралтгүй с.х.-ний тархалтын функц байж болох вэ? <span class="math inline">\(X\)</span> с.х. <span class="math inline">\((-2{,}3;\,1{,}5)\)</span> завсарт утга авах магадлалыг ол. Энэ санамсаргүй хэмжигдэхүүний тархалтын нягтын графикийг байгуул.</p>
+\]</span> функц ямар нэг <span class="math inline">\(X\)</span> тасралтгүй с.х.-ний тархалтын функц байж болох вэ? <span class="math inline">\(X\)</span> с.х. <span class="math inline">\((-2{,}3;\,1{,}5)\)</span> завсарт утга авах магадлалыг ол. Энэ санамсаргүй хэмжигдэхүүний тархалтын нягтын графикийг байгуул. <a href="./ans-17.html#h17-9-2" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-3"><strong>17.9.3.</strong></span> <span class="math inline">\(X\)</span> т.с.х.-ний тархалтын функц өгөгдөв: <span class="math display">\[
 F(x)=\begin{cases}0,&amp;x&lt;-\pi,\\ a(\cos x+c),&amp;-\pi\le x\le0,\\ 1,&amp;0&lt;x.\end{cases}
-\]</span> а) <span class="math inline">\(a\)</span> ба <span class="math inline">\(c\)</span> тогтмолын утгыг; б) <span class="math inline">\(f(x)\)</span>-ийг; в) <span class="math inline">\(P_1\left\{X\in\left[-\dfrac\pi3,\dfrac\pi2\right]\right\}\)</span>, <span class="math inline">\(P_2\left\{X=\dfrac\pi{2003}\right\}\)</span>-ийг ол.</p>
+\]</span> а) <span class="math inline">\(a\)</span> ба <span class="math inline">\(c\)</span> тогтмолын утгыг; б) <span class="math inline">\(f(x)\)</span>-ийг; в) <span class="math inline">\(P_1\left\{X\in\left[-\dfrac\pi3,\dfrac\pi2\right]\right\}\)</span>, <span class="math inline">\(P_2\left\{X=\dfrac\pi{2003}\right\}\)</span>-ийг ол. <a href="./ans-17.html#h17-9-3" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-4"><strong>17.9.4.</strong></span> <span class="math inline">\(X\)</span> санамсаргүй хэмжигдэхүүн тархалтын функцээрээ өгөгдөв: <span class="math display">\[
 F(x)=\begin{cases}0,&amp;x\le A,\\ \dfrac12\sqrt x-1,&amp;A&lt;x\le B,\\ 1,&amp;B&lt;x.\end{cases}
-\]</span> <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span>-гийн утга, <span class="math inline">\(X\)</span> т.с.х.-ний тархалтын нягт, <span class="math inline">\(C=\{X\in(3;5)\}\)</span> үзэгдлийн магадлалыг ол.</p>
+\]</span> <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span>-гийн утга, <span class="math inline">\(X\)</span> т.с.х.-ний тархалтын нягт, <span class="math inline">\(C=\{X\in(3;5)\}\)</span> үзэгдлийн магадлалыг ол. <a href="./ans-17.html#h17-9-4" class="ans-btn">Хариу</a></p>
 <div id="p17-9-5" class="book-example">
 <p><strong>17.9.5.</strong> <span class="math inline">\(C\)</span> параметрийн ямар утганд <span class="math display">\[
 f(x)=\begin{cases}\dfrac C{x^4},&amp;x\ge1,\\ 0,&amp;x&lt;1\end{cases}
@@ -1417,24 +1422,25 @@ F(x)=\begin{cases}0,&amp;x&lt;0,\\ -\dfrac{x^2}{16}+\dfrac x2,&amp;0\le x\le4,\\
 </div>
 <p><span id="p17-9-8"><strong>17.9.8.</strong></span> <span class="math inline">\(X\)</span> с.х.-ний тархалтын нягт өгөгдөв: <span class="math display">\[
 f(x)=\begin{cases}0,&amp;x&lt;0,\\ b\cdot x,&amp;0\le x&lt;5{,}8,\\ 0,&amp;5{,}8\le x.\end{cases}
-\]</span> <span class="math inline">\(b\)</span> тогтмолыг тодорхойлж, <span class="math inline">\(F(x)\)</span> тархалтын функцийг олж графикийг нь байгуул. <span class="math inline">\(X\)</span> с.х. дараах нөхцөлийг хангах утга авах магадлалыг бод: а) <span class="math inline">\(X&lt;3{,}3\)</span>; б) <span class="math inline">\(3{,}3&lt;X&lt;7{,}8\)</span>.</p>
+\]</span> <span class="math inline">\(b\)</span> тогтмолыг тодорхойлж, <span class="math inline">\(F(x)\)</span> тархалтын функцийг олж графикийг нь байгуул. <span class="math inline">\(X\)</span> с.х. дараах нөхцөлийг хангах утга авах магадлалыг бод: а) <span class="math inline">\(X&lt;3{,}3\)</span>; б) <span class="math inline">\(3{,}3&lt;X&lt;7{,}8\)</span>. <a href="./ans-17.html#h17-9-8" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-9"><strong>17.9.9.</strong></span> <span class="math inline">\(X\)</span> с.х.-ний магадлалын нягт <span class="math display">\[
 f(x)=\frac a{e^x+e^{-x}},\quad x\in\mathbb R
-\]</span> хэлбэртэй. <span class="math inline">\(a\)</span> параметрийн утга, <span class="math inline">\(F(x)\)</span> тархалтын функцийг ол.</p>
+\]</span> хэлбэртэй. <span class="math inline">\(a\)</span> параметрийн утга, <span class="math inline">\(F(x)\)</span> тархалтын функцийг ол. <a href="./ans-17.html#h17-9-9" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-10"><strong>17.9.10.</strong></span> <span class="math inline">\(X\)</span> санамсаргүй хэмжигдэхүүний тархалтын нягт <span class="math display">\[
 f(x)=\begin{cases}\dfrac c{\sqrt{4-x^2}},&amp;|x|&lt;2,\\ 0,&amp;|x|\ge2.\end{cases}
-\]</span> а) <span class="math inline">\(c\)</span> параметрийн утгыг; б) <span class="math inline">\(F(x)\)</span> тархалтын функцийг; в) <span class="math inline">\(P\{1&lt;X&lt;5\}\)</span>-ыг ол.</p>
+\]</span> а) <span class="math inline">\(c\)</span> параметрийн утгыг; б) <span class="math inline">\(F(x)\)</span> тархалтын функцийг; в) <span class="math inline">\(P\{1&lt;X&lt;5\}\)</span>-ыг ол. <a href="./ans-17.html#h17-9-10" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-11"><strong>17.9.11.</strong></span> <span class="math inline">\(X\)</span> т.с.х.-ний тархалтын нягт өгөгдөв: <span class="math display">\[
 f(x)=\begin{cases}0,&amp;x\le1,\\ 2x-2,&amp;1&lt;x\le2,\\ 0,&amp;2&lt;x.\end{cases}
-\]</span> Санамсаргүй хэмжигдэхүүн <span class="math inline">\((1{,}6;\,1{,}8)\)</span>, <span class="math inline">\((1{,}9;\,2{,}6)\)</span> интервалын алинд нь орох нь илүү магадлалтай вэ?</p>
+\]</span> Санамсаргүй хэмжигдэхүүн <span class="math inline">\((1{,}6;\,1{,}8)\)</span>, <span class="math inline">\((1{,}9;\,2{,}6)\)</span> интервалын алинд нь орох нь илүү магадлалтай вэ? <a href="./ans-17.html#h17-9-11" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-12"><strong>17.9.12.</strong></span> <span class="math inline">\(X\)</span> т.с.х.-ний тархалтын нягт өгөгдөв: <span class="math display">\[
 f(x)=\begin{cases}0,&amp;x&lt;-A,\\ -x,&amp;-A\le x&lt;0,\\ 2x,&amp;0\le x&lt;A,\\ 0,&amp;A\le x.\end{cases}
-\]</span> <span class="math inline">\(A\)</span>, <span class="math inline">\(F(x)\)</span>, <span class="math inline">\(P\{-2&lt;X&lt;1\}\)</span>-ийг ол.</p>
+\]</span> <span class="math inline">\(A\)</span>, <span class="math inline">\(F(x)\)</span>, <span class="math inline">\(P\{-2&lt;X&lt;1\}\)</span>-ийг ол. <a href="./ans-17.html#h17-9-12" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-13"><strong>17.9.13.</strong></span> <span class="math inline">\(X\)</span> т.с.х.-ний тархалтын нягтын график 220-р зурагт дүрсэлсэн хэлбэртэй. <span class="math inline">\(f(x)\)</span> тархалтын нягтын аналитик илэрхийллийг бич.</p>
 <div class="book-figure">
 <p><img src="images/17-9-220.png" class="img-fluid"></p>
 <p>Зураг 220</p>
 </div>
+<p><a href="./ans-17.html#h17-9-13" class="ans-btn">Хариу</a></p>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
@@ -1442,29 +1448,30 @@ f(x)=\begin{cases}0,&amp;x&lt;-A,\\ -x,&amp;-A\le x&lt;0,\\ 2x,&amp;0\le x&lt;A,
 </div>
 <p><span id="p17-9-14"><strong>17.9.14.</strong></span> <span class="math inline">\(X\)</span> санамсаргүй хэмжигдэхүүн тархалтын функцээрээ өгөгдөв: <span class="math display">\[
 F(x)=\begin{cases}3^x,&amp;x\le0,\\ 1,&amp;x&gt;0.\end{cases}
-\]</span> а) <span class="math inline">\(f(x)\)</span> нягтыг; б) туршилтын үр дүнд <span class="math inline">\(X\)</span> с.х. <span class="math inline">\((-1,1)\)</span> интервалд утга авах магадлалыг ол.</p>
+\]</span> а) <span class="math inline">\(f(x)\)</span> нягтыг; б) туршилтын үр дүнд <span class="math inline">\(X\)</span> с.х. <span class="math inline">\((-1,1)\)</span> интервалд утга авах магадлалыг ол. <a href="./ans-17.html#h17-9-14" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-15"><strong>17.9.15.</strong></span> <span class="math inline">\(X\)</span> с.х.-ний тархалтын функцийн графикийг 221-р зурагт өгөв. Дараахын аналитик илэрхийллийг ол: а) <span class="math inline">\(F(x)\)</span>; б) <span class="math inline">\(f(x)\)</span>. <span class="math inline">\(X\)</span> с.х.-ний тархалтын нягтын графикийг байгуул.</p>
 <div class="book-figure">
 <p><img src="images/17-9-221.png" class="img-fluid"></p>
 <p>Зураг 221</p>
 </div>
+<p><a href="./ans-17.html#h17-9-15" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-16"><strong>17.9.16.</strong></span> <span class="math inline">\(X\)</span> т.с.х.-ний тархалтын функц <span class="math display">\[
 F(x)=\begin{cases}0,&amp;x\le-\dfrac\pi6,\\ a\cdot\sin\left(x+\dfrac\pi6\right)+b,&amp;-\dfrac\pi6&lt;x\le\dfrac\pi3,\\ 1,&amp;\dfrac\pi3&lt;x\end{cases}
-\]</span> илэрхийллээр өгөгдөв. а) <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span> коэффициентийг; б) <span class="math inline">\(f(x)\)</span> нягтыг; в) <span class="math inline">\(P\left\{0\le X&lt;\dfrac\pi2\right\}\)</span>-ыг ол. <span class="math inline">\(f(x)\)</span> функцийн графикийг байгуул.</p>
+\]</span> илэрхийллээр өгөгдөв. а) <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span> коэффициентийг; б) <span class="math inline">\(f(x)\)</span> нягтыг; в) <span class="math inline">\(P\left\{0\le X&lt;\dfrac\pi2\right\}\)</span>-ыг ол. <span class="math inline">\(f(x)\)</span> функцийн графикийг байгуул. <a href="./ans-17.html#h17-9-16" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-17"><strong>17.9.17.</strong></span> Функц өгөгдөв: <span class="math display">\[
 F(x)=\begin{cases}0,&amp;x\le0,\\ a\cdot x^2,&amp;0&lt;x\le1,\\ 1,&amp;1&lt;x.\end{cases}
-\]</span> а) <span class="math inline">\(a\)</span>-гийн ямар утганд <span class="math inline">\(F(x)\)</span> функц ямар нэг <span class="math inline">\(X\)</span> с.х.-ний тархалтын функц болохыг; б) <span class="math inline">\(X\)</span> с.х.-ний магадлалын нягтыг; в) <span class="math inline">\(D=\left\{-\dfrac14\le X\le\dfrac34\right\}\)</span> үзэгдлийн магадлалыг тодорхойл.</p>
-<p><span id="p17-9-18"><strong>17.9.18.</strong></span> <span class="math inline">\(X\)</span> с.х.-ний тархалтын функц <span class="math inline">\(F(x)=a+b\cdot\operatorname{arctg}\dfrac x2\)</span>, <span class="math inline">\(x\in\mathbb R\)</span> хэлбэртэй. а) <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span> параметрийн утгыг; б) магадлалын нягтыг ол.</p>
-<p><span id="p17-9-19"><strong>17.9.19.</strong></span> <span class="math inline">\(X\)</span> — ямар нэг багажийн сааталгүй ажиллах хугацаа гэсэн т.с.х.-ний тархалтын функц <span class="math inline">\(F(x)=1-e^{-\frac xT}\)</span>, <span class="math inline">\(x\ge0\)</span>. <span class="math inline">\(P\{X&gt;T\}\)</span>, өөрөөр хэлбэл багаж <span class="math inline">\(T\)</span>-ээс их хугацаанд сааталгүй ажиллах магадлалыг ол.</p>
+\]</span> а) <span class="math inline">\(a\)</span>-гийн ямар утганд <span class="math inline">\(F(x)\)</span> функц ямар нэг <span class="math inline">\(X\)</span> с.х.-ний тархалтын функц болохыг; б) <span class="math inline">\(X\)</span> с.х.-ний магадлалын нягтыг; в) <span class="math inline">\(D=\left\{-\dfrac14\le X\le\dfrac34\right\}\)</span> үзэгдлийн магадлалыг тодорхойл. <a href="./ans-17.html#h17-9-17" class="ans-btn">Хариу</a></p>
+<p><span id="p17-9-18"><strong>17.9.18.</strong></span> <span class="math inline">\(X\)</span> с.х.-ний тархалтын функц <span class="math inline">\(F(x)=a+b\cdot\operatorname{arctg}\dfrac x2\)</span>, <span class="math inline">\(x\in\mathbb R\)</span> хэлбэртэй. а) <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span> параметрийн утгыг; б) магадлалын нягтыг ол. <a href="./ans-17.html#h17-9-18" class="ans-btn">Хариу</a></p>
+<p><span id="p17-9-19"><strong>17.9.19.</strong></span> <span class="math inline">\(X\)</span> — ямар нэг багажийн сааталгүй ажиллах хугацаа гэсэн т.с.х.-ний тархалтын функц <span class="math inline">\(F(x)=1-e^{-\frac xT}\)</span>, <span class="math inline">\(x\ge0\)</span>. <span class="math inline">\(P\{X&gt;T\}\)</span>, өөрөөр хэлбэл багаж <span class="math inline">\(T\)</span>-ээс их хугацаанд сааталгүй ажиллах магадлалыг ол. <a href="./ans-17.html#h17-9-19" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-20"><strong>17.9.20.</strong></span> Функц өгөгдөв: <span class="math display">\[
 f(x)=\begin{cases}A\cdot x\cdot e^{-x},&amp;x\ge0,\\ 0,&amp;x&lt;0.\end{cases}
-\]</span> <span class="math inline">\(A\)</span> параметрийн ямар утганд энэ функц ямар нэг <span class="math inline">\(X\)</span> т.с.х.-ний тархалтын нягт болох вэ? <span class="math inline">\(F(x)\)</span>-ийг ол.</p>
+\]</span> <span class="math inline">\(A\)</span> параметрийн ямар утганд энэ функц ямар нэг <span class="math inline">\(X\)</span> т.с.х.-ний тархалтын нягт болох вэ? <span class="math inline">\(F(x)\)</span>-ийг ол. <a href="./ans-17.html#h17-9-20" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-21"><strong>17.9.21.</strong></span> <span class="math inline">\(X\)</span> санамсаргүй хэмжигдэхүүний магадлалын нягт өгөгдөв: <span class="math display">\[
 f(x)=\begin{cases}0,&amp;x&lt;-4,\\ -Ax,&amp;-4\le x&lt;0,\\ A\sqrt x,&amp;0\le x&lt;4,\\ 0,&amp;4\le x.\end{cases}
-\]</span> <span class="math inline">\(A\)</span>, <span class="math inline">\(F(x)\)</span>, <span class="math inline">\(P\{-1&lt;X&lt;5\}\)</span>-ыг ол.</p>
+\]</span> <span class="math inline">\(A\)</span>, <span class="math inline">\(F(x)\)</span>, <span class="math inline">\(P\{-1&lt;X&lt;5\}\)</span>-ыг ол. <a href="./ans-17.html#h17-9-21" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-22"><strong>17.9.22.</strong></span> <span class="math inline">\(X\)</span> т.с.х.-ний магадлалын нягт <span class="math display">\[
 f(x)=\begin{cases}0,&amp;x&lt;-A,\\ -\dfrac x2,&amp;-A\le x&lt;0,\\ \dfrac x2,&amp;0\le x&lt;2A,\\ 0,&amp;2A\le x\end{cases}
-\]</span> хэлбэртэй. <span class="math inline">\(A\)</span>, <span class="math inline">\(F(x)\)</span>, <span class="math inline">\(P\{-0{,}5&lt;X&lt;2\}\)</span>-ыг ол.</p>
+\]</span> хэлбэртэй. <span class="math inline">\(A\)</span>, <span class="math inline">\(F(x)\)</span>, <span class="math inline">\(P\{-0{,}5&lt;X&lt;2\}\)</span>-ыг ол. <a href="./ans-17.html#h17-9-22" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1473,24 +1480,24 @@ f(x)=\begin{cases}0,&amp;x&lt;-A,\\ -\dfrac x2,&amp;-A\le x&lt;0,\\ \dfrac x2,&a
 </div>
 <p><span id="p17-9-23"><strong>17.9.23.</strong></span> Ямар нэг функц өгөгдөв: <span class="math display">\[
 F(x)=\begin{cases}0,&amp;x\le-1,\\ \dfrac16\cdot(x+1)^3,&amp;-1&lt;x\le1,\\ 1,&amp;1&lt;x.\end{cases}
-\]</span> Энэ нь ямар нэг <span class="math inline">\(X\)</span> санамсаргүй хэмжигдэхүүний тархалтын функц мөн үү? <span class="math inline">\(A=\{0\le X&lt;1\}\)</span> үзэгдлийн магадлал хэдтэй тэнцүү вэ?</p>
-<p><span id="p17-9-24"><strong>17.9.24.</strong></span> <span class="math inline">\(X\)</span> с.х.-ний утгууд <span class="math inline">\(\left(0;\dfrac\pi2\right)\)</span> завсарт оршино. Энэ хэсэгт <span class="math inline">\(F(x)\)</span> тархалтын функц дараахтай тэнцүү байж болох уу: а) <span class="math inline">\(\sin x\)</span>; б) <span class="math inline">\(x^2\)</span>; в) <span class="math inline">\(1{,}1\)</span>; г) <span class="math inline">\(\cos x\)</span>; д) <span class="math inline">\(\dfrac{2x}\pi\)</span>?</p>
+\]</span> Энэ нь ямар нэг <span class="math inline">\(X\)</span> санамсаргүй хэмжигдэхүүний тархалтын функц мөн үү? <span class="math inline">\(A=\{0\le X&lt;1\}\)</span> үзэгдлийн магадлал хэдтэй тэнцүү вэ? <a href="./ans-17.html#h17-9-23" class="ans-btn">Хариу</a></p>
+<p><span id="p17-9-24"><strong>17.9.24.</strong></span> <span class="math inline">\(X\)</span> с.х.-ний утгууд <span class="math inline">\(\left(0;\dfrac\pi2\right)\)</span> завсарт оршино. Энэ хэсэгт <span class="math inline">\(F(x)\)</span> тархалтын функц дараахтай тэнцүү байж болох уу: а) <span class="math inline">\(\sin x\)</span>; б) <span class="math inline">\(x^2\)</span>; в) <span class="math inline">\(1{,}1\)</span>; г) <span class="math inline">\(\cos x\)</span>; д) <span class="math inline">\(\dfrac{2x}\pi\)</span>? <a href="./ans-17.html#h17-9-24" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-25"><strong>17.9.25.</strong></span> <span class="math inline">\(X\)</span> тасралтгүй с.х. тархалтын функцээрээ өгөгдөв: <span class="math display">\[
 F(x)=\begin{cases}0,&amp;x&lt;-\dfrac\pi4,\\ a\cdot\sin\left(x-\dfrac\pi4\right)+b,&amp;-\dfrac\pi4\le x\le\dfrac{3\pi}4,\\ c,&amp;\dfrac{3\pi}4&lt;x.\end{cases}
-\]</span> а) <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>-гийн утгыг; б) <span class="math inline">\(X\)</span> с.х.-ний <span class="math inline">\(f(x)\)</span> тархалтын нягтыг ол. <span class="math inline">\(F(x)\)</span> ба <span class="math inline">\(f(x)\)</span> функцийн графикийг байгуул.</p>
+\]</span> а) <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>-гийн утгыг; б) <span class="math inline">\(X\)</span> с.х.-ний <span class="math inline">\(f(x)\)</span> тархалтын нягтыг ол. <span class="math inline">\(F(x)\)</span> ба <span class="math inline">\(f(x)\)</span> функцийн графикийг байгуул. <a href="./ans-17.html#h17-9-25" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-26"><strong>17.9.26.</strong></span> <span class="math inline">\(X\)</span> т.с.х.-ний тархалтын функц <span class="math display">\[
 F(x)=\begin{cases}0,&amp;x\le1,\\ ax^2+bx+c,&amp;1&lt;x\le2,\\ 1,&amp;2&lt;x.\end{cases}
-\]</span> <span class="math inline">\(F(x)=ax^2+bx+c\)</span> функц <span class="math inline">\(x=2\)</span> үед максимумтай. а) <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> параметрийг; б) <span class="math inline">\(A=\{X&gt;3\}\)</span>, <span class="math inline">\(B=\{1\le X&lt;3\}\)</span>, <span class="math inline">\(E=\{X\in(-1;\,1{,}5)\}\)</span> үзэгдлийн магадлалыг ол.</p>
-<p><span id="p17-9-27"><strong>17.9.27.</strong></span> <span class="math inline">\(X\)</span> тасралтгүй с.х. Лапласын хуулиар тархсан: <span class="math inline">\(f(x)=A\cdot e^{-\lambda\cdot|x|}\)</span>, энд <span class="math inline">\(\lambda&gt;0\)</span>. <span class="math inline">\(A\)</span> коэффициент ба <span class="math inline">\(F(x)\)</span> тархалтын функцийг ол. <span class="math inline">\(f(x)\)</span> ба <span class="math inline">\(F(x)\)</span>-ийн графикийг байгуул.</p>
+\]</span> <span class="math inline">\(F(x)=ax^2+bx+c\)</span> функц <span class="math inline">\(x=2\)</span> үед максимумтай. а) <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> параметрийг; б) <span class="math inline">\(A=\{X&gt;3\}\)</span>, <span class="math inline">\(B=\{1\le X&lt;3\}\)</span>, <span class="math inline">\(E=\{X\in(-1;\,1{,}5)\}\)</span> үзэгдлийн магадлалыг ол. <a href="./ans-17.html#h17-9-26" class="ans-btn">Хариу</a></p>
+<p><span id="p17-9-27"><strong>17.9.27.</strong></span> <span class="math inline">\(X\)</span> тасралтгүй с.х. Лапласын хуулиар тархсан: <span class="math inline">\(f(x)=A\cdot e^{-\lambda\cdot|x|}\)</span>, энд <span class="math inline">\(\lambda&gt;0\)</span>. <span class="math inline">\(A\)</span> коэффициент ба <span class="math inline">\(F(x)\)</span> тархалтын функцийг ол. <span class="math inline">\(f(x)\)</span> ба <span class="math inline">\(F(x)\)</span>-ийн графикийг байгуул. <a href="./ans-17.html#h17-9-27" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-28"><strong>17.9.28.</strong></span> <span class="math inline">\(X\)</span> тасралтгүй с.х. тархалтын функцээрээ өгөгдөв: <span class="math display">\[
 F(x)=\begin{cases}0,&amp;x\le\sqrt3,\\ \dfrac{x^6-x^4-18}{30},&amp;\sqrt3&lt;x\le2,\\ 1,&amp;2&lt;x.\end{cases}
-\]</span> <span class="math inline">\(P\{1{,}8&lt;X&lt;2{,}8\}\)</span>, <span class="math inline">\(f(x)\)</span>-ийг ол; <span class="math inline">\(F(x)\)</span> ба <span class="math inline">\(f(x)\)</span>-ийн графикийг байгуул.</p>
+\]</span> <span class="math inline">\(P\{1{,}8&lt;X&lt;2{,}8\}\)</span>, <span class="math inline">\(f(x)\)</span>-ийг ол; <span class="math inline">\(F(x)\)</span> ба <span class="math inline">\(f(x)\)</span>-ийн графикийг байгуул. <a href="./ans-17.html#h17-9-28" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-29"><strong>17.9.29.</strong></span> <span class="math inline">\(X\)</span> санамсаргүй хэмжигдэхүүн Гауссын хуульд захирагдана: <span class="math display">\[
 f(x)=\frac1{3\cdot\sqrt{2\pi}}\cdot e^{-\frac{(x+2)^2}{18}}.
-\]</span> <span class="math inline">\(F(x)\)</span> тархалтын функцийг олж, <span class="math inline">\(f(x)\)</span> ба <span class="math inline">\(F(x)\)</span> функцийн графикийг байгуул.</p>
+\]</span> <span class="math inline">\(F(x)\)</span> тархалтын функцийг олж, <span class="math inline">\(f(x)\)</span> ба <span class="math inline">\(F(x)\)</span> функцийн графикийг байгуул. <a href="./ans-17.html#h17-9-29" class="ans-btn">Хариу</a></p>
 <p><span id="p17-9-30"><strong>17.9.30.</strong></span> <span class="math inline">\(A\)</span> параметрийн ямар утганд <span class="math display">\[
 f(x)=\begin{cases}0,&amp;|x|\ge1,\\ A\cdot(1-|x|),&amp;|x|&lt;1\end{cases}
-\]</span> функц ямар нэг <span class="math inline">\(X\)</span> т.с.х.-ний тархалтын нягт болох вэ? <span class="math inline">\(f_X(x)\)</span>-ийн графикийг байгуул. Энэ с.х.-ний тархалтын функцийг ол. <span class="math inline">\(P\left\{|X|\le\dfrac12\right\}\)</span>-ийг ол.</p>
+\]</span> функц ямар нэг <span class="math inline">\(X\)</span> т.с.х.-ний тархалтын нягт болох вэ? <span class="math inline">\(f_X(x)\)</span>-ийн графикийг байгуул. Энэ с.х.-ний тархалтын функцийг ол. <span class="math inline">\(P\left\{|X|\le\dfrac12\right\}\)</span>-ийг ол. <a href="./ans-17.html#h17-9-30" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1519,7 +1526,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1535,13 +1542,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1554,9 +1561,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1568,12 +1589,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1583,7 +1605,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1593,8 +1615,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1602,6 +1629,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

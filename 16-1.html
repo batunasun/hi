@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1353,15 +1358,15 @@ U'_x=2x-1,\quad U'_y=-2y+z,\quad U'_z=y.
 \]</span></p>
 </div>
 <p><em><span class="math inline">\(U(x,y,z)\)</span> скаляр орны градиентыг ол:</em></p>
-<p><span id="p16-1-2"><strong>16.1.2.</strong></span> <span class="math inline">\(U=xyz\)</span>.</p>
-<p><span id="p16-1-3"><strong>16.1.3.</strong></span> <span class="math inline">\(U=x^2+y^2-z^2\)</span>.</p>
-<p><span id="p16-1-4"><strong>16.1.4.</strong></span> <span class="math inline">\(U=e^{xy}-yz^2\)</span>.</p>
-<p><span id="p16-1-5"><strong>16.1.5.</strong></span> <span class="math inline">\(U=\ln(x^2+y^2+z^2)\)</span>.</p>
+<p><span id="p16-1-2"><strong>16.1.2.</strong></span> <span class="math inline">\(U=xyz\)</span>. <a href="./ans-16.html#h16-1-2" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-3"><strong>16.1.3.</strong></span> <span class="math inline">\(U=x^2+y^2-z^2\)</span>. <a href="./ans-16.html#h16-1-3" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-4"><strong>16.1.4.</strong></span> <span class="math inline">\(U=e^{xy}-yz^2\)</span>. <a href="./ans-16.html#h16-1-4" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-5"><strong>16.1.5.</strong></span> <span class="math inline">\(U=\ln(x^2+y^2+z^2)\)</span>. <a href="./ans-16.html#h16-1-5" class="ans-btn">Хариу</a></p>
 <p><em><span class="math inline">\(U(x,y,z)\)</span> скаляр орны <span class="math inline">\(A(x_0,y_0,z_0)\)</span> цэг дээрх градиентыг ол:</em></p>
-<p><span id="p16-1-6"><strong>16.1.6.</strong></span> <span class="math inline">\(U=3x^2-xy^3+xz-z^2\)</span>, <span class="math inline">\(A(1,2,3)\)</span>.</p>
-<p><span id="p16-1-7"><strong>16.1.7.</strong></span> <span class="math inline">\(U=z\sin(x-y)\)</span>, <span class="math inline">\(A\left(\dfrac\pi2,\dfrac\pi6,1\right)\)</span>.</p>
-<p><span id="p16-1-8"><strong>16.1.8.</strong></span> <span class="math inline">\(U=\dfrac{x+y}z\)</span>, <span class="math inline">\(A(2,0,1)\)</span>.</p>
-<p><span id="p16-1-9"><strong>16.1.9.</strong></span> <span class="math inline">\(U=\operatorname{arctg}(x+2y+z^2)\)</span>, <span class="math inline">\(A(1,1,0)\)</span>.</p>
+<p><span id="p16-1-6"><strong>16.1.6.</strong></span> <span class="math inline">\(U=3x^2-xy^3+xz-z^2\)</span>, <span class="math inline">\(A(1,2,3)\)</span>. <a href="./ans-16.html#h16-1-6" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-7"><strong>16.1.7.</strong></span> <span class="math inline">\(U=z\sin(x-y)\)</span>, <span class="math inline">\(A\left(\dfrac\pi2,\dfrac\pi6,1\right)\)</span>. <a href="./ans-16.html#h16-1-7" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-8"><strong>16.1.8.</strong></span> <span class="math inline">\(U=\dfrac{x+y}z\)</span>, <span class="math inline">\(A(2,0,1)\)</span>. <a href="./ans-16.html#h16-1-8" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-9"><strong>16.1.9.</strong></span> <span class="math inline">\(U=\operatorname{arctg}(x+2y+z^2)\)</span>, <span class="math inline">\(A(1,1,0)\)</span>. <a href="./ans-16.html#h16-1-9" class="ans-btn">Хариу</a></p>
 <div id="p16-1-10" class="book-example">
 <p><strong>16.1.10.</strong> <span class="math inline">\(U=xy+2z-z^2\)</span> скаляр орны градиент ямар цэгүүдэд а) <span class="math inline">\(\bar a(1,-1,2)\)</span> вектортой коллинеар; б) <span class="math inline">\(Ox\)</span> тэнхлэгт перпендикуляр; в) <span class="math inline">\(2x+y+z=1\)</span> хавтгайд перпендикуляр байх вэ?</p>
 <p><strong>Бодолт.</strong> Орны градиентыг бодъё: <span class="math display">\[
@@ -1375,12 +1380,12 @@ U'_x=2x-1,\quad U'_y=-2y+z,\quad U'_z=y.
 \frac y2=\frac x1=\frac{2-2z}1\ \Leftrightarrow\ \frac x2=\frac y4=\frac{z-1}{-1}
 \]</span> тэнцэтгэлүүд биелэх ёстой. Иймд <span class="math inline">\(\overrightarrow{\operatorname{grad}}\, U\)</span> нь <span class="math inline">\(M_0(0,0,1)\)</span> цэгийг дайрсан, <span class="math inline">\(\bar l(2,4,-1)\)</span> чиглүүлэгч вектортой шулууны цэгүүд дээр өгсөн хавтгайд перпендикуляр.</p>
 </div>
-<p><span id="p16-1-11"><strong>16.1.11.</strong></span> <span class="math inline">\(\mathbb R^2\)</span> хавтгайн ямар цэгүүдэд <span class="math inline">\(U=\dfrac12x^2-x+\dfrac12y^2\)</span> хавтгай скаляр орны градиент <span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j\)</span> радиус-векторт перпендикуляр байх вэ?</p>
-<p><span id="p16-1-12"><strong>16.1.12.</strong></span> <span class="math inline">\(U=\dfrac x{y^2+z^2}\)</span> орны <span class="math inline">\(A(3,0,1)\)</span> ба <span class="math inline">\(B(1,-1,0)\)</span> цэг дээрх градиентуудын хоорондох өнцгийг ол.</p>
-<p><span id="p16-1-13"><strong>16.1.13.</strong></span> <span class="math inline">\(U=r^2\)</span> (<span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k\)</span>, <span class="math inline">\(r=|\bar r|\)</span>) скаляр орны градиент ямар цэгүүдэд а) <span class="math inline">\(Ox\)</span> тэнхлэгтэй параллел; б) <span class="math inline">\(Ox\)</span> тэнхлэгт перпендикуляр; в) <span class="math inline">\(x-y+z=3\)</span> хавтгайтай параллел; г) <span class="math inline">\(x-3y+2z-1=0\)</span> хавтгайд перпендикуляр; д) <span class="math inline">\(0\)</span>-тэй тэнцүү; е) <span class="math inline">\(4\)</span>-тэй тэнцүү хэмжээтэй байх вэ?</p>
-<p><span id="p16-1-14"><strong>16.1.14.</strong></span> Хавтгай скаляр орны түвшний шугамуудыг ол: а) <span class="math inline">\(U=xy\)</span>; б) <span class="math inline">\(U=r^2\)</span>, энд <span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j\)</span>, <span class="math inline">\(r=|\bar r|\)</span>; в) <span class="math inline">\(U=\arcsin(x+y)\)</span>.</p>
-<p><span id="p16-1-15"><strong>16.1.15.</strong></span> Скаляр орны түвшний гадаргуунуудыг ол: а) <span class="math inline">\(U=r\)</span>, энд <span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k\)</span>, <span class="math inline">\(r=|\bar r|\)</span>; б) <span class="math inline">\(U=x^2+y^2\)</span>; в) <span class="math inline">\(U=\operatorname{arctg}\dfrac{x^2+y^2}{z^2}\)</span>.</p>
-<p><span id="p16-1-16"><strong>16.1.16.</strong></span> <span class="math inline">\(U=f(r)\)</span> скаляр орны түвшний гадаргуунуудыг ол; энд <span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k\)</span>, <span class="math inline">\(r=|\bar r|\)</span>, <span class="math inline">\(f(t)\)</span> функц бүх <span class="math inline">\(t\ge0\)</span>-д тодорхойлогдсон ба а) <span class="math inline">\(f(t)\)</span> монотон; б) <span class="math inline">\(f(t)\)</span> монотон биш.</p>
+<p><span id="p16-1-11"><strong>16.1.11.</strong></span> <span class="math inline">\(\mathbb R^2\)</span> хавтгайн ямар цэгүүдэд <span class="math inline">\(U=\dfrac12x^2-x+\dfrac12y^2\)</span> хавтгай скаляр орны градиент <span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j\)</span> радиус-векторт перпендикуляр байх вэ? <a href="./ans-16.html#h16-1-11" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-12"><strong>16.1.12.</strong></span> <span class="math inline">\(U=\dfrac x{y^2+z^2}\)</span> орны <span class="math inline">\(A(3,0,1)\)</span> ба <span class="math inline">\(B(1,-1,0)\)</span> цэг дээрх градиентуудын хоорондох өнцгийг ол. <a href="./ans-16.html#h16-1-12" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-13"><strong>16.1.13.</strong></span> <span class="math inline">\(U=r^2\)</span> (<span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k\)</span>, <span class="math inline">\(r=|\bar r|\)</span>) скаляр орны градиент ямар цэгүүдэд а) <span class="math inline">\(Ox\)</span> тэнхлэгтэй параллел; б) <span class="math inline">\(Ox\)</span> тэнхлэгт перпендикуляр; в) <span class="math inline">\(x-y+z=3\)</span> хавтгайтай параллел; г) <span class="math inline">\(x-3y+2z-1=0\)</span> хавтгайд перпендикуляр; д) <span class="math inline">\(0\)</span>-тэй тэнцүү; е) <span class="math inline">\(4\)</span>-тэй тэнцүү хэмжээтэй байх вэ? <a href="./ans-16.html#h16-1-13" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-14"><strong>16.1.14.</strong></span> Хавтгай скаляр орны түвшний шугамуудыг ол: а) <span class="math inline">\(U=xy\)</span>; б) <span class="math inline">\(U=r^2\)</span>, энд <span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j\)</span>, <span class="math inline">\(r=|\bar r|\)</span>; в) <span class="math inline">\(U=\arcsin(x+y)\)</span>. <a href="./ans-16.html#h16-1-14" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-15"><strong>16.1.15.</strong></span> Скаляр орны түвшний гадаргуунуудыг ол: а) <span class="math inline">\(U=r\)</span>, энд <span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k\)</span>, <span class="math inline">\(r=|\bar r|\)</span>; б) <span class="math inline">\(U=x^2+y^2\)</span>; в) <span class="math inline">\(U=\operatorname{arctg}\dfrac{x^2+y^2}{z^2}\)</span>. <a href="./ans-16.html#h16-1-15" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-16"><strong>16.1.16.</strong></span> <span class="math inline">\(U=f(r)\)</span> скаляр орны түвшний гадаргуунуудыг ол; энд <span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k\)</span>, <span class="math inline">\(r=|\bar r|\)</span>, <span class="math inline">\(f(t)\)</span> функц бүх <span class="math inline">\(t\ge0\)</span>-д тодорхойлогдсон ба а) <span class="math inline">\(f(t)\)</span> монотон; б) <span class="math inline">\(f(t)\)</span> монотон биш. <a href="./ans-16.html#h16-1-16" class="ans-btn">Хариу</a></p>
 <div id="p16-1-17" class="book-example">
 <p><strong>16.1.17.</strong> <span class="math inline">\(\bar F(P,Q,R)\)</span> вектор орны вектор шугамуудыг ол: а) <span class="math inline">\(\bar F(3,1,2)\)</span>; б) <span class="math inline">\(\bar F(y,x,z)\)</span>; в) <span class="math inline">\(\bar F(z-y,x-z,y-x)\)</span>.</p>
 <p><strong>Бодолт.</strong> а) Орны вектор шугамыг тодорхойлох дифференциал тэгшитгэлийн нормал системийг зохиоё: <span class="math display">\[
@@ -1410,13 +1415,13 @@ U'_x=2x-1,\quad U'_y=-2y+z,\quad U'_z=y.
 \]</span> Иймд <span class="math inline">\(d\left(\dfrac12(x^2+y^2+z^2)\right)=0\)</span>, өөрөөр хэлбэл <span class="math inline">\(x^2+y^2+z^2=R^2\)</span>. Ингэхлээр вектор шугамууд нь <span class="math inline">\(x+y+z=C\)</span> хавтгай ба <span class="math inline">\(x^2+y^2+z^2=R^2\)</span> бөмбөрцгийн огтлолцлоор гарах тул төв нь <span class="math inline">\(\dfrac x1=\dfrac y1=\dfrac z1\)</span> шулуун дээр байрлах, координатын тэнхлэгүүдээс тэнцүү хэрчим таслах хавтгайнуудад орших тойргууд байна.</p>
 </div>
 <p><em>Хавтгай вектор орны вектор шугамуудыг ол:</em></p>
-<p><span id="p16-1-18"><strong>16.1.18.</strong></span> <span class="math inline">\(\bar F=x\cdot\bar i+y\cdot\bar j\)</span>.</p>
-<p><span id="p16-1-19"><strong>16.1.19.</strong></span> <span class="math inline">\(\bar F=y\cdot\bar i+x\cdot\bar j\)</span>.</p>
-<p><span id="p16-1-20"><strong>16.1.20.</strong></span> <span class="math inline">\(\bar F=(y,-x)\)</span>.</p>
+<p><span id="p16-1-18"><strong>16.1.18.</strong></span> <span class="math inline">\(\bar F=x\cdot\bar i+y\cdot\bar j\)</span>. <a href="./ans-16.html#h16-1-18" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-19"><strong>16.1.19.</strong></span> <span class="math inline">\(\bar F=y\cdot\bar i+x\cdot\bar j\)</span>. <a href="./ans-16.html#h16-1-19" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-20"><strong>16.1.20.</strong></span> <span class="math inline">\(\bar F=(y,-x)\)</span>. <a href="./ans-16.html#h16-1-20" class="ans-btn">Хариу</a></p>
 <p><em>Огторгуйн вектор орны вектор шугамуудыг ол:</em></p>
-<p><span id="p16-1-21"><strong>16.1.21.</strong></span> <span class="math inline">\(\bar F=a\cdot\bar i+b\cdot\bar j+c\cdot\bar k\)</span>, энд <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> нь тогтмолууд.</p>
-<p><span id="p16-1-22"><strong>16.1.22.</strong></span> <span class="math inline">\(\bar F=(y+z)\cdot\bar i+(x+z)\cdot\bar j+(x+y)\cdot\bar k\)</span>.</p>
-<p><span id="p16-1-23"><strong>16.1.23.</strong></span> <span class="math inline">\(\bar F(-y,x,a)\)</span>, энд <span class="math inline">\(a\)</span> нь тогтмол.</p>
+<p><span id="p16-1-21"><strong>16.1.21.</strong></span> <span class="math inline">\(\bar F=a\cdot\bar i+b\cdot\bar j+c\cdot\bar k\)</span>, энд <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> нь тогтмолууд. <a href="./ans-16.html#h16-1-21" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-22"><strong>16.1.22.</strong></span> <span class="math inline">\(\bar F=(y+z)\cdot\bar i+(x+z)\cdot\bar j+(x+y)\cdot\bar k\)</span>. <a href="./ans-16.html#h16-1-22" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-23"><strong>16.1.23.</strong></span> <span class="math inline">\(\bar F(-y,x,a)\)</span>, энд <span class="math inline">\(a\)</span> нь тогтмол. <a href="./ans-16.html#h16-1-23" class="ans-btn">Хариу</a></p>
 <div id="p16-1-24" class="book-example">
 <p><strong>16.1.24.</strong> <span class="math inline">\(\overrightarrow{\operatorname{grad}}\,(u\cdot v)=u\cdot\overrightarrow{\operatorname{grad}}\, v+v\cdot\overrightarrow{\operatorname{grad}}\, u\)</span> болохыг батал.</p>
 <p><strong>Бодолт.</strong> Скаляр орны градиентын тодорхойлолт ёсоор <span class="math display">\[
@@ -1431,7 +1436,7 @@ U'_x=2x-1,\quad U'_y=-2y+z,\quad U'_z=y.
 </div>
 <p><span id="p16-1-25"><strong>16.1.25.</strong></span> Скаляр орны градиентын чанаруудыг батал: а) <span class="math inline">\(\overrightarrow{\operatorname{grad}}\,(U+C)=\overrightarrow{\operatorname{grad}}\, U\)</span>, энд <span class="math inline">\(C\)</span> нь тогтмол; б) <span class="math inline">\(\overrightarrow{\operatorname{grad}}\,(C\cdot U)=C\cdot\overrightarrow{\operatorname{grad}}\, U\)</span>, энд <span class="math inline">\(C\)</span> нь тогтмол; в) <span class="math inline">\(\overrightarrow{\operatorname{grad}}\,\left(\dfrac uv\right)=\dfrac1{v^2}(v\cdot\overrightarrow{\operatorname{grad}}\, u-u\cdot\overrightarrow{\operatorname{grad}}\, v)\)</span>.</p>
 <p><span id="p16-1-26"><strong>16.1.26.</strong></span> <span class="math inline">\(\overrightarrow{\operatorname{grad}}\,(\varphi(u))=\varphi'(u)\cdot\overrightarrow{\operatorname{grad}}\, u\)</span> тэнцэтгэлийг батал.</p>
-<p><span id="p16-1-27"><strong>16.1.27.</strong></span> <span class="math inline">\(\overrightarrow{\operatorname{grad}}\,(u\cdot\varphi(u))\)</span>-г ол.</p>
+<p><span id="p16-1-27"><strong>16.1.27.</strong></span> <span class="math inline">\(\overrightarrow{\operatorname{grad}}\,(u\cdot\varphi(u))\)</span>-г ол. <a href="./ans-16.html#h16-1-27" class="ans-btn">Хариу</a></p>
 <p><span id="p16-1-28"><strong>16.1.28.</strong></span> <span class="math inline">\(\overrightarrow{\operatorname{grad}}\, f(u,v)=\dfrac{\partial f}{\partial u}\cdot\overrightarrow{\operatorname{grad}}\, u+\dfrac{\partial f}{\partial v}\cdot\overrightarrow{\operatorname{grad}}\, v\)</span> болохыг батал.</p>
 <p><em>Дараах бодлогуудад <span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k\)</span>, <span class="math inline">\(r=|\bar r|\)</span>.</em></p>
 <div id="p16-1-29" class="book-example">
@@ -1443,47 +1448,47 @@ r'_x=\frac x{\sqrt{x^2+y^2+z^2}}=\frac xr,\quad r'_y=\frac y{\sqrt{x^2+y^2+z^2}}
 \]</span> вектор орон байна.</p>
 </div>
 <p><span id="p16-1-30"><strong>16.1.30.</strong></span> <span class="math inline">\(\overrightarrow{\operatorname{grad}}\, r^2=2\bar r\)</span> болохыг батал.</p>
-<p><span id="p16-1-31"><strong>16.1.31.</strong></span> <span class="math inline">\(\overrightarrow{\operatorname{grad}}\, f(r)\)</span>-ийг ол.</p>
-<p><span id="p16-1-32"><strong>16.1.32.</strong></span> <span class="math inline">\(\overrightarrow{\operatorname{grad}}\,(\bar c\cdot\bar r)\)</span>-ийг ол, энд <span class="math inline">\(\bar c\)</span> нь бэхлэгдсэн вектор.</p>
+<p><span id="p16-1-31"><strong>16.1.31.</strong></span> <span class="math inline">\(\overrightarrow{\operatorname{grad}}\, f(r)\)</span>-ийг ол. <a href="./ans-16.html#h16-1-31" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-32"><strong>16.1.32.</strong></span> <span class="math inline">\(\overrightarrow{\operatorname{grad}}\,(\bar c\cdot\bar r)\)</span>-ийг ол, энд <span class="math inline">\(\bar c\)</span> нь бэхлэгдсэн вектор. <a href="./ans-16.html#h16-1-32" class="ans-btn">Хариу</a></p>
 <div id="p16-1-33" class="book-example">
 <p><strong>16.1.33.</strong> <span class="math inline">\(U=r\)</span> орны <span class="math inline">\(\bar r\)</span> векторын чиглэлээр авсан уламжлалыг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(U=U(x,y,z)\)</span> функцийн <span class="math inline">\(\bar l\)</span> нэгж векторын чиглэлээр авсан уламжлалыг <span class="math inline">\(\dfrac{\partial U}{\partial l}=\overrightarrow{\operatorname{grad}}\, U\cdot\bar l\)</span> томьёогоор олж болдгийг бид мэднэ. <span class="math inline">\(U\)</span> скаляр орны градиентыг олъё: <span class="math inline">\(\overrightarrow{\operatorname{grad}}\, U=\overrightarrow{\operatorname{grad}}\, r=\dfrac{\bar r}r\)</span> (<a href="#p16-1-29">16.1.29</a> бодлогыг үз). <span class="math inline">\(\bar r\)</span> вектортой ижил чиглэлтэй нэгж вектор нь <span class="math inline">\(\bar l=\dfrac{\bar r}{|\bar r|}=\dfrac{\bar r}r\)</span>. Тэгвэл <span class="math display">\[
 \dfrac{\partial U}{\partial l}=\overrightarrow{\operatorname{grad}}\, U\cdot\bar l=\frac{\bar r}r\cdot\frac{\bar r}r=\frac1{r^2}(\bar r\cdot\bar r)=\frac{r^2}{r^2}=1.
 \]</span></p>
 </div>
-<p><span id="p16-1-34"><strong>16.1.34.</strong></span> <span class="math inline">\(U=\dfrac1r\)</span> орны <span class="math inline">\(v=r\)</span> скаляр орны градиентын чиглэлээр авсан уламжлалыг ол.</p>
+<p><span id="p16-1-34"><strong>16.1.34.</strong></span> <span class="math inline">\(U=\dfrac1r\)</span> орны <span class="math inline">\(v=r\)</span> скаляр орны градиентын чиглэлээр авсан уламжлалыг ол. <a href="./ans-16.html#h16-1-34" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-16.html#ans-16-1">Хариу →</a></p>
 </div>
-<p><span id="p16-1-35"><strong>16.1.35.</strong></span> <span class="math inline">\(U=\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}\)</span> скаляр орны түвшний гадаргуунуудыг ол.</p>
-<p><span id="p16-1-36"><strong>16.1.36.</strong></span> <span class="math inline">\(U=e^{x^2+y^2}\)</span> скаляр орны түвшний гадаргуунуудыг ол.</p>
+<p><span id="p16-1-35"><strong>16.1.35.</strong></span> <span class="math inline">\(U=\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}\)</span> скаляр орны түвшний гадаргуунуудыг ол. <a href="./ans-16.html#h16-1-35" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-36"><strong>16.1.36.</strong></span> <span class="math inline">\(U=e^{x^2+y^2}\)</span> скаляр орны түвшний гадаргуунуудыг ол. <a href="./ans-16.html#h16-1-36" class="ans-btn">Хариу</a></p>
 <p><span id="p16-1-37"><strong>16.1.37.</strong></span> <span class="math inline">\(U=x^2+y^2+z^2\)</span> скаляр орны хувьд <span class="math inline">\(\overrightarrow{\operatorname{grad}}\, U\)</span> ба <span class="math inline">\(\overrightarrow{\operatorname{grad}}\,|\overrightarrow{\operatorname{grad}}\, U|\)</span> вектор орнууд коллинеар болохыг үзүүл.</p>
-<p><span id="p16-1-38"><strong>16.1.38.</strong></span> <span class="math inline">\(U=xyz\)</span> ба <span class="math inline">\(V=yz+zx+xy\)</span> скаляр орнуудын <span class="math inline">\(M_0(1,-1,2)\)</span> цэг дээрх градиентуудын хоорондох өнцгийг ол.</p>
-<p><span id="p16-1-39"><strong>16.1.39.</strong></span> Огторгуйн ямар цэгүүдэд <span class="math inline">\(U=x^2+y^2+z^2\)</span> ба <span class="math inline">\(V=x^2-y^2+z^2\)</span> скаляр орнуудын градиентууд перпендикуляр байх вэ?</p>
-<p><span id="p16-1-40"><strong>16.1.40.</strong></span> <span class="math inline">\(U\)</span> скаляр орон <span class="math inline">\(U=xy+yz+zx\)</span> тэнцэтгэлээр өгөгдсөн бол <span class="math inline">\(|\overrightarrow{\operatorname{grad}}\, U|\)</span> скаляр орны түвшний гадаргуунуудыг ол.</p>
-<p><span id="p16-1-41"><strong>16.1.41.</strong></span> <span class="math inline">\(U=xy\)</span> ба <span class="math inline">\(V=x^2-y^2\)</span> хавтгай скаляр орнуудын түвшний шугамууд нь координатын эхээс бусад хавтгайн цэг бүр дээр перпендикуляр болохыг батал.</p>
-<p><span id="p16-1-42"><strong>16.1.42.</strong></span> <span class="math inline">\(\bar F=yz\cdot\bar i+xz\cdot\bar j+xy\cdot\bar k\)</span> орны вектор шугамуудыг ол.</p>
-<p><span id="p16-1-43"><strong>16.1.43.</strong></span> <span class="math inline">\(\bar F=\bar r\)</span> орны вектор шугамуудыг ол, энд <span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k\)</span>.</p>
-<p><span id="p16-1-44"><strong>16.1.44.</strong></span> <span class="math inline">\(\bar r\times\overrightarrow{\operatorname{grad}}\, r\)</span>-ийг ол, энд <span class="math inline">\(r=|\bar r|\)</span>, <span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k\)</span>.</p>
+<p><span id="p16-1-38"><strong>16.1.38.</strong></span> <span class="math inline">\(U=xyz\)</span> ба <span class="math inline">\(V=yz+zx+xy\)</span> скаляр орнуудын <span class="math inline">\(M_0(1,-1,2)\)</span> цэг дээрх градиентуудын хоорондох өнцгийг ол. <a href="./ans-16.html#h16-1-38" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-39"><strong>16.1.39.</strong></span> Огторгуйн ямар цэгүүдэд <span class="math inline">\(U=x^2+y^2+z^2\)</span> ба <span class="math inline">\(V=x^2-y^2+z^2\)</span> скаляр орнуудын градиентууд перпендикуляр байх вэ? <a href="./ans-16.html#h16-1-39" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-40"><strong>16.1.40.</strong></span> <span class="math inline">\(U\)</span> скаляр орон <span class="math inline">\(U=xy+yz+zx\)</span> тэнцэтгэлээр өгөгдсөн бол <span class="math inline">\(|\overrightarrow{\operatorname{grad}}\, U|\)</span> скаляр орны түвшний гадаргуунуудыг ол. <a href="./ans-16.html#h16-1-40" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-41"><strong>16.1.41.</strong></span> <span class="math inline">\(U=xy\)</span> ба <span class="math inline">\(V=x^2-y^2\)</span> хавтгай скаляр орнуудын түвшний шугамууд нь координатын эхээс бусад хавтгайн цэг бүр дээр перпендикуляр болохыг батал. <a href="./ans-16.html#h16-1-41" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-42"><strong>16.1.42.</strong></span> <span class="math inline">\(\bar F=yz\cdot\bar i+xz\cdot\bar j+xy\cdot\bar k\)</span> орны вектор шугамуудыг ол. <a href="./ans-16.html#h16-1-42" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-43"><strong>16.1.43.</strong></span> <span class="math inline">\(\bar F=\bar r\)</span> орны вектор шугамуудыг ол, энд <span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k\)</span>. <a href="./ans-16.html#h16-1-43" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-44"><strong>16.1.44.</strong></span> <span class="math inline">\(\bar r\times\overrightarrow{\operatorname{grad}}\, r\)</span>-ийг ол, энд <span class="math inline">\(r=|\bar r|\)</span>, <span class="math inline">\(\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k\)</span>. <a href="./ans-16.html#h16-1-44" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-16.html#ans-16-1">Хариу →</a></p>
 </div>
-<p><span id="p16-1-45"><strong>16.1.45.</strong></span> Өөр өөр скаляр орнууд түвшний гадаргуунуудын ижил багцтай байж болох уу?</p>
-<p><span id="p16-1-46"><strong>16.1.46.</strong></span> <span class="math inline">\(U\)</span> ба <span class="math inline">\(V\)</span> скаляр орнуудын түвшний гадаргуунууд ижил бол эдгээр орон <span class="math inline">\(U-V=\mathrm{const}\)</span> нөхцөлийг хангана гэдэг үнэн үү?</p>
-<p><span id="p16-1-47"><strong>16.1.47.</strong></span> <span class="math inline">\(U\)</span> скаляр орны ялгаатай түвшний гадаргуунууд огтлолцож болох уу?</p>
-<p><span id="p16-1-48"><strong>16.1.48.</strong></span> Өөр өөр вектор орнууд вектор шугамуудын ижил багцтай байж болох уу?</p>
-<p><span id="p16-1-49"><strong>16.1.49.</strong></span> Түвшний гадаргуунууд нь огторгуйн цэг бүр дээр ортогонал байх хоёр огторгуйн скаляр орны жишээ гарга.</p>
-<p><span id="p16-1-50"><strong>16.1.50.</strong></span> <span class="math inline">\(U=xy+yz+zx\)</span> скаляр орны градиент ямар шугамын дагууд чиглэлээ хадгалах вэ?</p>
-<p><span id="p16-1-51"><strong>16.1.51.</strong></span> <span class="math inline">\(\bar F(nz-ly,lx-mz,my-nx)\)</span> вектор орны хүчний шугамуудыг ол.</p>
-<p><span id="p16-1-52"><strong>16.1.52.</strong></span> <span class="math inline">\(U\)</span> скаляр орны <span class="math inline">\(V\)</span> скаляр орны градиентын чиглэлээр авсан уламжлалыг ол.</p>
-<p><span id="p16-1-53"><strong>16.1.53.</strong></span> <span class="math inline">\(U\)</span> скаляр орны түвшний гадаргуунууд ба <span class="math inline">\(\overrightarrow{\operatorname{grad}}\, U\)</span>-ийн вектор шугамуудын хооронд ямар холбоо байх вэ?</p>
-<p><span id="p16-1-54"><strong>16.1.54.</strong></span> <span class="math inline">\(x^2+y^2=1\)</span> тэгшитгэлтэй шугам ямар нэг <span class="math inline">\(U\)</span> скаляр орны түвшний шугам болдог бол <span class="math inline">\(x^2+y^2=2\)</span> шугам мөн энэ скаляр орны түвшний шугам болно гэдэг үнэн үү?</p>
+<p><span id="p16-1-45"><strong>16.1.45.</strong></span> Өөр өөр скаляр орнууд түвшний гадаргуунуудын ижил багцтай байж болох уу? <a href="./ans-16.html#h16-1-45" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-46"><strong>16.1.46.</strong></span> <span class="math inline">\(U\)</span> ба <span class="math inline">\(V\)</span> скаляр орнуудын түвшний гадаргуунууд ижил бол эдгээр орон <span class="math inline">\(U-V=\mathrm{const}\)</span> нөхцөлийг хангана гэдэг үнэн үү? <a href="./ans-16.html#h16-1-46" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-47"><strong>16.1.47.</strong></span> <span class="math inline">\(U\)</span> скаляр орны ялгаатай түвшний гадаргуунууд огтлолцож болох уу? <a href="./ans-16.html#h16-1-47" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-48"><strong>16.1.48.</strong></span> Өөр өөр вектор орнууд вектор шугамуудын ижил багцтай байж болох уу? <a href="./ans-16.html#h16-1-48" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-49"><strong>16.1.49.</strong></span> Түвшний гадаргуунууд нь огторгуйн цэг бүр дээр ортогонал байх хоёр огторгуйн скаляр орны жишээ гарга. <a href="./ans-16.html#h16-1-49" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-50"><strong>16.1.50.</strong></span> <span class="math inline">\(U=xy+yz+zx\)</span> скаляр орны градиент ямар шугамын дагууд чиглэлээ хадгалах вэ? <a href="./ans-16.html#h16-1-50" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-51"><strong>16.1.51.</strong></span> <span class="math inline">\(\bar F(nz-ly,lx-mz,my-nx)\)</span> вектор орны хүчний шугамуудыг ол. <a href="./ans-16.html#h16-1-51" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-52"><strong>16.1.52.</strong></span> <span class="math inline">\(U\)</span> скаляр орны <span class="math inline">\(V\)</span> скаляр орны градиентын чиглэлээр авсан уламжлалыг ол. <a href="./ans-16.html#h16-1-52" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-53"><strong>16.1.53.</strong></span> <span class="math inline">\(U\)</span> скаляр орны түвшний гадаргуунууд ба <span class="math inline">\(\overrightarrow{\operatorname{grad}}\, U\)</span>-ийн вектор шугамуудын хооронд ямар холбоо байх вэ? <a href="./ans-16.html#h16-1-53" class="ans-btn">Хариу</a></p>
+<p><span id="p16-1-54"><strong>16.1.54.</strong></span> <span class="math inline">\(x^2+y^2=1\)</span> тэгшитгэлтэй шугам ямар нэг <span class="math inline">\(U\)</span> скаляр орны түвшний шугам болдог бол <span class="math inline">\(x^2+y^2=2\)</span> шугам мөн энэ скаляр орны түвшний шугам болно гэдэг үнэн үү? <a href="./ans-16.html#h16-1-54" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1512,7 +1517,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1528,13 +1533,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1547,9 +1552,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1561,12 +1580,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1576,7 +1596,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1586,8 +1606,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1595,6 +1620,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

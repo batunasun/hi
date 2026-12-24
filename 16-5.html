@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1357,21 +1362,21 @@ U(M)&amp;=\int\limits_{x_0}^{x}(2x+y_0z_0)\,dx+\int\limits_{y_0}^{y}xz_0\,dy+\in
 \]</span></p>
 </div>
 <p><em>Дараах вектор орнууд потенциал уу?</em></p>
-<p><span id="p16-5-2"><strong>16.5.2.</strong></span> <span class="math inline">\(\bar F=\bar r\)</span>.</p>
-<p><span id="p16-5-3"><strong>16.5.3.</strong></span> <span class="math inline">\(\bar F=x\bar i+yx\bar j+zy\bar k\)</span>.</p>
-<p><span id="p16-5-4"><strong>16.5.4.</strong></span> <span class="math inline">\(\bar F(x^2,-y^2,xz)\)</span>.</p>
-<p><span id="p16-5-5"><strong>16.5.5.</strong></span> <span class="math inline">\(\bar F=xy\bar i-z\bar j+x\bar k\)</span>.</p>
-<p><span id="p16-5-6"><strong>16.5.6.</strong></span> <span class="math inline">\(\bar F=y^2(1-z)\bar i+2xy(1-z)\bar j-(xy^2-3z^2)\bar k\)</span>.</p>
+<p><span id="p16-5-2"><strong>16.5.2.</strong></span> <span class="math inline">\(\bar F=\bar r\)</span>. <a href="./ans-16.html#h16-5-2" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-3"><strong>16.5.3.</strong></span> <span class="math inline">\(\bar F=x\bar i+yx\bar j+zy\bar k\)</span>. <a href="./ans-16.html#h16-5-3" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-4"><strong>16.5.4.</strong></span> <span class="math inline">\(\bar F(x^2,-y^2,xz)\)</span>. <a href="./ans-16.html#h16-5-4" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-5"><strong>16.5.5.</strong></span> <span class="math inline">\(\bar F=xy\bar i-z\bar j+x\bar k\)</span>. <a href="./ans-16.html#h16-5-5" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-6"><strong>16.5.6.</strong></span> <span class="math inline">\(\bar F=y^2(1-z)\bar i+2xy(1-z)\bar j-(xy^2-3z^2)\bar k\)</span>. <a href="./ans-16.html#h16-5-6" class="ans-btn">Хариу</a></p>
 <p><em>Дараах вектор орнууд потенциал болохыг үзүүлж, потенциалыг нь ол:</em></p>
-<p><span id="p16-5-7"><strong>16.5.7.</strong></span> <span class="math inline">\(\bar F=x^2\bar i+y^2\bar j+z^2\bar k\)</span>.</p>
-<p><span id="p16-5-8"><strong>16.5.8.</strong></span> <span class="math inline">\(\bar F=yz\bar i+xz\bar j+yx\bar k\)</span>.</p>
-<p><span id="p16-5-9"><strong>16.5.9.</strong></span> <span class="math inline">\(\bar F(z-2x,z-2y,x+y)\)</span>.</p>
-<p><span id="p16-5-10"><strong>16.5.10.</strong></span> <span class="math inline">\(\bar F(y^2z^3,2xyz^3+z^2,3xy^2z^2+2yz+1)\)</span>.</p>
-<p><span id="p16-5-11"><strong>16.5.11.</strong></span> <span class="math inline">\(\bar F(2xy^3+2xy\sin(x^2y),3x^2y^2+x^2\sin(x^2y))\)</span> хавтгай орон потенциал болохыг үзүүлж, потенциалыг нь ол.</p>
+<p><span id="p16-5-7"><strong>16.5.7.</strong></span> <span class="math inline">\(\bar F=x^2\bar i+y^2\bar j+z^2\bar k\)</span>. <a href="./ans-16.html#h16-5-7" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-8"><strong>16.5.8.</strong></span> <span class="math inline">\(\bar F=yz\bar i+xz\bar j+yx\bar k\)</span>. <a href="./ans-16.html#h16-5-8" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-9"><strong>16.5.9.</strong></span> <span class="math inline">\(\bar F(z-2x,z-2y,x+y)\)</span>. <a href="./ans-16.html#h16-5-9" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-10"><strong>16.5.10.</strong></span> <span class="math inline">\(\bar F(y^2z^3,2xyz^3+z^2,3xy^2z^2+2yz+1)\)</span>. <a href="./ans-16.html#h16-5-10" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-11"><strong>16.5.11.</strong></span> <span class="math inline">\(\bar F(2xy^3+2xy\sin(x^2y),3x^2y^2+x^2\sin(x^2y))\)</span> хавтгай орон потенциал болохыг үзүүлж, потенциалыг нь ол. <a href="./ans-16.html#h16-5-11" class="ans-btn">Хариу</a></p>
 <p><span id="p16-5-12"><strong>16.5.12.</strong></span> 16.3 теоремыг ашиглахгүйгээр потенциал орны ротор тэгтэй тэнцүү болохыг үзүүл.</p>
-<p><span id="p16-5-13"><strong>16.5.13.</strong></span> Гөлгөр потенциал <span class="math inline">\(\bar F\)</span> орны дурын битүү <span class="math inline">\(L\)</span> муруйн дагуух циркуляц <span class="math inline">\(0\)</span>-тэй тэнцүү болохыг шууд бодож үзүүл.</p>
-<p><span id="p16-5-14"><strong>16.5.14.</strong></span> <span class="math inline">\(\bar F(yz^2,xz^2,2xyz)\)</span> вектор орны <span class="math inline">\(x^2+y^2=4\)</span>, <span class="math inline">\(x+2y+3z=6\)</span> эллипсийн дагуух циркуляцыг ол.</p>
-<p><span id="p16-5-15"><strong>16.5.15.</strong></span> <span class="math inline">\(\bar F(3x^2y^2z,2x^3yz,x^3y^2)\)</span> вектор орны <span class="math inline">\(ABC\)</span> контурын дагуух циркуляцыг ол, энд <span class="math inline">\(A(1,0,0)\)</span>, <span class="math inline">\(B(0,1,0)\)</span>, <span class="math inline">\(C(0,0,1)\)</span>.</p>
+<p><span id="p16-5-13"><strong>16.5.13.</strong></span> Гөлгөр потенциал <span class="math inline">\(\bar F\)</span> орны дурын битүү <span class="math inline">\(L\)</span> муруйн дагуух циркуляц <span class="math inline">\(0\)</span>-тэй тэнцүү болохыг шууд бодож үзүүл. <a href="./ans-16.html#h16-5-13" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-14"><strong>16.5.14.</strong></span> <span class="math inline">\(\bar F(yz^2,xz^2,2xyz)\)</span> вектор орны <span class="math inline">\(x^2+y^2=4\)</span>, <span class="math inline">\(x+2y+3z=6\)</span> эллипсийн дагуух циркуляцыг ол. <a href="./ans-16.html#h16-5-14" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-15"><strong>16.5.15.</strong></span> <span class="math inline">\(\bar F(3x^2y^2z,2x^3yz,x^3y^2)\)</span> вектор орны <span class="math inline">\(ABC\)</span> контурын дагуух циркуляцыг ол, энд <span class="math inline">\(A(1,0,0)\)</span>, <span class="math inline">\(B(0,1,0)\)</span>, <span class="math inline">\(C(0,0,1)\)</span>. <a href="./ans-16.html#h16-5-15" class="ans-btn">Хариу</a></p>
 <div id="p16-5-16" class="book-example">
 <p><strong>16.5.16.</strong> <span class="math inline">\(\bar F(yz,xz,yx)\)</span> хүчний орны <span class="math inline">\(x=\cos t\)</span>, <span class="math inline">\(y=\sin t\)</span>, <span class="math inline">\(z=t\)</span> (<span class="math inline">\(0\le t\le2\pi\)</span>) мушгиа шугамын нэг ороодсын дагуух ажлыг бод.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(t=0\)</span> үед муруйн эхлэлийн цэг <span class="math inline">\(M_1(1,0,0)\)</span>, <span class="math inline">\(t=2\pi\)</span> үед төгсгөлийн цэг <span class="math inline">\(M_2(1,0,2\pi)\)</span> гарна. Вектор орон потенциал (<a href="#p16-5-8">16.5.8</a> бодлогыг үз) тул хүчний орны ажил замын хэлбэрээс хамаарахгүй. Иймд <span class="math inline">\(M_1M_2\)</span> зам болгож шулууны хэрчмийг сонгоё. Түүний дагууд <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(dx=dy=0\)</span> тул ажил <span class="math display">\[
@@ -1379,36 +1384,36 @@ A=\int\limits_{M_1M_2}yz\,dx+xz\,dy+yx\,dz=\int\limits_{0}^{2\pi}0\,dz=0.
 \]</span></p>
 <p>Ажлыг өөр аргаар <span class="math inline">\(M_2\)</span> ба <span class="math inline">\(M_1\)</span> цэг дээрх потенциалуудын ялгавраар олж болно. Үүний тулд эхлээд <span class="math inline">\(U=xyz\)</span> потенциалыг олно (<a href="#p16-5-8">16.5.8</a> бодлогыг үз). Тэгвэл <span class="math inline">\(A=U(M_2)-U(M_1)=1\cdot0\cdot2\pi-1\cdot0\cdot0=0\)</span>.</p>
 </div>
-<p><span id="p16-5-17"><strong>16.5.17.</strong></span> <span class="math inline">\(\bar F(z^3-y^3,-3xy^2,3xz^2)\)</span> вектор орны <span class="math inline">\(A(1,1,1)\)</span> цэгээс <span class="math inline">\(B(2,0,1)\)</span> цэг хүртэлх ажлыг бод.</p>
-<p><span id="p16-5-18"><strong>16.5.18.</strong></span> <span class="math inline">\(\bar F(y+2xz^2,x-2y,2x^2z)\)</span> вектор орны, <span class="math inline">\((1+x)^2+y^2+z^2=1\)</span> бөмбөрцөг гадаргуугийн их тойргийн хагасын дагуу <span class="math inline">\(A(-1,1,0)\)</span> цэгээс <span class="math inline">\(B(-1,-1,0)\)</span> цэг хүртэлх ажлыг бод.</p>
+<p><span id="p16-5-17"><strong>16.5.17.</strong></span> <span class="math inline">\(\bar F(z^3-y^3,-3xy^2,3xz^2)\)</span> вектор орны <span class="math inline">\(A(1,1,1)\)</span> цэгээс <span class="math inline">\(B(2,0,1)\)</span> цэг хүртэлх ажлыг бод. <a href="./ans-16.html#h16-5-17" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-18"><strong>16.5.18.</strong></span> <span class="math inline">\(\bar F(y+2xz^2,x-2y,2x^2z)\)</span> вектор орны, <span class="math inline">\((1+x)^2+y^2+z^2=1\)</span> бөмбөрцөг гадаргуугийн их тойргийн хагасын дагуу <span class="math inline">\(A(-1,1,0)\)</span> цэгээс <span class="math inline">\(B(-1,-1,0)\)</span> цэг хүртэлх ажлыг бод. <a href="./ans-16.html#h16-5-18" class="ans-btn">Хариу</a></p>
 <p><em><span class="math inline">\(\bar F\)</span> вектор орон соленоид уу?</em></p>
-<p><span id="p16-5-19"><strong>16.5.19.</strong></span> <span class="math inline">\(\bar F(xy,-y-x,z-zy)\)</span>.</p>
-<p><span id="p16-5-20"><strong>16.5.20.</strong></span> <span class="math inline">\(\bar F(x^2yz,2xyz,-z^2(xy+x))\)</span>.</p>
-<p><span id="p16-5-21"><strong>16.5.21.</strong></span> <span class="math inline">\(\bar F=(y^2+z^2)\bar i-(xy+z^3)\bar j+(y^2+zx)\bar k\)</span>.</p>
-<p><span id="p16-5-22"><strong>16.5.22.</strong></span> <span class="math inline">\(\bar F=(x^2yz-x^3)\bar i+yx^3\bar j+(x^2z-y)\bar k\)</span>.</p>
-<p><span id="p16-5-23"><strong>16.5.23.</strong></span> <span class="math inline">\(\bar r\times\bar c\)</span> огторгуйн вектор орон (энд <span class="math inline">\(\bar c\)</span> нь тэгээс ялгаатай тогтмол вектор) а) потенциал уу? б) соленоид уу?</p>
-<p><span id="p16-5-24"><strong>16.5.24.</strong></span> <span class="math inline">\(\bar F=\dfrac1r\cdot\bar r\)</span> огторгуйн вектор орон а) потенциал уу? б) соленоид уу?</p>
-<p><span id="p16-5-25"><strong>16.5.25.</strong></span> <span class="math inline">\(\bar F(xy^2-z,-xy+z,zx-zy^2)\)</span> вектор орны <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1\)</span> эллипсоидын гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг бод.</p>
+<p><span id="p16-5-19"><strong>16.5.19.</strong></span> <span class="math inline">\(\bar F(xy,-y-x,z-zy)\)</span>. <a href="./ans-16.html#h16-5-19" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-20"><strong>16.5.20.</strong></span> <span class="math inline">\(\bar F(x^2yz,2xyz,-z^2(xy+x))\)</span>. <a href="./ans-16.html#h16-5-20" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-21"><strong>16.5.21.</strong></span> <span class="math inline">\(\bar F=(y^2+z^2)\bar i-(xy+z^3)\bar j+(y^2+zx)\bar k\)</span>. <a href="./ans-16.html#h16-5-21" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-22"><strong>16.5.22.</strong></span> <span class="math inline">\(\bar F=(x^2yz-x^3)\bar i+yx^3\bar j+(x^2z-y)\bar k\)</span>. <a href="./ans-16.html#h16-5-22" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-23"><strong>16.5.23.</strong></span> <span class="math inline">\(\bar r\times\bar c\)</span> огторгуйн вектор орон (энд <span class="math inline">\(\bar c\)</span> нь тэгээс ялгаатай тогтмол вектор) а) потенциал уу? б) соленоид уу? <a href="./ans-16.html#h16-5-23" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-24"><strong>16.5.24.</strong></span> <span class="math inline">\(\bar F=\dfrac1r\cdot\bar r\)</span> огторгуйн вектор орон а) потенциал уу? б) соленоид уу? <a href="./ans-16.html#h16-5-24" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-25"><strong>16.5.25.</strong></span> <span class="math inline">\(\bar F(xy^2-z,-xy+z,zx-zy^2)\)</span> вектор орны <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1\)</span> эллипсоидын гадаргуугаар гадна талын нормалийн чиглэлд гарах урсгалыг бод. <a href="./ans-16.html#h16-5-25" class="ans-btn">Хариу</a></p>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-16.html#ans-16-5">Хариу →</a></p>
 </div>
 <p><em>Дараах орнууд потенциал уу?</em></p>
-<p><span id="p16-5-26"><strong>16.5.26.</strong></span> <span class="math inline">\(\bar F=(yz^2-1)\bar i+xz^2\bar j+2xyz\bar k\)</span>.</p>
-<p><span id="p16-5-27"><strong>16.5.27.</strong></span> <span class="math inline">\(\bar F=(x^2+y-z)\bar i+(xy-xz)\bar j+x^2z\bar k\)</span>.</p>
-<p><span id="p16-5-28"><strong>16.5.28.</strong></span> <span class="math inline">\(\bar F=\cos(2y+3z)\bar i-2y\sin(2y+3z)\bar j+3z\sin(2y+3z)\bar k\)</span>.</p>
-<p><span id="p16-5-29"><strong>16.5.29.</strong></span> <span class="math inline">\(\bar F(yz(2x+y+z),xz(x+2y+z),xy(x+y+2z))\)</span> вектор орон потенциал болохыг үзүүлж, потенциалыг нь ол.</p>
-<p><span id="p16-5-30"><strong>16.5.30.</strong></span> <span class="math inline">\(\bar F=(6xy-2x)\bar i+(3x^2-2z)\bar j+(1-2y)\bar k\)</span> вектор орон потенциал болохыг үзүүлж, потенциалыг нь ол.</p>
+<p><span id="p16-5-26"><strong>16.5.26.</strong></span> <span class="math inline">\(\bar F=(yz^2-1)\bar i+xz^2\bar j+2xyz\bar k\)</span>. <a href="./ans-16.html#h16-5-26" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-27"><strong>16.5.27.</strong></span> <span class="math inline">\(\bar F=(x^2+y-z)\bar i+(xy-xz)\bar j+x^2z\bar k\)</span>. <a href="./ans-16.html#h16-5-27" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-28"><strong>16.5.28.</strong></span> <span class="math inline">\(\bar F=\cos(2y+3z)\bar i-2y\sin(2y+3z)\bar j+3z\sin(2y+3z)\bar k\)</span>. <a href="./ans-16.html#h16-5-28" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-29"><strong>16.5.29.</strong></span> <span class="math inline">\(\bar F(yz(2x+y+z),xz(x+2y+z),xy(x+y+2z))\)</span> вектор орон потенциал болохыг үзүүлж, потенциалыг нь ол. <a href="./ans-16.html#h16-5-29" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-30"><strong>16.5.30.</strong></span> <span class="math inline">\(\bar F=(6xy-2x)\bar i+(3x^2-2z)\bar j+(1-2y)\bar k\)</span> вектор орон потенциал болохыг үзүүлж, потенциалыг нь ол. <a href="./ans-16.html#h16-5-30" class="ans-btn">Хариу</a></p>
 <p><em>Дараах орнууд соленоид уу?</em></p>
-<p><span id="p16-5-31"><strong>16.5.31.</strong></span> <span class="math inline">\(\bar F=(x^2-yz+2)\bar i-2xy\bar j+(yx^3-1)\bar k\)</span>.</p>
-<p><span id="p16-5-32"><strong>16.5.32.</strong></span> <span class="math inline">\(\bar F=(xy-yz+xz)\bar i+(yz-xz+xy)\bar j+(xz-xy+yz)\bar k\)</span>.</p>
-<p><span id="p16-5-33"><strong>16.5.33.</strong></span> <span class="math inline">\(\bar F(x^2y,y^2z-y^2x,xy-yz^2)\)</span>.</p>
+<p><span id="p16-5-31"><strong>16.5.31.</strong></span> <span class="math inline">\(\bar F=(x^2-yz+2)\bar i-2xy\bar j+(yx^3-1)\bar k\)</span>. <a href="./ans-16.html#h16-5-31" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-32"><strong>16.5.32.</strong></span> <span class="math inline">\(\bar F=(xy-yz+xz)\bar i+(yz-xz+xy)\bar j+(xz-xy+yz)\bar k\)</span>. <a href="./ans-16.html#h16-5-32" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-33"><strong>16.5.33.</strong></span> <span class="math inline">\(\bar F(x^2y,y^2z-y^2x,xy-yz^2)\)</span>. <a href="./ans-16.html#h16-5-33" class="ans-btn">Хариу</a></p>
 <p><em><span class="math inline">\(\bar F\)</span> вектор орны <span class="math inline">\(A\)</span> цэгээс <span class="math inline">\(B\)</span> цэг хүртэлх ажлыг бод:</em></p>
-<p><span id="p16-5-34"><strong>16.5.34.</strong></span> <span class="math inline">\(\bar F(3x^2,2y,1)\)</span>, <span class="math inline">\(A(1,2,-1)\)</span>, <span class="math inline">\(B(0,1,1)\)</span>.</p>
-<p><span id="p16-5-35"><strong>16.5.35.</strong></span> <span class="math inline">\(\bar F(y^2+2xz,z^2+2xy,x^2+2yz)\)</span>, <span class="math inline">\(A(0,0,0)\)</span>, <span class="math inline">\(B(1,-1,1)\)</span>.</p>
-<p><span id="p16-5-36"><strong>16.5.36.</strong></span> <span class="math inline">\(\bar F=r\cdot\bar r\)</span>, энд <span class="math inline">\(\bar r\)</span> нь цэгийн радиус-вектор, <span class="math inline">\(r=|\bar r|\)</span>, <span class="math inline">\(A(0,0,0)\)</span>, <span class="math inline">\(B(6,2,3)\)</span>.</p>
-<p><span id="p16-5-37"><strong>16.5.37.</strong></span> <span class="math inline">\(\bar F=4r^2\cdot\bar r\)</span>, энд <span class="math inline">\(\bar r\)</span> нь цэгийн радиус-вектор, <span class="math inline">\(r=|\bar r|\)</span>, <span class="math inline">\(A(0,3,4)\)</span>, <span class="math inline">\(B(3,4,0)\)</span>.</p>
+<p><span id="p16-5-34"><strong>16.5.34.</strong></span> <span class="math inline">\(\bar F(3x^2,2y,1)\)</span>, <span class="math inline">\(A(1,2,-1)\)</span>, <span class="math inline">\(B(0,1,1)\)</span>. <a href="./ans-16.html#h16-5-34" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-35"><strong>16.5.35.</strong></span> <span class="math inline">\(\bar F(y^2+2xz,z^2+2xy,x^2+2yz)\)</span>, <span class="math inline">\(A(0,0,0)\)</span>, <span class="math inline">\(B(1,-1,1)\)</span>. <a href="./ans-16.html#h16-5-35" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-36"><strong>16.5.36.</strong></span> <span class="math inline">\(\bar F=r\cdot\bar r\)</span>, энд <span class="math inline">\(\bar r\)</span> нь цэгийн радиус-вектор, <span class="math inline">\(r=|\bar r|\)</span>, <span class="math inline">\(A(0,0,0)\)</span>, <span class="math inline">\(B(6,2,3)\)</span>. <a href="./ans-16.html#h16-5-36" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-37"><strong>16.5.37.</strong></span> <span class="math inline">\(\bar F=4r^2\cdot\bar r\)</span>, энд <span class="math inline">\(\bar r\)</span> нь цэгийн радиус-вектор, <span class="math inline">\(r=|\bar r|\)</span>, <span class="math inline">\(A(0,3,4)\)</span>, <span class="math inline">\(B(3,4,0)\)</span>. <a href="./ans-16.html#h16-5-37" class="ans-btn">Хариу</a></p>
 <p><span id="p16-5-38"><strong>16.5.38.</strong></span> <span class="math inline">\(\bar F_1\)</span>, <span class="math inline">\(\bar F_2\)</span> вектор орон потенциал, <span class="math inline">\(c\)</span> нь тоо бол <span class="math inline">\(\bar F_1+\bar F_2\)</span> ба <span class="math inline">\(c\cdot\bar F_1\)</span> мөн потенциал вектор орон болохыг үзүүл.</p>
 <p><span id="p16-5-39"><strong>16.5.39.</strong></span> <span class="math inline">\(\bar F_1\)</span> ба <span class="math inline">\(\bar F_2\)</span> вектор орон соленоид бол <span class="math inline">\(c_1\cdot\bar F_1+c_2\cdot\bar F_2\)</span> нь соленоид вектор орон болохыг үзүүл (<span class="math inline">\(c_1\)</span> ба <span class="math inline">\(c_2\)</span> нь ямар нэг тогтмолууд).</p>
 </section>
@@ -1417,16 +1422,16 @@ A=\int\limits_{M_1M_2}yz\,dx+xz\,dy+yx\,dz=\int\limits_{0}^{2\pi}0\,dz=0.
 <div class="to-ans">
 <p><a href="./ans-16.html#ans-16-5">Хариу →</a></p>
 </div>
-<p><span id="p16-5-40"><strong>16.5.40.</strong></span> Дараах вектор орны жишээ гарга: а) потенциал бөгөөд соленоид; б) потенциал боловч соленоид биш; в) потенциал биш боловч соленоид; г) потенциал ч биш, соленоид ч биш.</p>
+<p><span id="p16-5-40"><strong>16.5.40.</strong></span> Дараах вектор орны жишээ гарга: а) потенциал бөгөөд соленоид; б) потенциал боловч соленоид биш; в) потенциал биш боловч соленоид; г) потенциал ч биш, соленоид ч биш. <a href="./ans-16.html#h16-5-40" class="ans-btn">Хариу</a></p>
 <p><span id="p16-5-41"><strong>16.5.41.</strong></span> Потенциал бөгөөд соленоид <span class="math inline">\(\bar F\)</span> орны <span class="math inline">\(U\)</span> потенциал Лапласын <span class="math inline">\(\Delta U=0\)</span> тэгшитгэлийг хангахыг үзүүл.</p>
 <p><span id="p16-5-42"><strong>16.5.42.</strong></span> <span class="math inline">\(\bar F=f(r)\cdot\bar r\)</span> вектор орон (<span class="math inline">\(\bar r=x\bar i+y\bar j+z\bar k\)</span>, <span class="math inline">\(r=|\bar r|\)</span>) соленоид бол <span class="math inline">\(f(r)=\dfrac k{r^3}\)</span> болохыг үзүүл.</p>
-<p><span id="p16-5-43"><strong>16.5.43.</strong></span> <span class="math inline">\(\bar F=r\cdot(\bar c\times\bar r)\)</span> огторгуйн орон соленоид байх уу; энд <span class="math inline">\(\bar r=x\bar i+y\bar j+z\bar k\)</span>, <span class="math inline">\(r=|\bar r|\)</span>, <span class="math inline">\(\bar c\)</span> нь тогтмол вектор.</p>
-<p><span id="p16-5-44"><strong>16.5.44.</strong></span> <span class="math inline">\(\bar F=f(r)\cdot\bar r\)</span> огторгуйн орон (<span class="math inline">\(\bar r(x,y,z)\)</span>, <span class="math inline">\(r=|\bar r|\)</span>) потенциал болохыг үзүүлж, потенциалыг нь ол.</p>
-<p><span id="p16-5-45"><strong>16.5.45.</strong></span> <span class="math inline">\(\bar F\)</span> вектор орон потенциал бол <span class="math inline">\(\bar c\times\bar F\)</span> вектор орон (<span class="math inline">\(\bar c\)</span> нь тогтмол вектор) соленоид болохыг үзүүл. Урвуу нь үнэн үү?</p>
-<p><span id="p16-5-46"><strong>16.5.46.</strong></span> Потенциал орнуудын вектор үржвэр потенциал байна гэдэг үнэн үү?</p>
-<p><span id="p16-5-47"><strong>16.5.47.</strong></span> Соленоид орнуудын вектор үржвэр соленоид байна гэдэг үнэн үү?</p>
+<p><span id="p16-5-43"><strong>16.5.43.</strong></span> <span class="math inline">\(\bar F=r\cdot(\bar c\times\bar r)\)</span> огторгуйн орон соленоид байх уу; энд <span class="math inline">\(\bar r=x\bar i+y\bar j+z\bar k\)</span>, <span class="math inline">\(r=|\bar r|\)</span>, <span class="math inline">\(\bar c\)</span> нь тогтмол вектор. <a href="./ans-16.html#h16-5-43" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-44"><strong>16.5.44.</strong></span> <span class="math inline">\(\bar F=f(r)\cdot\bar r\)</span> огторгуйн орон (<span class="math inline">\(\bar r(x,y,z)\)</span>, <span class="math inline">\(r=|\bar r|\)</span>) потенциал болохыг үзүүлж, потенциалыг нь ол. <a href="./ans-16.html#h16-5-44" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-45"><strong>16.5.45.</strong></span> <span class="math inline">\(\bar F\)</span> вектор орон потенциал бол <span class="math inline">\(\bar c\times\bar F\)</span> вектор орон (<span class="math inline">\(\bar c\)</span> нь тогтмол вектор) соленоид болохыг үзүүл. Урвуу нь үнэн үү? <a href="./ans-16.html#h16-5-45" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-46"><strong>16.5.46.</strong></span> Потенциал орнуудын вектор үржвэр потенциал байна гэдэг үнэн үү? <a href="./ans-16.html#h16-5-46" class="ans-btn">Хариу</a></p>
+<p><span id="p16-5-47"><strong>16.5.47.</strong></span> Соленоид орнуудын вектор үржвэр соленоид байна гэдэг үнэн үү? <a href="./ans-16.html#h16-5-47" class="ans-btn">Хариу</a></p>
 <p><span id="p16-5-48"><strong>16.5.48.</strong></span> Потенциал орнуудын вектор үржвэр соленоид вектор орон болохыг үзүүл.</p>
-<p><span id="p16-5-49"><strong>16.5.49.</strong></span> Соленоид орнуудын вектор үржвэр потенциал вектор орон байна гэдэг үнэн үү?</p>
+<p><span id="p16-5-49"><strong>16.5.49.</strong></span> Соленоид орнуудын вектор үржвэр потенциал вектор орон байна гэдэг үнэн үү? <a href="./ans-16.html#h16-5-49" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1449,7 +1454,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1465,13 +1470,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1484,9 +1489,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1498,12 +1517,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1513,7 +1533,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1523,8 +1543,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1532,6 +1557,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

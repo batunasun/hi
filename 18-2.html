@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1421,18 +1426,18 @@ f'(z)&amp;=(z^n)'=\frac rz\left(\dfrac{\partial u}{\partial r}+i\dfrac{\partial 
 \]</span> Ингээд <span class="math inline">\(f'(z)=(z^n)'=nz^{n-1}\)</span> <span class="math inline">\(\forall z\in\mathbb C\)</span> (<span class="math inline">\(z\ne0\)</span>). <span class="math inline">\(z=0\)</span> цэгт <a href="#e18-2-1">(2.1)</a> Коши–Риманы нөхцөлийг шалгах, энэ цэг дэх функцийн уламжлалыг бодохыг уншигчид үлдээе.</p>
 </div>
 <p><em>Өгсөн <span class="math inline">\(f(z)\)</span> функцийн <span class="math inline">\(f'(z)\)</span> уламжлал оршин байх цэгүүдийг зааж, эдгээр цэг дэх уламжлалыг ол:</em></p>
-<p><span id="p18-2-5"><strong>18.2.5.</strong></span> <span class="math inline">\(f(z)=i\bar z\)</span>.</p>
-<p><span id="p18-2-6"><strong>18.2.6.</strong></span> <span class="math inline">\(f(z)=z+2i\)</span>.</p>
-<p><span id="p18-2-7"><strong>18.2.7.</strong></span> <span class="math inline">\(f(z)=iz^2-3z+1\)</span>.</p>
-<p><span id="p18-2-8"><strong>18.2.8.</strong></span> <span class="math inline">\(f(z)=z\operatorname{Re}z\)</span>.</p>
-<p><span id="p18-2-9"><strong>18.2.9.</strong></span> <span class="math inline">\(f(z)=z^6\)</span>.</p>
-<p><span id="p18-2-10"><strong>18.2.10.</strong></span> <span class="math inline">\(f(z)=\dfrac1{z^3}\)</span>.</p>
-<p><span id="p18-2-11"><strong>18.2.11.</strong></span> <span class="math inline">\(f(z)=\ln(z^2)\)</span>.</p>
-<p><span id="p18-2-12"><strong>18.2.12.</strong></span> <span class="math inline">\(f(z)=\operatorname{Ln}(z^2)\)</span>.</p>
-<p><span id="p18-2-13"><strong>18.2.13.</strong></span> <span class="math inline">\(f(z)=\operatorname{ch} z\)</span>.</p>
-<p><span id="p18-2-14"><strong>18.2.14.</strong></span> <span class="math inline">\(f(z)=\sin\bar z\)</span>.</p>
-<p><span id="p18-2-15"><strong>18.2.15.</strong></span> <span class="math inline">\(f(z)=\sin(z+2i)\)</span>.</p>
-<p><span id="p18-2-16"><strong>18.2.16.</strong></span> <span class="math inline">\(f(z)=\cos(iz)\)</span>.</p>
+<p><span id="p18-2-5"><strong>18.2.5.</strong></span> <span class="math inline">\(f(z)=i\bar z\)</span>. <a href="./ans-18.html#h18-2-5" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-6"><strong>18.2.6.</strong></span> <span class="math inline">\(f(z)=z+2i\)</span>. <a href="./ans-18.html#h18-2-6" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-7"><strong>18.2.7.</strong></span> <span class="math inline">\(f(z)=iz^2-3z+1\)</span>. <a href="./ans-18.html#h18-2-7" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-8"><strong>18.2.8.</strong></span> <span class="math inline">\(f(z)=z\operatorname{Re}z\)</span>. <a href="./ans-18.html#h18-2-8" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-9"><strong>18.2.9.</strong></span> <span class="math inline">\(f(z)=z^6\)</span>. <a href="./ans-18.html#h18-2-9" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-10"><strong>18.2.10.</strong></span> <span class="math inline">\(f(z)=\dfrac1{z^3}\)</span>. <a href="./ans-18.html#h18-2-10" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-11"><strong>18.2.11.</strong></span> <span class="math inline">\(f(z)=\ln(z^2)\)</span>. <a href="./ans-18.html#h18-2-11" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-12"><strong>18.2.12.</strong></span> <span class="math inline">\(f(z)=\operatorname{Ln}(z^2)\)</span>. <a href="./ans-18.html#h18-2-12" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-13"><strong>18.2.13.</strong></span> <span class="math inline">\(f(z)=\operatorname{ch} z\)</span>. <a href="./ans-18.html#h18-2-13" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-14"><strong>18.2.14.</strong></span> <span class="math inline">\(f(z)=\sin\bar z\)</span>. <a href="./ans-18.html#h18-2-14" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-15"><strong>18.2.15.</strong></span> <span class="math inline">\(f(z)=\sin(z+2i)\)</span>. <a href="./ans-18.html#h18-2-15" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-16"><strong>18.2.16.</strong></span> <span class="math inline">\(f(z)=\cos(iz)\)</span>. <a href="./ans-18.html#h18-2-16" class="ans-btn">Хариу</a></p>
 <div id="p18-2-17" class="book-example">
 <p><strong>18.2.17.</strong> <span class="math inline">\(v(x,y)=2xy-3\)</span> функц <span class="math inline">\(\Delta v=0\)</span> нөхцөлийг хангах цэгүүдийн олонлогийг ол. <span class="math inline">\(\operatorname{Im}f=v\)</span> байх, ямар нэгэн <span class="math inline">\(D\)</span> мужид аналитик <span class="math inline">\(f(z)\)</span> (<span class="math inline">\(z=x+iy\)</span>) функц оршин байх эсэхийг тогтоо. Ийм <span class="math inline">\(f(z)\)</span> функц оршин байвал түүнийг ол.</p>
 <p><strong>Бодолт.</strong> 1. Тухайн уламжлалуудыг олъё: <span class="math display">\[
@@ -1497,45 +1502,45 @@ f(z)&amp;=f(x+iy)=u(x,y)+iv(x,y)=e^x\cos y+i(e^x\sin y+C)=\\
 <p><span class="math inline">\(\Delta v=0\)</span> байх бүх цэгийн олонлог <span class="math inline">\(\mathbb R^2\)</span> дээр ямар ч муж үүсгэхгүй, иймд <span class="math inline">\(v(x,y)\)</span> хуурмаг хэсэгтэй ямар ч аналитик <span class="math inline">\(f(z)=f(x+iy)\)</span> функц оршин байхгүй.</p>
 </div>
 <p><em><span class="math inline">\(u(x,y)\)</span> (эсвэл <span class="math inline">\(v(x,y)\)</span>) функц гармоник байх цэгүүдийн олонлогийг ол. <span class="math inline">\(\operatorname{Re}f=u\)</span> (харгалзан <span class="math inline">\(\operatorname{Im}f=v\)</span>) байх, ямар нэгэн <span class="math inline">\(D\)</span> мужид аналитик <span class="math inline">\(f(z)\)</span> (<span class="math inline">\(z=x+iy\)</span>) функц оршин байх эсэхийг тогтоо. Ийм <span class="math inline">\(f(z)\)</span> функц оршин байвал түүнийг ол.</em></p>
-<p><span id="p18-2-20"><strong>18.2.20.</strong></span> <span class="math inline">\(u(x,y)=x\)</span>.</p>
-<p><span id="p18-2-21"><strong>18.2.21.</strong></span> <span class="math inline">\(v(x,y)=y^2-x^2-2\)</span>.</p>
-<p><span id="p18-2-22"><strong>18.2.22.</strong></span> <span class="math inline">\(v(x,y)=-\dfrac1y\)</span>.</p>
-<p><span id="p18-2-23"><strong>18.2.23.</strong></span> <span class="math inline">\(v(x,y)=3xy^2-x^3+7y\)</span>.</p>
-<p><span id="p18-2-24"><strong>18.2.24.</strong></span> <span class="math inline">\(u(x,y)=\cos y\operatorname{ch} x\)</span>.</p>
-<p><span id="p18-2-25"><strong>18.2.25.</strong></span> <span class="math inline">\(u(x,y)=e^x\operatorname{ch} y\)</span>.</p>
-<p><span id="p18-2-26"><strong>18.2.26.</strong></span> <span class="math inline">\(v(x,y)=\dfrac x{x^2+y^2}\)</span>.</p>
-<p><span id="p18-2-27"><strong>18.2.27.</strong></span> <span class="math inline">\(v(x,y)=-\cos2x\operatorname{sh}2y+3x\)</span>.</p>
-<p><span id="p18-2-28"><strong>18.2.28.</strong></span> <span class="math inline">\(u(x,y)=\ln(x^2+y^2)\)</span>.</p>
-<p><span id="p18-2-29"><strong>18.2.29.</strong></span> <span class="math inline">\(v(x,y)=\operatorname{arctg}\dfrac xy+2y\)</span>.</p>
+<p><span id="p18-2-20"><strong>18.2.20.</strong></span> <span class="math inline">\(u(x,y)=x\)</span>. <a href="./ans-18.html#h18-2-20" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-21"><strong>18.2.21.</strong></span> <span class="math inline">\(v(x,y)=y^2-x^2-2\)</span>. <a href="./ans-18.html#h18-2-21" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-22"><strong>18.2.22.</strong></span> <span class="math inline">\(v(x,y)=-\dfrac1y\)</span>. <a href="./ans-18.html#h18-2-22" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-23"><strong>18.2.23.</strong></span> <span class="math inline">\(v(x,y)=3xy^2-x^3+7y\)</span>. <a href="./ans-18.html#h18-2-23" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-24"><strong>18.2.24.</strong></span> <span class="math inline">\(u(x,y)=\cos y\operatorname{ch} x\)</span>. <a href="./ans-18.html#h18-2-24" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-25"><strong>18.2.25.</strong></span> <span class="math inline">\(u(x,y)=e^x\operatorname{ch} y\)</span>. <a href="./ans-18.html#h18-2-25" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-26"><strong>18.2.26.</strong></span> <span class="math inline">\(v(x,y)=\dfrac x{x^2+y^2}\)</span>. <a href="./ans-18.html#h18-2-26" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-27"><strong>18.2.27.</strong></span> <span class="math inline">\(v(x,y)=-\cos2x\operatorname{sh}2y+3x\)</span>. <a href="./ans-18.html#h18-2-27" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-28"><strong>18.2.28.</strong></span> <span class="math inline">\(u(x,y)=\ln(x^2+y^2)\)</span>. <a href="./ans-18.html#h18-2-28" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-29"><strong>18.2.29.</strong></span> <span class="math inline">\(v(x,y)=\operatorname{arctg}\dfrac xy+2y\)</span>. <a href="./ans-18.html#h18-2-29" class="ans-btn">Хариу</a></p>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-18.html#ans-18-2">Хариу →</a></p>
 </div>
 <p><em>Өгсөн <span class="math inline">\(f(z)\)</span> функцийн <span class="math inline">\(f'(z)\)</span> уламжлал оршин байх цэгүүдийг зааж, эдгээр цэг дэх уламжлалыг ол:</em></p>
-<p><span id="p18-2-30"><strong>18.2.30.</strong></span> <span class="math inline">\(f(z)=\operatorname{Im}z\)</span>.</p>
-<p><span id="p18-2-31"><strong>18.2.31.</strong></span> <span class="math inline">\(f(z)=\dfrac1{\bar z}\)</span>.</p>
-<p><span id="p18-2-32"><strong>18.2.32.</strong></span> <span class="math inline">\(f(z)=\ln(iz)\)</span>.</p>
-<p><span id="p18-2-33"><strong>18.2.33.</strong></span> <span class="math inline">\(f(z)=\dfrac z{|z|}\)</span>.</p>
-<p><span id="p18-2-34"><strong>18.2.34.</strong></span> <span class="math inline">\(f(z)=e^{3z}\)</span>.</p>
-<p><span id="p18-2-35"><strong>18.2.35.</strong></span> <span class="math inline">\(f(z)=i\operatorname{sh}\bar z\)</span>.</p>
+<p><span id="p18-2-30"><strong>18.2.30.</strong></span> <span class="math inline">\(f(z)=\operatorname{Im}z\)</span>. <a href="./ans-18.html#h18-2-30" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-31"><strong>18.2.31.</strong></span> <span class="math inline">\(f(z)=\dfrac1{\bar z}\)</span>. <a href="./ans-18.html#h18-2-31" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-32"><strong>18.2.32.</strong></span> <span class="math inline">\(f(z)=\ln(iz)\)</span>. <a href="./ans-18.html#h18-2-32" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-33"><strong>18.2.33.</strong></span> <span class="math inline">\(f(z)=\dfrac z{|z|}\)</span>. <a href="./ans-18.html#h18-2-33" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-34"><strong>18.2.34.</strong></span> <span class="math inline">\(f(z)=e^{3z}\)</span>. <a href="./ans-18.html#h18-2-34" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-35"><strong>18.2.35.</strong></span> <span class="math inline">\(f(z)=i\operatorname{sh}\bar z\)</span>. <a href="./ans-18.html#h18-2-35" class="ans-btn">Хариу</a></p>
 <p><span id="p18-2-36"><strong>18.2.36.</strong></span> Хуурмаг хэсэг нь <span class="math inline">\(x^2-y\)</span> байх, <span class="math inline">\(\mathbb C\)</span> хавтгай даяар аналитик функц оршин байхгүй гэж батал.</p>
 <p><em><span class="math inline">\(u(x,y)\)</span> функц гармоник байх цэгүүдийн олонлогийг ол. Энэ олонлог дээр аналитик, бодит хэсэг нь <span class="math inline">\(u(x,y)\)</span> байх <span class="math inline">\(f(z)=f(x+iy)\)</span> функцийг ол. Харгалзах <span class="math inline">\(v(x,y)\)</span> хуурмаг хэсгийг заа.</em></p>
-<p><span id="p18-2-37"><strong>18.2.37.</strong></span> <span class="math inline">\(u(x,y)=y+x^2-y^2+1\)</span>.</p>
-<p><span id="p18-2-38"><strong>18.2.38.</strong></span> <span class="math inline">\(u(x,y)=e^{-y}\cos x-x\)</span>.</p>
-<p><span id="p18-2-39"><strong>18.2.39.</strong></span> <span class="math inline">\(u(x,y)=-\dfrac y{2(x^2+y^2)}+x^2-y^2\)</span>.</p>
-<p><span id="p18-2-40"><strong>18.2.40.</strong></span> <span class="math inline">\(u(x,y)=\dfrac{y^2-x^2}{(x^2+y^2)^2}\)</span>.</p>
+<p><span id="p18-2-37"><strong>18.2.37.</strong></span> <span class="math inline">\(u(x,y)=y+x^2-y^2+1\)</span>. <a href="./ans-18.html#h18-2-37" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-38"><strong>18.2.38.</strong></span> <span class="math inline">\(u(x,y)=e^{-y}\cos x-x\)</span>. <a href="./ans-18.html#h18-2-38" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-39"><strong>18.2.39.</strong></span> <span class="math inline">\(u(x,y)=-\dfrac y{2(x^2+y^2)}+x^2-y^2\)</span>. <a href="./ans-18.html#h18-2-39" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-40"><strong>18.2.40.</strong></span> <span class="math inline">\(u(x,y)=\dfrac{y^2-x^2}{(x^2+y^2)^2}\)</span>. <a href="./ans-18.html#h18-2-40" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-18.html#ans-18-2">Хариу →</a></p>
 </div>
-<p><span id="p18-2-41"><strong>18.2.41.</strong></span> Функц <span class="math inline">\(z_0\)</span> цэгт дифференциалчлагдах боловч энэ цэгт аналитик биш байж болох уу?</p>
-<p><span id="p18-2-42"><strong>18.2.42.</strong></span> Функц зөвхөн ганц цэгт аналитик байж болох уу?</p>
-<p><span id="p18-2-43"><strong>18.2.43.</strong></span> Мужид аналитик функц а) энэ мужид аналитик биш хоёр функцийн нийлбэр; б) энэ мужид аналитик биш хоёр функцийн үржвэр; в) энэ мужид аналитик биш хоёр функцийн ноогдвор; г) энэ мужид аналитик ба аналитик биш функцийн нийлбэр; д) тэгээс ялгаатай аналитик функц ба энэ мужид аналитик биш функцийн үржвэр байж болох уу?</p>
-<p><span id="p18-2-44"><strong>18.2.44.</strong></span> <span class="math inline">\(\operatorname{Re}f(z)\)</span> ба <span class="math inline">\(\operatorname{Im}f(z)\)</span> нь <span class="math inline">\(D\)</span> мужид гармоник функц бол <span class="math inline">\(f(z)\)</span> функц энэ мужид аналитик гэдэг үнэн үү?</p>
-<p><span id="p18-2-45"><strong>18.2.45.</strong></span> Нэг холбоост мужид аналитик хоёр функцийн бодит хэсэг нь а) давхцдаг; б) тогтмол нэмэгдэхүүнээр ялгагддаг; в) тогтмол үржигдэхүүнээр ялгагддаг бол тэдгээр функцийн талаар юу хэлж болох вэ?</p>
+<p><span id="p18-2-41"><strong>18.2.41.</strong></span> Функц <span class="math inline">\(z_0\)</span> цэгт дифференциалчлагдах боловч энэ цэгт аналитик биш байж болох уу? <a href="./ans-18.html#h18-2-41" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-42"><strong>18.2.42.</strong></span> Функц зөвхөн ганц цэгт аналитик байж болох уу? <a href="./ans-18.html#h18-2-42" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-43"><strong>18.2.43.</strong></span> Мужид аналитик функц а) энэ мужид аналитик биш хоёр функцийн нийлбэр; б) энэ мужид аналитик биш хоёр функцийн үржвэр; в) энэ мужид аналитик биш хоёр функцийн ноогдвор; г) энэ мужид аналитик ба аналитик биш функцийн нийлбэр; д) тэгээс ялгаатай аналитик функц ба энэ мужид аналитик биш функцийн үржвэр байж болох уу? <a href="./ans-18.html#h18-2-43" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-44"><strong>18.2.44.</strong></span> <span class="math inline">\(\operatorname{Re}f(z)\)</span> ба <span class="math inline">\(\operatorname{Im}f(z)\)</span> нь <span class="math inline">\(D\)</span> мужид гармоник функц бол <span class="math inline">\(f(z)\)</span> функц энэ мужид аналитик гэдэг үнэн үү? <a href="./ans-18.html#h18-2-44" class="ans-btn">Хариу</a></p>
+<p><span id="p18-2-45"><strong>18.2.45.</strong></span> Нэг холбоост мужид аналитик хоёр функцийн бодит хэсэг нь а) давхцдаг; б) тогтмол нэмэгдэхүүнээр ялгагддаг; в) тогтмол үржигдэхүүнээр ялгагддаг бол тэдгээр функцийн талаар юу хэлж болох вэ? <a href="./ans-18.html#h18-2-45" class="ans-btn">Хариу</a></p>
 <p><span id="p18-2-46"><strong>18.2.46.</strong></span> Дифференциалчлагдах <span class="math inline">\(f(z)\)</span> функцийн хувьд дараахыг батал: а) <span class="math inline">\(\dfrac\partial{\partial z}(\operatorname{Re}f(z))=\dfrac12f'(z)\)</span>; б) <span class="math inline">\(\dfrac\partial{\partial z}(\operatorname{Im}f(z))=\dfrac1{2i}f'(z)\)</span>.</p>
 <p><span id="p18-2-47"><strong>18.2.47.</strong></span> Лапласын тэгшитгэлийг дараах хэлбэрээр бичиж болно гэж батал: <span class="math display">\[
 \frac{\partial^2f}{\partial z\,\partial\bar z}=0.
@@ -1569,7 +1574,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1585,13 +1590,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1604,9 +1609,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1618,12 +1637,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1633,7 +1653,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1643,8 +1663,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1652,6 +1677,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

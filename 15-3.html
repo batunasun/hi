@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1418,8 +1423,8 @@ m=\iint\limits_{S}\rho(x,y,z)\,d\sigma
 \]</span></p>
 </div>
 <p><em>Нэгдүгээр төрлийн гадаргуун интегралуудыг бод:</em></p>
-<p><span id="p15-3-2"><strong>15.3.2.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}\dfrac{d\sigma}{(1+x+z)^2}\)</span>, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x+y+z=1\)</span> хавтгайн <span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(z\ge0\)</span> нөхцөл дэх хэсэг.</p>
-<p><span id="p15-3-3"><strong>15.3.3.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}\left(z+2x+\dfrac43y\right)d\sigma\)</span>, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(6x+4y+3z=12\)</span> хавтгайн I октантад орших хэсэг.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p><span id="p15-3-2"><strong>15.3.2.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}\dfrac{d\sigma}{(1+x+z)^2}\)</span>, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x+y+z=1\)</span> хавтгайн <span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(z\ge0\)</span> нөхцөл дэх хэсэг. <a href="./ans-15.html#h15-3-2" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-3"><strong>15.3.3.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}\left(z+2x+\dfrac43y\right)d\sigma\)</span>, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(6x+4y+3z=12\)</span> хавтгайн I октантад орших хэсэг.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> <a href="./ans-15.html#h15-3-3" class="ans-btn">Хариу</a></p>
 <div id="p15-3-4" class="book-example">
 <p><strong>15.3.4.</strong> <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x^2+y^2+z^2=R^2\)</span> бөмбөрцөг бол <span class="math display">\[
 \iint\limits_{\sigma}(x^2+y^2)\,d\sigma
@@ -1448,7 +1453,7 @@ R^2\sin^2\varphi\cos^2\theta+R^2\sin^2\varphi\sin^2\theta\le R^2,\quad0\le\varph
 <p><span id="p15-3-5"><strong>15.3.5.</strong></span> <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x^2+y^2+z^2=R^2\)</span> бөмбөрцөг бол <span class="math display">\[
 \iint\limits_{\sigma}(x^2+y^2)\,d\sigma
 \]</span> гадаргуун интегралыг интегралчлах гадаргуугийн (бөмбөрцгийн) нэг утгатай салааг ялгах аргаар бод. Энэ жишээ <a href="#p15-3-4">15.3.4</a> жишээтэй давхцаж байгаа боловч өөр аргаар бодох ёстой.</p>
-<p><span id="p15-3-6"><strong>15.3.6.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{S}\sqrt{x^2+y^2}\,d\sigma\)</span> интегралыг бод, энд <span class="math inline">\(S\)</span> нь <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{a^2}-\dfrac{z^2}{b^2}=0\)</span> (<span class="math inline">\(0\le z\le b\)</span>) конусын хажуу гадаргуу.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
+<p><span id="p15-3-6"><strong>15.3.6.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{S}\sqrt{x^2+y^2}\,d\sigma\)</span> интегралыг бод, энд <span class="math inline">\(S\)</span> нь <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{a^2}-\dfrac{z^2}{b^2}=0\)</span> (<span class="math inline">\(0\le z\le b\)</span>) конусын хажуу гадаргуу.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> <a href="./ans-15.html#h15-3-6" class="ans-btn">Хариу</a></p>
 <div id="p15-3-7" class="book-example">
 <p><strong>15.3.7.</strong> <span class="math inline">\(ay=x^2+z^2\)</span> эргэлтийн параболоидын нэгдүгээр октантад орших, <span class="math inline">\(y=2a\)</span> (<span class="math inline">\(a&gt;0\)</span>) хавтгайгаар хязгаарлагдсан хэсгийн талбайг бод.</p>
 <p><strong>Бодолт.</strong></p>
@@ -1480,7 +1485,7 @@ S=\frac12\iint\limits_{D_1}\frac{\sqrt{4ay+a^2}}{\sqrt{ay-x^2}}\,dx\,dy=\frac12\
 \end{gathered}
 \]</span> <a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
 </div>
-<p><span id="p15-3-8"><strong>15.3.8.</strong></span> <span class="math inline">\(4z=x^2+y^2\)</span> параболоидын <span class="math inline">\(y^2=z\)</span> цилиндр ба <span class="math inline">\(z=3\)</span> хавтгайгаар таслагдах хэсгийн талбайг ол.</p>
+<p><span id="p15-3-8"><strong>15.3.8.</strong></span> <span class="math inline">\(4z=x^2+y^2\)</span> параболоидын <span class="math inline">\(y^2=z\)</span> цилиндр ба <span class="math inline">\(z=3\)</span> хавтгайгаар таслагдах хэсгийн талбайг ол. <a href="./ans-15.html#h15-3-8" class="ans-btn">Хариу</a></p>
 <div id="p15-3-9" class="book-example">
 <p><strong>15.3.9.</strong> <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x+y+z=1\)</span> хавтгайн координатын хавтгайнуудаар хязгаарлагдсан хэсгийн дээд тал бол <span class="math display">\[
 \iint\limits_{\sigma}z\,dx\,dy+y\,dx\,dz+x\,dy\,dz
@@ -1502,11 +1507,11 @@ S=\frac12\iint\limits_{D_1}\frac{\sqrt{4ay+a^2}}{\sqrt{ay-x^2}}\,dx\,dy=\frac12\
 \]</span> интеграл мөн ийм үр дүнд хүргэнэ гэдгийг өөрөө шалгаарай. Иймд олох интеграл <span class="math inline">\(3\cdot\dfrac16=\dfrac12\)</span>.</p>
 </div>
 <p><em>Дараах хоёрдугаар төрлийн интегралуудыг бод:</em></p>
-<p><span id="p15-3-10"><strong>15.3.10.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}yz\,dy\,dz+xz\,dx\,dz+xy\,dx\,dy\)</span>, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x+y+z=a\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> хавтгайгаар хязгаарлагдсан тетраэдрын гадна тал.</p>
-<p><span id="p15-3-11"><strong>15.3.11.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{S}z\,dx\,dy\)</span>, энд <span class="math inline">\(S\)</span> нь <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1\)</span> эллипсоидын гадна тал.</p>
-<p><span id="p15-3-12"><strong>15.3.12.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}x^2\,dy\,dz+y^2\,dx\,dz+z^2\,dx\,dy\)</span>, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x^2+y^2+z^2=a^2\)</span> дээд хагас бөмбөрцгийн гадаргуугийн гадна тал.</p>
-<p><span id="p15-3-13"><strong>15.3.13.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}x^3\,dy\,dz+y^3\,dx\,dz+z^3\,dx\,dy\)</span>, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x^2+y^2+z^2=a^2\)</span> бөмбөрцгийн гадна тал.</p>
-<p><span id="p15-3-14"><strong>15.3.14.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}(x-y)\,dx\,dy+(z-x)\,dx\,dz+(y-z)\,dy\,dz\)</span>, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x^2+y^2=z^2\)</span> (<span class="math inline">\(0\le z\le h\)</span>) конусан гадаргуугийн гадна тал.</p>
+<p><span id="p15-3-10"><strong>15.3.10.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}yz\,dy\,dz+xz\,dx\,dz+xy\,dx\,dy\)</span>, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x+y+z=a\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> хавтгайгаар хязгаарлагдсан тетраэдрын гадна тал. <a href="./ans-15.html#h15-3-10" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-11"><strong>15.3.11.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{S}z\,dx\,dy\)</span>, энд <span class="math inline">\(S\)</span> нь <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1\)</span> эллипсоидын гадна тал. <a href="./ans-15.html#h15-3-11" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-12"><strong>15.3.12.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}x^2\,dy\,dz+y^2\,dx\,dz+z^2\,dx\,dy\)</span>, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x^2+y^2+z^2=a^2\)</span> дээд хагас бөмбөрцгийн гадаргуугийн гадна тал. <a href="./ans-15.html#h15-3-12" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-13"><strong>15.3.13.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}x^3\,dy\,dz+y^3\,dx\,dz+z^3\,dx\,dy\)</span>, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x^2+y^2+z^2=a^2\)</span> бөмбөрцгийн гадна тал. <a href="./ans-15.html#h15-3-13" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-14"><strong>15.3.14.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}(x-y)\,dx\,dy+(z-x)\,dx\,dz+(y-z)\,dy\,dz\)</span>, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x^2+y^2=z^2\)</span> (<span class="math inline">\(0\le z\le h\)</span>) конусан гадаргуугийн гадна тал. <a href="./ans-15.html#h15-3-14" class="ans-btn">Хариу</a></p>
 <div id="p15-3-15" class="book-example">
 <p><strong>15.3.15.</strong> <span class="math inline">\(\mathbf F(x,y,z)=x\mathbf i+y\mathbf j+z\mathbf k\)</span> вектор орны <span class="math display">\[
 \frac{x^2}{a^2}+\frac{y^2}{b^2}+\frac{z^2}{c^2}=1
@@ -1555,10 +1560,10 @@ S=\frac12\iint\limits_{D_1}\frac{\sqrt{4ay+a^2}}{\sqrt{ay-x^2}}\,dx\,dy=\frac12\
 \end{gathered}
 \]</span> Эдгээр интегралыг өөрөө бодохыг санал болгоё.</p>
 </div>
-<p><span id="p15-3-17"><strong>15.3.17.</strong></span> <span class="math inline">\(\mathbf F=x^2\mathbf i+y^2\mathbf j+z^2\mathbf k\)</span> векторын <span class="math inline">\(\dfrac HR\sqrt{x^2+y^2}\le z\le H\)</span> биеийн гадаргуугаар гадаад нормалийн чиглэлд өнгөрөх урсгалыг ол.</p>
-<p><span id="p15-3-18"><strong>15.3.18.</strong></span> <span class="math inline">\(\mathbf F=2x\mathbf i-y\mathbf j\)</span> векторын <span class="math inline">\(x^2+y^2=R^2\)</span>, <span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(0\le z\le H\)</span> цилиндрийн гадаргуугийн хэсгээр гадаад нормалийн чиглэлд өнгөрөх урсгалыг ол.</p>
-<p><span id="p15-3-19"><strong>15.3.19.</strong></span> <span class="math inline">\(\mathbf F=x^2\mathbf i-y^2\mathbf j+z^2\mathbf k\)</span> векторын <span class="math inline">\(x^2+y^2+z^2=R^2\)</span>, <span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(z\ge0\)</span> бөмбөрцгийн хэсгээр гадаад нормалийн чиглэлд өнгөрөх урсгалыг ол.</p>
-<p><span id="p15-3-20"><strong>15.3.20.</strong></span> <span class="math inline">\(\mathbf F=x\mathbf i+y\mathbf j-2z\mathbf k\)</span> векторын <span class="math inline">\(|x|\le a\)</span>, <span class="math inline">\(|y|\le a\)</span>, <span class="math inline">\(|z|\le a\)</span> кубын гадаргуугаар гадаад нормалийн чиглэлд өнгөрөх урсгалыг ол.</p>
+<p><span id="p15-3-17"><strong>15.3.17.</strong></span> <span class="math inline">\(\mathbf F=x^2\mathbf i+y^2\mathbf j+z^2\mathbf k\)</span> векторын <span class="math inline">\(\dfrac HR\sqrt{x^2+y^2}\le z\le H\)</span> биеийн гадаргуугаар гадаад нормалийн чиглэлд өнгөрөх урсгалыг ол. <a href="./ans-15.html#h15-3-17" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-18"><strong>15.3.18.</strong></span> <span class="math inline">\(\mathbf F=2x\mathbf i-y\mathbf j\)</span> векторын <span class="math inline">\(x^2+y^2=R^2\)</span>, <span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(0\le z\le H\)</span> цилиндрийн гадаргуугийн хэсгээр гадаад нормалийн чиглэлд өнгөрөх урсгалыг ол. <a href="./ans-15.html#h15-3-18" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-19"><strong>15.3.19.</strong></span> <span class="math inline">\(\mathbf F=x^2\mathbf i-y^2\mathbf j+z^2\mathbf k\)</span> векторын <span class="math inline">\(x^2+y^2+z^2=R^2\)</span>, <span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(z\ge0\)</span> бөмбөрцгийн хэсгээр гадаад нормалийн чиглэлд өнгөрөх урсгалыг ол. <a href="./ans-15.html#h15-3-19" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-20"><strong>15.3.20.</strong></span> <span class="math inline">\(\mathbf F=x\mathbf i+y\mathbf j-2z\mathbf k\)</span> векторын <span class="math inline">\(|x|\le a\)</span>, <span class="math inline">\(|y|\le a\)</span>, <span class="math inline">\(|z|\le a\)</span> кубын гадаргуугаар гадаад нормалийн чиглэлд өнгөрөх урсгалыг ол. <a href="./ans-15.html#h15-3-20" class="ans-btn">Хариу</a></p>
 <div id="p15-3-21" class="book-example">
 <p><strong>15.3.21.</strong> <span class="math inline">\(R\)</span> радиустай <span class="math inline">\(x^2+y^2+z^2=R^2\)</span>, <span class="math inline">\(z\ge0\)</span> хагас бөмбөрцгийн гадаргуун нягт <span class="math inline">\(\sqrt{x^2+y^2}\)</span>-тэй тэнцүү бол массыг нь ол.</p>
 <p><strong>Бодолт.</strong> <span class="math display">\[
@@ -1571,41 +1576,41 @@ m=\iint\limits_{x^2+y^2\le R^2}R\,\frac{\sqrt{x^2+y^2}}{\sqrt{R^2-x^2-y^2}}\,dx\
 m=R\iint\limits_{r\le R}\frac{r^2\,dr\,d\varphi}{\sqrt{R^2-r^2}}=R\int\limits_{0}^{2\pi}d\varphi\int\limits_{0}^{R}\frac{r^2}{\sqrt{R^2-r^2}}\,dr=\frac{\pi^2R^3}2.
 \]</span></p>
 </div>
-<p><span id="p15-3-22"><strong>15.3.22.</strong></span> <span class="math inline">\(0\le x\le1\)</span>, <span class="math inline">\(0\le y\le1\)</span>, <span class="math inline">\(0\le z\le1\)</span> кубын гадаргуугийн <span class="math inline">\(M(x,y,z)\)</span> цэг бүр дэх гадаргуун нягт <span class="math inline">\(\rho(x,y,z)=x+y+z\)</span> бол гадаргуугийн массыг ол.</p>
-<p><span id="p15-3-23"><strong>15.3.23.</strong></span> <span class="math inline">\(0\le x\le1\)</span>, <span class="math inline">\(0\le y\le1\)</span>, <span class="math inline">\(0\le z\le1\)</span> кубын гадаргуугийн <span class="math inline">\((x,y,z)\)</span> цэг бүр дэх гадаргуун нягт <span class="math inline">\(\rho(x,y,z)=xyz\)</span> бол гадаргуугийн массыг ол.</p>
-<p><span id="p15-3-24"><strong>15.3.24.</strong></span> Нэгэн төрлийн <span class="math inline">\(az=x^2+y^2\)</span> (<span class="math inline">\(0\le z\le a\)</span>) параболлог бүрхүүлийн хүндийн төвийн координатыг тодорхойл.</p>
-<p><span id="p15-3-25"><strong>15.3.25.</strong></span> <span class="math inline">\(z=\sqrt{x^2+y^2}\)</span> (<span class="math inline">\(0\le z\le h\)</span>) конусын хажуу гадаргуугийн хэсгийн <span class="math inline">\(Oz\)</span> тэнхлэгтэй харьцангуй инерцийн моментыг ол.</p>
-<p><span id="p15-3-26"><strong>15.3.26.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}d\sigma\)</span> интегралыг бод, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(2z=x^2+y^2\)</span> параболоидын <span class="math inline">\((x^2+y^2)^2=x^2-y^2\)</span> цилиндрээр таслагдсан хэсэг.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a></p>
+<p><span id="p15-3-22"><strong>15.3.22.</strong></span> <span class="math inline">\(0\le x\le1\)</span>, <span class="math inline">\(0\le y\le1\)</span>, <span class="math inline">\(0\le z\le1\)</span> кубын гадаргуугийн <span class="math inline">\(M(x,y,z)\)</span> цэг бүр дэх гадаргуун нягт <span class="math inline">\(\rho(x,y,z)=x+y+z\)</span> бол гадаргуугийн массыг ол. <a href="./ans-15.html#h15-3-22" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-23"><strong>15.3.23.</strong></span> <span class="math inline">\(0\le x\le1\)</span>, <span class="math inline">\(0\le y\le1\)</span>, <span class="math inline">\(0\le z\le1\)</span> кубын гадаргуугийн <span class="math inline">\((x,y,z)\)</span> цэг бүр дэх гадаргуун нягт <span class="math inline">\(\rho(x,y,z)=xyz\)</span> бол гадаргуугийн массыг ол. <a href="./ans-15.html#h15-3-23" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-24"><strong>15.3.24.</strong></span> Нэгэн төрлийн <span class="math inline">\(az=x^2+y^2\)</span> (<span class="math inline">\(0\le z\le a\)</span>) параболлог бүрхүүлийн хүндийн төвийн координатыг тодорхойл. <a href="./ans-15.html#h15-3-24" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-25"><strong>15.3.25.</strong></span> <span class="math inline">\(z=\sqrt{x^2+y^2}\)</span> (<span class="math inline">\(0\le z\le h\)</span>) конусын хажуу гадаргуугийн хэсгийн <span class="math inline">\(Oz\)</span> тэнхлэгтэй харьцангуй инерцийн моментыг ол. <a href="./ans-15.html#h15-3-25" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-26"><strong>15.3.26.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}d\sigma\)</span> интегралыг бод, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(2z=x^2+y^2\)</span> параболоидын <span class="math inline">\((x^2+y^2)^2=x^2-y^2\)</span> цилиндрээр таслагдсан хэсэг.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> <a href="./ans-15.html#h15-3-26" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-15.html#ans-15-3">Хариу →</a></p>
 </div>
-<p><span id="p15-3-27"><strong>15.3.27.</strong></span> Нэгэн төрлийн <span class="math inline">\(x+y+z=a\)</span>, <span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(z\ge0\)</span> гурвалжин ялтасны координатын хавтгайнуудтай харьцангуй статик моментыг ол.</p>
-<p><span id="p15-3-28"><strong>15.3.28.</strong></span> <span class="math inline">\(x^2+y^2+z^2=R^2\)</span> (<span class="math inline">\(x\ge0\)</span>) бөмбөрцөг бүрхүүлийн <span class="math inline">\(Ox\)</span> тэнхлэгтэй харьцангуй инерцийн моментыг бод.</p>
-<p><span id="p15-3-29"><strong>15.3.29.</strong></span> Нэгэн төрлийн <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{a^2}-\dfrac{z^2}{b^2}=0\)</span> (<span class="math inline">\(0\le z\le b\)</span>) конусан бүрхүүлийн <span class="math inline">\(\dfrac x1=\dfrac y0=\dfrac{z-b}0\)</span> шулуунтай харьцангуй инерцийн моментыг бод.</p>
-<p><span id="p15-3-30"><strong>15.3.30.</strong></span> Нэгэн төрлийн <span class="math inline">\(z=\sqrt{a^2-x^2-y^2}\)</span> (<span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(x+y\le a\)</span>) гадаргуугийн хүндийн төвийн координатыг ол.</p>
-<p><span id="p15-3-31"><strong>15.3.31.</strong></span> <span class="math inline">\(|x|\le a\)</span>, <span class="math inline">\(|y|\le a\)</span>, <span class="math inline">\(|z|\le a\)</span> кубын гадаргуугийн <span class="math inline">\(J_0\)</span> туйлын инерцийн моментыг ол.</p>
-<p><span id="p15-3-32"><strong>15.3.32.</strong></span> <span class="math inline">\(x+y+z=1\)</span> (<span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(z\ge0\)</span>) гурвалжин ялтасны координатын хавтгайнуудтай харьцангуй инерцийн моментыг ол.</p>
-<p><span id="p15-3-33"><strong>15.3.33.</strong></span> <span class="math inline">\(x^2+y^2=R^2\)</span>, <span class="math inline">\(0\le z\le H\)</span> цилиндрийн бүтэн гадаргуугийн туйлын инерцийн моментыг ол.</p>
-<p><span id="p15-3-34"><strong>15.3.34.</strong></span> <span class="math inline">\(2az=x^2+y^2\)</span> параболоидын <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=\dfrac a2\)</span>, <span class="math inline">\(y=x\operatorname{tg}\alpha\)</span> хавтгайнуудаар хязгаарлагдсан хэсгийн талбайг бод, <span class="math inline">\(\alpha\)</span> — тогтмол, <span class="math inline">\(0&lt;\alpha&lt;\dfrac\pi2\)</span>.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a></p>
-<p><span id="p15-3-35"><strong>15.3.35.</strong></span> <span class="math inline">\(x^2+y^2+z^2=a^2\)</span> бөмбөрцгийн гадаргуугийн <span class="math inline">\(x^2+y^2=ay\)</span> цилиндрээр таслагдсан хэсгийн талбайг бод.</p>
-<p><span id="p15-3-36"><strong>15.3.36.</strong></span> <span class="math inline">\(x^2+y^2+z^2=a^2\)</span> бөмбөрцгийн гадаргуугийн <span class="math inline">\(x^2+y^2=b^2\)</span>, <span class="math inline">\(b&lt;a\)</span> цилиндрээр таслагдсан хэсгийн талбайг бод.</p>
+<p><span id="p15-3-27"><strong>15.3.27.</strong></span> Нэгэн төрлийн <span class="math inline">\(x+y+z=a\)</span>, <span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(z\ge0\)</span> гурвалжин ялтасны координатын хавтгайнуудтай харьцангуй статик моментыг ол. <a href="./ans-15.html#h15-3-27" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-28"><strong>15.3.28.</strong></span> <span class="math inline">\(x^2+y^2+z^2=R^2\)</span> (<span class="math inline">\(x\ge0\)</span>) бөмбөрцөг бүрхүүлийн <span class="math inline">\(Ox\)</span> тэнхлэгтэй харьцангуй инерцийн моментыг бод. <a href="./ans-15.html#h15-3-28" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-29"><strong>15.3.29.</strong></span> Нэгэн төрлийн <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{a^2}-\dfrac{z^2}{b^2}=0\)</span> (<span class="math inline">\(0\le z\le b\)</span>) конусан бүрхүүлийн <span class="math inline">\(\dfrac x1=\dfrac y0=\dfrac{z-b}0\)</span> шулуунтай харьцангуй инерцийн моментыг бод. <a href="./ans-15.html#h15-3-29" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-30"><strong>15.3.30.</strong></span> Нэгэн төрлийн <span class="math inline">\(z=\sqrt{a^2-x^2-y^2}\)</span> (<span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(x+y\le a\)</span>) гадаргуугийн хүндийн төвийн координатыг ол. <a href="./ans-15.html#h15-3-30" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-31"><strong>15.3.31.</strong></span> <span class="math inline">\(|x|\le a\)</span>, <span class="math inline">\(|y|\le a\)</span>, <span class="math inline">\(|z|\le a\)</span> кубын гадаргуугийн <span class="math inline">\(J_0\)</span> туйлын инерцийн моментыг ол. <a href="./ans-15.html#h15-3-31" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-32"><strong>15.3.32.</strong></span> <span class="math inline">\(x+y+z=1\)</span> (<span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(z\ge0\)</span>) гурвалжин ялтасны координатын хавтгайнуудтай харьцангуй инерцийн моментыг ол. <a href="./ans-15.html#h15-3-32" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-33"><strong>15.3.33.</strong></span> <span class="math inline">\(x^2+y^2=R^2\)</span>, <span class="math inline">\(0\le z\le H\)</span> цилиндрийн бүтэн гадаргуугийн туйлын инерцийн моментыг ол. <a href="./ans-15.html#h15-3-33" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-34"><strong>15.3.34.</strong></span> <span class="math inline">\(2az=x^2+y^2\)</span> параболоидын <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=\dfrac a2\)</span>, <span class="math inline">\(y=x\operatorname{tg}\alpha\)</span> хавтгайнуудаар хязгаарлагдсан хэсгийн талбайг бод, <span class="math inline">\(\alpha\)</span> — тогтмол, <span class="math inline">\(0&lt;\alpha&lt;\dfrac\pi2\)</span>.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> <a href="./ans-15.html#h15-3-34" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-35"><strong>15.3.35.</strong></span> <span class="math inline">\(x^2+y^2+z^2=a^2\)</span> бөмбөрцгийн гадаргуугийн <span class="math inline">\(x^2+y^2=ay\)</span> цилиндрээр таслагдсан хэсгийн талбайг бод. <a href="./ans-15.html#h15-3-35" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-36"><strong>15.3.36.</strong></span> <span class="math inline">\(x^2+y^2+z^2=a^2\)</span> бөмбөрцгийн гадаргуугийн <span class="math inline">\(x^2+y^2=b^2\)</span>, <span class="math inline">\(b&lt;a\)</span> цилиндрээр таслагдсан хэсгийн талбайг бод. <a href="./ans-15.html#h15-3-36" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-15.html#ans-15-3">Хариу →</a></p>
 </div>
-<p><span id="p15-3-37"><strong>15.3.37.</strong></span> <span class="math inline">\(z=\dfrac{xy}a\)</span> гадаргуугийн <span class="math inline">\(x^2+y^2=a^2\)</span> цилиндрийн дотор орших хэсгийн талбайг ол.</p>
-<p><span id="p15-3-38"><strong>15.3.38.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}z\,d\sigma\)</span>-г ол, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(2az=x^2+y^2\)</span> (<span class="math inline">\(a&gt;0\)</span>) гадаргуугийн <span class="math inline">\(z=\sqrt{x^2+y^2}\)</span> конусаар таслагдсан хэсэг.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a></p>
-<p><span id="p15-3-39"><strong>15.3.39.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}(x+y+z)\,d\sigma\)</span>-г ол, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x^2+y^2+z^2=a^2\)</span> бөмбөрцгийн дээд хагас.</p>
-<p><span id="p15-3-40"><strong>15.3.40.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}(x^2+y^2)\,d\sigma\)</span>-г ол, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(\sqrt{x^2+y^2}\le z\le1\)</span> тэнцэтгэл бишээр өгсөн биеийн хил.</p>
-<p><span id="p15-3-41"><strong>15.3.41.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}z\,d\sigma\)</span> интегралыг бод, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x=u\cos v\)</span>, <span class="math inline">\(y=u\sin v\)</span>, <span class="math inline">\(z=v\)</span> (<span class="math inline">\(0\le u\le a\)</span>, <span class="math inline">\(0\le v\le2\pi\)</span>) геликоидын гадаргуугийн хэсэг.</p>
-<p><span id="p15-3-42"><strong>15.3.42.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}z^2\,d\sigma\)</span> интегралыг бод, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x=r\cos\varphi\sin\alpha\)</span>, <span class="math inline">\(y=r\sin\varphi\sin\alpha\)</span>, <span class="math inline">\(z=r\cos\alpha\)</span> (<span class="math inline">\(0\le r\le a\)</span>, <span class="math inline">\(0\le\varphi\le2\pi\)</span>, <span class="math inline">\(\alpha\)</span> — тогтмол, <span class="math inline">\(0&lt;\alpha&lt;\dfrac\pi2\)</span>) конусын гадаргуугийн хэсэг.</p>
-<p><span id="p15-3-43"><strong>15.3.43.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}(xy+yz+xz)\,d\sigma\)</span> интегралыг бод, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(z=\sqrt{x^2+y^2}\)</span> конусан гадаргуугийн <span class="math inline">\(x^2+y^2=2ax\)</span> гадаргуугаар таслагдсан хэсэг.</p>
-<p><span id="p15-3-44"><strong>15.3.44.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{S}x^2\,dy\,dz+y^2\,dz\,dx+z^2\,dx\,dy\)</span> интегралыг бод, энд <span class="math inline">\(S\)</span> нь <span class="math inline">\((x-a)^2+(y-b)^2+(z-c)^2=R^2\)</span> бөмбөрцгийн гадна тал.</p>
+<p><span id="p15-3-37"><strong>15.3.37.</strong></span> <span class="math inline">\(z=\dfrac{xy}a\)</span> гадаргуугийн <span class="math inline">\(x^2+y^2=a^2\)</span> цилиндрийн дотор орших хэсгийн талбайг ол. <a href="./ans-15.html#h15-3-37" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-38"><strong>15.3.38.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}z\,d\sigma\)</span>-г ол, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(2az=x^2+y^2\)</span> (<span class="math inline">\(a&gt;0\)</span>) гадаргуугийн <span class="math inline">\(z=\sqrt{x^2+y^2}\)</span> конусаар таслагдсан хэсэг.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a> <a href="./ans-15.html#h15-3-38" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-39"><strong>15.3.39.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}(x+y+z)\,d\sigma\)</span>-г ол, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x^2+y^2+z^2=a^2\)</span> бөмбөрцгийн дээд хагас. <a href="./ans-15.html#h15-3-39" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-40"><strong>15.3.40.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}(x^2+y^2)\,d\sigma\)</span>-г ол, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(\sqrt{x^2+y^2}\le z\le1\)</span> тэнцэтгэл бишээр өгсөн биеийн хил. <a href="./ans-15.html#h15-3-40" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-41"><strong>15.3.41.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}z\,d\sigma\)</span> интегралыг бод, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x=u\cos v\)</span>, <span class="math inline">\(y=u\sin v\)</span>, <span class="math inline">\(z=v\)</span> (<span class="math inline">\(0\le u\le a\)</span>, <span class="math inline">\(0\le v\le2\pi\)</span>) геликоидын гадаргуугийн хэсэг. <a href="./ans-15.html#h15-3-41" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-42"><strong>15.3.42.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}z^2\,d\sigma\)</span> интегралыг бод, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(x=r\cos\varphi\sin\alpha\)</span>, <span class="math inline">\(y=r\sin\varphi\sin\alpha\)</span>, <span class="math inline">\(z=r\cos\alpha\)</span> (<span class="math inline">\(0\le r\le a\)</span>, <span class="math inline">\(0\le\varphi\le2\pi\)</span>, <span class="math inline">\(\alpha\)</span> — тогтмол, <span class="math inline">\(0&lt;\alpha&lt;\dfrac\pi2\)</span>) конусын гадаргуугийн хэсэг. <a href="./ans-15.html#h15-3-42" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-43"><strong>15.3.43.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{\sigma}(xy+yz+xz)\,d\sigma\)</span> интегралыг бод, энд <span class="math inline">\(\sigma\)</span> нь <span class="math inline">\(z=\sqrt{x^2+y^2}\)</span> конусан гадаргуугийн <span class="math inline">\(x^2+y^2=2ax\)</span> гадаргуугаар таслагдсан хэсэг. <a href="./ans-15.html#h15-3-43" class="ans-btn">Хариу</a></p>
+<p><span id="p15-3-44"><strong>15.3.44.</strong></span> <span class="math inline">\(\displaystyle \iint\limits_{S}x^2\,dy\,dz+y^2\,dz\,dx+z^2\,dx\,dy\)</span> интегралыг бод, энд <span class="math inline">\(S\)</span> нь <span class="math inline">\((x-a)^2+(y-b)^2+(z-c)^2=R^2\)</span> бөмбөрцгийн гадна тал. <a href="./ans-15.html#h15-3-44" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1642,7 +1647,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1658,13 +1663,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1677,9 +1682,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1691,12 +1710,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1706,7 +1726,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1716,8 +1736,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1725,6 +1750,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

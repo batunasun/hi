@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1394,12 +1399,12 @@ P_n(n_1,n_2,\ldots,n_k)=\frac{n!}{n_1!\cdot n_2!\ldots n_k!} \tag{1.6}
 <p><strong>17.1.2.</strong> <span class="math inline">\(2\)</span>, <span class="math inline">\(4\)</span>, <span class="math inline">\(6\)</span>, <span class="math inline">\(8\)</span>, <span class="math inline">\(9\)</span> цифрээс гурваас цөөнгүй, хос хосоороо ялгаатай цифр агуулсан хэдэн тоо зохиож болох вэ?</p>
 <p><strong>Бодолт.</strong> Үржүүлэх дүрмээр гурван оронтой тоог <span class="math inline">\(5\cdot4\cdot3=60\)</span> аргаар, дөрвөн оронтойг <span class="math inline">\(5\cdot4\cdot3\cdot2=120\)</span> аргаар зохиож болно, таван оронтой тоо мөн төдий (<span class="math inline">\(5\cdot4\cdot3\cdot2\cdot1\)</span>) байна. Нэмэх дүрмээр гурваас цөөнгүй, хос хосоороо ялгаатай цифрээс тогтсон нийт <span class="math inline">\(60+120+120=300\)</span> тоо зохиож болно.</p>
 </div>
-<p><span id="p17-1-3"><strong>17.1.3.</strong></span> <span class="math inline">\(16\)</span> оролцогчийн дунд шагналт гурван байр хэдэн аргаар хуваарилагдаж болох вэ?</p>
-<p><span id="p17-1-4"><strong>17.1.4.</strong></span> Оюутны бүлэгт <span class="math inline">\(12\)</span> охин, <span class="math inline">\(16\)</span> хөвгүүн бий. Шагнал гардуулахаар ижил хүйсийн хоёр оюутныг хэдэн аргаар сонгож болох вэ?</p>
-<p><span id="p17-1-5"><strong>17.1.5.</strong></span> Гурван шоог зэрэг хаявал буух онооны хэдэн янзын боломжит хослол байх вэ?</p>
-<p><span id="p17-1-6"><strong>17.1.6.</strong></span> Цэцгийн мухлагт <span class="math inline">\(7\)</span> төрлийн цэцэг бий. <span class="math inline">\(3\)</span> цэцэгтэй баглааг хэдэн янзаар зохиож болох вэ?</p>
-<p><span id="p17-1-7"><strong>17.1.7.</strong></span> <span class="math inline">\(A\)</span> цэгээс <span class="math inline">\(B\)</span> цэгт онгоц, галт тэрэг, автобусаар, <span class="math inline">\(B\)</span>-ээс <span class="math inline">\(C\)</span> цэгт явган, трактор, морь, завиар хүрч болно. <span class="math inline">\(A\)</span> цэгээс <span class="math inline">\(B\)</span>-ээр дамжин <span class="math inline">\(C\)</span> цэгт хүрэх замыг хэдэн аргаар сонгож болох вэ?</p>
-<p><span id="p17-1-8"><strong>17.1.8.</strong></span> <span class="math inline">\(12\)</span> башир, <span class="math inline">\(15\)</span> сарнай, <span class="math inline">\(7\)</span> удвал бүхий сагснаас нэг цэцгийг хэдэн аргаар сонгож болох вэ?</p>
+<p><span id="p17-1-3"><strong>17.1.3.</strong></span> <span class="math inline">\(16\)</span> оролцогчийн дунд шагналт гурван байр хэдэн аргаар хуваарилагдаж болох вэ? <a href="./ans-17.html#h17-1-3" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-4"><strong>17.1.4.</strong></span> Оюутны бүлэгт <span class="math inline">\(12\)</span> охин, <span class="math inline">\(16\)</span> хөвгүүн бий. Шагнал гардуулахаар ижил хүйсийн хоёр оюутныг хэдэн аргаар сонгож болох вэ? <a href="./ans-17.html#h17-1-4" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-5"><strong>17.1.5.</strong></span> Гурван шоог зэрэг хаявал буух онооны хэдэн янзын боломжит хослол байх вэ? <a href="./ans-17.html#h17-1-5" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-6"><strong>17.1.6.</strong></span> Цэцгийн мухлагт <span class="math inline">\(7\)</span> төрлийн цэцэг бий. <span class="math inline">\(3\)</span> цэцэгтэй баглааг хэдэн янзаар зохиож болох вэ? <a href="./ans-17.html#h17-1-6" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-7"><strong>17.1.7.</strong></span> <span class="math inline">\(A\)</span> цэгээс <span class="math inline">\(B\)</span> цэгт онгоц, галт тэрэг, автобусаар, <span class="math inline">\(B\)</span>-ээс <span class="math inline">\(C\)</span> цэгт явган, трактор, морь, завиар хүрч болно. <span class="math inline">\(A\)</span> цэгээс <span class="math inline">\(B\)</span>-ээр дамжин <span class="math inline">\(C\)</span> цэгт хүрэх замыг хэдэн аргаар сонгож болох вэ? <a href="./ans-17.html#h17-1-7" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-8"><strong>17.1.8.</strong></span> <span class="math inline">\(12\)</span> башир, <span class="math inline">\(15\)</span> сарнай, <span class="math inline">\(7\)</span> удвал бүхий сагснаас нэг цэцгийг хэдэн аргаар сонгож болох вэ? <a href="./ans-17.html#h17-1-8" class="ans-btn">Хариу</a></p>
 <div id="p17-1-9" class="book-example">
 <p><strong>17.1.9.</strong> <span class="math inline">\(A=\{3,4,5\}\)</span> олонлогийн элементүүдээс хоёр элементээр авсан ялгаатай гүйлгэмэлүүдийг зохиож, тоог нь ол.</p>
 <p><strong>Бодолт.</strong> Гурван элементээс хоёр элементээр авсан дараах гүйлгэмэлүүдийг үүсгэж болно: <span class="math inline">\((3,4)\)</span>; <span class="math inline">\((4,3)\)</span>; <span class="math inline">\((3,5)\)</span>; <span class="math inline">\((5,3)\)</span>; <span class="math inline">\((4,5)\)</span>; <span class="math inline">\((5,4)\)</span>. Иймд тэдгээр нийт <span class="math inline">\(6\)</span> байна. Гүйлгэмэлийн тоог <a href="#e17-1-1">(1.1)</a> томьёогоор ч бодож болно: <span class="math inline">\(A_3^2=3\cdot2=6\)</span> эсвэл <span class="math inline">\(A_3^2=\dfrac{3!}{(3-2)!}=\dfrac61=6\)</span>.</p>
@@ -1411,9 +1416,9 @@ A_{10}^3=\frac{10!}{(10-3)!}=\frac{7!\cdot8\cdot9\cdot10}{7!}=720
 \]</span> аргаар сонгож болно, учир нь «шагналт гурвалууд» оролцогчдын бүрэлдэхүүнээр эсвэл дарааллаараа бие биеэсээ ялгагдана.</p>
 <p>Энэ үр дүнг үржүүлэх дүрмээр ч гаргаж болно: гол шагналд (I байр) <span class="math inline">\(10\)</span>, хоёр дахьд <span class="math inline">\(9\)</span>, гурав дахьд <span class="math inline">\(8\)</span> горилогч байх тул шагнал хуваарилах ялгаатай аргын тоо <span class="math inline">\(10\cdot9\cdot8=720\)</span>.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
 </div>
-<p><span id="p17-1-11"><strong>17.1.11.</strong></span> Бүх цифр нь ялгаатай таван оронтой хэдэн тоо байдаг вэ?</p>
-<p><span id="p17-1-12"><strong>17.1.12.</strong></span> <span class="math inline">\(5\)</span> өөр өнгийн даавуу байвал гурван өнгийн судалтай (гурван хөндлөн судалтай) далбааг хэдэн аргаар хийж болох вэ?</p>
-<p><span id="p17-1-13"><strong>17.1.13.</strong></span> <span class="math inline">\(15\)</span> хүнтэй бүлгээс <span class="math inline">\(800\times400\times200\times100\)</span> буухиа гүйлтийн <span class="math inline">\(4\)</span> оролцогчийг сонгоно. Тамирчдыг эдгээр үе шатанд хэдэн аргаар хуваарилж болох вэ?</p>
+<p><span id="p17-1-11"><strong>17.1.11.</strong></span> Бүх цифр нь ялгаатай таван оронтой хэдэн тоо байдаг вэ? <a href="./ans-17.html#h17-1-11" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-12"><strong>17.1.12.</strong></span> <span class="math inline">\(5\)</span> өөр өнгийн даавуу байвал гурван өнгийн судалтай (гурван хөндлөн судалтай) далбааг хэдэн аргаар хийж болох вэ? <a href="./ans-17.html#h17-1-12" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-13"><strong>17.1.13.</strong></span> <span class="math inline">\(15\)</span> хүнтэй бүлгээс <span class="math inline">\(800\times400\times200\times100\)</span> буухиа гүйлтийн <span class="math inline">\(4\)</span> оролцогчийг сонгоно. Тамирчдыг эдгээр үе шатанд хэдэн аргаар хуваарилж болох вэ? <a href="./ans-17.html#h17-1-13" class="ans-btn">Хариу</a></p>
 <div id="p17-1-14" class="book-example">
 <p><strong>17.1.14.</strong> <span class="math inline">\(A=\{5;8;9\}\)</span> олонлогийн элементүүдийн ялгаатай сэлгэмэлүүдийг зохио.</p>
 <p><strong>Бодолт.</strong> <a href="#e17-1-2">(1.2)</a> томьёогоор <span class="math inline">\(3\)</span> элементийн сэлгэмэлийн тоо <span class="math inline">\(P_3=3!=1\cdot2\cdot3=6\)</span>. Тэдгээрийг зохиовол: <span class="math inline">\((5,8,9)\)</span>; <span class="math inline">\((5,9,8)\)</span>; <span class="math inline">\((8,9,5)\)</span>; <span class="math inline">\((8,5,9)\)</span>; <span class="math inline">\((9,5,8)\)</span>; <span class="math inline">\((9,8,5)\)</span>.</p>
@@ -1424,10 +1429,10 @@ A_{10}^3=\frac{10!}{(10-3)!}=\frac{7!\cdot8\cdot9\cdot10}{7!}=720
 <p>б) I, V, IX ботийг бодлоор боогоод эсвэл нэг уутанд хийвэл <span class="math inline">\(8\)</span> «ном», өөрөөр хэлбэл <span class="math inline">\(7\)</span> ном ба <span class="math inline">\(1\)</span> боодол (уут) болно. Тэдгээрийг тавиурт <span class="math inline">\(P_8=8!\)</span> аргаар өрж болно. Энэ өрөлт бүрд боодол доторх номуудыг байрлуулах <span class="math inline">\(P_3=3!\)</span> арга харгалзана (I, V, IX боть урьдын адил зэрэгцэн, гэхдээ өөр дарааллаар байна). Үржүүлэх дүрмээр тодорхой <span class="math inline">\(3\)</span> ном (I, V, IX боть) зэрэгцэн байхаар <span class="math inline">\(10\)</span> номыг тавиурт өрөх боломжит аргын тоо <span class="math inline">\(P_8\cdot P_3=8!\cdot3!=40\,320\cdot6=241\,920\)</span>.</p>
 <p>в) а) ба б)-г тооцвол олох аргын тоо <span class="math inline">\(P_{10}-P_8\cdot P_3=3\,628\,800-241\,920=3\,386\,880\)</span>.</p>
 </div>
-<p><span id="p17-1-16"><strong>17.1.16.</strong></span> Өрөөнд <span class="math inline">\(7\)</span> сандал бий. Тэдгээрт <span class="math inline">\(7\)</span> зочныг хэдэн аргаар суулгаж болох вэ? <span class="math inline">\(3\)</span> зочныг бол?</p>
-<p><span id="p17-1-17"><strong>17.1.17.</strong></span> Оюутнууд <span class="math inline">\(5\)</span> шалгалт өгөх бөгөөд <span class="math inline">\(2\)</span> нь математикийн шалгалт. Математикийн шалгалтууд дараалан орохоор шалгалтуудыг хэдэн аргаар хуваарилж болох вэ? Дараалахгүй байхаар бол?</p>
-<p><span id="p17-1-18"><strong>17.1.18.</strong></span> Дараах үгийн үсгүүдийн байрыг сольж хэдэн ялгаатай «үг» гаргаж болох вэ? а) СОЛНЦЕ; б) ТЕАТР; в) ЛИЛИ; г) SOS.</p>
-<p><span id="p17-1-19"><strong>17.1.19.</strong></span> <span class="math inline">\(A=\{8,9,10,11,\ldots,15\}\)</span> олонлогийг тэгш тоо бүр тэгш дугаартай байхаар хэдэн аргаар эрэмбэлж болох вэ?</p>
+<p><span id="p17-1-16"><strong>17.1.16.</strong></span> Өрөөнд <span class="math inline">\(7\)</span> сандал бий. Тэдгээрт <span class="math inline">\(7\)</span> зочныг хэдэн аргаар суулгаж болох вэ? <span class="math inline">\(3\)</span> зочныг бол? <a href="./ans-17.html#h17-1-16" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-17"><strong>17.1.17.</strong></span> Оюутнууд <span class="math inline">\(5\)</span> шалгалт өгөх бөгөөд <span class="math inline">\(2\)</span> нь математикийн шалгалт. Математикийн шалгалтууд дараалан орохоор шалгалтуудыг хэдэн аргаар хуваарилж болох вэ? Дараалахгүй байхаар бол? <a href="./ans-17.html#h17-1-17" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-18"><strong>17.1.18.</strong></span> Дараах үгийн үсгүүдийн байрыг сольж хэдэн ялгаатай «үг» гаргаж болох вэ? а) СОЛНЦЕ; б) ТЕАТР; в) ЛИЛИ; г) SOS. <a href="./ans-17.html#h17-1-18" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-19"><strong>17.1.19.</strong></span> <span class="math inline">\(A=\{8,9,10,11,\ldots,15\}\)</span> олонлогийг тэгш тоо бүр тэгш дугаартай байхаар хэдэн аргаар эрэмбэлж болох вэ? <a href="./ans-17.html#h17-1-19" class="ans-btn">Хариу</a></p>
 <div id="p17-1-20" class="book-example">
 <p><strong>17.1.20.</strong> <span class="math inline">\(A=\{3,4,5\}\)</span> олонлогийн элементүүдээс хоёроор авсан ялгаатай хэсэглэлүүдийг зохиож, тоог нь ол.</p>
 <p><strong>Бодолт.</strong> Гурван элементээс хоёр элементээр авсан дараах гурван хэсэглэлийг зохиож болно: <span class="math inline">\(\{3,4\}\)</span>; <span class="math inline">\(\{3,5\}\)</span>; <span class="math inline">\(\{4,5\}\)</span>. Тэдгээрийн тоог <a href="#e17-1-3">(1.3)</a> томьёогоор ч бодож болно: <span class="math inline">\(C_3^2=\dfrac{3\cdot2}{1\cdot2}=3\)</span> (эсвэл <span class="math inline">\(C_3^2=\dfrac{3!}{2!(3-2)!}=3\)</span>; эсвэл <span class="math inline">\(C_3^2=C_3^1=3\)</span>).</p>
@@ -1444,12 +1449,12 @@ A_{10}^3=\frac{10!}{(10-3)!}=\frac{7!\cdot8\cdot9\cdot10}{7!}=720
 C_9^4\cdot C_7^3=\frac{9!}{4!\cdot5!}\cdot\frac{7!}{3!\cdot4!}=\frac{5!\cdot6\cdot7\cdot8\cdot9}{5!\cdot1\cdot2\cdot3\cdot4}\cdot\frac{4!\cdot5\cdot6\cdot7}{4!\cdot1\cdot2\cdot3}=4410
 \]</span> аргаар зохиож болно.</p>
 </div>
-<p><span id="p17-1-23"><strong>17.1.23.</strong></span> <span class="math inline">\(8\)</span> зүйлийг (тоогоороо) тэнцүү хоёр бүлэгт хэдэн аргаар хувааж болох вэ?</p>
-<p><span id="p17-1-24"><strong>17.1.24.</strong></span> Хэсэг шатарчин хоорондоо <span class="math inline">\(28\)</span> өрөг тоглов. Хоёр бүр нь хоорондоо нэг удаа тоглосон. Тэмцээнд хэдэн шатарчин оролцсон бэ?</p>
-<p><span id="p17-1-25"><strong>17.1.25.</strong></span> <span class="math inline">\(12\)</span> хөвгүүн, <span class="math inline">\(7\)</span> охинтой аялагчдын бүлэг оройн хоол бэлтгэх <span class="math inline">\(5\)</span> хүнийг шодож сонгоно. Энэ «тавт»-д а) зөвхөн охид; б) <span class="math inline">\(3\)</span> хөвгүүн, <span class="math inline">\(2\)</span> охин; в) <span class="math inline">\(1\)</span> хөвгүүн, <span class="math inline">\(4\)</span> охин; г) <span class="math inline">\(5\)</span> хөвгүүн орох хэдэн арга байх вэ?</p>
-<p><span id="p17-1-26"><strong>17.1.26.</strong></span> <span class="math inline">\(9\)</span> зүйлийг <span class="math inline">\(2\)</span> бүлэгт хэдэн аргаар хувааж болох вэ (нэг бүлгийн сонголт нөгөөг нь нэгэн утгатай тодорхойлно)?</p>
-<p><span id="p17-1-27"><strong>17.1.27.</strong></span> Таван зохиогч <span class="math inline">\(14\)</span> бүлэгтэй математикийн бодлогын хураамж бичих ёстой. Хоёр зохиогч <span class="math inline">\(2\)</span> бүлэг, өөр хоёр нь <span class="math inline">\(3\)</span> бүлэг, нэг нь <span class="math inline">\(4\)</span> бүлэг бичнэ. Материалыг зохиогчдын хооронд хэдэн аргаар хуваарилж болох вэ?</p>
-<p><span id="p17-1-28"><strong>17.1.28.</strong></span> Хайрцагт <span class="math inline">\(15\)</span> эд анги байгаагаас <span class="math inline">\(6\)</span> нь гологдол. Санамсаргүйгээр <span class="math inline">\(5\)</span> эд ангиар багц бүрдүүлнэ. <span class="math inline">\(2\)</span> гологдол эд ангитай хэдэн багц байх вэ?</p>
+<p><span id="p17-1-23"><strong>17.1.23.</strong></span> <span class="math inline">\(8\)</span> зүйлийг (тоогоороо) тэнцүү хоёр бүлэгт хэдэн аргаар хувааж болох вэ? <a href="./ans-17.html#h17-1-23" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-24"><strong>17.1.24.</strong></span> Хэсэг шатарчин хоорондоо <span class="math inline">\(28\)</span> өрөг тоглов. Хоёр бүр нь хоорондоо нэг удаа тоглосон. Тэмцээнд хэдэн шатарчин оролцсон бэ? <a href="./ans-17.html#h17-1-24" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-25"><strong>17.1.25.</strong></span> <span class="math inline">\(12\)</span> хөвгүүн, <span class="math inline">\(7\)</span> охинтой аялагчдын бүлэг оройн хоол бэлтгэх <span class="math inline">\(5\)</span> хүнийг шодож сонгоно. Энэ «тавт»-д а) зөвхөн охид; б) <span class="math inline">\(3\)</span> хөвгүүн, <span class="math inline">\(2\)</span> охин; в) <span class="math inline">\(1\)</span> хөвгүүн, <span class="math inline">\(4\)</span> охин; г) <span class="math inline">\(5\)</span> хөвгүүн орох хэдэн арга байх вэ? <a href="./ans-17.html#h17-1-25" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-26"><strong>17.1.26.</strong></span> <span class="math inline">\(9\)</span> зүйлийг <span class="math inline">\(2\)</span> бүлэгт хэдэн аргаар хувааж болох вэ (нэг бүлгийн сонголт нөгөөг нь нэгэн утгатай тодорхойлно)? <a href="./ans-17.html#h17-1-26" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-27"><strong>17.1.27.</strong></span> Таван зохиогч <span class="math inline">\(14\)</span> бүлэгтэй математикийн бодлогын хураамж бичих ёстой. Хоёр зохиогч <span class="math inline">\(2\)</span> бүлэг, өөр хоёр нь <span class="math inline">\(3\)</span> бүлэг, нэг нь <span class="math inline">\(4\)</span> бүлэг бичнэ. Материалыг зохиогчдын хооронд хэдэн аргаар хуваарилж болох вэ? <a href="./ans-17.html#h17-1-27" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-28"><strong>17.1.28.</strong></span> Хайрцагт <span class="math inline">\(15\)</span> эд анги байгаагаас <span class="math inline">\(6\)</span> нь гологдол. Санамсаргүйгээр <span class="math inline">\(5\)</span> эд ангиар багц бүрдүүлнэ. <span class="math inline">\(2\)</span> гологдол эд ангитай хэдэн багц байх вэ? <a href="./ans-17.html#h17-1-28" class="ans-btn">Хариу</a></p>
 <div id="p17-1-29" class="book-example">
 <p><strong>17.1.29.</strong> <span class="math inline">\(2\)</span>, <span class="math inline">\(4\)</span>, <span class="math inline">\(5\)</span> элементээс (цифрээс) хоёр элементээр авсан бүх давталттай гүйлгэмэл ба давталттай хэсэглэлийг зохио.</p>
 <p><strong>Бодолт.</strong> Хоёр элементээр авсан давталттай гүйлгэмэлүүд: <span class="math inline">\((2,2)\)</span>; <span class="math inline">\((2,4)\)</span>; <span class="math inline">\((2,5)\)</span>; <span class="math inline">\((4,4)\)</span>; <span class="math inline">\((4,5)\)</span>; <span class="math inline">\((4,2)\)</span>; <span class="math inline">\((5,5)\)</span>; <span class="math inline">\((5,2)\)</span>; <span class="math inline">\((5,4)\)</span>. Тэдгээрийн тоог <a href="#e17-1-4">(1.4)</a> томьёогоор ч бодож болно: <span class="math display">\[
@@ -1478,60 +1483,60 @@ C_9^4\cdot C_7^3=\frac{9!}{4!\cdot5!}\cdot\frac{7!}{3!\cdot4!}=\frac{5!\cdot6\cd
 P_{11}(1,4,4,2)=\frac{11!}{1!\,4!\,4!\,2!}=\frac{5\cdot6\cdot7\cdot8\cdot9\cdot10\cdot11}{1\cdot24\cdot2}=34\,650.
 \]</span></p>
 </div>
-<p><span id="p17-1-33"><strong>17.1.33.</strong></span> <span class="math inline">\(9\)</span> ялгаатай зүйлийг хоёр өрөөнд хэдэн аргаар байрлуулж болох вэ?</p>
-<p><span id="p17-1-34"><strong>17.1.34.</strong></span> <span class="math inline">\(6\)</span> ялгаатай номыг <span class="math inline">\(3\)</span> сурагчид хэдэн аргаар хуваарилж болох вэ?</p>
-<p><span id="p17-1-35"><strong>17.1.35.</strong></span> Шуудангийн салбарт <span class="math inline">\(6\)</span> төрлийн ил захидал зардаг. Тэндээс <span class="math inline">\(4\)</span> ил захидлыг хэдэн аргаар худалдан авч болох вэ? <span class="math inline">\(4\)</span> ижил ил захидлыг? <span class="math inline">\(4\)</span> ялгаатай ил захидлыг?</p>
-<p><span id="p17-1-36"><strong>17.1.36.</strong></span> Дөрвөн төрлийн цэцэг хангалттай олон байгаа бол <span class="math inline">\(5\)</span> цэцэгтэй хэдэн ялгаатай баглаа хийж болох вэ?</p>
-<p><span id="p17-1-37"><strong>17.1.37.</strong></span> Эмчид нэг эмийн <span class="math inline">\(3\)</span> төрөл, нөгөө эмийн <span class="math inline">\(2\)</span> төрөл, гурав дахийн <span class="math inline">\(4\)</span> төрөл байв. Тэр есөн өдрийн турш өвчтөнд өдөр бүр нэг эм санал болгоно. Тэр өвчтөнд эмийг хэдэн аргаар өгч болох вэ?<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
-<p><span id="p17-1-38"><strong>17.1.38.</strong></span> ТРАКТАТ гэсэн үгийн үсгүүдийн хэдэн ялгаатай сэлгэмэл байдаг вэ? АААУУАУУУУ гэсэн «үгийнх» бол?</p>
+<p><span id="p17-1-33"><strong>17.1.33.</strong></span> <span class="math inline">\(9\)</span> ялгаатай зүйлийг хоёр өрөөнд хэдэн аргаар байрлуулж болох вэ? <a href="./ans-17.html#h17-1-33" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-34"><strong>17.1.34.</strong></span> <span class="math inline">\(6\)</span> ялгаатай номыг <span class="math inline">\(3\)</span> сурагчид хэдэн аргаар хуваарилж болох вэ? <a href="./ans-17.html#h17-1-34" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-35"><strong>17.1.35.</strong></span> Шуудангийн салбарт <span class="math inline">\(6\)</span> төрлийн ил захидал зардаг. Тэндээс <span class="math inline">\(4\)</span> ил захидлыг хэдэн аргаар худалдан авч болох вэ? <span class="math inline">\(4\)</span> ижил ил захидлыг? <span class="math inline">\(4\)</span> ялгаатай ил захидлыг? <a href="./ans-17.html#h17-1-35" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-36"><strong>17.1.36.</strong></span> Дөрвөн төрлийн цэцэг хангалттай олон байгаа бол <span class="math inline">\(5\)</span> цэцэгтэй хэдэн ялгаатай баглаа хийж болох вэ? <a href="./ans-17.html#h17-1-36" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-37"><strong>17.1.37.</strong></span> Эмчид нэг эмийн <span class="math inline">\(3\)</span> төрөл, нөгөө эмийн <span class="math inline">\(2\)</span> төрөл, гурав дахийн <span class="math inline">\(4\)</span> төрөл байв. Тэр есөн өдрийн турш өвчтөнд өдөр бүр нэг эм санал болгоно. Тэр өвчтөнд эмийг хэдэн аргаар өгч болох вэ?<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> <a href="./ans-17.html#h17-1-37" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-38"><strong>17.1.38.</strong></span> ТРАКТАТ гэсэн үгийн үсгүүдийн хэдэн ялгаатай сэлгэмэл байдаг вэ? АААУУАУУУУ гэсэн «үгийнх» бол? <a href="./ans-17.html#h17-1-38" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-17.html#ans-17-1">Хариу →</a></p>
 </div>
-<p><span id="p17-1-39"><strong>17.1.39.</strong></span> Зэрэгцээ орших дурын хоёр цифр нь ялгаатай байхаар хэдэн дөрвөн оронтой тоо зохиож болох вэ?</p>
-<p><span id="p17-1-40"><strong>17.1.40.</strong></span> Дараах үгийн үсгүүдээс гурван үсэгтэй хэдэн ялгаатай «үг» үүсгэж болох вэ? а) ЛЕТО; б) ШАЛУН.</p>
-<p><span id="p17-1-41"><strong>17.1.41.</strong></span> Тэгш байранд нь тэгш цифр байрласан хэдэн зургаан оронтой тоо байдаг вэ?</p>
-<p><span id="p17-1-42"><strong>17.1.42.</strong></span> <span class="math inline">\(20\)</span> оюутан хоорондоо гэрэл зургаа солилцов. Үүнд хэдэн зураг хэрэг болсон бэ?</p>
-<p><span id="p17-1-43"><strong>17.1.43.</strong></span> <span class="math inline">\(6\)</span> оюутан бүрийг гурван үйлдвэрийн аль нэгэнд дадлага хийлгэхээр явуулж болно. Үүнийг хэдэн ялгаатай аргаар хийж болох вэ?</p>
-<p><span id="p17-1-44"><strong>17.1.44.</strong></span> <span class="math inline">\(0\)</span>, <span class="math inline">\(1\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(3\)</span>, <span class="math inline">\(4\)</span> цифрээс хэдэн гурван оронтой тоо зохиож болох вэ, хэрэв а) цифр давтагдахгүй бол; б) цифр давтагдаж болох бол; в) тоо тэгш байх ёстой бол (цифр давтагдаж болно); г) тоо <span class="math inline">\(5\)</span>-д хуваагдах ёстой бол (цифр давтагдахгүй)?</p>
-<p><span id="p17-1-45"><strong>17.1.45.</strong></span> Уралдаанд <span class="math inline">\(4\)</span> төгөлдөр хуурч, <span class="math inline">\(5\)</span> хийлч, <span class="math inline">\(6\)</span> баянч оролцов. Шүүгчид төрөл бүрд гурван ялагчийг хэдэн аргаар шалгаруулж болох вэ?</p>
-<p><span id="p17-1-46"><strong>17.1.46.</strong></span> Улаан, шар, ногоон, хар өнгийн даавуу байв. Нэг судал нь заавал ногоон байх гурван өнгийн (гурван босоо судалтай) далбааг хэдэн аргаар хийж болох вэ?</p>
-<p><span id="p17-1-47"><strong>17.1.47.</strong></span> Нэг ангид <span class="math inline">\(7\)</span> хичээл үздэг. Даваа гарагт <span class="math inline">\(5\)</span> ялгаатай хичээл орох ёстой бол тэр өдрийн хуваарийг хэдэн аргаар зохиож болох вэ?</p>
-<p><span id="p17-1-48"><strong>17.1.48.</strong></span> Охин бүр хоёр хөвгүүний дунд суух ёстой бол <span class="math inline">\(6\)</span> хөвгүүн, <span class="math inline">\(6\)</span> охиныг дугуй ширээ тойруулан хэдэн аргаар суулгаж болох вэ?</p>
-<p><span id="p17-1-49"><strong>17.1.49.</strong></span> <span class="math inline">\(2\)</span> ба <span class="math inline">\(4\)</span>-р вагоны дунд яг нэг вагон байхаар <span class="math inline">\(9\)</span> вагонтой галт тэргийг хэдэн аргаар бүрдүүлж болох вэ?</p>
-<p><span id="p17-1-50"><strong>17.1.50.</strong></span> Орос цагаан толгойн эхний <span class="math inline">\(5\)</span> үсгийг ашиглан овог, нэр, эцгийн нэрийн хэдэн ялгаатай эхний үсгийн товчлол зохиож болох вэ?</p>
-<p><span id="p17-1-51"><strong>17.1.51.</strong></span> <span class="math inline">\(7\)</span> эрэгтэй, <span class="math inline">\(4\)</span> эмэгтэйгээс бүрдсэн бүлгээс дотор нь <span class="math inline">\(2\)</span>-оос цөөнгүй эмэгтэй байхаар <span class="math inline">\(6\)</span> хүн сонгох ёстой. Үүнийг хэдэн аргаар хийж болох вэ?</p>
-<p><span id="p17-1-52"><strong>17.1.52.</strong></span> <span class="math inline">\(36\)</span> хөзрийг дөрвөн тоглогчид тэнцүүгээр хэдэн аргаар хуваарилж болох вэ?</p>
-<p><span id="p17-1-53"><strong>17.1.53.</strong></span> <span class="math inline">\(6\)</span> хөзрийн хэдэн ялгаатай хослолд <span class="math inline">\(3\)</span> хатан, <span class="math inline">\(2\)</span> ноён, <span class="math inline">\(1\)</span> тамга байх вэ?</p>
-<p><span id="p17-1-54"><strong>17.1.54.</strong></span> <span class="math inline">\(12\)</span> хүнтэй бүлгээс нэг ажилд <span class="math inline">\(2\)</span> хүн, өөр ажилд <span class="math inline">\(3\)</span> хүн сонгох хэрэгтэй. Үүнийг хэдэн аргаар хийж болох вэ?</p>
-<p><span id="p17-1-55"><strong>17.1.55.</strong></span> <span class="math inline">\(0\)</span>, <span class="math inline">\(1\)</span>, <span class="math inline">\(3\)</span>, <span class="math inline">\(5\)</span>, <span class="math inline">\(6\)</span> цифрийн тусламжтайгаар (давталтгүй) <span class="math inline">\(100\)</span>-аас их хэдэн тоо бичиж болох вэ?</p>
-<p><span id="p17-1-56"><strong>17.1.56.</strong></span> Хөлбөмбөгийн багт талбайн <span class="math inline">\(13\)</span> тоглогч, <span class="math inline">\(2\)</span> хаалгач бий. <span class="math inline">\(10\)</span> тоглогч, <span class="math inline">\(1\)</span> хаалгачаас бүрдэх тоглох бүрэлдэхүүнийг хэдэн аргаар сонгож болох вэ?</p>
-<p><span id="p17-1-57"><strong>17.1.57.</strong></span> Театрын <span class="math inline">\(6\)</span> тасалбарыг нэгдүгээр курсийн гурван бүлэгт хэдэн аргаар хуваарилж болох вэ?</p>
-<p><span id="p17-1-58"><strong>17.1.58.</strong></span> Орцны хаалганд кодтой цоож суурилуулжээ. Байгаа <span class="math inline">\(12\)</span> товчноос <span class="math inline">\(4\)</span>-ийг тодорхой дарааллаар дарвал хаалга автоматаар онгойно. Кодыг мэдэхгүй хүн санамсаргүйгээр <span class="math inline">\(4\)</span> цифрийн ялгаатай хослолуудыг терж эхлэв. Хаалга онгойхын тулд тэр хамгийн ихдээ хэдэн оролдлого хийх шаардлагатай вэ?</p>
-<p><span id="p17-1-59"><strong>17.1.59.</strong></span> Нарийн боовны дэлгүүрт <span class="math inline">\(7\)</span> төрлийн боов бий. Тэндээс а) нэг төрлийн <span class="math inline">\(3\)</span> боов; б) <span class="math inline">\(5\)</span> боовыг хэдэн аргаар худалдан авч болох вэ?</p>
-<p><span id="p17-1-60"><strong>17.1.60.</strong></span> Дөрвөн хүний нэг, гурван хүний хоёр, хоёр хүний нэг өрөөтэй зочид буудалд <span class="math inline">\(12\)</span> хүн ирэв. Тэднийг хэдэн аргаар байрлуулж болох вэ?</p>
+<p><span id="p17-1-39"><strong>17.1.39.</strong></span> Зэрэгцээ орших дурын хоёр цифр нь ялгаатай байхаар хэдэн дөрвөн оронтой тоо зохиож болох вэ? <a href="./ans-17.html#h17-1-39" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-40"><strong>17.1.40.</strong></span> Дараах үгийн үсгүүдээс гурван үсэгтэй хэдэн ялгаатай «үг» үүсгэж болох вэ? а) ЛЕТО; б) ШАЛУН. <a href="./ans-17.html#h17-1-40" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-41"><strong>17.1.41.</strong></span> Тэгш байранд нь тэгш цифр байрласан хэдэн зургаан оронтой тоо байдаг вэ? <a href="./ans-17.html#h17-1-41" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-42"><strong>17.1.42.</strong></span> <span class="math inline">\(20\)</span> оюутан хоорондоо гэрэл зургаа солилцов. Үүнд хэдэн зураг хэрэг болсон бэ? <a href="./ans-17.html#h17-1-42" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-43"><strong>17.1.43.</strong></span> <span class="math inline">\(6\)</span> оюутан бүрийг гурван үйлдвэрийн аль нэгэнд дадлага хийлгэхээр явуулж болно. Үүнийг хэдэн ялгаатай аргаар хийж болох вэ? <a href="./ans-17.html#h17-1-43" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-44"><strong>17.1.44.</strong></span> <span class="math inline">\(0\)</span>, <span class="math inline">\(1\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(3\)</span>, <span class="math inline">\(4\)</span> цифрээс хэдэн гурван оронтой тоо зохиож болох вэ, хэрэв а) цифр давтагдахгүй бол; б) цифр давтагдаж болох бол; в) тоо тэгш байх ёстой бол (цифр давтагдаж болно); г) тоо <span class="math inline">\(5\)</span>-д хуваагдах ёстой бол (цифр давтагдахгүй)? <a href="./ans-17.html#h17-1-44" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-45"><strong>17.1.45.</strong></span> Уралдаанд <span class="math inline">\(4\)</span> төгөлдөр хуурч, <span class="math inline">\(5\)</span> хийлч, <span class="math inline">\(6\)</span> баянч оролцов. Шүүгчид төрөл бүрд гурван ялагчийг хэдэн аргаар шалгаруулж болох вэ? <a href="./ans-17.html#h17-1-45" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-46"><strong>17.1.46.</strong></span> Улаан, шар, ногоон, хар өнгийн даавуу байв. Нэг судал нь заавал ногоон байх гурван өнгийн (гурван босоо судалтай) далбааг хэдэн аргаар хийж болох вэ? <a href="./ans-17.html#h17-1-46" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-47"><strong>17.1.47.</strong></span> Нэг ангид <span class="math inline">\(7\)</span> хичээл үздэг. Даваа гарагт <span class="math inline">\(5\)</span> ялгаатай хичээл орох ёстой бол тэр өдрийн хуваарийг хэдэн аргаар зохиож болох вэ? <a href="./ans-17.html#h17-1-47" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-48"><strong>17.1.48.</strong></span> Охин бүр хоёр хөвгүүний дунд суух ёстой бол <span class="math inline">\(6\)</span> хөвгүүн, <span class="math inline">\(6\)</span> охиныг дугуй ширээ тойруулан хэдэн аргаар суулгаж болох вэ? <a href="./ans-17.html#h17-1-48" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-49"><strong>17.1.49.</strong></span> <span class="math inline">\(2\)</span> ба <span class="math inline">\(4\)</span>-р вагоны дунд яг нэг вагон байхаар <span class="math inline">\(9\)</span> вагонтой галт тэргийг хэдэн аргаар бүрдүүлж болох вэ? <a href="./ans-17.html#h17-1-49" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-50"><strong>17.1.50.</strong></span> Орос цагаан толгойн эхний <span class="math inline">\(5\)</span> үсгийг ашиглан овог, нэр, эцгийн нэрийн хэдэн ялгаатай эхний үсгийн товчлол зохиож болох вэ? <a href="./ans-17.html#h17-1-50" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-51"><strong>17.1.51.</strong></span> <span class="math inline">\(7\)</span> эрэгтэй, <span class="math inline">\(4\)</span> эмэгтэйгээс бүрдсэн бүлгээс дотор нь <span class="math inline">\(2\)</span>-оос цөөнгүй эмэгтэй байхаар <span class="math inline">\(6\)</span> хүн сонгох ёстой. Үүнийг хэдэн аргаар хийж болох вэ? <a href="./ans-17.html#h17-1-51" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-52"><strong>17.1.52.</strong></span> <span class="math inline">\(36\)</span> хөзрийг дөрвөн тоглогчид тэнцүүгээр хэдэн аргаар хуваарилж болох вэ? <a href="./ans-17.html#h17-1-52" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-53"><strong>17.1.53.</strong></span> <span class="math inline">\(6\)</span> хөзрийн хэдэн ялгаатай хослолд <span class="math inline">\(3\)</span> хатан, <span class="math inline">\(2\)</span> ноён, <span class="math inline">\(1\)</span> тамга байх вэ? <a href="./ans-17.html#h17-1-53" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-54"><strong>17.1.54.</strong></span> <span class="math inline">\(12\)</span> хүнтэй бүлгээс нэг ажилд <span class="math inline">\(2\)</span> хүн, өөр ажилд <span class="math inline">\(3\)</span> хүн сонгох хэрэгтэй. Үүнийг хэдэн аргаар хийж болох вэ? <a href="./ans-17.html#h17-1-54" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-55"><strong>17.1.55.</strong></span> <span class="math inline">\(0\)</span>, <span class="math inline">\(1\)</span>, <span class="math inline">\(3\)</span>, <span class="math inline">\(5\)</span>, <span class="math inline">\(6\)</span> цифрийн тусламжтайгаар (давталтгүй) <span class="math inline">\(100\)</span>-аас их хэдэн тоо бичиж болох вэ? <a href="./ans-17.html#h17-1-55" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-56"><strong>17.1.56.</strong></span> Хөлбөмбөгийн багт талбайн <span class="math inline">\(13\)</span> тоглогч, <span class="math inline">\(2\)</span> хаалгач бий. <span class="math inline">\(10\)</span> тоглогч, <span class="math inline">\(1\)</span> хаалгачаас бүрдэх тоглох бүрэлдэхүүнийг хэдэн аргаар сонгож болох вэ? <a href="./ans-17.html#h17-1-56" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-57"><strong>17.1.57.</strong></span> Театрын <span class="math inline">\(6\)</span> тасалбарыг нэгдүгээр курсийн гурван бүлэгт хэдэн аргаар хуваарилж болох вэ? <a href="./ans-17.html#h17-1-57" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-58"><strong>17.1.58.</strong></span> Орцны хаалганд кодтой цоож суурилуулжээ. Байгаа <span class="math inline">\(12\)</span> товчноос <span class="math inline">\(4\)</span>-ийг тодорхой дарааллаар дарвал хаалга автоматаар онгойно. Кодыг мэдэхгүй хүн санамсаргүйгээр <span class="math inline">\(4\)</span> цифрийн ялгаатай хослолуудыг терж эхлэв. Хаалга онгойхын тулд тэр хамгийн ихдээ хэдэн оролдлого хийх шаардлагатай вэ? <a href="./ans-17.html#h17-1-58" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-59"><strong>17.1.59.</strong></span> Нарийн боовны дэлгүүрт <span class="math inline">\(7\)</span> төрлийн боов бий. Тэндээс а) нэг төрлийн <span class="math inline">\(3\)</span> боов; б) <span class="math inline">\(5\)</span> боовыг хэдэн аргаар худалдан авч болох вэ? <a href="./ans-17.html#h17-1-59" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-60"><strong>17.1.60.</strong></span> Дөрвөн хүний нэг, гурван хүний хоёр, хоёр хүний нэг өрөөтэй зочид буудалд <span class="math inline">\(12\)</span> хүн ирэв. Тэднийг хэдэн аргаар байрлуулж болох вэ? <a href="./ans-17.html#h17-1-60" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-17.html#ans-17-1">Хариу →</a></p>
 </div>
-<p><span id="p17-1-61"><strong>17.1.61.</strong></span> ЗОЛОТО үгийн үсгүүдийг О үсгүүд дараалан байхгүйгээр хэдэн аргаар сэлгэж болох вэ?</p>
-<p><span id="p17-1-62"><strong>17.1.62.</strong></span> Үйлдвэрт эрэгтэйд зориулсан <span class="math inline">\(3\)</span>, эмэгтэйд зориулсан <span class="math inline">\(2\)</span>, эрэгтэй эмэгтэй аль нь ч ажиллаж болох <span class="math inline">\(4\)</span> сул орон тоо бий. Гурван эрэгтэй, хоёр эмэгтэй ажлын байраа хэдэн аргаар сонгож болох вэ?</p>
-<p><span id="p17-1-63"><strong>17.1.63.</strong></span> <span class="math inline">\(6\)</span> хөвгүүнийг хоёр бүлэгт хэдэн аргаар хувааж болох вэ? Тус бүр <span class="math inline">\(3\)</span> хөвгүүнтэй хоёр бүлэгт бол?</p>
-<p><span id="p17-1-64"><strong>17.1.64.</strong></span> Дөрвөн оронтой тооны хоёр цифр орхигдсон (харагдахгүй байгаа) байв. Орхигдсон цифрүүдийг нөхөж хэдэн ялгаатай дөрвөн оронтой тоо гаргаж болох вэ?</p>
-<p><span id="p17-1-65"><strong>17.1.65.</strong></span> Бие биеэ танихгүй <span class="math inline">\(3\)</span> хүн цахилгаан галт тэрэгний <span class="math inline">\(8\)</span> вагонд хэдэн боломжит аргаар байрлаж болох вэ?</p>
-<p><span id="p17-1-66"><strong>17.1.66.</strong></span> Морзын цагаан толгойд цэг ба зураас гэсэн хоёр тэмдэг хэрэглэдэг. Тэмдэгт (жишээлбэл үсэг) бүрийг эдгээр тэмдгийн тодорхой дарааллаар кодолдог (жишээлбэл, Е = <span class="math inline">\(\cdot\)</span>, А = <span class="math inline">\(\cdot\,-\)</span>, Э = <span class="math inline">\(\cdot\cdot-\cdot\,\cdot\)</span>). Дөрвөөс олонгүй тэмдгээр хэдэн ялгаатай тэмдэгт кодолж болох вэ?</p>
-<p><span id="p17-1-67"><strong>17.1.67.</strong></span> Тус бүр <span class="math inline">\(5\)</span> тамирчинтай хоёр баг нэг эгнээнд жагсана. Нэг багийн тамирчид зэрэгцэн зогсохгүй байхаар хэдэн аргаар жагсааж болох вэ?</p>
-<p><span id="p17-1-68"><strong>17.1.68.</strong></span> <span class="math inline">\(20\)</span> оюутан хоорондоо гар барилцав. Нийт хэдэн удаа гар барилцсан бэ?</p>
-<p><span id="p17-1-69"><strong>17.1.69.</strong></span> Лабораторийн <span class="math inline">\(20\)</span> ажилтнаас <span class="math inline">\(5\)</span> хүн томилолтоор явах ёстой. Лабораторийн <span class="math inline">\(3\)</span> удирдлага (эрхлэгч, түүний орлогч, ерөнхий инженер) зэрэг явж болохгүй бол явах бүлгийн хэдэн ялгаатай бүрэлдэхүүн байж болох вэ?</p>
-<p><span id="p17-1-70"><strong>17.1.70.</strong></span> Зөвхөн <span class="math inline">\(3\)</span> нь нэг шулуун дээр орших <span class="math inline">\(7\)</span> цэгээр хэдэн шулуун татаж болох вэ?</p>
-<p><span id="p17-1-71"><strong>17.1.71.</strong></span> <span class="math inline">\(9\)</span> хүнтэй аялагчдын бүлэг ирэх ням гарагт аялалд гарахаар төлөвлөв. Эдгээр аялагч цуглах газарт ирэх (зарим нь ирэхгүй байж болно) хэдэн хувилбар байх вэ?</p>
-<p><span id="p17-1-72"><strong>17.1.72.</strong></span> <span class="math inline">\(7\)</span> алим, <span class="math inline">\(3\)</span> жүрж, <span class="math inline">\(5\)</span> нимбэгийг тус бүрд нь <span class="math inline">\(5\)</span> жимстэй гурван уутанд хийнэ. Үүнийг хэдэн аргаар хийж болох вэ?</p>
-<p><span id="p17-1-73"><strong>17.1.73.</strong></span> Тус бүр <span class="math inline">\(6\)</span> хүнтэй хоёр багийн шатрын уулзалтад өрөг тоглох хосууд ба оролцогч бүрийн хөлгийн өнгийг шодож тогтооно. Шодолтын хэдэн ялгаатай үр дүн байх вэ?</p>
-<p><span id="p17-1-74"><strong>17.1.74.</strong></span> <span class="math inline">\(8\)</span> ба <span class="math inline">\(9\)</span> цифрийн тусламжтайгаар <span class="math inline">\(1\,000\,000\)</span>-аас бага хэдэн тоо бичиж болох вэ?</p>
+<p><span id="p17-1-61"><strong>17.1.61.</strong></span> ЗОЛОТО үгийн үсгүүдийг О үсгүүд дараалан байхгүйгээр хэдэн аргаар сэлгэж болох вэ? <a href="./ans-17.html#h17-1-61" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-62"><strong>17.1.62.</strong></span> Үйлдвэрт эрэгтэйд зориулсан <span class="math inline">\(3\)</span>, эмэгтэйд зориулсан <span class="math inline">\(2\)</span>, эрэгтэй эмэгтэй аль нь ч ажиллаж болох <span class="math inline">\(4\)</span> сул орон тоо бий. Гурван эрэгтэй, хоёр эмэгтэй ажлын байраа хэдэн аргаар сонгож болох вэ? <a href="./ans-17.html#h17-1-62" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-63"><strong>17.1.63.</strong></span> <span class="math inline">\(6\)</span> хөвгүүнийг хоёр бүлэгт хэдэн аргаар хувааж болох вэ? Тус бүр <span class="math inline">\(3\)</span> хөвгүүнтэй хоёр бүлэгт бол? <a href="./ans-17.html#h17-1-63" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-64"><strong>17.1.64.</strong></span> Дөрвөн оронтой тооны хоёр цифр орхигдсон (харагдахгүй байгаа) байв. Орхигдсон цифрүүдийг нөхөж хэдэн ялгаатай дөрвөн оронтой тоо гаргаж болох вэ? <a href="./ans-17.html#h17-1-64" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-65"><strong>17.1.65.</strong></span> Бие биеэ танихгүй <span class="math inline">\(3\)</span> хүн цахилгаан галт тэрэгний <span class="math inline">\(8\)</span> вагонд хэдэн боломжит аргаар байрлаж болох вэ? <a href="./ans-17.html#h17-1-65" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-66"><strong>17.1.66.</strong></span> Морзын цагаан толгойд цэг ба зураас гэсэн хоёр тэмдэг хэрэглэдэг. Тэмдэгт (жишээлбэл үсэг) бүрийг эдгээр тэмдгийн тодорхой дарааллаар кодолдог (жишээлбэл, Е = <span class="math inline">\(\cdot\)</span>, А = <span class="math inline">\(\cdot\,-\)</span>, Э = <span class="math inline">\(\cdot\cdot-\cdot\,\cdot\)</span>). Дөрвөөс олонгүй тэмдгээр хэдэн ялгаатай тэмдэгт кодолж болох вэ? <a href="./ans-17.html#h17-1-66" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-67"><strong>17.1.67.</strong></span> Тус бүр <span class="math inline">\(5\)</span> тамирчинтай хоёр баг нэг эгнээнд жагсана. Нэг багийн тамирчид зэрэгцэн зогсохгүй байхаар хэдэн аргаар жагсааж болох вэ? <a href="./ans-17.html#h17-1-67" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-68"><strong>17.1.68.</strong></span> <span class="math inline">\(20\)</span> оюутан хоорондоо гар барилцав. Нийт хэдэн удаа гар барилцсан бэ? <a href="./ans-17.html#h17-1-68" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-69"><strong>17.1.69.</strong></span> Лабораторийн <span class="math inline">\(20\)</span> ажилтнаас <span class="math inline">\(5\)</span> хүн томилолтоор явах ёстой. Лабораторийн <span class="math inline">\(3\)</span> удирдлага (эрхлэгч, түүний орлогч, ерөнхий инженер) зэрэг явж болохгүй бол явах бүлгийн хэдэн ялгаатай бүрэлдэхүүн байж болох вэ? <a href="./ans-17.html#h17-1-69" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-70"><strong>17.1.70.</strong></span> Зөвхөн <span class="math inline">\(3\)</span> нь нэг шулуун дээр орших <span class="math inline">\(7\)</span> цэгээр хэдэн шулуун татаж болох вэ? <a href="./ans-17.html#h17-1-70" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-71"><strong>17.1.71.</strong></span> <span class="math inline">\(9\)</span> хүнтэй аялагчдын бүлэг ирэх ням гарагт аялалд гарахаар төлөвлөв. Эдгээр аялагч цуглах газарт ирэх (зарим нь ирэхгүй байж болно) хэдэн хувилбар байх вэ? <a href="./ans-17.html#h17-1-71" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-72"><strong>17.1.72.</strong></span> <span class="math inline">\(7\)</span> алим, <span class="math inline">\(3\)</span> жүрж, <span class="math inline">\(5\)</span> нимбэгийг тус бүрд нь <span class="math inline">\(5\)</span> жимстэй гурван уутанд хийнэ. Үүнийг хэдэн аргаар хийж болох вэ? <a href="./ans-17.html#h17-1-72" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-73"><strong>17.1.73.</strong></span> Тус бүр <span class="math inline">\(6\)</span> хүнтэй хоёр багийн шатрын уулзалтад өрөг тоглох хосууд ба оролцогч бүрийн хөлгийн өнгийг шодож тогтооно. Шодолтын хэдэн ялгаатай үр дүн байх вэ? <a href="./ans-17.html#h17-1-73" class="ans-btn">Хариу</a></p>
+<p><span id="p17-1-74"><strong>17.1.74.</strong></span> <span class="math inline">\(8\)</span> ба <span class="math inline">\(9\)</span> цифрийн тусламжтайгаар <span class="math inline">\(1\,000\,000\)</span>-аас бага хэдэн тоо бичиж болох вэ? <a href="./ans-17.html#h17-1-74" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1561,7 +1566,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1577,13 +1582,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1596,9 +1601,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1610,12 +1629,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1625,7 +1645,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1635,8 +1655,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1644,6 +1669,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

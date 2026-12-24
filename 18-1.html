@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1329,24 +1334,24 @@ e^{iz}=\cos z+i\sin z,\quad z\in\mathbb R\quad(\text{Эйлерийн томьё
 \]</span> өөрөөр хэлбэл <span class="math inline">\(u(x,y)=\sin x\operatorname{ch} y\)</span>; <span class="math inline">\(v(x,y)=\cos x\operatorname{sh} y\)</span>.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
 </div>
 <p><em>Өгсөн функцүүдийн <span class="math inline">\(u(x,y)\)</span> бодит хэсэг ба <span class="math inline">\(v(x,y)\)</span> хуурмаг хэсгийг ол:</em></p>
-<p><span id="p18-1-2"><strong>18.1.2.</strong></span> <span class="math inline">\(z\)</span>.</p>
-<p><span id="p18-1-3"><strong>18.1.3.</strong></span> <span class="math inline">\(iz\)</span>.</p>
-<p><span id="p18-1-4"><strong>18.1.4.</strong></span> <span class="math inline">\((\bar z)^2\)</span>.</p>
-<p><span id="p18-1-5"><strong>18.1.5.</strong></span> <span class="math inline">\(z^2-2z+i\)</span>.</p>
-<p><span id="p18-1-6"><strong>18.1.6.</strong></span> <span class="math inline">\(z^3\)</span>.</p>
-<p><span id="p18-1-7"><strong>18.1.7.</strong></span> <span class="math inline">\(\operatorname{Re}\bar z+i\operatorname{Im}z\)</span>.</p>
-<p><span id="p18-1-8"><strong>18.1.8.</strong></span> <span class="math inline">\(z+\bar z\)</span>.</p>
-<p><span id="p18-1-9"><strong>18.1.9.</strong></span> <span class="math inline">\(\dfrac{1+i}{z-i}\)</span>.</p>
-<p><span id="p18-1-10"><strong>18.1.10.</strong></span> <span class="math inline">\(\dfrac1{z^2}\)</span>.</p>
-<p><span id="p18-1-11"><strong>18.1.11.</strong></span> <span class="math inline">\(z-\dfrac1z\)</span>.</p>
-<p><span id="p18-1-12"><strong>18.1.12.</strong></span> <span class="math inline">\(e^{\bar z}\)</span>.</p>
-<p><span id="p18-1-13"><strong>18.1.13.</strong></span> <span class="math inline">\(e^{-iz}\)</span>.</p>
-<p><span id="p18-1-14"><strong>18.1.14.</strong></span> <span class="math inline">\(\operatorname{sh} z\)</span>.</p>
-<p><span id="p18-1-15"><strong>18.1.15.</strong></span> <span class="math inline">\(\sin(2\bar z)\)</span>.</p>
-<p><span id="p18-1-16"><strong>18.1.16.</strong></span> <span class="math inline">\(\cos z\)</span>.</p>
-<p><span id="p18-1-17"><strong>18.1.17.</strong></span> <span class="math inline">\(i\ln z\)</span>.</p>
-<p><span id="p18-1-18"><strong>18.1.18.</strong></span> <span class="math inline">\(\ln(z^2)\)</span>.</p>
-<p><span id="p18-1-19"><strong>18.1.19.</strong></span> <span class="math inline">\(\operatorname{sh}(z+i)\)</span>.</p>
+<p><span id="p18-1-2"><strong>18.1.2.</strong></span> <span class="math inline">\(z\)</span>. <a href="./ans-18.html#h18-1-2" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-3"><strong>18.1.3.</strong></span> <span class="math inline">\(iz\)</span>. <a href="./ans-18.html#h18-1-3" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-4"><strong>18.1.4.</strong></span> <span class="math inline">\((\bar z)^2\)</span>. <a href="./ans-18.html#h18-1-4" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-5"><strong>18.1.5.</strong></span> <span class="math inline">\(z^2-2z+i\)</span>. <a href="./ans-18.html#h18-1-5" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-6"><strong>18.1.6.</strong></span> <span class="math inline">\(z^3\)</span>. <a href="./ans-18.html#h18-1-6" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-7"><strong>18.1.7.</strong></span> <span class="math inline">\(\operatorname{Re}\bar z+i\operatorname{Im}z\)</span>. <a href="./ans-18.html#h18-1-7" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-8"><strong>18.1.8.</strong></span> <span class="math inline">\(z+\bar z\)</span>. <a href="./ans-18.html#h18-1-8" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-9"><strong>18.1.9.</strong></span> <span class="math inline">\(\dfrac{1+i}{z-i}\)</span>. <a href="./ans-18.html#h18-1-9" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-10"><strong>18.1.10.</strong></span> <span class="math inline">\(\dfrac1{z^2}\)</span>. <a href="./ans-18.html#h18-1-10" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-11"><strong>18.1.11.</strong></span> <span class="math inline">\(z-\dfrac1z\)</span>. <a href="./ans-18.html#h18-1-11" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-12"><strong>18.1.12.</strong></span> <span class="math inline">\(e^{\bar z}\)</span>. <a href="./ans-18.html#h18-1-12" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-13"><strong>18.1.13.</strong></span> <span class="math inline">\(e^{-iz}\)</span>. <a href="./ans-18.html#h18-1-13" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-14"><strong>18.1.14.</strong></span> <span class="math inline">\(\operatorname{sh} z\)</span>. <a href="./ans-18.html#h18-1-14" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-15"><strong>18.1.15.</strong></span> <span class="math inline">\(\sin(2\bar z)\)</span>. <a href="./ans-18.html#h18-1-15" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-16"><strong>18.1.16.</strong></span> <span class="math inline">\(\cos z\)</span>. <a href="./ans-18.html#h18-1-16" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-17"><strong>18.1.17.</strong></span> <span class="math inline">\(i\ln z\)</span>. <a href="./ans-18.html#h18-1-17" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-18"><strong>18.1.18.</strong></span> <span class="math inline">\(\ln(z^2)\)</span>. <a href="./ans-18.html#h18-1-18" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-19"><strong>18.1.19.</strong></span> <span class="math inline">\(\operatorname{sh}(z+i)\)</span>. <a href="./ans-18.html#h18-1-19" class="ans-btn">Хариу</a></p>
 <div id="p18-1-20" class="book-example">
 <p><strong>18.1.20.</strong> Өгсөн <span class="math inline">\(f(z)\)</span>, <span class="math inline">\(z=re^{i\varphi}\)</span> функцийн <span class="math inline">\(|f(z)|\)</span> ба <span class="math inline">\(\operatorname{Arg}f(z)\)</span>-ийг ол: а) <span class="math inline">\(f(z)=z^2\)</span>; б) <span class="math inline">\(f(z)=\dfrac1{\bar z}\)</span>; в) <span class="math inline">\(f(z)=e^z\)</span>.</p>
 <p><strong>Бодолт.</strong> а) <span class="math inline">\(z^2=(re^{i\varphi})^2=r^2\cdot e^{i\cdot2\varphi}\)</span>. Дурын бодит <span class="math inline">\(\varphi\)</span>-ийн хувьд <span class="math inline">\(|e^{i\varphi}|=1\)</span>, харин <span class="math inline">\(\operatorname{Arg}(e^{i\varphi})=\varphi+2\pi k\)</span>, <span class="math inline">\(k\in\mathbb Z\)</span> тул <span class="math display">\[
@@ -1360,11 +1365,11 @@ e^{iz}=\cos z+i\sin z,\quad z\in\mathbb R\quad(\text{Эйлерийн томьё
 \]</span></p>
 </div>
 <p><em>Өгсөн <span class="math inline">\(f(z)\)</span> функцүүдийн <span class="math inline">\(|f(z)|\)</span> ба <span class="math inline">\(\operatorname{Arg}f(z)\)</span>-ийг ол:</em></p>
-<p><span id="p18-1-21"><strong>18.1.21.</strong></span> <span class="math inline">\(z\)</span>.</p>
-<p><span id="p18-1-22"><strong>18.1.22.</strong></span> <span class="math inline">\(\dfrac z{|z|}\)</span>.</p>
-<p><span id="p18-1-23"><strong>18.1.23.</strong></span> <span class="math inline">\(z^3\)</span>.</p>
-<p><span id="p18-1-24"><strong>18.1.24.</strong></span> <span class="math inline">\(z^n\)</span>.</p>
-<p><span id="p18-1-25"><strong>18.1.25.</strong></span> <span class="math inline">\(z^{-5}\)</span>.</p>
+<p><span id="p18-1-21"><strong>18.1.21.</strong></span> <span class="math inline">\(z\)</span>. <a href="./ans-18.html#h18-1-21" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-22"><strong>18.1.22.</strong></span> <span class="math inline">\(\dfrac z{|z|}\)</span>. <a href="./ans-18.html#h18-1-22" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-23"><strong>18.1.23.</strong></span> <span class="math inline">\(z^3\)</span>. <a href="./ans-18.html#h18-1-23" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-24"><strong>18.1.24.</strong></span> <span class="math inline">\(z^n\)</span>. <a href="./ans-18.html#h18-1-24" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-25"><strong>18.1.25.</strong></span> <span class="math inline">\(z^{-5}\)</span>. <a href="./ans-18.html#h18-1-25" class="ans-btn">Хариу</a></p>
 <div id="p18-1-26" class="book-example">
 <p><strong>18.1.26.</strong> <span class="math inline">\(\operatorname{Re}f(z)=x\)</span> ба <span class="math inline">\(\operatorname{Im}f(z)=-y\)</span> бол <span class="math inline">\(f(z)\)</span>, <span class="math inline">\(z=x+iy\)</span> функцийг тодорхойл.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(z=x+iy\)</span>, харин <span class="math inline">\(\bar z=x-iy\)</span> тул <span class="math inline">\(z+\bar z=2x\)</span>, <span class="math inline">\(z-\bar z=2iy\)</span>, эндээс <span id="e18-1-2"><span class="math display">\[
@@ -1386,10 +1391,10 @@ f(z)&amp;=e^x\cos y+i\cdot e^x\sin y=e^{\frac{z+\bar z}2}\cos\frac{z-\bar z}{2i}
 \]</span></p>
 </div>
 <p><em>Өгсөн <span class="math inline">\(\operatorname{Re}f(z)=u(x,y)\)</span> ба <span class="math inline">\(\operatorname{Im}f(z)=v(x,y)\)</span>-ээр <span class="math inline">\(f(z)\)</span>, <span class="math inline">\(z=x+iy\)</span> функцийг тодорхойл:</em></p>
-<p><span id="p18-1-28"><strong>18.1.28.</strong></span> <span class="math inline">\(u=-y\)</span>, <span class="math inline">\(v=x\)</span>.</p>
-<p><span id="p18-1-29"><strong>18.1.29.</strong></span> <span class="math inline">\(u=x^2-y^2\)</span>, <span class="math inline">\(v=2xy\)</span>.</p>
-<p><span id="p18-1-30"><strong>18.1.30.</strong></span> <span class="math inline">\(u=\dfrac x{x^2+y^2}\)</span>, <span class="math inline">\(v=\dfrac y{x^2+y^2}\)</span>.</p>
-<p><span id="p18-1-31"><strong>18.1.31.</strong></span> <span class="math inline">\(u=\operatorname{ch} y\cos x\)</span>, <span class="math inline">\(v=-\operatorname{sh} y\sin x\)</span>.</p>
+<p><span id="p18-1-28"><strong>18.1.28.</strong></span> <span class="math inline">\(u=-y\)</span>, <span class="math inline">\(v=x\)</span>. <a href="./ans-18.html#h18-1-28" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-29"><strong>18.1.29.</strong></span> <span class="math inline">\(u=x^2-y^2\)</span>, <span class="math inline">\(v=2xy\)</span>. <a href="./ans-18.html#h18-1-29" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-30"><strong>18.1.30.</strong></span> <span class="math inline">\(u=\dfrac x{x^2+y^2}\)</span>, <span class="math inline">\(v=\dfrac y{x^2+y^2}\)</span>. <a href="./ans-18.html#h18-1-30" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-31"><strong>18.1.31.</strong></span> <span class="math inline">\(u=\operatorname{ch} y\cos x\)</span>, <span class="math inline">\(v=-\operatorname{sh} y\sin x\)</span>. <a href="./ans-18.html#h18-1-31" class="ans-btn">Хариу</a></p>
 <div id="p18-1-32" class="book-example">
 <p><strong>18.1.32.</strong> <span class="math inline">\(\bar z-\dfrac1z\)</span> функцийн <span class="math inline">\(3+2i\)</span> цэг дэх утгыг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math display">\[
@@ -1424,56 +1429,56 @@ z_0^5=\left(1\cdot e^{i\frac\pi4}\right)^5=e^{i\frac{5\pi}4}=\cos\frac{5\pi}4+i\
 \]</span></p>
 </div>
 <p><em><span class="math inline">\(f(z)\)</span> функцийн <span class="math inline">\(z_1\)</span>, <span class="math inline">\(z_2\)</span> цэг дэх утгыг бод. <a href="#p18-1-37">18.1.37</a>, <a href="#p18-1-38">18.1.38</a> бодлогын хариуг илтгэгч, тригонометр ба алгебр хэлбэрээр бич.</em></p>
-<p><span id="p18-1-35"><strong>18.1.35.</strong></span> <span class="math inline">\(f(z)=z^2-2z+i\)</span>, <span class="math inline">\(z_1=-2+3i\)</span>, <span class="math inline">\(z_2=4-3i\)</span>.</p>
-<p><span id="p18-1-36"><strong>18.1.36.</strong></span> <span class="math inline">\(f(z)=\dfrac1{\bar z}-2i\)</span>, <span class="math inline">\(z_1=1-i\)</span>, <span class="math inline">\(z_2=\dfrac i2\)</span>.</p>
-<p><span id="p18-1-37"><strong>18.1.37.</strong></span> <span class="math inline">\(f(z)=\dfrac z{|z|}\)</span>, <span class="math inline">\(z_1=2+2i\)</span>, <span class="math inline">\(z_2=2e^{i\frac\pi2}\)</span>.</p>
-<p><span id="p18-1-38"><strong>18.1.38.</strong></span> <span class="math inline">\(f(z)=z^7\)</span>, <span class="math inline">\(z_1=\dfrac12-i\dfrac{\sqrt3}2\)</span>, <span class="math inline">\(z_2=\sqrt[7]2\left(\cos\dfrac\pi4+i\sin\dfrac\pi4\right)\)</span>.</p>
-<p><span id="p18-1-39"><strong>18.1.39.</strong></span> <span class="math inline">\(f(z)=e^{\bar z}\)</span>, <span class="math inline">\(z_1=1+i\)</span>, <span class="math inline">\(z_2=\ln2-10\pi i\)</span>.</p>
-<p><span id="p18-1-40"><strong>18.1.40.</strong></span> <span class="math inline">\(f(z)=\operatorname{ch} z\)</span>, <span class="math inline">\(z_1=\dfrac\pi2i\)</span>, <span class="math inline">\(z_2=\ln3+i\dfrac\pi2\)</span>.</p>
-<p><span id="p18-1-41"><strong>18.1.41.</strong></span> <span class="math inline">\(f(z)=\ln(iz)\)</span>, <span class="math inline">\(z_1=-1\)</span>, <span class="math inline">\(z_2=1\)</span>.</p>
-<p><span id="p18-1-42"><strong>18.1.42.</strong></span> <span class="math inline">\(f(z)=\cos\bar z\)</span>, <span class="math inline">\(z_1=2\pi-i\)</span>, <span class="math inline">\(z_2=2\pi i\)</span>.</p>
+<p><span id="p18-1-35"><strong>18.1.35.</strong></span> <span class="math inline">\(f(z)=z^2-2z+i\)</span>, <span class="math inline">\(z_1=-2+3i\)</span>, <span class="math inline">\(z_2=4-3i\)</span>. <a href="./ans-18.html#h18-1-35" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-36"><strong>18.1.36.</strong></span> <span class="math inline">\(f(z)=\dfrac1{\bar z}-2i\)</span>, <span class="math inline">\(z_1=1-i\)</span>, <span class="math inline">\(z_2=\dfrac i2\)</span>. <a href="./ans-18.html#h18-1-36" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-37"><strong>18.1.37.</strong></span> <span class="math inline">\(f(z)=\dfrac z{|z|}\)</span>, <span class="math inline">\(z_1=2+2i\)</span>, <span class="math inline">\(z_2=2e^{i\frac\pi2}\)</span>. <a href="./ans-18.html#h18-1-37" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-38"><strong>18.1.38.</strong></span> <span class="math inline">\(f(z)=z^7\)</span>, <span class="math inline">\(z_1=\dfrac12-i\dfrac{\sqrt3}2\)</span>, <span class="math inline">\(z_2=\sqrt[7]2\left(\cos\dfrac\pi4+i\sin\dfrac\pi4\right)\)</span>. <a href="./ans-18.html#h18-1-38" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-39"><strong>18.1.39.</strong></span> <span class="math inline">\(f(z)=e^{\bar z}\)</span>, <span class="math inline">\(z_1=1+i\)</span>, <span class="math inline">\(z_2=\ln2-10\pi i\)</span>. <a href="./ans-18.html#h18-1-39" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-40"><strong>18.1.40.</strong></span> <span class="math inline">\(f(z)=\operatorname{ch} z\)</span>, <span class="math inline">\(z_1=\dfrac\pi2i\)</span>, <span class="math inline">\(z_2=\ln3+i\dfrac\pi2\)</span>. <a href="./ans-18.html#h18-1-40" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-41"><strong>18.1.41.</strong></span> <span class="math inline">\(f(z)=\ln(iz)\)</span>, <span class="math inline">\(z_1=-1\)</span>, <span class="math inline">\(z_2=1\)</span>. <a href="./ans-18.html#h18-1-41" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-42"><strong>18.1.42.</strong></span> <span class="math inline">\(f(z)=\cos\bar z\)</span>, <span class="math inline">\(z_1=2\pi-i\)</span>, <span class="math inline">\(z_2=2\pi i\)</span>. <a href="./ans-18.html#h18-1-42" class="ans-btn">Хариу</a></p>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-18.html#ans-18-1">Хариу →</a></p>
 </div>
 <p><em>Өгсөн <span class="math inline">\(f(z)\)</span>, <span class="math inline">\(z=x+iy\)</span> функцүүдийн <span class="math inline">\(u(x,y)\)</span> бодит хэсэг ба <span class="math inline">\(v(x,y)\)</span> хуурмаг хэсгийг ол:</em></p>
-<p><span id="p18-1-43"><strong>18.1.43.</strong></span> <span class="math inline">\(iz^2\)</span>.</p>
-<p><span id="p18-1-44"><strong>18.1.44.</strong></span> <span class="math inline">\((\bar z)^3+2i-1\)</span>.</p>
-<p><span id="p18-1-45"><strong>18.1.45.</strong></span> <span class="math inline">\(\operatorname{Re}(z^2)+i\operatorname{Im}\left((\bar z)^2\right)\)</span>.</p>
-<p><span id="p18-1-46"><strong>18.1.46.</strong></span> <span class="math inline">\(\dfrac{z+1}{z-i}\)</span>.</p>
-<p><span id="p18-1-47"><strong>18.1.47.</strong></span> <span class="math inline">\(z\cdot|z-1|\)</span>.</p>
-<p><span id="p18-1-48"><strong>18.1.48.</strong></span> <span class="math inline">\(i\cos(\bar z-i)\)</span>.</p>
-<p><span id="p18-1-49"><strong>18.1.49.</strong></span> <span class="math inline">\(\operatorname{sh}(iz^2)\)</span>.</p>
-<p><span id="p18-1-50"><strong>18.1.50.</strong></span> <span class="math inline">\(e^{1/z}\)</span>.</p>
-<p><span id="p18-1-51"><strong>18.1.51.</strong></span> <span class="math inline">\(\operatorname{tg} z\)</span>.</p>
+<p><span id="p18-1-43"><strong>18.1.43.</strong></span> <span class="math inline">\(iz^2\)</span>. <a href="./ans-18.html#h18-1-43" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-44"><strong>18.1.44.</strong></span> <span class="math inline">\((\bar z)^3+2i-1\)</span>. <a href="./ans-18.html#h18-1-44" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-45"><strong>18.1.45.</strong></span> <span class="math inline">\(\operatorname{Re}(z^2)+i\operatorname{Im}\left((\bar z)^2\right)\)</span>. <a href="./ans-18.html#h18-1-45" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-46"><strong>18.1.46.</strong></span> <span class="math inline">\(\dfrac{z+1}{z-i}\)</span>. <a href="./ans-18.html#h18-1-46" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-47"><strong>18.1.47.</strong></span> <span class="math inline">\(z\cdot|z-1|\)</span>. <a href="./ans-18.html#h18-1-47" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-48"><strong>18.1.48.</strong></span> <span class="math inline">\(i\cos(\bar z-i)\)</span>. <a href="./ans-18.html#h18-1-48" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-49"><strong>18.1.49.</strong></span> <span class="math inline">\(\operatorname{sh}(iz^2)\)</span>. <a href="./ans-18.html#h18-1-49" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-50"><strong>18.1.50.</strong></span> <span class="math inline">\(e^{1/z}\)</span>. <a href="./ans-18.html#h18-1-50" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-51"><strong>18.1.51.</strong></span> <span class="math inline">\(\operatorname{tg} z\)</span>. <a href="./ans-18.html#h18-1-51" class="ans-btn">Хариу</a></p>
 <p><em>Өгсөн <span class="math inline">\(f(z)\)</span>, <span class="math inline">\(z=re^{i\varphi}\)</span> функцүүдийн <span class="math inline">\(|f(z)|\)</span> ба <span class="math inline">\(\operatorname{Arg}f(z)\)</span>-ийг ол:</em></p>
-<p><span id="p18-1-52"><strong>18.1.52.</strong></span> <span class="math inline">\(\alpha z\)</span>, энд <span class="math inline">\(\alpha\in\mathbb R\)</span>.</p>
-<p><span id="p18-1-53"><strong>18.1.53.</strong></span> <span class="math inline">\(z\cdot\rho e^{i\theta}\)</span>, энд <span class="math inline">\(\rho,\theta\in\mathbb R\)</span>.</p>
-<p><span id="p18-1-54"><strong>18.1.54.</strong></span> <span class="math inline">\(\dfrac1{z^n}\)</span>, энд <span class="math inline">\(n\in\mathbb N\)</span>.</p>
+<p><span id="p18-1-52"><strong>18.1.52.</strong></span> <span class="math inline">\(\alpha z\)</span>, энд <span class="math inline">\(\alpha\in\mathbb R\)</span>. <a href="./ans-18.html#h18-1-52" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-53"><strong>18.1.53.</strong></span> <span class="math inline">\(z\cdot\rho e^{i\theta}\)</span>, энд <span class="math inline">\(\rho,\theta\in\mathbb R\)</span>. <a href="./ans-18.html#h18-1-53" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-54"><strong>18.1.54.</strong></span> <span class="math inline">\(\dfrac1{z^n}\)</span>, энд <span class="math inline">\(n\in\mathbb N\)</span>. <a href="./ans-18.html#h18-1-54" class="ans-btn">Хариу</a></p>
 <p><em>Өгсөн <span class="math inline">\(\operatorname{Re}f(z)=u(x,y)\)</span> ба <span class="math inline">\(\operatorname{Im}f(z)=v(x,y)\)</span>-ээр <span class="math inline">\(f(z)\)</span>, <span class="math inline">\(z=x+iy\)</span> функцийг тодорхойл:</em></p>
-<p><span id="p18-1-55"><strong>18.1.55.</strong></span> <span class="math inline">\(u=\dfrac{x^2-y^2}{(x^2+y^2)^2}\)</span>, <span class="math inline">\(v=-\dfrac{2xy}{(x^2+y^2)^2}\)</span>.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
-<p><span id="p18-1-56"><strong>18.1.56.</strong></span> <span class="math inline">\(u=x^3-3xy^2\)</span>, <span class="math inline">\(v=y^3-3x^2y\)</span>.</p>
-<p><span id="p18-1-57"><strong>18.1.57.</strong></span> <span class="math inline">\(u=x\dfrac{x^2+y^2+1}{x^2+y^2}\)</span>, <span class="math inline">\(v=y\dfrac{x^2+y^2-1}{x^2+y^2}\)</span>.</p>
+<p><span id="p18-1-55"><strong>18.1.55.</strong></span> <span class="math inline">\(u=\dfrac{x^2-y^2}{(x^2+y^2)^2}\)</span>, <span class="math inline">\(v=-\dfrac{2xy}{(x^2+y^2)^2}\)</span>.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> <a href="./ans-18.html#h18-1-55" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-56"><strong>18.1.56.</strong></span> <span class="math inline">\(u=x^3-3xy^2\)</span>, <span class="math inline">\(v=y^3-3x^2y\)</span>. <a href="./ans-18.html#h18-1-56" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-57"><strong>18.1.57.</strong></span> <span class="math inline">\(u=x\dfrac{x^2+y^2+1}{x^2+y^2}\)</span>, <span class="math inline">\(v=y\dfrac{x^2+y^2-1}{x^2+y^2}\)</span>. <a href="./ans-18.html#h18-1-57" class="ans-btn">Хариу</a></p>
 <p><em><span class="math inline">\(f(z)\)</span> функцийн <span class="math inline">\(z_0\)</span> цэг дэх утгыг бод:</em></p>
-<p><span id="p18-1-58"><strong>18.1.58.</strong></span> <span class="math inline">\(f(z)=\dfrac{z+1}{z-1}\)</span>, <span class="math inline">\(z_0=-2+i\)</span>.</p>
-<p><span id="p18-1-59"><strong>18.1.59.</strong></span> <span class="math inline">\(f(z)=(\bar z)^2\cdot\operatorname{Im}z\)</span>, <span class="math inline">\(z_0=1-2i\)</span>.</p>
-<p><span id="p18-1-60"><strong>18.1.60.</strong></span> <span class="math inline">\(f(z)=\dfrac1{z^6}\)</span>, <span class="math inline">\(z_0=1-i\sqrt3\)</span>.</p>
-<p><span id="p18-1-61"><strong>18.1.61.</strong></span> <span class="math inline">\(f(z)=2i\sin2iz\)</span>, <span class="math inline">\(z_0=-1\)</span>.</p>
-<p><span id="p18-1-62"><strong>18.1.62.</strong></span> <span class="math inline">\(f(z)=\operatorname{sh}(\bar z+i)\)</span>, <span class="math inline">\(z_0=2-i\)</span>.</p>
+<p><span id="p18-1-58"><strong>18.1.58.</strong></span> <span class="math inline">\(f(z)=\dfrac{z+1}{z-1}\)</span>, <span class="math inline">\(z_0=-2+i\)</span>. <a href="./ans-18.html#h18-1-58" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-59"><strong>18.1.59.</strong></span> <span class="math inline">\(f(z)=(\bar z)^2\cdot\operatorname{Im}z\)</span>, <span class="math inline">\(z_0=1-2i\)</span>. <a href="./ans-18.html#h18-1-59" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-60"><strong>18.1.60.</strong></span> <span class="math inline">\(f(z)=\dfrac1{z^6}\)</span>, <span class="math inline">\(z_0=1-i\sqrt3\)</span>. <a href="./ans-18.html#h18-1-60" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-61"><strong>18.1.61.</strong></span> <span class="math inline">\(f(z)=2i\sin2iz\)</span>, <span class="math inline">\(z_0=-1\)</span>. <a href="./ans-18.html#h18-1-61" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-62"><strong>18.1.62.</strong></span> <span class="math inline">\(f(z)=\operatorname{sh}(\bar z+i)\)</span>, <span class="math inline">\(z_0=2-i\)</span>. <a href="./ans-18.html#h18-1-62" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-18.html#ans-18-1">Хариу →</a></p>
 </div>
-<p><span id="p18-1-63"><strong>18.1.63.</strong></span> Комплекс хувьсагчийн ялгаатай хоёр функц а) ялгаатай бодит хэсэг ба ижил хуурмаг хэсэгтэй; б) ижил бодит хэсэг ба ялгаатай хуурмаг хэсэгтэй; в) ижил бодит хэсэг ба ижил хуурмаг хэсэгтэй; г) ялгаатай бодит хэсэг ба ялгаатай хуурмаг хэсэгтэй байж болох уу?</p>
-<p><span id="p18-1-64"><strong>18.1.64.</strong></span> Дурын <span class="math inline">\(z\in\mathbb C\)</span>-ийн хувьд <span class="math inline">\(e^z\ne0\)</span> гэдэг үнэн үү?</p>
-<p><span id="p18-1-65"><strong>18.1.65.</strong></span> <span class="math inline">\(\sin z=0\)</span> тэгшитгэлийг бод.</p>
-<p><span id="p18-1-66"><strong>18.1.66.</strong></span> <span class="math inline">\(|\cos z|&gt;1\)</span> байх <span class="math inline">\(z\in\mathbb C\)</span> цэг оршин байх уу?</p>
-<p><span id="p18-1-67"><strong>18.1.67.</strong></span> <span class="math inline">\(\sin z\)</span> функц <span class="math inline">\(\mathbb C\)</span> дээр зааглагдаагүй гэдэг үнэн үү?</p>
-<p><span id="p18-1-68"><strong>18.1.68.</strong></span> <span class="math inline">\(e^z\)</span> функцийн утга цэвэр хуурмаг байх бүх <span class="math inline">\(z\in\mathbb C\)</span> цэгийг ол.</p>
-<p><span id="p18-1-69"><strong>18.1.69.</strong></span> Дараах нь мэдэгдэж байвал <span class="math inline">\(f(z)\)</span> функцийг нэг утгатай тодорхойлж болох уу? а) <span class="math inline">\(|f(z)|=|z|\)</span>, <span class="math inline">\(\operatorname{Re}f(z)=\operatorname{Re}z\)</span> (<span class="math inline">\(\operatorname{Re}z&gt;0\)</span> үед); б) <span class="math inline">\(\operatorname{Arg}f(z)=\operatorname{Arg}z\)</span>, <span class="math inline">\(\operatorname{Re}f(z)=\operatorname{Re}z\)</span> (<span class="math inline">\(\operatorname{Re}z&gt;0\)</span> үед).</p>
+<p><span id="p18-1-63"><strong>18.1.63.</strong></span> Комплекс хувьсагчийн ялгаатай хоёр функц а) ялгаатай бодит хэсэг ба ижил хуурмаг хэсэгтэй; б) ижил бодит хэсэг ба ялгаатай хуурмаг хэсэгтэй; в) ижил бодит хэсэг ба ижил хуурмаг хэсэгтэй; г) ялгаатай бодит хэсэг ба ялгаатай хуурмаг хэсэгтэй байж болох уу? <a href="./ans-18.html#h18-1-63" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-64"><strong>18.1.64.</strong></span> Дурын <span class="math inline">\(z\in\mathbb C\)</span>-ийн хувьд <span class="math inline">\(e^z\ne0\)</span> гэдэг үнэн үү? <a href="./ans-18.html#h18-1-64" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-65"><strong>18.1.65.</strong></span> <span class="math inline">\(\sin z=0\)</span> тэгшитгэлийг бод. <a href="./ans-18.html#h18-1-65" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-66"><strong>18.1.66.</strong></span> <span class="math inline">\(|\cos z|&gt;1\)</span> байх <span class="math inline">\(z\in\mathbb C\)</span> цэг оршин байх уу? <a href="./ans-18.html#h18-1-66" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-67"><strong>18.1.67.</strong></span> <span class="math inline">\(\sin z\)</span> функц <span class="math inline">\(\mathbb C\)</span> дээр зааглагдаагүй гэдэг үнэн үү? <a href="./ans-18.html#h18-1-67" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-68"><strong>18.1.68.</strong></span> <span class="math inline">\(e^z\)</span> функцийн утга цэвэр хуурмаг байх бүх <span class="math inline">\(z\in\mathbb C\)</span> цэгийг ол. <a href="./ans-18.html#h18-1-68" class="ans-btn">Хариу</a></p>
+<p><span id="p18-1-69"><strong>18.1.69.</strong></span> Дараах нь мэдэгдэж байвал <span class="math inline">\(f(z)\)</span> функцийг нэг утгатай тодорхойлж болох уу? а) <span class="math inline">\(|f(z)|=|z|\)</span>, <span class="math inline">\(\operatorname{Re}f(z)=\operatorname{Re}z\)</span> (<span class="math inline">\(\operatorname{Re}z&gt;0\)</span> үед); б) <span class="math inline">\(\operatorname{Arg}f(z)=\operatorname{Arg}z\)</span>, <span class="math inline">\(\operatorname{Re}f(z)=\operatorname{Re}z\)</span> (<span class="math inline">\(\operatorname{Re}z&gt;0\)</span> үед). <a href="./ans-18.html#h18-1-69" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1503,7 +1508,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1519,13 +1524,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1538,9 +1543,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1552,12 +1571,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1567,7 +1587,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1577,8 +1597,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1586,6 +1611,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

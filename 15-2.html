@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1440,13 +1445,13 @@ S=\frac12\oint\limits_{\partial D}x\,dy-y\,dx
 </div>
 <p><span id="p15-2-2"><strong>15.2.2.</strong></span> <span class="math inline">\(P(x,y)=y+3\)</span>, <span class="math inline">\(Q(x,y)=8x+7y+6\)</span> функц ба <span class="math inline">\(A(9,4)\)</span>, <span class="math inline">\(B(9,0)\)</span>, <span class="math inline">\(C(0,4)\)</span> цэг өгөгдөв. <span class="math display">\[
 \int\limits_L (y+3)\,dx+(8x+7y+6)\,dy
-\]</span> муруй шугаман интегралыг бод, энд: <strong>1)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(OA\)</span> хэрчим; <strong>2)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(OBA\)</span> тахир шугам; <strong>3)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(OCA\)</span> тахир шугам; <strong>4)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(O(0,0)\)</span> ба <span class="math inline">\(A(9,4)\)</span> цэгийг холбосон, <span class="math inline">\(Oy\)</span> тэнхлэгийн хувьд тэгш хэмтэй парабол; <strong>5)</strong> Гриний нөхцөл биелэх эсэхийг шалга.</p>
+\]</span> муруй шугаман интегралыг бод, энд: <strong>1)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(OA\)</span> хэрчим; <strong>2)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(OBA\)</span> тахир шугам; <strong>3)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(OCA\)</span> тахир шугам; <strong>4)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(O(0,0)\)</span> ба <span class="math inline">\(A(9,4)\)</span> цэгийг холбосон, <span class="math inline">\(Oy\)</span> тэнхлэгийн хувьд тэгш хэмтэй парабол; <strong>5)</strong> Гриний нөхцөл биелэх эсэхийг шалга. <a href="./ans-15.html#h15-2-2" class="ans-btn">Хариу</a></p>
 <p><span id="p15-2-3"><strong>15.2.3.</strong></span> <span class="math display">\[
 \int\limits_L (4y+4)\,dx+(3x+3y+4)\,dy
-\]</span> интегралыг <span class="math inline">\(O(0,0)\)</span>, <span class="math inline">\(A(2,6)\)</span>, <span class="math inline">\(B(2,0)\)</span>, <span class="math inline">\(C(0,6)\)</span> цэгүүдийг холбосон өөр өөр замаар бод: <strong>1)</strong> <span class="math inline">\(L=OA\)</span>; <strong>2)</strong> <span class="math inline">\(L=OCA\)</span>; <strong>3)</strong> <span class="math inline">\(L=OBA\)</span>; <strong>4)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(y=\dfrac32x^2\)</span> параболын <span class="math inline">\(OA\)</span> нум.</p>
+\]</span> интегралыг <span class="math inline">\(O(0,0)\)</span>, <span class="math inline">\(A(2,6)\)</span>, <span class="math inline">\(B(2,0)\)</span>, <span class="math inline">\(C(0,6)\)</span> цэгүүдийг холбосон өөр өөр замаар бод: <strong>1)</strong> <span class="math inline">\(L=OA\)</span>; <strong>2)</strong> <span class="math inline">\(L=OCA\)</span>; <strong>3)</strong> <span class="math inline">\(L=OBA\)</span>; <strong>4)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(y=\dfrac32x^2\)</span> параболын <span class="math inline">\(OA\)</span> нум. <a href="./ans-15.html#h15-2-3" class="ans-btn">Хариу</a></p>
 <p><span id="p15-2-4"><strong>15.2.4.</strong></span> <span class="math display">\[
 \int\limits_L 2xy\,dx-x^2\,dy
-\]</span> интегралыг <span class="math inline">\(O(0,0)\)</span>, <span class="math inline">\(A(2,1)\)</span>, <span class="math inline">\(B(2,0)\)</span>, <span class="math inline">\(C(0,1)\)</span> цэгүүдийг холбосон өөр өөр замаар бод: <strong>1)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(OA\)</span> хэрчим; <strong>2)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(O\)</span> ба <span class="math inline">\(A\)</span>-г дайрсан, <span class="math inline">\(Oy\)</span> тэгш хэмийн тэнхлэгтэй парабол; <strong>3)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(O\)</span> ба <span class="math inline">\(A\)</span>-г дайрсан, <span class="math inline">\(Ox\)</span> тэгш хэмийн тэнхлэгтэй парабол; <strong>4)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(OBA\)</span> тахир шугам; <strong>5)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(OCA\)</span> тахир шугам.</p>
+\]</span> интегралыг <span class="math inline">\(O(0,0)\)</span>, <span class="math inline">\(A(2,1)\)</span>, <span class="math inline">\(B(2,0)\)</span>, <span class="math inline">\(C(0,1)\)</span> цэгүүдийг холбосон өөр өөр замаар бод: <strong>1)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(OA\)</span> хэрчим; <strong>2)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(O\)</span> ба <span class="math inline">\(A\)</span>-г дайрсан, <span class="math inline">\(Oy\)</span> тэгш хэмийн тэнхлэгтэй парабол; <strong>3)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(O\)</span> ба <span class="math inline">\(A\)</span>-г дайрсан, <span class="math inline">\(Ox\)</span> тэгш хэмийн тэнхлэгтэй парабол; <strong>4)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(OBA\)</span> тахир шугам; <strong>5)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(OCA\)</span> тахир шугам. <a href="./ans-15.html#h15-2-4" class="ans-btn">Хариу</a></p>
 <div id="p15-2-5" class="book-example">
 <p><strong>15.2.5.</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипсийн цагийн зүүний дагуу туулах дээд хагас бол <span class="math display">\[
 \int\limits_L  y^2\,dx+x^2\,dy
@@ -1460,10 +1465,10 @@ S=\frac12\oint\limits_{\partial D}x\,dy-y\,dx
 \end{gathered}
 \]</span></p>
 </div>
-<p><span id="p15-2-6"><strong>15.2.6.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L \dfrac{x^2\,dy-y^2\,dx}{x^{\frac53}+y^{\frac53}}\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(x=R\cos^3t\)</span>, <span class="math inline">\(y=R\sin^3t\)</span> муруйн <span class="math inline">\(A(R,0)\)</span> цэгээс <span class="math inline">\(B(0,R)\)</span> хүртэл туулах нум.</p>
-<p><span id="p15-2-7"><strong>15.2.7.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  xy\,dx\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(y=\sin x\)</span> синусоидын <span class="math inline">\((0,0)\)</span> цэгээс <span class="math inline">\((\pi,0)\)</span> цэг хүртэлх нум.</p>
-<p><span id="p15-2-8"><strong>15.2.8.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  x\,dy\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(\dfrac xa+\dfrac yb=1\)</span> шулууны <span class="math inline">\(A(a,0)\)</span> цэгээс <span class="math inline">\(B(0,b)\)</span> цэг хүртэлх хэрчим.</p>
-<p><span id="p15-2-9"><strong>15.2.9.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L (x^2-y^2)\,dx+(x^2+y^2)\,dy\)</span> интегралыг <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипсээр эерэг чиглэлд (цагийн зүүний эсрэг) туулж бод.</p>
+<p><span id="p15-2-6"><strong>15.2.6.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L \dfrac{x^2\,dy-y^2\,dx}{x^{\frac53}+y^{\frac53}}\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(x=R\cos^3t\)</span>, <span class="math inline">\(y=R\sin^3t\)</span> муруйн <span class="math inline">\(A(R,0)\)</span> цэгээс <span class="math inline">\(B(0,R)\)</span> хүртэл туулах нум. <a href="./ans-15.html#h15-2-6" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-7"><strong>15.2.7.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  xy\,dx\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(y=\sin x\)</span> синусоидын <span class="math inline">\((0,0)\)</span> цэгээс <span class="math inline">\((\pi,0)\)</span> цэг хүртэлх нум. <a href="./ans-15.html#h15-2-7" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-8"><strong>15.2.8.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  x\,dy\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(\dfrac xa+\dfrac yb=1\)</span> шулууны <span class="math inline">\(A(a,0)\)</span> цэгээс <span class="math inline">\(B(0,b)\)</span> цэг хүртэлх хэрчим. <a href="./ans-15.html#h15-2-8" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-9"><strong>15.2.9.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L (x^2-y^2)\,dx+(x^2+y^2)\,dy\)</span> интегралыг <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипсээр эерэг чиглэлд (цагийн зүүний эсрэг) туулж бод. <a href="./ans-15.html#h15-2-9" class="ans-btn">Хариу</a></p>
 <div id="p15-2-10" class="book-example">
 <p><strong>15.2.10.</strong> <span class="math display">\[
 \int\limits_L  yz\,dx+xz\,dy+xy\,dz
@@ -1477,10 +1482,10 @@ S=\frac12\oint\limits_{\partial D}x\,dy-y\,dx
 \end{gathered}
 \]</span></p>
 </div>
-<p><span id="p15-2-11"><strong>15.2.11.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  x\,dy-y\,dx\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> шугам <span class="math inline">\(x=2\sqrt5\cos^3t\)</span>, <span class="math inline">\(y=4\sqrt5\sin^3t\)</span>, <span class="math inline">\(t\in[0,2\pi]\)</span> тэгшитгэлээр өгөгдсөн.</p>
-<p><span id="p15-2-12"><strong>15.2.12.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L (x^2+y^2)^3\,dx\)</span> интегралыг эерэг чиглэлд туулах <span class="math inline">\(x^2+y^2=5\)</span> тойргийн дагуу бод.</p>
-<p><span id="p15-2-13"><strong>15.2.13.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L (x^2-2xy^2+3)\,dx+(y^2-2x^2y+3)\,dy\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(O(0,0)\)</span> ба <span class="math inline">\(A(2,8)\)</span> цэгийг холбосон <span class="math inline">\(y=ax^2\)</span> параболын нум.</p>
-<p><span id="p15-2-14"><strong>15.2.14.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  y\,dx+z\,dy+x\,dz\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(x=a\cos t\)</span>, <span class="math inline">\(y=a\sin t\)</span>, <span class="math inline">\(z=bt\)</span>, <span class="math inline">\(0\le t\le2\pi\)</span> мушгиа шугамын параметр буурах чиглэлд туулах ороодос.</p>
+<p><span id="p15-2-11"><strong>15.2.11.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  x\,dy-y\,dx\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> шугам <span class="math inline">\(x=2\sqrt5\cos^3t\)</span>, <span class="math inline">\(y=4\sqrt5\sin^3t\)</span>, <span class="math inline">\(t\in[0,2\pi]\)</span> тэгшитгэлээр өгөгдсөн. <a href="./ans-15.html#h15-2-11" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-12"><strong>15.2.12.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L (x^2+y^2)^3\,dx\)</span> интегралыг эерэг чиглэлд туулах <span class="math inline">\(x^2+y^2=5\)</span> тойргийн дагуу бод. <a href="./ans-15.html#h15-2-12" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-13"><strong>15.2.13.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L (x^2-2xy^2+3)\,dx+(y^2-2x^2y+3)\,dy\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(O(0,0)\)</span> ба <span class="math inline">\(A(2,8)\)</span> цэгийг холбосон <span class="math inline">\(y=ax^2\)</span> параболын нум. <a href="./ans-15.html#h15-2-13" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-14"><strong>15.2.14.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  y\,dx+z\,dy+x\,dz\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(x=a\cos t\)</span>, <span class="math inline">\(y=a\sin t\)</span>, <span class="math inline">\(z=bt\)</span>, <span class="math inline">\(0\le t\le2\pi\)</span> мушгиа шугамын параметр буурах чиглэлд туулах ороодос. <a href="./ans-15.html#h15-2-14" class="ans-btn">Хариу</a></p>
 <div id="p15-2-15" class="book-example">
 <p><strong>15.2.15.</strong> <span class="math display">\[
 \int\limits_{(0,0)}^{(10,10)}(x+y)\,dx+(x-y)\,dy
@@ -1492,9 +1497,9 @@ S=\frac12\oint\limits_{\partial D}x\,dy-y\,dx
 \]</span></p>
 </div>
 <p><em>Дараах муруй шугаман интегралууд интегралчлах замаас хамаарахгүй болохыг шалгаж, тэдгээрийг бод:</em></p>
-<p><span id="p15-2-16"><strong>15.2.16.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(0,0)}^{(1,1)}(3x^2-3y)\,dx+(3y^2-3x)\,dy\)</span>.</p>
-<p><span id="p15-2-17"><strong>15.2.17.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(1,1)}^{(2,0)}(3x^2+6xy^2)\,dx+(6x^2y+4y^3)\,dy\)</span>.</p>
-<p><span id="p15-2-18"><strong>15.2.18.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(0,0)}^{(2,3)}(x^3-3xy^2+2)\,dx-(3x^2y-y^2)\,dy\)</span>.</p>
+<p><span id="p15-2-16"><strong>15.2.16.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(0,0)}^{(1,1)}(3x^2-3y)\,dx+(3y^2-3x)\,dy\)</span>. <a href="./ans-15.html#h15-2-16" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-17"><strong>15.2.17.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(1,1)}^{(2,0)}(3x^2+6xy^2)\,dx+(6x^2y+4y^3)\,dy\)</span>. <a href="./ans-15.html#h15-2-17" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-18"><strong>15.2.18.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(0,0)}^{(2,3)}(x^3-3xy^2+2)\,dx-(3x^2y-y^2)\,dy\)</span>. <a href="./ans-15.html#h15-2-18" class="ans-btn">Хариу</a></p>
 <div id="p15-2-19" class="book-example">
 <p><strong>15.2.19.</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(C(2,3,-1)\)</span> цэгийг <span class="math inline">\(D(3,-2,0)\)</span> цэгтэй холбосон хэрчим бол <span class="math display">\[
 \int\limits_L (x+1)\,dx+xyz\,dy+y^2z\,dz
@@ -1508,12 +1513,12 @@ J=\int\limits_{0}^{1}[(3+t)\,dt-5(2+t)(3-5t)(-1+t)\,dt+(3-5t)^2(-1+t)\,dt]=\\
 \end{gathered}
 \]</span></p>
 </div>
-<p><span id="p15-2-20"><strong>15.2.20.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  xy\,dx-y\,dy\)</span> муруй шугаман интегралыг <span class="math inline">\(C(4,0)\)</span> ба <span class="math inline">\(D(0,2)\)</span> цэгийг холбосон <span class="math inline">\(L=CD\)</span> муруйн дагуу бод, хэрэв: <strong>1)</strong> <span class="math inline">\(CD\)</span> нь шулууны хэрчим; <strong>2)</strong> <span class="math inline">\(CD\)</span> нь <span class="math inline">\(Ox\)</span> тэнхлэгийн хувьд тэгш хэмтэй парабол; <strong>3)</strong> <span class="math inline">\(CD\)</span> нь <span class="math inline">\(Oy\)</span> тэнхлэгийн хувьд тэгш хэмтэй парабол; <strong>4)</strong> <span class="math inline">\(CD\)</span> нь координатын эхэд төвтэй эллипсийн нум.</p>
+<p><span id="p15-2-20"><strong>15.2.20.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  xy\,dx-y\,dy\)</span> муруй шугаман интегралыг <span class="math inline">\(C(4,0)\)</span> ба <span class="math inline">\(D(0,2)\)</span> цэгийг холбосон <span class="math inline">\(L=CD\)</span> муруйн дагуу бод, хэрэв: <strong>1)</strong> <span class="math inline">\(CD\)</span> нь шулууны хэрчим; <strong>2)</strong> <span class="math inline">\(CD\)</span> нь <span class="math inline">\(Ox\)</span> тэнхлэгийн хувьд тэгш хэмтэй парабол; <strong>3)</strong> <span class="math inline">\(CD\)</span> нь <span class="math inline">\(Oy\)</span> тэнхлэгийн хувьд тэгш хэмтэй парабол; <strong>4)</strong> <span class="math inline">\(CD\)</span> нь координатын эхэд төвтэй эллипсийн нум. <a href="./ans-15.html#h15-2-20" class="ans-btn">Хариу</a></p>
 <p><em>Дараах бүтэн дифференциалын интегралуудыг хамгийн хялбар аргаар бод:</em></p>
-<p><span id="p15-2-21"><strong>15.2.21.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(-1,2)}^{(2,3)}x\,dy+y\,dx\)</span>.</p>
-<p><span id="p15-2-22"><strong>15.2.22.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(0,1)}^{(3,4)}x\,dx+y\,dy\)</span>.</p>
-<p><span id="p15-2-23"><strong>15.2.23.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(0,0)}^{(1,1)}(x+y)(dx+dy)\)</span>.</p>
-<p><span id="p15-2-24"><strong>15.2.24.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(1,2)}^{(2,1)}\dfrac{y\,dx-x\,dy}{y^2}\)</span>, <span class="math inline">\(y\ne0\)</span>.</p>
+<p><span id="p15-2-21"><strong>15.2.21.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(-1,2)}^{(2,3)}x\,dy+y\,dx\)</span>. <a href="./ans-15.html#h15-2-21" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-22"><strong>15.2.22.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(0,1)}^{(3,4)}x\,dx+y\,dy\)</span>. <a href="./ans-15.html#h15-2-22" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-23"><strong>15.2.23.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(0,0)}^{(1,1)}(x+y)(dx+dy)\)</span>. <a href="./ans-15.html#h15-2-23" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-24"><strong>15.2.24.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(1,2)}^{(2,1)}\dfrac{y\,dx-x\,dy}{y^2}\)</span>, <span class="math inline">\(y\ne0\)</span>. <a href="./ans-15.html#h15-2-24" class="ans-btn">Хариу</a></p>
 <div id="p15-2-25" class="book-example">
 <p><strong>15.2.25.</strong> <span class="math display">\[
 \left(3x^2y+\frac1y\right)dx+\left(x^3-\frac x{y^2}\right)dy
@@ -1549,17 +1554,17 @@ dU=d\left(x^3y+\frac xy\right)=\left(3x^2y+\frac1y\right)dx+\left(x^3-\frac x{y^
 \]</span></p>
 </div>
 <p><em>Интегралын доорх илэрхийллийн эх функцийг олж муруй шугаман интегралуудыг бод:</em></p>
-<p><span id="p15-2-26"><strong>15.2.26.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(-2,-1)}^{(3,0)}(x^4+4xy^3)\,dx+(6x^2y^2-5y^4)\,dy\)</span>.</p>
-<p><span id="p15-2-27"><strong>15.2.27.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(0,-1)}^{(1,0)}\dfrac{x\,dy-y\,dx}{(x-y)^2}\)</span> (<span class="math inline">\(y\ne x\)</span>).</p>
-<p><span id="p15-2-28"><strong>15.2.28.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(1,1)}^{(3,1)}\dfrac{(x+2y)\,dx+y\,dy}{(x+y)^2}\)</span> (<span class="math inline">\(x+y\ne0\)</span>).</p>
-<p><span id="p15-2-29"><strong>15.2.29.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(3,4)}^{(12,5)}\left(\dfrac x{\sqrt{x^2+y^2}}+y\right)dx+\left(\dfrac y{\sqrt{x^2+y^2}}+x\right)dy\)</span>.</p>
+<p><span id="p15-2-26"><strong>15.2.26.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(-2,-1)}^{(3,0)}(x^4+4xy^3)\,dx+(6x^2y^2-5y^4)\,dy\)</span>. <a href="./ans-15.html#h15-2-26" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-27"><strong>15.2.27.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(0,-1)}^{(1,0)}\dfrac{x\,dy-y\,dx}{(x-y)^2}\)</span> (<span class="math inline">\(y\ne x\)</span>). <a href="./ans-15.html#h15-2-27" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-28"><strong>15.2.28.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(1,1)}^{(3,1)}\dfrac{(x+2y)\,dx+y\,dy}{(x+y)^2}\)</span> (<span class="math inline">\(x+y\ne0\)</span>). <a href="./ans-15.html#h15-2-28" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-29"><strong>15.2.29.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(3,4)}^{(12,5)}\left(\dfrac x{\sqrt{x^2+y^2}}+y\right)dx+\left(\dfrac y{\sqrt{x^2+y^2}}+x\right)dy\)</span>. <a href="./ans-15.html#h15-2-29" class="ans-btn">Хариу</a></p>
 <p><em>Огторгуйн муруйн дагуу авсан муруй шугаман интегралуудыг бод:</em></p>
-<p><span id="p15-2-30"><strong>15.2.30.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L (y-z)\,dx+(z-x)\,dy+(x-y)\,dz\)</span>, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(x=a\cos t\)</span>, <span class="math inline">\(y=a\sin t\)</span>, <span class="math inline">\(z=bt\)</span>, <span class="math inline">\(0\le t\le2\pi\)</span> мушгиа шугамын ороодос.</p>
-<p><span id="p15-2-31"><strong>15.2.31.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{L}y\,dx+z\,dy+x\,dz\)</span>, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(x=R\cos\alpha\cos t\)</span>, <span class="math inline">\(y=R\cos\alpha\sin t\)</span>, <span class="math inline">\(z=R\sin\alpha\)</span> (<span class="math inline">\(\alpha=\operatorname{const}\)</span>) томьёогоор өгсөн тойрог.</p>
+<p><span id="p15-2-30"><strong>15.2.30.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L (y-z)\,dx+(z-x)\,dy+(x-y)\,dz\)</span>, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(x=a\cos t\)</span>, <span class="math inline">\(y=a\sin t\)</span>, <span class="math inline">\(z=bt\)</span>, <span class="math inline">\(0\le t\le2\pi\)</span> мушгиа шугамын ороодос. <a href="./ans-15.html#h15-2-30" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-31"><strong>15.2.31.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{L}y\,dx+z\,dy+x\,dz\)</span>, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(x=R\cos\alpha\cos t\)</span>, <span class="math inline">\(y=R\cos\alpha\sin t\)</span>, <span class="math inline">\(z=R\sin\alpha\)</span> (<span class="math inline">\(\alpha=\operatorname{const}\)</span>) томьёогоор өгсөн тойрог. <a href="./ans-15.html#h15-2-31" class="ans-btn">Хариу</a></p>
 <p><em>Бүтэн дифференциалын муруй шугаман интегралуудыг (эх функцийг нь урьдчилан олж) бод:</em></p>
-<p><span id="p15-2-32"><strong>15.2.32.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(1,0,-3)}^{(6,4,8)}x\,dx+y\,dy-z\,dz\)</span>.</p>
-<p><span id="p15-2-33"><strong>15.2.33.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(1,1,1)}^{(a,b,c)}yz\,dx+xz\,dy+xy\,dz\)</span>.</p>
-<p><span id="p15-2-34"><strong>15.2.34.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(0,0,0)}^{(3,4,5)}\dfrac{x\,dx+y\,dy+z\,dz}{\sqrt{x^2+y^2+z^2}}\)</span>.</p>
+<p><span id="p15-2-32"><strong>15.2.32.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(1,0,-3)}^{(6,4,8)}x\,dx+y\,dy-z\,dz\)</span>. <a href="./ans-15.html#h15-2-32" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-33"><strong>15.2.33.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(1,1,1)}^{(a,b,c)}yz\,dx+xz\,dy+xy\,dz\)</span>. <a href="./ans-15.html#h15-2-33" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-34"><strong>15.2.34.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(0,0,0)}^{(3,4,5)}\dfrac{x\,dx+y\,dy+z\,dz}{\sqrt{x^2+y^2+z^2}}\)</span>. <a href="./ans-15.html#h15-2-34" class="ans-btn">Хариу</a></p>
 <div id="p15-2-35" class="book-example">
 <p><strong>15.2.35.</strong> Гриний томьёоны тусламжтайгаар <span class="math display">\[
 \oint\limits_{L}\sqrt{x^2+y^2}\,dx+y\left[xy+\ln\left(x+\sqrt{x^2+y^2}\right)\right]dy
@@ -1582,19 +1587,19 @@ dU=d\left(x^3y+\frac xy\right)=\left(3x^2y+\frac1y\right)dx+\left(x^3-\frac x{y^
 \end{gathered}
 \]</span></p>
 </div>
-<p><span id="p15-2-36"><strong>15.2.36.</strong></span> Гриний томьёог хэрэглэн <span class="math inline">\(\displaystyle \int\limits_L 2(x^2+y^2)\,dx+(x+y)^2\,dy\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(A(1,1)\)</span>, <span class="math inline">\(B(2,2)\)</span>, <span class="math inline">\(C(1,3)\)</span> оройтой <span class="math inline">\(\triangle ABC\)</span>-ийн эерэг чиглэлд туулах хүрээ. Гарсан үр дүнг муруй шугаман интегралыг шууд бодож шалга.</p>
+<p><span id="p15-2-36"><strong>15.2.36.</strong></span> Гриний томьёог хэрэглэн <span class="math inline">\(\displaystyle \int\limits_L 2(x^2+y^2)\,dx+(x+y)^2\,dy\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(A(1,1)\)</span>, <span class="math inline">\(B(2,2)\)</span>, <span class="math inline">\(C(1,3)\)</span> оройтой <span class="math inline">\(\triangle ABC\)</span>-ийн эерэг чиглэлд туулах хүрээ. Гарсан үр дүнг муруй шугаман интегралыг шууд бодож шалга. <a href="./ans-15.html#h15-2-36" class="ans-btn">Хариу</a></p>
 <p><em>Өгсөн бүтэн дифференциалаар функцийг ол:</em></p>
-<p><span id="p15-2-37"><strong>15.2.37.</strong></span> <span class="math inline">\(dU=x^2\,dx+y^2\,dy\)</span>.</p>
-<p><span id="p15-2-38"><strong>15.2.38.</strong></span> <span class="math inline">\(dU=4(x^2-y^2)(x\,dx-y\,dy)\)</span>.</p>
-<p><span id="p15-2-39"><strong>15.2.39.</strong></span> <span class="math inline">\(dU=\dfrac{(x+2y)\,dx+y\,dy}{(x+y)^2}\)</span>.</p>
-<p><span id="p15-2-40"><strong>15.2.40.</strong></span> <span class="math inline">\(dU=\dfrac x{y\sqrt{x^2+y^2}}\,dx-\dfrac{x^2+\sqrt{x^2+y^2}}{y^2\sqrt{x^2+y^2}}\,dy\)</span>.</p>
-<p><span id="p15-2-41"><strong>15.2.41.</strong></span> <span class="math inline">\(dU=\left(\dfrac{x-2y}{(y-x)^2}+x\right)dx+\left(\dfrac y{(y-x)^2}-y^2\right)dy\)</span>.</p>
+<p><span id="p15-2-37"><strong>15.2.37.</strong></span> <span class="math inline">\(dU=x^2\,dx+y^2\,dy\)</span>. <a href="./ans-15.html#h15-2-37" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-38"><strong>15.2.38.</strong></span> <span class="math inline">\(dU=4(x^2-y^2)(x\,dx-y\,dy)\)</span>. <a href="./ans-15.html#h15-2-38" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-39"><strong>15.2.39.</strong></span> <span class="math inline">\(dU=\dfrac{(x+2y)\,dx+y\,dy}{(x+y)^2}\)</span>. <a href="./ans-15.html#h15-2-39" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-40"><strong>15.2.40.</strong></span> <span class="math inline">\(dU=\dfrac x{y\sqrt{x^2+y^2}}\,dx-\dfrac{x^2+\sqrt{x^2+y^2}}{y^2\sqrt{x^2+y^2}}\,dy\)</span>. <a href="./ans-15.html#h15-2-40" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-41"><strong>15.2.41.</strong></span> <span class="math inline">\(dU=\left(\dfrac{x-2y}{(y-x)^2}+x\right)dx+\left(\dfrac y{(y-x)^2}-y^2\right)dy\)</span>. <a href="./ans-15.html#h15-2-41" class="ans-btn">Хариу</a></p>
 <p><em>Гриний томьёог хэрэглэн муруй шугаман интегралуудыг бод:</em></p>
-<p><span id="p15-2-42"><strong>15.2.42.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{L}\dfrac{x\,dy+y\,dx}{x^2+y^2}\)</span>, энд <span class="math inline">\(L\)</span> нь цагийн зүүний эсрэг туулах <span class="math inline">\((x-1)^2+(y-1)^2=1\)</span> тойрог.</p>
-<p><span id="p15-2-43"><strong>15.2.43.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{L}(xy+y+x)\,dx+(yx-y+x)\,dy\)</span>, <span class="math inline">\(L\)</span> нь <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипс.</p>
-<p><span id="p15-2-44"><strong>15.2.44.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{L}(xy+x+y)\,dx+(xy+x-y)\,dy\)</span>, <span class="math inline">\(L\)</span> нь <span class="math inline">\(x^2+y^2=ax\)</span> тойрог.</p>
-<p><span id="p15-2-45"><strong>15.2.45.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{L}(2x+3y)\,dx+(3x-4y)\,dy\)</span>, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(O(0,0)\)</span> ба <span class="math inline">\(A(2,4)\)</span> цэгийг холбосон <span class="math inline">\(y=ax^2\)</span> параболын нум болон эдгээр цэгийг холбосон шулуун хэрчмээс тогтоно.</p>
-<p><span id="p15-2-46"><strong>15.2.46.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{L}(x^4+4xy^3)\,dx+(6x^2y^2-5y^4)\,dy\)</span>, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(\dfrac{y^2}{b^2}-\dfrac{x^2}{a^2}=1\)</span> гиперболын дээд хагасын <span class="math inline">\(A(-a,\sqrt2b)\)</span> цэгээс <span class="math inline">\(B(a,\sqrt2b)\)</span> цэг хүртэлх нум ба эдгээр цэгийг холбосон шулуун хэрчим.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
+<p><span id="p15-2-42"><strong>15.2.42.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{L}\dfrac{x\,dy+y\,dx}{x^2+y^2}\)</span>, энд <span class="math inline">\(L\)</span> нь цагийн зүүний эсрэг туулах <span class="math inline">\((x-1)^2+(y-1)^2=1\)</span> тойрог. <a href="./ans-15.html#h15-2-42" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-43"><strong>15.2.43.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{L}(xy+y+x)\,dx+(yx-y+x)\,dy\)</span>, <span class="math inline">\(L\)</span> нь <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипс. <a href="./ans-15.html#h15-2-43" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-44"><strong>15.2.44.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{L}(xy+x+y)\,dx+(xy+x-y)\,dy\)</span>, <span class="math inline">\(L\)</span> нь <span class="math inline">\(x^2+y^2=ax\)</span> тойрог. <a href="./ans-15.html#h15-2-44" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-45"><strong>15.2.45.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{L}(2x+3y)\,dx+(3x-4y)\,dy\)</span>, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(O(0,0)\)</span> ба <span class="math inline">\(A(2,4)\)</span> цэгийг холбосон <span class="math inline">\(y=ax^2\)</span> параболын нум болон эдгээр цэгийг холбосон шулуун хэрчмээс тогтоно. <a href="./ans-15.html#h15-2-45" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-46"><strong>15.2.46.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{L}(x^4+4xy^3)\,dx+(6x^2y^2-5y^4)\,dy\)</span>, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(\dfrac{y^2}{b^2}-\dfrac{x^2}{a^2}=1\)</span> гиперболын дээд хагасын <span class="math inline">\(A(-a,\sqrt2b)\)</span> цэгээс <span class="math inline">\(B(a,\sqrt2b)\)</span> цэг хүртэлх нум ба эдгээр цэгийг холбосон шулуун хэрчим.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> <a href="./ans-15.html#h15-2-46" class="ans-btn">Хариу</a></p>
 <div id="p15-2-47" class="book-example">
 <p><strong>15.2.47.</strong> Муруй шугаман интегралын тусламжтайгаар эллипсийн талбайг бод.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипсийг <span class="math inline">\(x=a\cos t\)</span>, <span class="math inline">\(y=b\sin t\)</span>, <span class="math inline">\(0\le t\le2\pi\)</span> параметрт хэлбэрээр бичээд <span class="math inline">\(D\)</span> мужийн талбайн томьёог ашиглая: <span class="math display">\[
@@ -1605,13 +1610,13 @@ S=\frac12\oint\limits_{\partial D}x\,dy-y\,dx=\frac12\int\limits_{0}^{2\pi}(a\co
 \]</span></p>
 </div>
 <p><em>Дараах муруйгаар хязгаарлагдсан дүрсийн талбайг бод:</em></p>
-<p><span id="p15-2-48"><strong>15.2.48.</strong></span> <span class="math inline">\(x=a\cos^3t\)</span>, <span class="math inline">\(y=a\sin^3t\)</span> астроидоор.</p>
-<p><span id="p15-2-49"><strong>15.2.49.</strong></span> <span class="math inline">\(x=a(2\cos t-\cos2t)\)</span>, <span class="math inline">\(y=a(2\sin t-\sin2t)\)</span> кардиоидоор.</p>
-<p><span id="p15-2-50"><strong>15.2.50.</strong></span> <span class="math inline">\(x^3+y^3-3axy=0\)</span> (<span class="math inline">\(a&gt;0\)</span>) Декартын навчны гогцоогоор.</p>
-<p><span id="p15-2-51"><strong>15.2.51.</strong></span> <span class="math inline">\((x+y)^3=axy\)</span> муруйгаар.</p>
-<p><span id="p15-2-52"><strong>15.2.52.</strong></span> <span class="math inline">\((x+y)^4=x^2y\)</span> гогцоогоор.</p>
-<p><span id="p15-2-53"><strong>15.2.53.</strong></span> <span class="math inline">\((x^2+y^2)^2=2a^2(x^2-y^2)\)</span> Бернуллийн лемнискатаар.</p>
-<p><span id="p15-2-54"><strong>15.2.54.</strong></span> <span class="math inline">\((\sqrt x+\sqrt y)^{12}=xy\)</span> шугамын гогцоогоор.</p>
+<p><span id="p15-2-48"><strong>15.2.48.</strong></span> <span class="math inline">\(x=a\cos^3t\)</span>, <span class="math inline">\(y=a\sin^3t\)</span> астроидоор. <a href="./ans-15.html#h15-2-48" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-49"><strong>15.2.49.</strong></span> <span class="math inline">\(x=a(2\cos t-\cos2t)\)</span>, <span class="math inline">\(y=a(2\sin t-\sin2t)\)</span> кардиоидоор. <a href="./ans-15.html#h15-2-49" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-50"><strong>15.2.50.</strong></span> <span class="math inline">\(x^3+y^3-3axy=0\)</span> (<span class="math inline">\(a&gt;0\)</span>) Декартын навчны гогцоогоор. <a href="./ans-15.html#h15-2-50" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-51"><strong>15.2.51.</strong></span> <span class="math inline">\((x+y)^3=axy\)</span> муруйгаар. <a href="./ans-15.html#h15-2-51" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-52"><strong>15.2.52.</strong></span> <span class="math inline">\((x+y)^4=x^2y\)</span> гогцоогоор. <a href="./ans-15.html#h15-2-52" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-53"><strong>15.2.53.</strong></span> <span class="math inline">\((x^2+y^2)^2=2a^2(x^2-y^2)\)</span> Бернуллийн лемнискатаар. <a href="./ans-15.html#h15-2-53" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-54"><strong>15.2.54.</strong></span> <span class="math inline">\((\sqrt x+\sqrt y)^{12}=xy\)</span> шугамын гогцоогоор. <a href="./ans-15.html#h15-2-54" class="ans-btn">Хариу</a></p>
 <div id="p15-2-55" class="book-example">
 <p><strong>15.2.55.</strong> Материаллаг цэг <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипсийн дээд хагасын дагуу <span class="math inline">\(C(a,0)\)</span> цэгээс <span class="math inline">\(B(-a,0)\)</span> цэгт шилжихэд <span class="math inline">\(\mathbf F=y\mathbf i-x\mathbf j\)</span> хүчний орны хийх ажлыг бод.</p>
 <p><strong>Бодолт.</strong> Материаллаг <span class="math inline">\(M\)</span> цэг <span class="math inline">\(CB\)</span> шугамын дагуу шилжихэд <span class="math inline">\(\mathbf F=P\mathbf i+Q\mathbf j\)</span> хүчний орны хийх <span class="math inline">\(A\)</span> ажил <span class="math display">\[
@@ -1623,46 +1628,46 @@ A=\int\limits_{CB}y\,dx-x\,dy=\int\limits_{0}^{\pi}(-ab\sin^2t-ab\cos^2t)\,dt=\\
 \end{gathered}
 \]</span></p>
 </div>
-<p><span id="p15-2-56"><strong>15.2.56.</strong></span> <span class="math inline">\(\mathbf F=-y\mathbf i+(3y-8x)\mathbf j\)</span> хувьсах хүч өгөгдөв. Материаллаг цэг <span class="math inline">\(A(9,4)\)</span>, <span class="math inline">\(B(-9,4)\)</span>, <span class="math inline">\(C(-9,-4)\)</span>, <span class="math inline">\(D(9,-4)\)</span> оройтой тэгш өнцөгтийн хүрээний дагуу шилжихэд энэ хүчний хийх ажлыг бод.</p>
-<p><span id="p15-2-57"><strong>15.2.57.</strong></span> Материаллаг цэг <span class="math inline">\(\dfrac{x^2}{81}+\dfrac{y^2}{16}=1\)</span> эллипсийн дагуу шилжихэд <span class="math inline">\(\mathbf F=-y\mathbf i+(3y-8x)\mathbf j\)</span> хүчний хийх ажлыг ол.</p>
-<p><span id="p15-2-58"><strong>15.2.58.</strong></span> Материаллаг цэг <span class="math inline">\(A(2,-6)\)</span>, <span class="math inline">\(B(2,6)\)</span>, <span class="math inline">\(C(-2,6)\)</span>, <span class="math inline">\(D(-2,-6)\)</span> оройтой тэгш өнцөгтийн дагуу шилжихэд <span class="math inline">\(\mathbf F=-4y\mathbf i+(4y-3x)\mathbf j\)</span> хүчний хийх ажлыг ол.</p>
-<p><span id="p15-2-59"><strong>15.2.59.</strong></span> <span class="math inline">\(\mathbf F=-4y\mathbf i+(4y-3x)\mathbf j\)</span> хүчний <span class="math inline">\(\dfrac{x^2}4+\dfrac{y^2}{36}=1\)</span> эллипсийн дагуух ажлыг ол.</p>
+<p><span id="p15-2-56"><strong>15.2.56.</strong></span> <span class="math inline">\(\mathbf F=-y\mathbf i+(3y-8x)\mathbf j\)</span> хувьсах хүч өгөгдөв. Материаллаг цэг <span class="math inline">\(A(9,4)\)</span>, <span class="math inline">\(B(-9,4)\)</span>, <span class="math inline">\(C(-9,-4)\)</span>, <span class="math inline">\(D(9,-4)\)</span> оройтой тэгш өнцөгтийн хүрээний дагуу шилжихэд энэ хүчний хийх ажлыг бод. <a href="./ans-15.html#h15-2-56" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-57"><strong>15.2.57.</strong></span> Материаллаг цэг <span class="math inline">\(\dfrac{x^2}{81}+\dfrac{y^2}{16}=1\)</span> эллипсийн дагуу шилжихэд <span class="math inline">\(\mathbf F=-y\mathbf i+(3y-8x)\mathbf j\)</span> хүчний хийх ажлыг ол. <a href="./ans-15.html#h15-2-57" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-58"><strong>15.2.58.</strong></span> Материаллаг цэг <span class="math inline">\(A(2,-6)\)</span>, <span class="math inline">\(B(2,6)\)</span>, <span class="math inline">\(C(-2,6)\)</span>, <span class="math inline">\(D(-2,-6)\)</span> оройтой тэгш өнцөгтийн дагуу шилжихэд <span class="math inline">\(\mathbf F=-4y\mathbf i+(4y-3x)\mathbf j\)</span> хүчний хийх ажлыг ол. <a href="./ans-15.html#h15-2-58" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-59"><strong>15.2.59.</strong></span> <span class="math inline">\(\mathbf F=-4y\mathbf i+(4y-3x)\mathbf j\)</span> хүчний <span class="math inline">\(\dfrac{x^2}4+\dfrac{y^2}{36}=1\)</span> эллипсийн дагуух ажлыг ол. <a href="./ans-15.html#h15-2-59" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-15.html#ans-15-2">Хариу →</a></p>
 </div>
-<p><span id="p15-2-60"><strong>15.2.60.</strong></span> <span class="math inline">\(A(2,2)\)</span>, <span class="math inline">\(B(2,0)\)</span>, <span class="math inline">\(C(0,2)\)</span> цэг өгөгдөв. <span class="math inline">\(\displaystyle \int\limits_L (2x+3)\,dx+(x+7y+1)\,dy\)</span> интегралыг бод, энд <strong>а)</strong> <span class="math inline">\(L=OA\)</span>; <strong>б)</strong> <span class="math inline">\(L=OBA\)</span>; <strong>в)</strong> <span class="math inline">\(L=OC\)</span>; <strong>г)</strong> <span class="math inline">\(L=OCA\)</span>; <strong>д)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(Oy\)</span> тэнхлэгийн хувьд тэгш хэмтэй, <span class="math inline">\(O\)</span> ба <span class="math inline">\(A\)</span> цэгийг холбосон парабол.</p>
-<p><span id="p15-2-61"><strong>15.2.61.</strong></span> <span class="math inline">\(A(9,0,0)\)</span>, <span class="math inline">\(B(9,4,0)\)</span>, <span class="math inline">\(C(9,9,9)\)</span> цэг өгөгдөв. <span class="math inline">\(\displaystyle \int\limits_L  dx+(3z+8)\,dy+(7z+6)\,dz\)</span> интегралыг бод, энд <strong>а)</strong> <span class="math inline">\(L=AC\)</span>; <strong>б)</strong> <span class="math inline">\(L=OABC\)</span>.</p>
-<p><span id="p15-2-62"><strong>15.2.62.</strong></span> <span class="math inline">\(A(-2,-2)\)</span>, <span class="math inline">\(B(-2,0)\)</span>, <span class="math inline">\(C(0,-2)\)</span> цэг өгөгдөв. <span class="math inline">\(\displaystyle \int\limits_L (y+4)\,dx+(3x+3y)\,dy\)</span> интегралыг бод, энд <strong>а)</strong> <span class="math inline">\(L=OA\)</span>; <strong>б)</strong> <span class="math inline">\(L=OCA\)</span>; <strong>в)</strong> <span class="math inline">\(L=OBA\)</span>; <strong>г)</strong> <span class="math inline">\(L\)</span> нь параболын <span class="math inline">\(OA\)</span> нум.</p>
-<p><span id="p15-2-63"><strong>15.2.63.</strong></span> <span class="math inline">\(A(2,0,0)\)</span>, <span class="math inline">\(B(2,2,0)\)</span>, <span class="math inline">\(C(2,2,2)\)</span> цэг өгөгдөв. <span class="math inline">\(\displaystyle \int\limits_L 4\,dx+(4z+3)\,dy+(3x+4)\,dz\)</span> интегралыг бод, энд <strong>а)</strong> <span class="math inline">\(L=AC\)</span>; <strong>б)</strong> <span class="math inline">\(L=OBC\)</span>.</p>
-<p><span id="p15-2-64"><strong>15.2.64.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{ABC}(3x^2y+y)\,dx+(x-2y^2)\,dy\)</span> интегралыг бод, энд <span class="math inline">\(ABC\)</span> нь <span class="math inline">\(A(0,0)\)</span>, <span class="math inline">\(B(1,0)\)</span>, <span class="math inline">\(C(0,1)\)</span> оройтой <span class="math inline">\(ABC\)</span> гурвалжны хүрээ.</p>
-<p><span id="p15-2-65"><strong>15.2.65.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  y\,dx-x\,dy\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь эерэг чиглэлд туулах <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипс.</p>
-<p><span id="p15-2-66"><strong>15.2.66.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L \dfrac{x\,dx}{x^2+y^2}-\dfrac{y\,dy}{x^2+y^2}\)</span> интегралыг координатын эхэд төвтэй тойргоор бод.</p>
-<p><span id="p15-2-67"><strong>15.2.67.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L \dfrac{y\,dx+x\,dy}{x^2+y^2}\)</span> интегралыг <span class="math inline">\(y=x\)</span> шулууны <span class="math inline">\(x=1\)</span> цэгээс <span class="math inline">\(x=2\)</span> цэг хүртэлх хэрчмээр бод.</p>
-<p><span id="p15-2-68"><strong>15.2.68.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  x\,dy-y\,dx\)</span> интегралыг <span class="math inline">\(x=\dfrac{3at}{1+t^3}\)</span>, <span class="math inline">\(y=\dfrac{3at^2}{1+t^3}\)</span> Декартын навчны гогцоогоор бод.</p>
-<p><span id="p15-2-69"><strong>15.2.69.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  x\,dy-y\,dx\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(x=a(t-\sin t)\)</span>, <span class="math inline">\(y=a(1-\cos t)\)</span>, <span class="math inline">\(0\le t\le2\pi\)</span> циклоидын нум.</p>
+<p><span id="p15-2-60"><strong>15.2.60.</strong></span> <span class="math inline">\(A(2,2)\)</span>, <span class="math inline">\(B(2,0)\)</span>, <span class="math inline">\(C(0,2)\)</span> цэг өгөгдөв. <span class="math inline">\(\displaystyle \int\limits_L (2x+3)\,dx+(x+7y+1)\,dy\)</span> интегралыг бод, энд <strong>а)</strong> <span class="math inline">\(L=OA\)</span>; <strong>б)</strong> <span class="math inline">\(L=OBA\)</span>; <strong>в)</strong> <span class="math inline">\(L=OC\)</span>; <strong>г)</strong> <span class="math inline">\(L=OCA\)</span>; <strong>д)</strong> <span class="math inline">\(L\)</span> нь <span class="math inline">\(Oy\)</span> тэнхлэгийн хувьд тэгш хэмтэй, <span class="math inline">\(O\)</span> ба <span class="math inline">\(A\)</span> цэгийг холбосон парабол. <a href="./ans-15.html#h15-2-60" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-61"><strong>15.2.61.</strong></span> <span class="math inline">\(A(9,0,0)\)</span>, <span class="math inline">\(B(9,4,0)\)</span>, <span class="math inline">\(C(9,9,9)\)</span> цэг өгөгдөв. <span class="math inline">\(\displaystyle \int\limits_L  dx+(3z+8)\,dy+(7z+6)\,dz\)</span> интегралыг бод, энд <strong>а)</strong> <span class="math inline">\(L=AC\)</span>; <strong>б)</strong> <span class="math inline">\(L=OABC\)</span>. <a href="./ans-15.html#h15-2-61" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-62"><strong>15.2.62.</strong></span> <span class="math inline">\(A(-2,-2)\)</span>, <span class="math inline">\(B(-2,0)\)</span>, <span class="math inline">\(C(0,-2)\)</span> цэг өгөгдөв. <span class="math inline">\(\displaystyle \int\limits_L (y+4)\,dx+(3x+3y)\,dy\)</span> интегралыг бод, энд <strong>а)</strong> <span class="math inline">\(L=OA\)</span>; <strong>б)</strong> <span class="math inline">\(L=OCA\)</span>; <strong>в)</strong> <span class="math inline">\(L=OBA\)</span>; <strong>г)</strong> <span class="math inline">\(L\)</span> нь параболын <span class="math inline">\(OA\)</span> нум. <a href="./ans-15.html#h15-2-62" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-63"><strong>15.2.63.</strong></span> <span class="math inline">\(A(2,0,0)\)</span>, <span class="math inline">\(B(2,2,0)\)</span>, <span class="math inline">\(C(2,2,2)\)</span> цэг өгөгдөв. <span class="math inline">\(\displaystyle \int\limits_L 4\,dx+(4z+3)\,dy+(3x+4)\,dz\)</span> интегралыг бод, энд <strong>а)</strong> <span class="math inline">\(L=AC\)</span>; <strong>б)</strong> <span class="math inline">\(L=OBC\)</span>. <a href="./ans-15.html#h15-2-63" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-64"><strong>15.2.64.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{ABC}(3x^2y+y)\,dx+(x-2y^2)\,dy\)</span> интегралыг бод, энд <span class="math inline">\(ABC\)</span> нь <span class="math inline">\(A(0,0)\)</span>, <span class="math inline">\(B(1,0)\)</span>, <span class="math inline">\(C(0,1)\)</span> оройтой <span class="math inline">\(ABC\)</span> гурвалжны хүрээ. <a href="./ans-15.html#h15-2-64" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-65"><strong>15.2.65.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  y\,dx-x\,dy\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь эерэг чиглэлд туулах <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span> эллипс. <a href="./ans-15.html#h15-2-65" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-66"><strong>15.2.66.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L \dfrac{x\,dx}{x^2+y^2}-\dfrac{y\,dy}{x^2+y^2}\)</span> интегралыг координатын эхэд төвтэй тойргоор бод. <a href="./ans-15.html#h15-2-66" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-67"><strong>15.2.67.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L \dfrac{y\,dx+x\,dy}{x^2+y^2}\)</span> интегралыг <span class="math inline">\(y=x\)</span> шулууны <span class="math inline">\(x=1\)</span> цэгээс <span class="math inline">\(x=2\)</span> цэг хүртэлх хэрчмээр бод. <a href="./ans-15.html#h15-2-67" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-68"><strong>15.2.68.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  x\,dy-y\,dx\)</span> интегралыг <span class="math inline">\(x=\dfrac{3at}{1+t^3}\)</span>, <span class="math inline">\(y=\dfrac{3at^2}{1+t^3}\)</span> Декартын навчны гогцоогоор бод. <a href="./ans-15.html#h15-2-68" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-69"><strong>15.2.69.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L  x\,dy-y\,dx\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(x=a(t-\sin t)\)</span>, <span class="math inline">\(y=a(1-\cos t)\)</span>, <span class="math inline">\(0\le t\le2\pi\)</span> циклоидын нум. <a href="./ans-15.html#h15-2-69" class="ans-btn">Хариу</a></p>
 <p><em>Бүтэн дифференциалаар нь функцийг ол:</em></p>
-<p><span id="p15-2-70"><strong>15.2.70.</strong></span> <span class="math inline">\(dU=y\,dx+x\,dy\)</span>.</p>
-<p><span id="p15-2-71"><strong>15.2.71.</strong></span> <span class="math inline">\(dU=(\cos x+3x^2y)\,dx+(x^3-y^2)\,dy\)</span>.</p>
-<p><span id="p15-2-72"><strong>15.2.72.</strong></span> <span class="math inline">\(dU=\dfrac x{\sqrt{x^2+y^2}}\,dx+\dfrac y{\sqrt{x^2+y^2}}\,dy\)</span>.</p>
-<p><span id="p15-2-73"><strong>15.2.73.</strong></span> <span class="math inline">\(dU=(2x+y+z)\,dx+(x+2y+z)\,dy+(x+y+2z)\,dz\)</span>.</p>
-<p><span id="p15-2-74"><strong>15.2.74.</strong></span> <span class="math inline">\(dU=(3x^2+2y^2+3z)\,dx+(4xy+2y-z)\,dy+(3x-y-2)\,dz\)</span>.</p>
-<p><span id="p15-2-75"><strong>15.2.75.</strong></span> <span class="math inline">\(dU=(2xyz-3y^2z+8xy^2+2)\,dx+(x^2z-6xyz+8x^2y+1)\,dy+(x^2y-3xy^2+3)\,dz\)</span>.</p>
-<p><span id="p15-2-76"><strong>15.2.76.</strong></span> <span class="math inline">\(dU=\left(\dfrac1y-\dfrac z{x^2}\right)dx+\left(\dfrac1z-\dfrac x{y^2}\right)dy+\left(\dfrac1x-\dfrac y{z^2}\right)dz\)</span>.</p>
-<p><span id="p15-2-77"><strong>15.2.77.</strong></span> Цэг координатын эхээс <span class="math inline">\(A(1,1)\)</span> цэгт <strong>а)</strong> шулуунаар; <strong>б)</strong> <span class="math inline">\(y=x^2\)</span> параболоор шилжихэд <span class="math inline">\(\mathbf F=xy\mathbf i+(x+y)\mathbf j\)</span> хүчний хийх ажлыг бод.</p>
-<p><span id="p15-2-78"><strong>15.2.78.</strong></span> <span class="math inline">\(x=a\cos t\)</span>, <span class="math inline">\(y=b\sin t\)</span> эллипсийн цэг бүрт <span class="math inline">\(\mathbf F=-x\mathbf i-y\mathbf j\)</span> хүч үйлчилнэ. <strong>а)</strong> Цэг эллипсийн нэгдүгээр мөчид орших нумын дагуу шилжихэд <span class="math inline">\(\mathbf F\)</span> хүчний хийх ажлыг бод. <strong>б)</strong> Цэг эллипсийг бүтэн тойрох үеийн ажлыг бод.</p>
+<p><span id="p15-2-70"><strong>15.2.70.</strong></span> <span class="math inline">\(dU=y\,dx+x\,dy\)</span>. <a href="./ans-15.html#h15-2-70" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-71"><strong>15.2.71.</strong></span> <span class="math inline">\(dU=(\cos x+3x^2y)\,dx+(x^3-y^2)\,dy\)</span>. <a href="./ans-15.html#h15-2-71" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-72"><strong>15.2.72.</strong></span> <span class="math inline">\(dU=\dfrac x{\sqrt{x^2+y^2}}\,dx+\dfrac y{\sqrt{x^2+y^2}}\,dy\)</span>. <a href="./ans-15.html#h15-2-72" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-73"><strong>15.2.73.</strong></span> <span class="math inline">\(dU=(2x+y+z)\,dx+(x+2y+z)\,dy+(x+y+2z)\,dz\)</span>. <a href="./ans-15.html#h15-2-73" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-74"><strong>15.2.74.</strong></span> <span class="math inline">\(dU=(3x^2+2y^2+3z)\,dx+(4xy+2y-z)\,dy+(3x-y-2)\,dz\)</span>. <a href="./ans-15.html#h15-2-74" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-75"><strong>15.2.75.</strong></span> <span class="math inline">\(dU=(2xyz-3y^2z+8xy^2+2)\,dx+(x^2z-6xyz+8x^2y+1)\,dy+(x^2y-3xy^2+3)\,dz\)</span>. <a href="./ans-15.html#h15-2-75" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-76"><strong>15.2.76.</strong></span> <span class="math inline">\(dU=\left(\dfrac1y-\dfrac z{x^2}\right)dx+\left(\dfrac1z-\dfrac x{y^2}\right)dy+\left(\dfrac1x-\dfrac y{z^2}\right)dz\)</span>. <a href="./ans-15.html#h15-2-76" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-77"><strong>15.2.77.</strong></span> Цэг координатын эхээс <span class="math inline">\(A(1,1)\)</span> цэгт <strong>а)</strong> шулуунаар; <strong>б)</strong> <span class="math inline">\(y=x^2\)</span> параболоор шилжихэд <span class="math inline">\(\mathbf F=xy\mathbf i+(x+y)\mathbf j\)</span> хүчний хийх ажлыг бод. <a href="./ans-15.html#h15-2-77" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-78"><strong>15.2.78.</strong></span> <span class="math inline">\(x=a\cos t\)</span>, <span class="math inline">\(y=b\sin t\)</span> эллипсийн цэг бүрт <span class="math inline">\(\mathbf F=-x\mathbf i-y\mathbf j\)</span> хүч үйлчилнэ. <strong>а)</strong> Цэг эллипсийн нэгдүгээр мөчид орших нумын дагуу шилжихэд <span class="math inline">\(\mathbf F\)</span> хүчний хийх ажлыг бод. <strong>б)</strong> Цэг эллипсийг бүтэн тойрох үеийн ажлыг бод. <a href="./ans-15.html#h15-2-78" class="ans-btn">Хариу</a></p>
 <p><em><span class="math inline">\(AB\)</span> хэрчмийн төгсгөлийн цэгүүдийн координат мэдэгдэж байгаа бол материаллаг цэг уг хэрчмийн дагуу шилжихэд өгсөн <span class="math inline">\(\mathbf F\)</span> хүчний орны хийх ажлыг ол:</em></p>
-<p><span id="p15-2-79"><strong>15.2.79.</strong></span> <span class="math inline">\(\mathbf F=(x^4+4xy^3)\mathbf i+(6x^2y^2-5y^4)\mathbf j\)</span>, <span class="math inline">\(A(-2,-1)\)</span>, <span class="math inline">\(B(3,0)\)</span>.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a></p>
-<p><span id="p15-2-80"><strong>15.2.80.</strong></span> <span class="math inline">\(\mathbf F=\dfrac x{(x-y)^2}\mathbf i-\dfrac y{(x-y)^2}\mathbf j\)</span>, <span class="math inline">\(A(0,-1)\)</span>, <span class="math inline">\(B(1,0)\)</span>.</p>
-<p><span id="p15-2-81"><strong>15.2.81.</strong></span> <span class="math inline">\(\mathbf F=\dfrac{x+2y}{(x+y)^2}\mathbf i+\dfrac y{(x+y)^2}\mathbf j\)</span>, <span class="math inline">\(A(1,1)\)</span>, <span class="math inline">\(B(3,1)\)</span>.</p>
-<p><span id="p15-2-82"><strong>15.2.82.</strong></span> <span class="math inline">\(\mathbf F=\left(\dfrac x{\sqrt{x^2+y^2}}+y\right)\mathbf i+\left(\dfrac y{\sqrt{x^2+y^2}}+x\right)\mathbf j\)</span>, <span class="math inline">\(A(0,0)\)</span>, <span class="math inline">\(B(1,1)\)</span>.</p>
-<p><span id="p15-2-83"><strong>15.2.83.</strong></span> <span class="math inline">\(\mathbf F=(3x^2y-y^3)\mathbf i+(x^3-3xy^2)\mathbf j\)</span>, <span class="math inline">\(A(0,0)\)</span>, <span class="math inline">\(B(1,1)\)</span>.</p>
-<p><span id="p15-2-84"><strong>15.2.84.</strong></span> <span class="math inline">\(\mathbf F=\left(\sqrt y-\dfrac y{3\sqrt[3]{x^4}}\right)\mathbf i+\left(\dfrac x{2\sqrt y}+\dfrac1{\sqrt[3]x}\right)\mathbf j\)</span>, <span class="math inline">\(A(1,4)\)</span>, <span class="math inline">\(B(9,1)\)</span>.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a></p>
-<p><span id="p15-2-85"><strong>15.2.85.</strong></span> <span class="math inline">\(\mathbf F=\dfrac y{(x^2+y^2)\operatorname{arctg}\frac yx}\mathbf i-\dfrac x{(x^2+y^2)\operatorname{arctg}\frac yx}\mathbf j\)</span>, <span class="math inline">\(A(1,1)\)</span>, <span class="math inline">\(B(2,2)\)</span>.</p>
-<p><span id="p15-2-86"><strong>15.2.86.</strong></span> <span class="math inline">\(\mathbf F=\dfrac{2x}{x^2+y^2}\mathbf i+\dfrac{2y}{x^2+y^2}\mathbf j\)</span>, <span class="math inline">\(A(2,1)\)</span>, <span class="math inline">\(B(1,7)\)</span>.</p>
-<p><span id="p15-2-87"><strong>15.2.87.</strong></span> <span class="math inline">\(\mathbf F=(y^3-6xy^2)\mathbf i+(3xy^2-6x^2y+8y^3)\mathbf j\)</span>, <span class="math inline">\(A(0,0)\)</span>, <span class="math inline">\(B(1,1)\)</span>.</p>
+<p><span id="p15-2-79"><strong>15.2.79.</strong></span> <span class="math inline">\(\mathbf F=(x^4+4xy^3)\mathbf i+(6x^2y^2-5y^4)\mathbf j\)</span>, <span class="math inline">\(A(-2,-1)\)</span>, <span class="math inline">\(B(3,0)\)</span>.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> <a href="./ans-15.html#h15-2-79" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-80"><strong>15.2.80.</strong></span> <span class="math inline">\(\mathbf F=\dfrac x{(x-y)^2}\mathbf i-\dfrac y{(x-y)^2}\mathbf j\)</span>, <span class="math inline">\(A(0,-1)\)</span>, <span class="math inline">\(B(1,0)\)</span>. <a href="./ans-15.html#h15-2-80" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-81"><strong>15.2.81.</strong></span> <span class="math inline">\(\mathbf F=\dfrac{x+2y}{(x+y)^2}\mathbf i+\dfrac y{(x+y)^2}\mathbf j\)</span>, <span class="math inline">\(A(1,1)\)</span>, <span class="math inline">\(B(3,1)\)</span>. <a href="./ans-15.html#h15-2-81" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-82"><strong>15.2.82.</strong></span> <span class="math inline">\(\mathbf F=\left(\dfrac x{\sqrt{x^2+y^2}}+y\right)\mathbf i+\left(\dfrac y{\sqrt{x^2+y^2}}+x\right)\mathbf j\)</span>, <span class="math inline">\(A(0,0)\)</span>, <span class="math inline">\(B(1,1)\)</span>. <a href="./ans-15.html#h15-2-82" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-83"><strong>15.2.83.</strong></span> <span class="math inline">\(\mathbf F=(3x^2y-y^3)\mathbf i+(x^3-3xy^2)\mathbf j\)</span>, <span class="math inline">\(A(0,0)\)</span>, <span class="math inline">\(B(1,1)\)</span>. <a href="./ans-15.html#h15-2-83" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-84"><strong>15.2.84.</strong></span> <span class="math inline">\(\mathbf F=\left(\sqrt y-\dfrac y{3\sqrt[3]{x^4}}\right)\mathbf i+\left(\dfrac x{2\sqrt y}+\dfrac1{\sqrt[3]x}\right)\mathbf j\)</span>, <span class="math inline">\(A(1,4)\)</span>, <span class="math inline">\(B(9,1)\)</span>.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> <a href="./ans-15.html#h15-2-84" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-85"><strong>15.2.85.</strong></span> <span class="math inline">\(\mathbf F=\dfrac y{(x^2+y^2)\operatorname{arctg}\frac yx}\mathbf i-\dfrac x{(x^2+y^2)\operatorname{arctg}\frac yx}\mathbf j\)</span>, <span class="math inline">\(A(1,1)\)</span>, <span class="math inline">\(B(2,2)\)</span>. <a href="./ans-15.html#h15-2-85" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-86"><strong>15.2.86.</strong></span> <span class="math inline">\(\mathbf F=\dfrac{2x}{x^2+y^2}\mathbf i+\dfrac{2y}{x^2+y^2}\mathbf j\)</span>, <span class="math inline">\(A(2,1)\)</span>, <span class="math inline">\(B(1,7)\)</span>. <a href="./ans-15.html#h15-2-86" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-87"><strong>15.2.87.</strong></span> <span class="math inline">\(\mathbf F=(y^3-6xy^2)\mathbf i+(3xy^2-6x^2y+8y^3)\mathbf j\)</span>, <span class="math inline">\(A(0,0)\)</span>, <span class="math inline">\(B(1,1)\)</span>. <a href="./ans-15.html#h15-2-87" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1670,21 +1675,21 @@ A=\int\limits_{CB}y\,dx-x\,dy=\int\limits_{0}^{\pi}(-ab\sin^2t-ab\cos^2t)\,dt=\\
 <p><a href="./ans-15.html#ans-15-2">Хариу →</a></p>
 </div>
 <p><em>Дараах хоёрдугаар төрлийн муруй шугаман интегралуудыг бод:</em></p>
-<p><span id="p15-2-88"><strong>15.2.88.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{OmAnO}dx-\operatorname{arctg}\dfrac yx\,dy\)</span>, энд <span class="math inline">\(OmA\)</span> нь <span class="math inline">\(y=x^2\)</span> параболын нум, <span class="math inline">\(OnA\)</span> нь <span class="math inline">\(y=x\)</span> шулууны хэрчим.</p>
-<p><span id="p15-2-89"><strong>15.2.89.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(-1,2)}^{(2,3)}x\,dy+y\,dx\)</span>.</p>
-<p><span id="p15-2-90"><strong>15.2.90.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(0,1)}^{(3,-4)}x\,dx+y\,dy\)</span>.</p>
-<p><span id="p15-2-91"><strong>15.2.91.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(2,1)}^{(1,2)}\dfrac{y\,dx-x\,dy}{x^2}\)</span> (<span class="math inline">\(x\ne0\)</span>).</p>
-<p><span id="p15-2-92"><strong>15.2.92.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(1,0)}^{(6,8)}\dfrac{x\,dx+y\,dy}{\sqrt{x^2+y^2}}\)</span>.</p>
-<p><span id="p15-2-93"><strong>15.2.93.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(1,\pi)}^{(2,\pi)}\left(1-\dfrac{y^2}{x^2}\cos\dfrac yx\right)dx+\left(\sin\dfrac yx+\dfrac yx\cos\dfrac yx\right)dy\)</span>.</p>
+<p><span id="p15-2-88"><strong>15.2.88.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{OmAnO}dx-\operatorname{arctg}\dfrac yx\,dy\)</span>, энд <span class="math inline">\(OmA\)</span> нь <span class="math inline">\(y=x^2\)</span> параболын нум, <span class="math inline">\(OnA\)</span> нь <span class="math inline">\(y=x\)</span> шулууны хэрчим. <a href="./ans-15.html#h15-2-88" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-89"><strong>15.2.89.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(-1,2)}^{(2,3)}x\,dy+y\,dx\)</span>. <a href="./ans-15.html#h15-2-89" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-90"><strong>15.2.90.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(0,1)}^{(3,-4)}x\,dx+y\,dy\)</span>. <a href="./ans-15.html#h15-2-90" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-91"><strong>15.2.91.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(2,1)}^{(1,2)}\dfrac{y\,dx-x\,dy}{x^2}\)</span> (<span class="math inline">\(x\ne0\)</span>). <a href="./ans-15.html#h15-2-91" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-92"><strong>15.2.92.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(1,0)}^{(6,8)}\dfrac{x\,dx+y\,dy}{\sqrt{x^2+y^2}}\)</span>. <a href="./ans-15.html#h15-2-92" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-93"><strong>15.2.93.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{(1,\pi)}^{(2,\pi)}\left(1-\dfrac{y^2}{x^2}\cos\dfrac yx\right)dx+\left(\sin\dfrac yx+\dfrac yx\cos\dfrac yx\right)dy\)</span>. <a href="./ans-15.html#h15-2-93" class="ans-btn">Хариу</a></p>
 <p><span id="p15-2-94"><strong>15.2.94.</strong></span> <span class="math inline">\(f(u)\)</span> тасралтгүй функц бол дурын гөлгөр битүү <span class="math inline">\(L\)</span> хүрээний хувьд <span class="math display">\[
 \int\limits_L  f(x^2+y^2)(x\,dx+y\,dy)=0
 \]</span> болохыг батал.</p>
 <p><em>Өгсөн дифференциалаар эх функцийг ол:</em></p>
-<p><span id="p15-2-95"><strong>15.2.95.</strong></span> <span class="math inline">\(dz=\dfrac{2x\,dx+2y\,dy}{x^2+y^2}\)</span>.</p>
-<p><span id="p15-2-96"><strong>15.2.96.</strong></span> <span class="math inline">\(dz=-\dfrac{2y\,dx}{x^2\sin\frac{2y}x}+\dfrac{2\,dy}{x\sin\frac{2y}x}\)</span>.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a></p>
-<p><span id="p15-2-97"><strong>15.2.97.</strong></span> <span class="math inline">\(dz=\dfrac5{(x-y)^2}[-y\,dx+x\,dy]\)</span>.</p>
-<p><span id="p15-2-98"><strong>15.2.98.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L (y^2-z^2)\,dx+2yz\,dy-x^2\,dz\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(x=t\)</span>, <span class="math inline">\(y=t^2\)</span>, <span class="math inline">\(z=t^3\)</span>, <span class="math inline">\(0\le t\le1\)</span> муруйг параметр өсөх чиглэлд туулна.</p>
-<p><span id="p15-2-99"><strong>15.2.99.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L (y^2-z^2)\,dx+(z^2-x^2)\,dy+(x^2-y^2)\,dz\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(x^2+y^2+z^2=1\)</span>, <span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(z\ge0\)</span> бөмбөрцгийн хэсгийг хязгаарлах хүрээ бөгөөд бөмбөрцгийн гадна тал зүүн талд үлдэхээр туулна.</p>
+<p><span id="p15-2-95"><strong>15.2.95.</strong></span> <span class="math inline">\(dz=\dfrac{2x\,dx+2y\,dy}{x^2+y^2}\)</span>. <a href="./ans-15.html#h15-2-95" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-96"><strong>15.2.96.</strong></span> <span class="math inline">\(dz=-\dfrac{2y\,dx}{x^2\sin\frac{2y}x}+\dfrac{2\,dy}{x\sin\frac{2y}x}\)</span>.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a> <a href="./ans-15.html#h15-2-96" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-97"><strong>15.2.97.</strong></span> <span class="math inline">\(dz=\dfrac5{(x-y)^2}[-y\,dx+x\,dy]\)</span>. <a href="./ans-15.html#h15-2-97" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-98"><strong>15.2.98.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L (y^2-z^2)\,dx+2yz\,dy-x^2\,dz\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(x=t\)</span>, <span class="math inline">\(y=t^2\)</span>, <span class="math inline">\(z=t^3\)</span>, <span class="math inline">\(0\le t\le1\)</span> муруйг параметр өсөх чиглэлд туулна. <a href="./ans-15.html#h15-2-98" class="ans-btn">Хариу</a></p>
+<p><span id="p15-2-99"><strong>15.2.99.</strong></span> <span class="math inline">\(\displaystyle \int\limits_L (y^2-z^2)\,dx+(z^2-x^2)\,dy+(x^2-y^2)\,dz\)</span> интегралыг бод, энд <span class="math inline">\(L\)</span> нь <span class="math inline">\(x^2+y^2+z^2=1\)</span>, <span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(z\ge0\)</span> бөмбөрцгийн хэсгийг хязгаарлах хүрээ бөгөөд бөмбөрцгийн гадна тал зүүн талд үлдэхээр туулна. <a href="./ans-15.html#h15-2-99" class="ans-btn">Хариу</a></p>
 <p><span id="p15-2-100"><strong>15.2.100.</strong></span> Хоёрдугаар төрлийн муруй шугаман интегралын хувьд <span class="math display">\[
 \left|\int\limits_L  P(x,y)\,dx+Q(x,y)\,dy\right|\le LM
 \]</span> үнэлгээ хүчинтэйг батал, энд <span class="math inline">\(L\)</span> — <span class="math inline">\(L\)</span> муруйн урт, <span class="math inline">\(M=\max\limits_{(x,y)\in L}\sqrt{P^2(x,y)+Q^2(x,y)}\)</span>.</p>
@@ -1727,7 +1732,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1743,13 +1748,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1762,9 +1767,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1776,12 +1795,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1791,7 +1811,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1801,8 +1821,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1810,6 +1835,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

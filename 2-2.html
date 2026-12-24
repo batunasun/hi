@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1385,18 +1390,18 @@ D&amp;=\begin{vmatrix}1 &amp; 2 &amp; 3 \\ 4 &amp; 5 &amp; 6 \\ 7 &amp; 8 &amp; 
 <p><em>Хариу.</em> Крамерын томьёогоор ба урвуу матрицаар системийг бодож болохгүй.</p>
 </div>
 <p><em>Шугаман тэгшитгэлийн системийн шийдийг урвуу матриц ба Крамерын томьёо ашиглан ол. Эдгээр аргаар системийг бодож болохгүй параметрийн (<span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span>) утгыг заа:</em></p>
-<p><span id="p2-2-4"><strong>2.2.4.</strong></span> <span class="math inline">\(\begin{cases}x_1-x_2=-4,\\ 2x_1+x_2=-5\end{cases}\)</span></p>
-<p><span id="p2-2-5"><strong>2.2.5.</strong></span> <span class="math inline">\(\begin{cases}\sqrt3\,x_1+2x_2=11,\\ 4x_1-\sqrt3\,x_2=0\end{cases}\)</span></p>
-<p><span id="p2-2-6"><strong>2.2.6.</strong></span> <span class="math inline">\(\begin{cases}2ax-3by=0,\\ 3ax-6by=ab\end{cases}\)</span></p>
-<p><span id="p2-2-7"><strong>2.2.7.</strong></span> <span class="math inline">\(\begin{cases}ax+by=f_1,\\ cx+dy=f_2\end{cases}\)</span></p>
-<p><span id="p2-2-8"><strong>2.2.8.</strong></span> <span class="math inline">\(\begin{cases}x+2y+3z=5,\\ 4x+5y+6z=8,\\ 7x+8y=2\end{cases}\)</span></p>
-<p><span id="p2-2-9"><strong>2.2.9.</strong></span> <span class="math inline">\(\begin{cases}2x_1-3x_2+x_3=-7,\\ x_1+2x_2-3x_3=14,\\ -x_1-x_2+5x_3=-18\end{cases}\)</span></p>
-<p><span id="p2-2-10"><strong>2.2.10.</strong></span> <span class="math inline">\(\begin{cases}2x_1+x_2-x_3=3,\\ x_1+3x_2+2x_3=-1,\\ x_1+x_2=5\end{cases}\)</span></p>
-<p><span id="p2-2-11"><strong>2.2.11.</strong></span> <span class="math inline">\(\begin{cases}x_1+2x_2+3x_3=3,\\ 2x_1+6x_2+4x_3=6,\\ 3x_1+10x_2+8x_3=21\end{cases}\)</span></p>
-<p><span id="p2-2-12"><strong>2.2.12.</strong></span> <span class="math inline">\(\begin{cases}ax_1+x_2+x_3=1,\\ x_1+ax_2+x_3=a,\\ x_1+x_2+ax_3=a^2\end{cases}\)</span></p>
-<p><span id="p2-2-13"><strong>2.2.13.</strong></span> <span class="math inline">\(\begin{cases}3x_1-5x_2+2x_3-4x_4=0,\\ -3x_1+4x_2-5x_3+3x_4=-2,\\ -5x_1+7x_2-7x_3+5x_4=-2,\\ 8x_1-8x_2+5x_3-6x_4=-5\end{cases}\)</span></p>
-<p><span id="p2-2-14"><strong>2.2.14.</strong></span> <span class="math inline">\(\begin{cases}6x_1-5x_2+4x_3+7x_4=28,\\ 5x_1-8x_2+5x_3+8x_4=36,\\ 9x_1-8x_2+5x_3+10x_4=42,\\ 3x_1+2x_2+2x_3+2x_4=2\end{cases}\)</span></p>
-<p><span id="p2-2-15"><strong>2.2.15.</strong></span> <span class="math inline">\(\begin{cases}2x_1+6x_2+x_3=0,\\ x_1+2x_2-2x_3+4x_4=0,\\ -x_1+4x_2+5x_3-4x_4=0,\\ 3x_1+x_3+2x_4=0\end{cases}\)</span></p>
+<p><span id="p2-2-4"><strong>2.2.4.</strong></span> <span class="math inline">\(\begin{cases}x_1-x_2=-4,\\ 2x_1+x_2=-5\end{cases}\)</span> <a href="./ans-2.html#h2-2-4" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-5"><strong>2.2.5.</strong></span> <span class="math inline">\(\begin{cases}\sqrt3\,x_1+2x_2=11,\\ 4x_1-\sqrt3\,x_2=0\end{cases}\)</span> <a href="./ans-2.html#h2-2-5" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-6"><strong>2.2.6.</strong></span> <span class="math inline">\(\begin{cases}2ax-3by=0,\\ 3ax-6by=ab\end{cases}\)</span> <a href="./ans-2.html#h2-2-6" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-7"><strong>2.2.7.</strong></span> <span class="math inline">\(\begin{cases}ax+by=f_1,\\ cx+dy=f_2\end{cases}\)</span> <a href="./ans-2.html#h2-2-7" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-8"><strong>2.2.8.</strong></span> <span class="math inline">\(\begin{cases}x+2y+3z=5,\\ 4x+5y+6z=8,\\ 7x+8y=2\end{cases}\)</span> <a href="./ans-2.html#h2-2-8" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-9"><strong>2.2.9.</strong></span> <span class="math inline">\(\begin{cases}2x_1-3x_2+x_3=-7,\\ x_1+2x_2-3x_3=14,\\ -x_1-x_2+5x_3=-18\end{cases}\)</span> <a href="./ans-2.html#h2-2-9" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-10"><strong>2.2.10.</strong></span> <span class="math inline">\(\begin{cases}2x_1+x_2-x_3=3,\\ x_1+3x_2+2x_3=-1,\\ x_1+x_2=5\end{cases}\)</span> <a href="./ans-2.html#h2-2-10" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-11"><strong>2.2.11.</strong></span> <span class="math inline">\(\begin{cases}x_1+2x_2+3x_3=3,\\ 2x_1+6x_2+4x_3=6,\\ 3x_1+10x_2+8x_3=21\end{cases}\)</span> <a href="./ans-2.html#h2-2-11" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-12"><strong>2.2.12.</strong></span> <span class="math inline">\(\begin{cases}ax_1+x_2+x_3=1,\\ x_1+ax_2+x_3=a,\\ x_1+x_2+ax_3=a^2\end{cases}\)</span> <a href="./ans-2.html#h2-2-12" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-13"><strong>2.2.13.</strong></span> <span class="math inline">\(\begin{cases}3x_1-5x_2+2x_3-4x_4=0,\\ -3x_1+4x_2-5x_3+3x_4=-2,\\ -5x_1+7x_2-7x_3+5x_4=-2,\\ 8x_1-8x_2+5x_3-6x_4=-5\end{cases}\)</span> <a href="./ans-2.html#h2-2-13" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-14"><strong>2.2.14.</strong></span> <span class="math inline">\(\begin{cases}6x_1-5x_2+4x_3+7x_4=28,\\ 5x_1-8x_2+5x_3+8x_4=36,\\ 9x_1-8x_2+5x_3+10x_4=42,\\ 3x_1+2x_2+2x_3+2x_4=2\end{cases}\)</span> <a href="./ans-2.html#h2-2-14" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-15"><strong>2.2.15.</strong></span> <span class="math inline">\(\begin{cases}2x_1+6x_2+x_3=0,\\ x_1+2x_2-2x_3+4x_4=0,\\ -x_1+4x_2+5x_3-4x_4=0,\\ 3x_1+x_3+2x_4=0\end{cases}\)</span> <a href="./ans-2.html#h2-2-15" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1405,29 +1410,29 @@ D&amp;=\begin{vmatrix}1 &amp; 2 &amp; 3 \\ 4 &amp; 5 &amp; 6 \\ 7 &amp; 8 &amp; 
 </div>
 <p><span id="p2-2-16"><strong>2.2.16.</strong></span> <span class="math inline">\(f(x)=ax^2+bx+c\)</span> олон гишүүнт дараах нөхцөлийг хангадаг бол үл мэдэгдэх коэффициентүүдийг ол: <span class="math display">\[
 f(-2)=-8,\qquad f(1)=4,\qquad f(2)=-4.
-\]</span></p>
+\]</span> <a href="./ans-2.html#h2-2-16" class="ans-btn">Хариу</a></p>
 <p><span id="p2-2-17"><strong>2.2.17.</strong></span> <span class="math inline">\(f(x)=a\cdot3^x+bx^2+c\)</span> функц дараах нөхцөлийг хангадаг бол үл мэдэгдэх коэффициентүүдийг ол: <span class="math display">\[
 f(0)=2,\qquad f(1)=-1,\qquad f(2)=4.
-\]</span></p>
+\]</span> <a href="./ans-2.html#h2-2-17" class="ans-btn">Хариу</a></p>
 <p><em>Тэгшитгэлийн системийг Крамерын томьёогоор ба урвуу матрицаар бод:</em></p>
-<p><span id="p2-2-18"><strong>2.2.18.</strong></span> <span class="math inline">\(\begin{cases}x_1-x_2=5,\\ 2x_1+x_2=1\end{cases}\)</span></p>
-<p><span id="p2-2-19"><strong>2.2.19.</strong></span> <span class="math inline">\(\begin{cases}x_1-\sqrt5\,x_2=0,\\ 2\sqrt5\,x_1-5x_2=-10\end{cases}\)</span></p>
-<p><span id="p2-2-20"><strong>2.2.20.</strong></span> <span class="math inline">\(\begin{cases}\alpha x-y=2,\\ 2x+\alpha y=1\end{cases}\)</span></p>
-<p><span id="p2-2-21"><strong>2.2.21.</strong></span> <span class="math inline">\(\begin{cases}ax+3by=1,\\ bx+3ay=1\end{cases}\)</span></p>
-<p><span id="p2-2-22"><strong>2.2.22.</strong></span> <span class="math inline">\(\begin{cases}x+2y+3z=10,\\ 4x+5y+6z=19,\\ 7x+8y=1\end{cases}\)</span><a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
-<p><span id="p2-2-23"><strong>2.2.23.</strong></span> <span class="math inline">\(\begin{cases}x_1+2x_2+3x_3=2,\\ 2x_1+6x_2+4x_3=-6,\\ 3x_1+10x_2+8x_3=-8\end{cases}\)</span><a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
-<p><span id="p2-2-24"><strong>2.2.24.</strong></span> <span class="math inline">\(\begin{cases}3x+2y+z=1,\\ 6x+5y+4z=-2,\\ 9x+8y+7z=3\end{cases}\)</span></p>
-<p><span id="p2-2-25"><strong>2.2.25.</strong></span> <span class="math inline">\(\begin{cases}3x+2y+z=-8,\\ 2x+3y+z=-3,\\ 2x+y+3z=-1\end{cases}\)</span></p>
-<p><span id="p2-2-26"><strong>2.2.26.</strong></span> <span class="math inline">\(\begin{cases}ax+by+z=1,\\ x+aby+z=b,\\ x+by+az=1\end{cases}\)</span></p>
-<p><span id="p2-2-27"><strong>2.2.27.</strong></span> <span class="math inline">\(\begin{cases}2x_1+x_2+4x_3+8x_4=0,\\ x_1+3x_2-6x_3+2x_4=0,\\ 3x_1-2x_2+2x_3-2x_4=0,\\ 2x_1-x_2+2x_3=0\end{cases}\)</span></p>
-<p><span id="p2-2-28"><strong>2.2.28.</strong></span> <span class="math inline">\(\begin{cases}x_1+2x_2-3x_3+4x_4=-13,\\ -x_1+x_3+2x_4=-1,\\ 3x_1+4x_2+5x_3=11,\\ 5x_1+6x_2+7x_3-2x_4=19\end{cases}\)</span></p>
-<p><span id="p2-2-29"><strong>2.2.29.</strong></span> <span class="math inline">\(\begin{cases}-x_1+4x_2+5x_3-4x_4=-15,\\ x_1+2x_2-2x_3+4x_4=3,\\ 2x_1+6x_2+x_3=-6,\\ 3x_1+x_3+2x_4=11\end{cases}\)</span></p>
+<p><span id="p2-2-18"><strong>2.2.18.</strong></span> <span class="math inline">\(\begin{cases}x_1-x_2=5,\\ 2x_1+x_2=1\end{cases}\)</span> <a href="./ans-2.html#h2-2-18" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-19"><strong>2.2.19.</strong></span> <span class="math inline">\(\begin{cases}x_1-\sqrt5\,x_2=0,\\ 2\sqrt5\,x_1-5x_2=-10\end{cases}\)</span> <a href="./ans-2.html#h2-2-19" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-20"><strong>2.2.20.</strong></span> <span class="math inline">\(\begin{cases}\alpha x-y=2,\\ 2x+\alpha y=1\end{cases}\)</span> <a href="./ans-2.html#h2-2-20" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-21"><strong>2.2.21.</strong></span> <span class="math inline">\(\begin{cases}ax+3by=1,\\ bx+3ay=1\end{cases}\)</span> <a href="./ans-2.html#h2-2-21" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-22"><strong>2.2.22.</strong></span> <span class="math inline">\(\begin{cases}x+2y+3z=10,\\ 4x+5y+6z=19,\\ 7x+8y=1\end{cases}\)</span><a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> <a href="./ans-2.html#h2-2-22" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-23"><strong>2.2.23.</strong></span> <span class="math inline">\(\begin{cases}x_1+2x_2+3x_3=2,\\ 2x_1+6x_2+4x_3=-6,\\ 3x_1+10x_2+8x_3=-8\end{cases}\)</span><a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> <a href="./ans-2.html#h2-2-23" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-24"><strong>2.2.24.</strong></span> <span class="math inline">\(\begin{cases}3x+2y+z=1,\\ 6x+5y+4z=-2,\\ 9x+8y+7z=3\end{cases}\)</span> <a href="./ans-2.html#h2-2-24" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-25"><strong>2.2.25.</strong></span> <span class="math inline">\(\begin{cases}3x+2y+z=-8,\\ 2x+3y+z=-3,\\ 2x+y+3z=-1\end{cases}\)</span> <a href="./ans-2.html#h2-2-25" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-26"><strong>2.2.26.</strong></span> <span class="math inline">\(\begin{cases}ax+by+z=1,\\ x+aby+z=b,\\ x+by+az=1\end{cases}\)</span> <a href="./ans-2.html#h2-2-26" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-27"><strong>2.2.27.</strong></span> <span class="math inline">\(\begin{cases}2x_1+x_2+4x_3+8x_4=0,\\ x_1+3x_2-6x_3+2x_4=0,\\ 3x_1-2x_2+2x_3-2x_4=0,\\ 2x_1-x_2+2x_3=0\end{cases}\)</span> <a href="./ans-2.html#h2-2-27" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-28"><strong>2.2.28.</strong></span> <span class="math inline">\(\begin{cases}x_1+2x_2-3x_3+4x_4=-13,\\ -x_1+x_3+2x_4=-1,\\ 3x_1+4x_2+5x_3=11,\\ 5x_1+6x_2+7x_3-2x_4=19\end{cases}\)</span> <a href="./ans-2.html#h2-2-28" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-29"><strong>2.2.29.</strong></span> <span class="math inline">\(\begin{cases}-x_1+4x_2+5x_3-4x_4=-15,\\ x_1+2x_2-2x_3+4x_4=3,\\ 2x_1+6x_2+x_3=-6,\\ 3x_1+x_3+2x_4=11\end{cases}\)</span> <a href="./ans-2.html#h2-2-29" class="ans-btn">Хариу</a></p>
 <p><span id="p2-2-30"><strong>2.2.30.</strong></span> <span class="math inline">\(f(x)=ax^3+bx^2+c\)</span> олон гишүүнт дараах нөхцөлийг хангадаг бол үл мэдэгдэх коэффициентүүдийг ол: <span class="math display">\[
 f(-1)=3,\qquad f(1)=1,\qquad f(2)=-15.
-\]</span></p>
+\]</span> <a href="./ans-2.html#h2-2-30" class="ans-btn">Хариу</a></p>
 <p><span id="p2-2-31"><strong>2.2.31.</strong></span> <span class="math inline">\(f(x)=a\log_3x+bx+c\)</span> функц дараах нөхцөлийг хангадаг бол үл мэдэгдэх коэффициентүүдийг ол: <span class="math display">\[
 f(1)=5,\qquad f(3)=8,\qquad f(9)=19.
-\]</span></p>
+\]</span> <a href="./ans-2.html#h2-2-31" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1435,17 +1440,17 @@ f(1)=5,\qquad f(3)=8,\qquad f(9)=19.
 <p><a href="./ans-2.html#ans-2-2">Хариу →</a></p>
 </div>
 <p><em>2.2.32–2.2.35 бодлогын хариуг жишээгээр баталгаажуул.</em></p>
-<p><span id="p2-2-32"><strong>2.2.32.</strong></span> Шугаман тэгшитгэлийн системийг бодох өөр өөр арга (Крамерын арга ба урвуу матрицын арга) өөр өөр хариу өгч болох уу?</p>
-<p><span id="p2-2-33"><strong>2.2.33.</strong></span> Шугаман тэгшитгэлийн систем Гауссын аргаар шийдтэй боловч Крамерын томьёогоор шийдгүй байж болох уу?</p>
-<p><span id="p2-2-34"><strong>2.2.34.</strong></span> <span class="math inline">\(n\)</span> үл мэдэгдэгчтэй <span class="math inline">\(n\)</span> шугаман тэгшитгэлийн нийцтэй системийг <span class="math inline">\(AX=B\)</span> матрицан хэлбэрт бичсэн. <span class="math inline">\(A^{-1}B\)</span> ба <span class="math inline">\(B^TA^{-1}\)</span> гэсэн <span class="math inline">\(n\)</span> тооны хоёр багц хоёулаа системийн шийд болох уу?</p>
-<p><span id="p2-2-35"><strong>2.2.35.</strong></span> <span class="math inline">\(n\)</span> үл мэдэгдэгчтэй <span class="math inline">\(n\)</span> шугаман тэгшитгэлийн системийн хоёр тэгшитгэлийн байрыг солив. Шийдийг урвуу матрицаар ба Крамерын томьёогоор бичсэн хэлбэр өөрчлөгдөх үү? Ерөнхий шийд өөрчлөгдөх үү?</p>
-<p><span id="p2-2-36"><strong>2.2.36.</strong></span> Крамерын томьёо нь <span class="math inline">\(AX=B\)</span> шугаман тэгшитгэлийн системийн <span class="math inline">\(X=A^{-1}B\)</span> шийдийг бичих өөр нэг хэлбэр болохыг батал.</p>
+<p><span id="p2-2-32"><strong>2.2.32.</strong></span> Шугаман тэгшитгэлийн системийг бодох өөр өөр арга (Крамерын арга ба урвуу матрицын арга) өөр өөр хариу өгч болох уу? <a href="./ans-2.html#h2-2-32" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-33"><strong>2.2.33.</strong></span> Шугаман тэгшитгэлийн систем Гауссын аргаар шийдтэй боловч Крамерын томьёогоор шийдгүй байж болох уу? <a href="./ans-2.html#h2-2-33" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-34"><strong>2.2.34.</strong></span> <span class="math inline">\(n\)</span> үл мэдэгдэгчтэй <span class="math inline">\(n\)</span> шугаман тэгшитгэлийн нийцтэй системийг <span class="math inline">\(AX=B\)</span> матрицан хэлбэрт бичсэн. <span class="math inline">\(A^{-1}B\)</span> ба <span class="math inline">\(B^TA^{-1}\)</span> гэсэн <span class="math inline">\(n\)</span> тооны хоёр багц хоёулаа системийн шийд болох уу? <a href="./ans-2.html#h2-2-34" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-35"><strong>2.2.35.</strong></span> <span class="math inline">\(n\)</span> үл мэдэгдэгчтэй <span class="math inline">\(n\)</span> шугаман тэгшитгэлийн системийн хоёр тэгшитгэлийн байрыг солив. Шийдийг урвуу матрицаар ба Крамерын томьёогоор бичсэн хэлбэр өөрчлөгдөх үү? Ерөнхий шийд өөрчлөгдөх үү? <a href="./ans-2.html#h2-2-35" class="ans-btn">Хариу</a></p>
+<p><span id="p2-2-36"><strong>2.2.36.</strong></span> Крамерын томьёо нь <span class="math inline">\(AX=B\)</span> шугаман тэгшитгэлийн системийн <span class="math inline">\(X=A^{-1}B\)</span> шийдийг бичих өөр нэг хэлбэр болохыг батал. <a href="./ans-2.html#h2-2-36" class="ans-btn">Хариу</a></p>
 <p><span id="p2-2-37"><strong>2.2.37.</strong></span> Шугаман тэгшитгэлийн системийг бод: <span class="math display">\[
 \begin{cases}x_1+x_2+\dots+x_n=1,\\ a_1x_1+a_2x_2+\dots+a_nx_n=b,\\ \dots\dots\dots\dots\dots\dots\dots\\ a_1^{n-1}x_1+a_2^{n-1}x_2+\dots+a_n^{n-1}x_n=b^{n-1}\end{cases}
-\]</span> (бүх <span class="math inline">\(a_1,a_2,\dots,a_n\)</span> тоо ялгаатай).</p>
+\]</span> (бүх <span class="math inline">\(a_1,a_2,\dots,a_n\)</span> тоо ялгаатай). <a href="./ans-2.html#h2-2-37" class="ans-btn">Хариу</a></p>
 <p><span id="p2-2-38"><strong>2.2.38.</strong></span> <span class="math inline">\((x_1,\dots,x_n)\)</span> ба <span class="math inline">\((y_1,\dots,y_n)\)</span> нь дараах шугаман тэгшитгэлийн системүүдийн цор ганц шийд байг:<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> <span class="math display">\[
 \begin{cases}a_{11}x_1+\dots+a_{1n}x_n=b_1,\\ \dots\dots\dots\dots\dots\\ a_{n1}x_1+\dots+a_{nn}x_n=b_n\end{cases}\quad\text{ба}\quad\begin{cases}a_{11}y_1+\dots+a_{n1}y_n=c_1,\\ \dots\dots\dots\dots\dots\\ a_{1n}y_1+\dots+a_{nn}y_n=c_n.\end{cases}
-\]</span> <span class="math inline">\(c_1x_1+\dots+c_nx_n=b_1y_1+\dots+b_ny_n\)</span> болохыг батал. Энэ тоог тодорхойлогчоор илэрхийлж бич.</p>
+\]</span> <span class="math inline">\(c_1x_1+\dots+c_nx_n=b_1y_1+\dots+b_ny_n\)</span> болохыг батал. Энэ тоог тодорхойлогчоор илэрхийлж бич. <a href="./ans-2.html#h2-2-38" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1476,7 +1481,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1492,13 +1497,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1511,9 +1516,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1525,12 +1544,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1540,7 +1560,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1550,8 +1570,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1559,6 +1584,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

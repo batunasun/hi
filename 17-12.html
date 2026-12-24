@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1497,11 +1502,11 @@ F(x,y)&amp;=P\{X=1,\ Y=1\}+P\{X=2,\ Y=1\}+P\{X=1,\ Y=2\}+P\{X=2,\ Y=2\}=\\
 </div>
 <p><span id="p17-12-2"><strong>17.12.2.</strong></span> Дискрет санамсаргүй хэмжигдэхүүний системийн тархалтын хууль хүснэгтээр өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}X\backslash Y&amp;1&amp;2&amp;3&amp;4\\ \hline \rule[-.55em]{0pt}{1.7em}1&amp;0{,}10&amp;0{,}15&amp;0{,}04&amp;0{,}06\\ \hline \rule[-.55em]{0pt}{1.7em}2&amp;0{,}12&amp;0{,}08&amp;0{,}05&amp;0{,}04\\ \hline \rule[-.55em]{0pt}{1.7em}3&amp;0{,}03&amp;0{,}02&amp;0{,}11&amp;D\\ \hline\end{array}
-\]</span> а) <span class="math inline">\(D\)</span> тооны утгыг; б) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүний нөхцөлт биш тархалтын хуулийг; в) <span class="math inline">\(\{X=1,\ Y\ge2\}\)</span> ба <span class="math inline">\(\{X=Y\}\)</span> үзэгдлийн магадлалыг ол.</p>
+\]</span> а) <span class="math inline">\(D\)</span> тооны утгыг; б) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүний нөхцөлт биш тархалтын хуулийг; в) <span class="math inline">\(\{X=1,\ Y\ge2\}\)</span> ба <span class="math inline">\(\{X=Y\}\)</span> үзэгдлийн магадлалыг ол. <a href="./ans-17.html#h17-12-2" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-3"><strong>17.12.3.</strong></span> <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст санамсаргүй хэмжигдэхүүн тархалтын хуулиараа өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}X\backslash Y&amp;0&amp;1\\ \hline \rule[-.55em]{0pt}{1.7em}0&amp;0{,}12&amp;0{,}18\\ \hline \rule[-.55em]{0pt}{1.7em}1&amp;0{,}28&amp;0{,}42\\ \hline\end{array}
-\]</span> а) <span class="math inline">\(X\)</span> д.с.х.-ний тархалтын функцийг; б) <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст с.х.-ний тархалтын функцийг; в) <span class="math inline">\(\{X\le Y\}\)</span> үзэгдлийн магадлалыг ол.</p>
-<p><span id="p17-12-4"><strong>17.12.4.</strong></span> Бай руу нэг удаа буудна. Онох магадлал <span class="math inline">\(0{,}75\)</span>. <span class="math inline">\(X\)</span> с.х. — онолтын тоо; <span class="math inline">\(Y\)</span> с.х. — алдсан буудалтын тоо байг. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүний магадлалын хамтын тархалтын хүснэгтийг зохио. <span class="math inline">\((X,Y)\)</span> с.х.-ний системийн <span class="math inline">\(F(x,y)\)</span> тархалтын функцийг бич.</p>
+\]</span> а) <span class="math inline">\(X\)</span> д.с.х.-ний тархалтын функцийг; б) <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст с.х.-ний тархалтын функцийг; в) <span class="math inline">\(\{X\le Y\}\)</span> үзэгдлийн магадлалыг ол. <a href="./ans-17.html#h17-12-3" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-4"><strong>17.12.4.</strong></span> Бай руу нэг удаа буудна. Онох магадлал <span class="math inline">\(0{,}75\)</span>. <span class="math inline">\(X\)</span> с.х. — онолтын тоо; <span class="math inline">\(Y\)</span> с.х. — алдсан буудалтын тоо байг. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүний магадлалын хамтын тархалтын хүснэгтийг зохио. <span class="math inline">\((X,Y)\)</span> с.х.-ний системийн <span class="math inline">\(F(x,y)\)</span> тархалтын функцийг бич. <a href="./ans-17.html#h17-12-4" class="ans-btn">Хариу</a></p>
 <div id="p17-12-5" class="book-example">
 <p><strong>17.12.5.</strong> <a href="#p17-12-1">17.12.1</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> компонент хамааралтай эсэхийг тогтоо.</p>
 <p><strong>Бодолт.</strong> Дискрет тохиолдолд <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х. хамааралгүй байх нөхцөл: дурын <span class="math inline">\(i=1,2,\ldots,n\)</span>, <span class="math inline">\(j=1,2,\ldots,m\)</span>-ийн хувьд <span class="math inline">\(P\{X=x_i,\ Y=y_j\}=P\{X=x_i\}\cdot P\{Y=y_j\}\)</span>. Шалгая: <span class="math inline">\(x_1=1\)</span> ба <span class="math inline">\(y_1=1\)</span> байг. Нөхцөлөөр <span class="math display">\[
@@ -1512,11 +1517,11 @@ P\{X=1,Y=1\}=0{,}16\ne0{,}36\cdot0{,}44=P\{X=1\}\cdot P\{Y=1\}
 </div>
 <p><span id="p17-12-6"><strong>17.12.6.</strong></span> <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст санамсаргүй хэмжигдэхүүний тархалт өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}X\backslash Y&amp;1&amp;1{,}5&amp;2\\ \hline \rule[-1.1em]{0pt}{2.8em}1&amp;\dfrac1{12}&amp;\dfrac1{24}&amp;\dfrac1{24}\\ \hline \rule[-1.1em]{0pt}{2.8em}2&amp;\dfrac1{12}&amp;\dfrac1{24}&amp;\dfrac1{24}\\ \hline \rule[-1.1em]{0pt}{2.8em}2{,}5&amp;\dfrac13&amp;\dfrac16&amp;\dfrac16\\ \hline\end{array}
-\]</span> Системийн компонентуудын нэг хэмжээст тархалтыг ол. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> компонент хамааралтай эсэхийг тогтоо. <span class="math inline">\(P\{X+Y\le3{,}5\}\)</span>-ыг ол.</p>
-<p><span id="p17-12-7"><strong>17.12.7.</strong></span> <a href="#p17-12-2">17.12.2</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралтай эсэхийг тогтоо.</p>
+\]</span> Системийн компонентуудын нэг хэмжээст тархалтыг ол. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> компонент хамааралтай эсэхийг тогтоо. <span class="math inline">\(P\{X+Y\le3{,}5\}\)</span>-ыг ол. <a href="./ans-17.html#h17-12-6" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-7"><strong>17.12.7.</strong></span> <a href="#p17-12-2">17.12.2</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралтай эсэхийг тогтоо. <a href="./ans-17.html#h17-12-7" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-8"><strong>17.12.8.</strong></span> Бие биеэсээ хамааралгүй <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> хоёр санамсаргүй хэмжигдэхүүний тархалтын хууль өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}x_i&amp;8&amp;9&amp;10\\ \hline \rule[-.55em]{0pt}{1.7em}p_i&amp;0{,}1&amp;0{,}3&amp;0{,}6\\ \hline\end{array}\quad\text{ба}\quad\begin{array}{|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}y_i&amp;8&amp;9&amp;10\\ \hline \rule[-.55em]{0pt}{1.7em}p_i&amp;0{,}2&amp;0{,}3&amp;0{,}5\\ \hline\end{array}
-\]</span> <span class="math inline">\(F(x,y)\)</span> тархалтын функцийг бичиж, <span class="math inline">\((9{,}2;\,8{,}5)\)</span> цэг дэх утгыг нь бод.</p>
+\]</span> <span class="math inline">\(F(x,y)\)</span> тархалтын функцийг бичиж, <span class="math inline">\((9{,}2;\,8{,}5)\)</span> цэг дэх утгыг нь бод. <a href="./ans-17.html#h17-12-8" class="ans-btn">Хариу</a></p>
 <div id="p17-12-9" class="book-example">
 <p><strong>17.12.9.</strong> <span class="math inline">\((X,Y)\)</span> дискрет санамсаргүй хэмжигдэхүүний системийн тархалтын хууль хүснэгтээр өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}X\backslash Y&amp;-2&amp;-1&amp;0&amp;1\\ \hline \rule[-1.1em]{0pt}{2.8em}-1&amp;\dfrac1{16}&amp;\dfrac2{16}&amp;\dfrac3{16}&amp;\dfrac1{16}\\ \hline \rule[-1.1em]{0pt}{2.8em}0&amp;\dfrac2{16}&amp;\dfrac3{16}&amp;\dfrac1{16}&amp;0\\ \hline \rule[-1.1em]{0pt}{2.8em}1&amp;0&amp;\dfrac1{16}&amp;0&amp;\dfrac2{16}\\ \hline\end{array}
@@ -1543,10 +1548,10 @@ P\{Y=0\mid X=0\}=\frac{\frac1{16}}{\frac6{16}}=\frac16,\quad P\{Y=1\mid X=0\}=\f
 P\{X=-1,\ Y=-2\}=\frac1{16}\ne\frac7{16}\cdot\frac3{16}=P\{X=-1\}\cdot P\{Y=-2\}.)
 \]</span></p>
 </div>
-<p><span id="p17-12-10"><strong>17.12.10.</strong></span> <a href="#p17-12-9">17.12.9</a> бодлогын нөхцөлийг ашиглан дараах нөхцөлт тархалтын хуулийг ол: а) <span class="math inline">\(X=-1\)</span> үеийн <span class="math inline">\(Y\)</span> с.х.; б) <span class="math inline">\(Y=-2\)</span> үеийн <span class="math inline">\(X\)</span> с.х.; в) <span class="math inline">\(Y=0\)</span> үеийн <span class="math inline">\(X\)</span> с.х.</p>
+<p><span id="p17-12-10"><strong>17.12.10.</strong></span> <a href="#p17-12-9">17.12.9</a> бодлогын нөхцөлийг ашиглан дараах нөхцөлт тархалтын хуулийг ол: а) <span class="math inline">\(X=-1\)</span> үеийн <span class="math inline">\(Y\)</span> с.х.; б) <span class="math inline">\(Y=-2\)</span> үеийн <span class="math inline">\(X\)</span> с.х.; в) <span class="math inline">\(Y=0\)</span> үеийн <span class="math inline">\(X\)</span> с.х. <a href="./ans-17.html#h17-12-10" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-11"><strong>17.12.11.</strong></span> <span class="math inline">\((X,Y)\)</span> дискрет санамсаргүй хэмжигдэхүүний систем өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}X\backslash Y&amp;10&amp;20&amp;30\\ \hline \rule[-.55em]{0pt}{1.7em}50&amp;0{,}15&amp;0{,}30&amp;0{,}15\\ \hline \rule[-.55em]{0pt}{1.7em}100&amp;0{,}10&amp;0{,}05&amp;0{,}25\\ \hline\end{array}
-\]</span> а) <span class="math inline">\(X=100\)</span> нөхцөл дэх <span class="math inline">\(Y\)</span> с.х.-ний нөхцөлт тархалтын хуулийг; б) <span class="math inline">\(Y=20\)</span> нөхцөл дэх <span class="math inline">\(X\)</span> с.х.-ний нөхцөлт тархалтын хуулийг ол. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> хэмжигдэхүүн хамааралгүй юу?</p>
+\]</span> а) <span class="math inline">\(X=100\)</span> нөхцөл дэх <span class="math inline">\(Y\)</span> с.х.-ний нөхцөлт тархалтын хуулийг; б) <span class="math inline">\(Y=20\)</span> нөхцөл дэх <span class="math inline">\(X\)</span> с.х.-ний нөхцөлт тархалтын хуулийг ол. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> хэмжигдэхүүн хамааралгүй юу? <a href="./ans-17.html#h17-12-11" class="ans-btn">Хариу</a></p>
 <div id="p17-12-12" class="book-example">
 <p><strong>17.12.12.</strong> <a href="#p17-12-1">17.12.1</a> бодлогын нөхцөлийг ашиглан дараахыг ол: а) <span class="math inline">\(M(X)\)</span> ба <span class="math inline">\(M(Y)\)</span> математик дундаж; б) <span class="math inline">\(D(X)\)</span> ба <span class="math inline">\(D(Y)\)</span> дисперс; в) <span class="math inline">\(\sigma(X)\)</span> ба <span class="math inline">\(\sigma(Y)\)</span> дундаж квадрат хазайлт.</p>
 <p><strong>Бодолт.</strong> а) Сэдвийн эхэнд өгсөн математик дундаж бодох томьёонуудыг ашиглан <span class="math inline">\(M(X)\)</span> ба <span class="math inline">\(M(Y)\)</span>-ийг олъё:<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> <span class="math display">\[
@@ -1578,8 +1583,8 @@ D(Y)=[M(Y^2)-(M(Y))^2]=1^2\cdot0{,}44+2^2\cdot0{,}23+3^2\cdot0{,}33-(1{,}89)^2=4
 \]</span></p>
 <p>в) Одоо <span class="math inline">\(\sigma(X)=\sqrt{D(X)}=\sqrt{0{,}2304}=0{,}48\)</span> ба <span class="math inline">\(\sigma(Y)=\sqrt{0{,}7579}\approx0{,}87\)</span>-г олоход хялбар.</p>
 </div>
-<p><span id="p17-12-13"><strong>17.12.13.</strong></span> <a href="#p17-12-3">17.12.3</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(M(X)\)</span>, <span class="math inline">\(M(Y)\)</span>, <span class="math inline">\(D(X)\)</span>, <span class="math inline">\(D(Y)\)</span>, <span class="math inline">\(\sigma(X)\)</span> ба <span class="math inline">\(\sigma(Y)\)</span>-ийг ол.</p>
-<p><span id="p17-12-14"><strong>17.12.14.</strong></span> <a href="#p17-12-6">17.12.6</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(M(Y)\)</span>, <span class="math inline">\(D(Y)\)</span>, <span class="math inline">\(\sigma(Y)\)</span>-ийг ол.</p>
+<p><span id="p17-12-13"><strong>17.12.13.</strong></span> <a href="#p17-12-3">17.12.3</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(M(X)\)</span>, <span class="math inline">\(M(Y)\)</span>, <span class="math inline">\(D(X)\)</span>, <span class="math inline">\(D(Y)\)</span>, <span class="math inline">\(\sigma(X)\)</span> ба <span class="math inline">\(\sigma(Y)\)</span>-ийг ол. <a href="./ans-17.html#h17-12-13" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-14"><strong>17.12.14.</strong></span> <a href="#p17-12-6">17.12.6</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(M(Y)\)</span>, <span class="math inline">\(D(Y)\)</span>, <span class="math inline">\(\sigma(Y)\)</span>-ийг ол. <a href="./ans-17.html#h17-12-14" class="ans-btn">Хариу</a></p>
 <div id="p17-12-15" class="book-example">
 <p><strong>17.12.15.</strong> Хоёр хэмжээст дискрет санамсаргүй хэмжигдэхүүний тархалтын хууль хүснэгтээр өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}X\backslash Y&amp;-2&amp;0&amp;2\\ \hline \rule[-.55em]{0pt}{1.7em}0{,}2&amp;0{,}03&amp;0{,}05&amp;0{,}12\\ \hline \rule[-.55em]{0pt}{1.7em}0{,}6&amp;0{,}15&amp;0{,}30&amp;0{,}35\\ \hline\end{array}
@@ -1597,10 +1602,10 @@ M(X\mid Y=2)&amp;=[x_1p(x_1\mid y_3)+x_2p(x_2\mid y_3)]=\\
 \end{aligned}
 \]</span> өөрөөр хэлбэл эцэст нь <span class="math inline">\(M(X\mid Y=2)\approx0{,}498\)</span>.</p>
 </div>
-<p><span id="p17-12-16"><strong>17.12.16.</strong></span> <a href="#p17-12-15">17.12.15</a> бодлогын нөхцөлийг ашиглан дараахыг ол: а) <span class="math inline">\(M(X)\)</span>; б) <span class="math inline">\(M(X\mid Y=0)\)</span>; в) <span class="math inline">\(M(Y)\)</span>; г) <span class="math inline">\(M(Y\mid X=0{,}2)\)</span>.</p>
+<p><span id="p17-12-16"><strong>17.12.16.</strong></span> <a href="#p17-12-15">17.12.15</a> бодлогын нөхцөлийг ашиглан дараахыг ол: а) <span class="math inline">\(M(X)\)</span>; б) <span class="math inline">\(M(X\mid Y=0)\)</span>; в) <span class="math inline">\(M(Y)\)</span>; г) <span class="math inline">\(M(Y\mid X=0{,}2)\)</span>. <a href="./ans-17.html#h17-12-16" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-17"><strong>17.12.17.</strong></span> <a href="#p17-12-10">17.12.10</a> бодлогын нөхцөлийг ашиглан дараахыг ол: <span class="math display">\[
 M(Y\mid X=-1),\quad M(X\mid Y=-2),\quad M(X\mid Y=0).
-\]</span></p>
+\]</span> <a href="./ans-17.html#h17-12-17" class="ans-btn">Хариу</a></p>
 <div id="p17-12-18" class="book-example">
 <p><strong>17.12.18.</strong> <a href="#p17-12-1">17.12.1</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(K_{XY}\)</span> корреляцийн момент (ковариац) ба <span class="math inline">\(r_{XY}\)</span> корреляцийн коэффициентийг ол.</p>
 <p><strong>Бодолт.</strong> Компонентуудын математик дундаж аль хэдийн олдсон: <span class="math inline">\(a_x=M(X)=1{,}64\)</span>; <span class="math inline">\(a_y=M(Y)=1{,}89\)</span> (<a href="#p17-12-12">17.12.12</a> бодлогыг үз).</p>
@@ -1622,8 +1627,8 @@ K_{XY}&amp;=1\cdot1\cdot0{,}16+1\cdot2\cdot0{,}12+1\cdot3\cdot0{,}08+2\cdot1\cdo
 r_{XY}=\frac{K_{XY}}{\sigma(X)\cdot\sigma(Y)}=\frac{0{,}0404}{0{,}48\cdot0{,}87}\approx0{,}0967,
 \]</span> өөрөөр хэлбэл <span class="math inline">\(r_{XY}\approx0{,}1\)</span>.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
 </div>
-<p><span id="p17-12-19"><strong>17.12.19.</strong></span> <a href="#p17-12-3">17.12.3</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(K_{XY}\)</span> ба <span class="math inline">\(r_{XY}\)</span>-ийг ол.</p>
-<p><span id="p17-12-20"><strong>17.12.20.</strong></span> <a href="#p17-12-9">17.12.9</a> бодлогын нөхцөлийг ашиглан энэ <span class="math inline">\((X,Y)\)</span> санамсаргүй хэмжигдэхүүний системийн <span class="math inline">\(M(X)\)</span>, <span class="math inline">\(M(Y)\)</span>, <span class="math inline">\(D(X)\)</span>, <span class="math inline">\(D(Y)\)</span>, <span class="math inline">\(K_{XY}\)</span>, <span class="math inline">\(r_{XY}\)</span> үндсэн үзүүлэлтүүдийг ол.</p>
+<p><span id="p17-12-19"><strong>17.12.19.</strong></span> <a href="#p17-12-3">17.12.3</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(K_{XY}\)</span> ба <span class="math inline">\(r_{XY}\)</span>-ийг ол. <a href="./ans-17.html#h17-12-19" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-20"><strong>17.12.20.</strong></span> <a href="#p17-12-9">17.12.9</a> бодлогын нөхцөлийг ашиглан энэ <span class="math inline">\((X,Y)\)</span> санамсаргүй хэмжигдэхүүний системийн <span class="math inline">\(M(X)\)</span>, <span class="math inline">\(M(Y)\)</span>, <span class="math inline">\(D(X)\)</span>, <span class="math inline">\(D(Y)\)</span>, <span class="math inline">\(K_{XY}\)</span>, <span class="math inline">\(r_{XY}\)</span> үндсэн үзүүлэлтүүдийг ол. <a href="./ans-17.html#h17-12-20" class="ans-btn">Хариу</a></p>
 <div id="p17-12-21" class="book-example">
 <p><strong>17.12.21.</strong> <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүний хамтын тархалт магадлалын тархалтын нягтаар өгөгдөв: <span class="math display">\[
 f(x,y)=\begin{cases}c\cdot(y-xy),&amp;(x,y)\in D,\\ 0,&amp;(x,y)\notin D,\end{cases}
@@ -1709,10 +1714,10 @@ P\{0{,}7\le X\le3,\ 0\le Y\le0{,}3\}&amp;=F(3;\,0{,}3)-F(0{,}7;\,0{,}3)-F(3;\,0)
 </div>
 <p><span id="p17-12-23"><strong>17.12.23.</strong></span> <span class="math inline">\((X,Y)\)</span> тасралтгүй с.х.-ний системийн хамтын тархалтын нягт өгөгдөв: <span class="math display">\[
 f(x,y)=\begin{cases}c\cdot xy,&amp;(x,y)\in D\text{ бол},\\ 0,&amp;(x,y)\notin D\text{ бол},\end{cases}
-\]</span> энд <span class="math inline">\(D=\{(x,y):\ x\ge0,\ y\ge0,\ x+y\le1\}\)</span>. Дараахыг ол: а) <span class="math inline">\(c\)</span> коэффициент; б) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> тус тусын компонентын тархалтын нягт; в) тус тусын компонентын тархалтын функц; г) <span class="math inline">\(A=\left\{X&gt;\dfrac12,\ Y\le1\right\}\)</span> үзэгдлийн магадлал.</p>
+\]</span> энд <span class="math inline">\(D=\{(x,y):\ x\ge0,\ y\ge0,\ x+y\le1\}\)</span>. Дараахыг ол: а) <span class="math inline">\(c\)</span> коэффициент; б) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> тус тусын компонентын тархалтын нягт; в) тус тусын компонентын тархалтын функц; г) <span class="math inline">\(A=\left\{X&gt;\dfrac12,\ Y\le1\right\}\)</span> үзэгдлийн магадлал. <a href="./ans-17.html#h17-12-23" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-24"><strong>17.12.24.</strong></span> <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст санамсаргүй хэмжигдэхүүн <span class="math display">\[
 f(x,y)=\frac c{\left(\frac13+x^2\right)(3+y^2)},\quad x\in\mathbb R,\quad y\in\mathbb R
-\]</span> магадлалын тархалтын нягттай. Дараахыг ол: а) <span class="math inline">\(c\)</span> хэмжигдэхүүний утга; б) <span class="math inline">\(F(x,y)\)</span> тархалтын функц; в) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> тус тусын компонентын тархалтын нягт; г) <span class="math inline">\(A=\{X&lt;1,\ Y&lt;\sqrt3\}\)</span> үзэгдлийн магадлал.</p>
+\]</span> магадлалын тархалтын нягттай. Дараахыг ол: а) <span class="math inline">\(c\)</span> хэмжигдэхүүний утга; б) <span class="math inline">\(F(x,y)\)</span> тархалтын функц; в) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> тус тусын компонентын тархалтын нягт; г) <span class="math inline">\(A=\{X&lt;1,\ Y&lt;\sqrt3\}\)</span> үзэгдлийн магадлал. <a href="./ans-17.html#h17-12-24" class="ans-btn">Хариу</a></p>
 <div id="p17-12-25" class="book-example">
 <p><strong>17.12.25.</strong> <a href="#p17-12-21">17.12.21</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралтай эсэхийг шалга.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> хоёр тасралтгүй санамсаргүй хэмжигдэхүүний хамааралгүй байх <span class="math inline">\(f(x,y)=f_1(x)\cdot f_2(y)\)</span> нөхцөл биелэх эсэхийг шалгая.</p>
@@ -1726,11 +1731,11 @@ f_1(x)=\begin{cases}2(1-x),&amp;0\le x\le1,\\ 0,&amp;\text{бусад тохио
 \]</span> <span class="math inline">\(f(x,y)=f_1(x)\cdot f_2(y)\)</span> тэнцэтгэл биелж байна. Иймд <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралгүй. Үүнийг <span class="math inline">\(F(x,y)=F_1(x)\cdot F_2(y)\)</span> тэнцэтгэл биелэхийг шалгаж ч батлан харж болно.</p></li>
 </ol>
 </div>
-<p><span id="p17-12-26"><strong>17.12.26.</strong></span> <a href="#p17-12-23">17.12.23</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралгүй эсэхийг тогтоо.</p>
+<p><span id="p17-12-26"><strong>17.12.26.</strong></span> <a href="#p17-12-23">17.12.23</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралгүй эсэхийг тогтоо. <a href="./ans-17.html#h17-12-26" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-27"><strong>17.12.27.</strong></span> <a href="#p17-12-24">17.12.24</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралгүйг үзүүл.</p>
 <p><span id="p17-12-28"><strong>17.12.28.</strong></span> Хамааралгүй <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн харгалзан <span class="math display">\[
 f_1(x)=\begin{cases}3e^{-3x},&amp;x\ge0,\\ 0,&amp;x&lt;0,\end{cases}\quad f_2(y)=\begin{cases}4e^{-4y},&amp;y\ge0,\\ 0,&amp;y&lt;0\end{cases}
-\]</span> нягттай. Дараахыг ол: а) <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст санамсаргүй хэмжигдэхүүний тархалтын нягт; б) <span class="math inline">\(F_{XY}(x,y)\)</span> тархалтын функц.</p>
+\]</span> нягттай. Дараахыг ол: а) <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст санамсаргүй хэмжигдэхүүний тархалтын нягт; б) <span class="math inline">\(F_{XY}(x,y)\)</span> тархалтын функц. <a href="./ans-17.html#h17-12-28" class="ans-btn">Хариу</a></p>
 <div id="p17-12-29" class="book-example">
 <p><strong>17.12.29.</strong> <a href="#p17-12-21">17.12.21</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> тус тусын компонентын нөхцөлт нягтыг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(f(x\mid y)\)</span> нөхцөлт тархалтын нягтыг олохдоо <span class="math inline">\(y\in[0,1]\)</span> үед <span class="math inline">\(f(x\mid y)=\dfrac{f(x,y)}{f_2(y)}\)</span> томьёог ашиглая.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> <span class="math display">\[
@@ -1743,10 +1748,10 @@ f(x\mid y)=\begin{cases}2(1-x),&amp;0\le x\le1,\ 0\le y\le1,\\ 0,&amp;\text{бу
 f(y\mid x)=\begin{cases}2y,&amp;0\le x\le1,\ 0\le y\le1,\\ 0,&amp;\text{бусад тохиолдолд}.\end{cases}
 \]</span> <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> компонентын нөхцөлт биш тархалтын нягт харгалзах нөхцөлт нягттай тэнцүү болохыг тэмдэглэе. Энэ нь <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралгүйг баталж байна.</p>
 </div>
-<p><span id="p17-12-30"><strong>17.12.30.</strong></span> <a href="#p17-12-23">17.12.23</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> компонентын нөхцөлт нягтыг ол.</p>
+<p><span id="p17-12-30"><strong>17.12.30.</strong></span> <a href="#p17-12-23">17.12.23</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> компонентын нөхцөлт нягтыг ол. <a href="./ans-17.html#h17-12-30" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-31"><strong>17.12.31.</strong></span> <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст с.х. <span class="math inline">\(D\)</span> гурвалжин мужид (<span class="math inline">\(\triangle ABC\)</span>) магадлалын жигд тархалттай, өөрөөр хэлбэл <span class="math display">\[
 f(x,y)=\begin{cases}\dfrac1S,&amp;(x,y)\in D\text{ бол},\\ 0,&amp;(x,y)\notin D\text{ бол},\end{cases}
-\]</span> энд <span class="math inline">\(S\)</span> — <span class="math inline">\(D\)</span> мужийн талбай. <span class="math inline">\(ABC\)</span> гурвалжны оройн координат: <span class="math inline">\(A(-1;1)\)</span>, <span class="math inline">\(B(1;1)\)</span>, <span class="math inline">\(C(0;0)\)</span>. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> компонентын тархалтын нягт, <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х.-ний нөхцөлт тархалтын нягтыг ол. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х. хамааралгүй юу?</p>
+\]</span> энд <span class="math inline">\(S\)</span> — <span class="math inline">\(D\)</span> мужийн талбай. <span class="math inline">\(ABC\)</span> гурвалжны оройн координат: <span class="math inline">\(A(-1;1)\)</span>, <span class="math inline">\(B(1;1)\)</span>, <span class="math inline">\(C(0;0)\)</span>. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> компонентын тархалтын нягт, <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х.-ний нөхцөлт тархалтын нягтыг ол. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х. хамааралгүй юу? <a href="./ans-17.html#h17-12-31" class="ans-btn">Хариу</a></p>
 <div id="p17-12-32" class="book-example">
 <p><strong>17.12.32.</strong> <a href="#p17-12-21">17.12.21</a> бодлогын нөхцөлийг ашиглан дараахыг ол: а) <span class="math inline">\(M(X)\)</span>, <span class="math inline">\(M(Y)\)</span>; б) <span class="math inline">\(D(X)\)</span>, <span class="math inline">\(D(Y)\)</span>.</p>
 <p><strong>Бодолт.</strong> а) <span class="math display">\[
@@ -1806,64 +1811,64 @@ K_{XY}&amp;=\iint\limits_D  xy\cdot4y(1-x)\,dx\,dy-\frac13\cdot\frac23=4\int\lim
 r_{XY}=\frac{K_{XY}}{\sigma(X)\cdot\sigma(Y)}=0.
 \]</span> <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> нь хамааралгүй санамсаргүй хэмжигдэхүүн тул ийм байх нь зүйн хэрэг! (<a href="#p17-12-25">17.12.25</a> бодлогын бодолтыг үз.)</p>
 </div>
-<p><span id="p17-12-34"><strong>17.12.34.</strong></span> <a href="#p17-12-31">17.12.31</a> бодлогын нөхцөлийг ашиглан дараахыг ол: а) <span class="math inline">\(M(X)\)</span> ба <span class="math inline">\(M(Y)\)</span> математик дундаж; б) <span class="math inline">\(D(X)\)</span> ба <span class="math inline">\(D(Y)\)</span> дисперс; в) <span class="math inline">\(r_{XY}\)</span> корреляцийн коэффициент.</p>
-<p><span id="p17-12-35"><strong>17.12.35.</strong></span> <a href="#p17-12-23">17.12.23</a> бодлогын нөхцөлийг ашиглан дараахыг ол: а) <span class="math inline">\(M(X)\)</span> ба <span class="math inline">\(M(Y)\)</span>; б) <span class="math inline">\(D(X)\)</span> ба <span class="math inline">\(D(Y)\)</span>; в) <span class="math inline">\(\operatorname{cov}(X,Y)\)</span>; г) <span class="math inline">\(r_{XY}\)</span>.</p>
+<p><span id="p17-12-34"><strong>17.12.34.</strong></span> <a href="#p17-12-31">17.12.31</a> бодлогын нөхцөлийг ашиглан дараахыг ол: а) <span class="math inline">\(M(X)\)</span> ба <span class="math inline">\(M(Y)\)</span> математик дундаж; б) <span class="math inline">\(D(X)\)</span> ба <span class="math inline">\(D(Y)\)</span> дисперс; в) <span class="math inline">\(r_{XY}\)</span> корреляцийн коэффициент. <a href="./ans-17.html#h17-12-34" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-35"><strong>17.12.35.</strong></span> <a href="#p17-12-23">17.12.23</a> бодлогын нөхцөлийг ашиглан дараахыг ол: а) <span class="math inline">\(M(X)\)</span> ба <span class="math inline">\(M(Y)\)</span>; б) <span class="math inline">\(D(X)\)</span> ба <span class="math inline">\(D(Y)\)</span>; в) <span class="math inline">\(\operatorname{cov}(X,Y)\)</span>; г) <span class="math inline">\(r_{XY}\)</span>. <a href="./ans-17.html#h17-12-35" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-36"><strong>17.12.36.</strong></span> <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүний хамтын тархалтын нягт <span class="math display">\[
 f(x,y)=\begin{cases}0{,}25(1-xy^3),&amp;-1\le x\le1,\ -1\le y\le1,\\ 0,&amp;\text{бусад тохиолдолд}\end{cases}
-\]</span> томьёогоор өгөгдөв. Дараахыг ол: а) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х.-ний корреляцийн коэффициент; б) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х.-ний нөхцөлт биш ба нөхцөлт тархалтын нягт; в) <span class="math inline">\(M(Y\mid X=x)\)</span> нөхцөлт математик дундаж.</p>
+\]</span> томьёогоор өгөгдөв. Дараахыг ол: а) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х.-ний корреляцийн коэффициент; б) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х.-ний нөхцөлт биш ба нөхцөлт тархалтын нягт; в) <span class="math inline">\(M(Y\mid X=x)\)</span> нөхцөлт математик дундаж. <a href="./ans-17.html#h17-12-36" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-37"><strong>17.12.37.</strong></span> <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралгүй бөгөөд харгалзан <span class="math display">\[
 f_1(x)=\begin{cases}\lambda_1e^{-\lambda_1x},&amp;x\ge0,\\ 0,&amp;x&lt;0,\end{cases}\quad f_2(y)=\begin{cases}\lambda_2e^{-\lambda_2y},&amp;y\ge0,\\ 0,&amp;y&lt;0\end{cases}
-\]</span> тархалтын нягттай (<span class="math inline">\(\lambda_1&gt;0\)</span>, <span class="math inline">\(\lambda_2&gt;0\)</span>). Дараахыг ол: а) <span class="math inline">\(f(x,y)\)</span> хамтын тархалтын нягт; б) <span class="math inline">\(P\{X&gt;Y\}\)</span>; в) <span class="math inline">\(M(X)\)</span> ба <span class="math inline">\(M(Y)\)</span>-ийн утга.</p>
+\]</span> тархалтын нягттай (<span class="math inline">\(\lambda_1&gt;0\)</span>, <span class="math inline">\(\lambda_2&gt;0\)</span>). Дараахыг ол: а) <span class="math inline">\(f(x,y)\)</span> хамтын тархалтын нягт; б) <span class="math inline">\(P\{X&gt;Y\}\)</span>; в) <span class="math inline">\(M(X)\)</span> ба <span class="math inline">\(M(Y)\)</span>-ийн утга. <a href="./ans-17.html#h17-12-37" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-17.html#ans-17-12">Хариу →</a></p>
 </div>
-<p><span id="p17-12-38"><strong>17.12.38.</strong></span> Бай руу хамааралгүй хоёр удаа буудна. Байг эхний буудалтаар онох магадлал <span class="math inline">\(0{,}8\)</span>, хоёр дахиар <span class="math inline">\(0{,}9\)</span>. <span class="math inline">\(X\)</span> санамсаргүй хэмжигдэхүүн — эхний буудалтын онолтын тоо, <span class="math inline">\(Y\)</span> — хоёр дахь буудалтын онолтын тоо. Дараахыг ол: а) <span class="math inline">\((X,Y)\)</span> санамсаргүй хэмжигдэхүүний системийн тархалтын хууль; б) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> тус тусын компонентын нөхцөлт биш тархалтын хууль, тэдгээрийн тархалтын функц; в) <span class="math inline">\(F_{XY}(x,y)\)</span> тархалтын функц.</p>
+<p><span id="p17-12-38"><strong>17.12.38.</strong></span> Бай руу хамааралгүй хоёр удаа буудна. Байг эхний буудалтаар онох магадлал <span class="math inline">\(0{,}8\)</span>, хоёр дахиар <span class="math inline">\(0{,}9\)</span>. <span class="math inline">\(X\)</span> санамсаргүй хэмжигдэхүүн — эхний буудалтын онолтын тоо, <span class="math inline">\(Y\)</span> — хоёр дахь буудалтын онолтын тоо. Дараахыг ол: а) <span class="math inline">\((X,Y)\)</span> санамсаргүй хэмжигдэхүүний системийн тархалтын хууль; б) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> тус тусын компонентын нөхцөлт биш тархалтын хууль, тэдгээрийн тархалтын функц; в) <span class="math inline">\(F_{XY}(x,y)\)</span> тархалтын функц. <a href="./ans-17.html#h17-12-38" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-39"><strong>17.12.39.</strong></span> <span class="math inline">\((X,Y)\)</span> дискрет с.х.-ний системийн тархалтын функц <span class="math display">\[
 \begin{array}{|c|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}x\backslash y&amp;y\le-4&amp;-4&lt;y\le1&amp;1&lt;y\le8&amp;8&lt;y\\ \hline \rule[-.55em]{0pt}{1.7em}x\le-2&amp;0&amp;0&amp;0&amp;0\\ \hline \rule[-1.1em]{0pt}{2.8em}-2&lt;x\le3&amp;0&amp;\dfrac1{12}&amp;\dfrac14&amp;\dfrac7{12}\\ \hline \rule[-1.1em]{0pt}{2.8em}3&lt;x&amp;0&amp;\dfrac14&amp;\dfrac7{12}&amp;1\\ \hline\end{array}
-\]</span> хэлбэртэй. <span class="math inline">\((X,Y)\)</span> санамсаргүй векторын тархалтын хүснэгт; <span class="math inline">\(Y\)</span> с.х.-ний тархалтын цуваа; <span class="math inline">\(\{X&gt;Y\}\)</span> үзэгдлийн магадлалыг ол.</p>
-<p><span id="p17-12-40"><strong>17.12.40.</strong></span> Тэгш хэмтэй зоосыг <span class="math inline">\(3\)</span> удаа хаяна. <span class="math inline">\(X\)</span> с.х. — нэг ба хоёрдугаар туршилтад буусан сүлдний тоо, <span class="math inline">\(Y\)</span> с.х. — хоёр ба гуравдугаар туршилтад буусан сүлдний тоо байг. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х.-ний хамтын тархалт; <span class="math inline">\(\{X\ne Y\}\)</span> үзэгдлийн магадлалыг ол.</p>
+\]</span> хэлбэртэй. <span class="math inline">\((X,Y)\)</span> санамсаргүй векторын тархалтын хүснэгт; <span class="math inline">\(Y\)</span> с.х.-ний тархалтын цуваа; <span class="math inline">\(\{X&gt;Y\}\)</span> үзэгдлийн магадлалыг ол. <a href="./ans-17.html#h17-12-39" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-40"><strong>17.12.40.</strong></span> Тэгш хэмтэй зоосыг <span class="math inline">\(3\)</span> удаа хаяна. <span class="math inline">\(X\)</span> с.х. — нэг ба хоёрдугаар туршилтад буусан сүлдний тоо, <span class="math inline">\(Y\)</span> с.х. — хоёр ба гуравдугаар туршилтад буусан сүлдний тоо байг. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х.-ний хамтын тархалт; <span class="math inline">\(\{X\ne Y\}\)</span> үзэгдлийн магадлалыг ол. <a href="./ans-17.html#h17-12-40" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-41"><strong>17.12.41.</strong></span> <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст санамсаргүй хэмжигдэхүүний тархалт өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}X\backslash Y&amp;1&amp;2&amp;3\\ \hline \rule[-1.1em]{0pt}{2.8em}1&amp;\dfrac1{12}&amp;\dfrac16&amp;\dfrac14\\ \hline \rule[-1.1em]{0pt}{2.8em}2&amp;\dfrac1{12}&amp;\dfrac16&amp;\dfrac14\\ \hline\end{array}
-\]</span> <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> компонент хамааралтай эсэхийг тогтоо. <span class="math inline">\(P\{XY&gt;2\}\)</span>-ыг ол.</p>
-<p><span id="p17-12-42"><strong>17.12.42.</strong></span> <a href="#p17-12-6">17.12.6</a> бодлогын нөхцөлийг ашиглан дараахыг ол: а) <span class="math inline">\(X=2{,}5\)</span> үеийн <span class="math inline">\(Y\)</span> с.х.-ний нөхцөлт тархалтын хууль; б) <span class="math inline">\(P\{X=x_i\mid Y=2\}\)</span>; в) <span class="math inline">\(P\{\sqrt{X^2+Y^2}\le\sqrt2\}\)</span>.</p>
+\]</span> <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> компонент хамааралтай эсэхийг тогтоо. <span class="math inline">\(P\{XY&gt;2\}\)</span>-ыг ол. <a href="./ans-17.html#h17-12-41" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-42"><strong>17.12.42.</strong></span> <a href="#p17-12-6">17.12.6</a> бодлогын нөхцөлийг ашиглан дараахыг ол: а) <span class="math inline">\(X=2{,}5\)</span> үеийн <span class="math inline">\(Y\)</span> с.х.-ний нөхцөлт тархалтын хууль; б) <span class="math inline">\(P\{X=x_i\mid Y=2\}\)</span>; в) <span class="math inline">\(P\{\sqrt{X^2+Y^2}\le\sqrt2\}\)</span>. <a href="./ans-17.html#h17-12-42" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-43"><strong>17.12.43.</strong></span> <span class="math inline">\((X,Y)\)</span> санамсаргүй хэмжигдэхүүний систем тархалтын хүснэгтээр өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}X\backslash Y&amp;-1&amp;0&amp;1\\ \hline \rule[-.55em]{0pt}{1.7em}0&amp;0{,}1&amp;0{,}2&amp;0{,}1\\ \hline \rule[-.55em]{0pt}{1.7em}1&amp;0{,}1&amp;0{,}3&amp;0{,}2\\ \hline\end{array}
-\]</span> Дараахыг ол: а) <span class="math inline">\(Y\)</span> с.х.-ний нөхцөлт биш тархалтын хууль; б) <span class="math inline">\(X=0\)</span> нөхцөл дэх <span class="math inline">\(Y\)</span> с.х.-ний тархалтын хууль; в) <span class="math inline">\(\{X=0,\ Y\ge0\}\)</span> үзэгдлийн магадлал.</p>
-<p><span id="p17-12-44"><strong>17.12.44.</strong></span> Сугалааны <span class="math inline">\(10\)</span> тасалбарын <span class="math inline">\(2\)</span> нь хонжвортой. Эхлээд охин нэг тасалбар сугалж, дараа нь хөвгүүн нэг тасалбар сугална. <span class="math inline">\(X\)</span> — охины, <span class="math inline">\(Y\)</span> — хөвгүүний хонжвортой тасалбарын тоо бол <span class="math inline">\((X,Y)\)</span> санамсаргүй хэмжигдэхүүний системийн тархалтын хуулийг бич. Дараахыг ол: а) <span class="math inline">\(P\{X&gt;Y\}\)</span>; б) <span class="math inline">\(P\{Y=y_i\mid X=1\}\)</span>.</p>
-<p><span id="p17-12-45"><strong>17.12.45.</strong></span> <a href="#p17-12-6">17.12.6</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(M(X)\)</span>, <span class="math inline">\(D(X)\)</span>, <span class="math inline">\(\sigma(X)\)</span>-ийг ол.</p>
-<p><span id="p17-12-46"><strong>17.12.46.</strong></span> <a href="#p17-12-11">17.12.11</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүний математик дундаж ба дисперсийг ол.</p>
-<p><span id="p17-12-47"><strong>17.12.47.</strong></span> <a href="#p17-12-6">17.12.6</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(r_{XY}\)</span>-ийг ол.</p>
-<p><span id="p17-12-48"><strong>17.12.48.</strong></span> <a href="#p17-12-11">17.12.11</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(K_{XY}\)</span>, <span class="math inline">\(r_{XY}\)</span>-ийг ол.</p>
+\]</span> Дараахыг ол: а) <span class="math inline">\(Y\)</span> с.х.-ний нөхцөлт биш тархалтын хууль; б) <span class="math inline">\(X=0\)</span> нөхцөл дэх <span class="math inline">\(Y\)</span> с.х.-ний тархалтын хууль; в) <span class="math inline">\(\{X=0,\ Y\ge0\}\)</span> үзэгдлийн магадлал. <a href="./ans-17.html#h17-12-43" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-44"><strong>17.12.44.</strong></span> Сугалааны <span class="math inline">\(10\)</span> тасалбарын <span class="math inline">\(2\)</span> нь хонжвортой. Эхлээд охин нэг тасалбар сугалж, дараа нь хөвгүүн нэг тасалбар сугална. <span class="math inline">\(X\)</span> — охины, <span class="math inline">\(Y\)</span> — хөвгүүний хонжвортой тасалбарын тоо бол <span class="math inline">\((X,Y)\)</span> санамсаргүй хэмжигдэхүүний системийн тархалтын хуулийг бич. Дараахыг ол: а) <span class="math inline">\(P\{X&gt;Y\}\)</span>; б) <span class="math inline">\(P\{Y=y_i\mid X=1\}\)</span>. <a href="./ans-17.html#h17-12-44" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-45"><strong>17.12.45.</strong></span> <a href="#p17-12-6">17.12.6</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(M(X)\)</span>, <span class="math inline">\(D(X)\)</span>, <span class="math inline">\(\sigma(X)\)</span>-ийг ол. <a href="./ans-17.html#h17-12-45" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-46"><strong>17.12.46.</strong></span> <a href="#p17-12-11">17.12.11</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүний математик дундаж ба дисперсийг ол. <a href="./ans-17.html#h17-12-46" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-47"><strong>17.12.47.</strong></span> <a href="#p17-12-6">17.12.6</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(r_{XY}\)</span>-ийг ол. <a href="./ans-17.html#h17-12-47" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-48"><strong>17.12.48.</strong></span> <a href="#p17-12-11">17.12.11</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\(K_{XY}\)</span>, <span class="math inline">\(r_{XY}\)</span>-ийг ол. <a href="./ans-17.html#h17-12-48" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-49"><strong>17.12.49.</strong></span> Хоёр хэмжээст санамсаргүй хэмжигдэхүүн тархалтын хүснэгтээр өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}X\backslash Y&amp;4&amp;5&amp;6&amp;7\\ \hline \rule[-.55em]{0pt}{1.7em}1&amp;0{,}08&amp;0{,}10&amp;0{,}10&amp;0{,}03\\ \hline \rule[-.55em]{0pt}{1.7em}2&amp;0{,}08&amp;0{,}14&amp;0{,}16&amp;0{,}05\\ \hline \rule[-.55em]{0pt}{1.7em}3&amp;0{,}04&amp;0{,}06&amp;0{,}14&amp;D\\ \hline\end{array}
-\]</span> <span class="math inline">\(D\)</span> хэмжигдэхүүн, бүрдүүлэгчдийн нэг хэмжээст тархалтыг ол; <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралгүй эсэхийг шалга; <span class="math inline">\(M(X)\)</span>, <span class="math inline">\(M(Y)\)</span>, <span class="math inline">\(D(X)\)</span>, <span class="math inline">\(D(Y)\)</span>, <span class="math inline">\(\sigma(X)\)</span>, <span class="math inline">\(\sigma(Y)\)</span>, <span class="math inline">\(\operatorname{cov}(X,Y)=K_{XY}\)</span>, <span class="math inline">\(r_{XY}\)</span>-ийг бод.</p>
+\]</span> <span class="math inline">\(D\)</span> хэмжигдэхүүн, бүрдүүлэгчдийн нэг хэмжээст тархалтыг ол; <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралгүй эсэхийг шалга; <span class="math inline">\(M(X)\)</span>, <span class="math inline">\(M(Y)\)</span>, <span class="math inline">\(D(X)\)</span>, <span class="math inline">\(D(Y)\)</span>, <span class="math inline">\(\sigma(X)\)</span>, <span class="math inline">\(\sigma(Y)\)</span>, <span class="math inline">\(\operatorname{cov}(X,Y)=K_{XY}\)</span>, <span class="math inline">\(r_{XY}\)</span>-ийг бод. <a href="./ans-17.html#h17-12-49" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-50"><strong>17.12.50.</strong></span> <span class="math inline">\((X,Y)\)</span> санамсаргүй хэмжигдэхүүний систем <span class="math display">\[
 f(x,y)=\begin{cases}c\cdot\sin(x+y),&amp;D\text{ мужид},\\ 0,&amp;D\text{ мужаас гадна}\end{cases}
-\]</span> нягттай тархалтын хуульд захирагдана, энд <span class="math inline">\(D=\left\{(x,y):x\ge0,\ x\le\dfrac\pi2,\ y\ge0,\ y\le\dfrac\pi2\right\}\)</span>. Дараахыг ол: а) <span class="math inline">\(c\)</span> коэффициент; б) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> тус тусын компонентын тархалтын нягт; в) <span class="math inline">\((X,Y)\)</span> санамсаргүй цэг <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=\dfrac\pi6\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=\dfrac\pi2\)</span> шулуунуудаар хязгаарлагдсан тэгш өнцөгтөд орох магадлал.</p>
-<p><span id="p17-12-51"><strong>17.12.51.</strong></span> <span class="math inline">\((X,Y)\)</span> тасралтгүй с.х.-ний систем <span class="math inline">\(9x^2+16y^2\le144\)</span> эллипсийн дотор жигд тархсан (өөрөөр хэлбэл <span class="math inline">\(f(x,y)=c=\text{const}\)</span>), эллипсийн гадна <span class="math inline">\(f(x,y)=0\)</span>. Дараахыг ол: а) <span class="math inline">\(f(x,y)\)</span> хамтын нягт; б) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> компонентын нягт (өөрөөр хэлбэл <span class="math inline">\(f_1(x)\)</span> ба <span class="math inline">\(f_2(y)\)</span>); в) <span class="math inline">\(A=\{-1\le X\le1,\ 0&lt;Y&lt;1\}\)</span> үзэгдлийн магадлал.</p>
+\]</span> нягттай тархалтын хуульд захирагдана, энд <span class="math inline">\(D=\left\{(x,y):x\ge0,\ x\le\dfrac\pi2,\ y\ge0,\ y\le\dfrac\pi2\right\}\)</span>. Дараахыг ол: а) <span class="math inline">\(c\)</span> коэффициент; б) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> тус тусын компонентын тархалтын нягт; в) <span class="math inline">\((X,Y)\)</span> санамсаргүй цэг <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=\dfrac\pi6\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=\dfrac\pi2\)</span> шулуунуудаар хязгаарлагдсан тэгш өнцөгтөд орох магадлал. <a href="./ans-17.html#h17-12-50" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-51"><strong>17.12.51.</strong></span> <span class="math inline">\((X,Y)\)</span> тасралтгүй с.х.-ний систем <span class="math inline">\(9x^2+16y^2\le144\)</span> эллипсийн дотор жигд тархсан (өөрөөр хэлбэл <span class="math inline">\(f(x,y)=c=\text{const}\)</span>), эллипсийн гадна <span class="math inline">\(f(x,y)=0\)</span>. Дараахыг ол: а) <span class="math inline">\(f(x,y)\)</span> хамтын нягт; б) <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> компонентын нягт (өөрөөр хэлбэл <span class="math inline">\(f_1(x)\)</span> ба <span class="math inline">\(f_2(y)\)</span>); в) <span class="math inline">\(A=\{-1\le X\le1,\ 0&lt;Y&lt;1\}\)</span> үзэгдлийн магадлал. <a href="./ans-17.html#h17-12-51" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-52"><strong>17.12.52.</strong></span> <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст с.х.-ний магадлалын тархалтын нягт өгөгдөв: <span class="math display">\[
 f(x,y)=\begin{cases}c\cdot e^{-x-y},&amp;x\ge0,\ y\ge0,\\ 0,&amp;\text{бусад тохиолдолд}.\end{cases}
-\]</span> Дараахыг ол: а) <span class="math inline">\(c\)</span> параметр; б) <span class="math inline">\(F(x,y)\)</span> магадлалын тархалтын функц; в) <span class="math inline">\(A=\{X&lt;0,\ Y&lt;2\}\)</span>, <span class="math inline">\(B=\{0\le X\le1,\ -X\le Y\le X\}\)</span> үзэгдлийн магадлал.</p>
+\]</span> Дараахыг ол: а) <span class="math inline">\(c\)</span> параметр; б) <span class="math inline">\(F(x,y)\)</span> магадлалын тархалтын функц; в) <span class="math inline">\(A=\{X&lt;0,\ Y&lt;2\}\)</span>, <span class="math inline">\(B=\{0\le X\le1,\ -X\le Y\le X\}\)</span> үзэгдлийн магадлал. <a href="./ans-17.html#h17-12-52" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-53"><strong>17.12.53.</strong></span> <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст санамсаргүй хэмжигдэхүүн <span class="math display">\[
 f(x,y)=\begin{cases}c,&amp;D\text{ мужид},\\ 0,&amp;D\text{ мужаас гадна}\end{cases}
-\]</span> магадлалын тархалтын нягттай, энд <span class="math inline">\(D=\{(x,y):\ y\ge0,\ x+y\le1,\ 2y-x\le2\}\)</span>. Дараахыг ол: а) <span class="math inline">\(c\)</span> хэмжигдэхүүн; б) <span class="math inline">\(X\)</span> санамсаргүй хэмжигдэхүүний тархалтын нягт; в) <span class="math inline">\(F_X(x)=P\{X&lt;x\}\)</span> тархалтын функц; г) <span class="math inline">\(\{X\ge0\}\)</span> үзэгдлийн магадлал.</p>
+\]</span> магадлалын тархалтын нягттай, энд <span class="math inline">\(D=\{(x,y):\ y\ge0,\ x+y\le1,\ 2y-x\le2\}\)</span>. Дараахыг ол: а) <span class="math inline">\(c\)</span> хэмжигдэхүүн; б) <span class="math inline">\(X\)</span> санамсаргүй хэмжигдэхүүний тархалтын нягт; в) <span class="math inline">\(F_X(x)=P\{X&lt;x\}\)</span> тархалтын функц; г) <span class="math inline">\(\{X\ge0\}\)</span> үзэгдлийн магадлал. <a href="./ans-17.html#h17-12-53" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-54"><strong>17.12.54.</strong></span> <span class="math inline">\((X,Y)\)</span> санамсаргүй хэмжигдэхүүний системийн магадлалын тархалтын нягт <span class="math display">\[
 f(x,y)=\begin{cases}x+y,&amp;x\in[0,1],\ y\in[0,1],\\ 0,&amp;\text{бусад тохиолдолд}\end{cases}
-\]</span> хэлбэртэй. Дараахыг ол: а) <span class="math inline">\(f_X(x)\)</span> ба <span class="math inline">\(f_Y(y)\)</span>; б) <span class="math inline">\(P\{X+Y&lt;1\}\)</span>. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х. хамааралгүй юу?</p>
+\]</span> хэлбэртэй. Дараахыг ол: а) <span class="math inline">\(f_X(x)\)</span> ба <span class="math inline">\(f_Y(y)\)</span>; б) <span class="math inline">\(P\{X+Y&lt;1\}\)</span>. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х. хамааралгүй юу? <a href="./ans-17.html#h17-12-54" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-55"><strong>17.12.55.</strong></span> <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст с.х. хамтын тархалтын нягтаар өгөгдөв: <span class="math display">\[
 f(x,y)=\begin{cases}c\cdot xy^4,&amp;(x,y)\in D,\\ 0,&amp;(x,y)\notin D,\end{cases}
-\]</span> энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(Oxy\)</span> хавтгай дээрх <span class="math inline">\(\{y&gt;-1,\ x&gt;0,\ y&lt;-x^3\}\)</span> тэнцэтгэл бишийн системээр тодорхойлогдох муж. <span class="math inline">\(X\)</span> бүрдүүлэгчийн нөхцөлт биш ба нөхцөлт тархалтыг ол. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х. хамааралтай гэдгийг нягтал.</p>
-<p><span id="p17-12-56"><strong>17.12.56.</strong></span> <a href="#p17-12-51">17.12.51</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст санамсаргүй хэмжигдэхүүний <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> компонентын <span class="math inline">\(f(x\mid y)\)</span> ба <span class="math inline">\(f(y\mid x)\)</span> нөхцөлт нягтыг ол.</p>
+\]</span> энд <span class="math inline">\(D\)</span> нь <span class="math inline">\(Oxy\)</span> хавтгай дээрх <span class="math inline">\(\{y&gt;-1,\ x&gt;0,\ y&lt;-x^3\}\)</span> тэнцэтгэл бишийн системээр тодорхойлогдох муж. <span class="math inline">\(X\)</span> бүрдүүлэгчийн нөхцөлт биш ба нөхцөлт тархалтыг ол. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х. хамааралтай гэдгийг нягтал. <a href="./ans-17.html#h17-12-55" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-56"><strong>17.12.56.</strong></span> <a href="#p17-12-51">17.12.51</a> бодлогын нөхцөлийг ашиглан <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст санамсаргүй хэмжигдэхүүний <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> компонентын <span class="math inline">\(f(x\mid y)\)</span> ба <span class="math inline">\(f(y\mid x)\)</span> нөхцөлт нягтыг ол. <a href="./ans-17.html#h17-12-56" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-57"><strong>17.12.57.</strong></span> <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст с.х.-ний хамтын тархалтын <span class="math display">\[
 f(x,y)=\frac2\pi e^{-(x^2+4xy+8y^2)}
-\]</span> нягт өгөгдөв. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүний нөхцөлт биш ба нөхцөлт тархалтын нягтыг ол; <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х. хамааралгүй эсэхийг тогтоо (<span class="math inline">\(\displaystyle \int\limits_{-\infty}^{\infty}e^{-u^2}du=\sqrt\pi\)</span> нь мэдэгдэж байгаа).</p>
-<p><span id="p17-12-58"><strong>17.12.58.</strong></span> <a href="#p17-12-50">17.12.50</a> бодлогын нөхцөлийг ашиглан дараахыг ол: а) <span class="math inline">\(M(X)\)</span>, <span class="math inline">\(M(Y)\)</span>; б) <span class="math inline">\(D(X)\)</span>, <span class="math inline">\(D(Y)\)</span>; в) <span class="math inline">\(\operatorname{cov}(X,Y)\)</span>, өөрөөр хэлбэл <span class="math inline">\(K_{XY}\)</span>; г) <span class="math inline">\(r_{XY}\)</span>.</p>
+\]</span> нягт өгөгдөв. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүний нөхцөлт биш ба нөхцөлт тархалтын нягтыг ол; <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х. хамааралгүй эсэхийг тогтоо (<span class="math inline">\(\displaystyle \int\limits_{-\infty}^{\infty}e^{-u^2}du=\sqrt\pi\)</span> нь мэдэгдэж байгаа). <a href="./ans-17.html#h17-12-57" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-58"><strong>17.12.58.</strong></span> <a href="#p17-12-50">17.12.50</a> бодлогын нөхцөлийг ашиглан дараахыг ол: а) <span class="math inline">\(M(X)\)</span>, <span class="math inline">\(M(Y)\)</span>; б) <span class="math inline">\(D(X)\)</span>, <span class="math inline">\(D(Y)\)</span>; в) <span class="math inline">\(\operatorname{cov}(X,Y)\)</span>, өөрөөр хэлбэл <span class="math inline">\(K_{XY}\)</span>; г) <span class="math inline">\(r_{XY}\)</span>. <a href="./ans-17.html#h17-12-58" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-59"><strong>17.12.59.</strong></span> Хоёр с.х.-ний <span class="math inline">\((X,Y)\)</span> системийн хамтын тархалтын нягт өгөгдөв: <span class="math display">\[
 f(x,y)=\begin{cases}90x^2y^2,&amp;(x,y)\in D,\\ 0,&amp;(x,y)\notin D,\end{cases}
-\]</span> энд <span class="math inline">\(D=\{(x,y):\ |x|+|y|&lt;1,\ y&lt;0\}\)</span>. Дараахыг ол: а) <span class="math inline">\(r_{XY}\)</span> корреляцийн коэффициент; б) <span class="math inline">\(f_1(x)\)</span>; в) <span class="math inline">\(f(y\mid x)\)</span>.</p>
+\]</span> энд <span class="math inline">\(D=\{(x,y):\ |x|+|y|&lt;1,\ y&lt;0\}\)</span>. Дараахыг ол: а) <span class="math inline">\(r_{XY}\)</span> корреляцийн коэффициент; б) <span class="math inline">\(f_1(x)\)</span>; в) <span class="math inline">\(f(y\mid x)\)</span>. <a href="./ans-17.html#h17-12-59" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1872,28 +1877,28 @@ f(x,y)=\begin{cases}90x^2y^2,&amp;(x,y)\in D,\\ 0,&amp;(x,y)\notin D,\end{cases}
 </div>
 <p><span id="p17-12-60"><strong>17.12.60.</strong></span> Дискрет хоёр хэмжээст санамсаргүй хэмжигдэхүүний тархалтын хууль хүснэгтээр өгөгдөв: <span class="math display">\[
 \begin{array}{|c|c|c|c|}\hline \rule[-.55em]{0pt}{1.7em}X\backslash Y&amp;-2&amp;0&amp;4\\ \hline \rule[-.55em]{0pt}{1.7em}0&amp;0{,}15&amp;0{,}05&amp;0\\ \hline \rule[-.55em]{0pt}{1.7em}10&amp;0{,}10&amp;0{,}20&amp;0{,}10\\ \hline \rule[-.55em]{0pt}{1.7em}20&amp;0{,}05&amp;0{,}10&amp;0{,}25\\ \hline\end{array}
-\]</span> <span class="math inline">\(F_{X,Y}(x,y)\)</span> тархалтын функцийг зохио. <span class="math inline">\(X=20\)</span> үеийн <span class="math inline">\(Y\)</span> с.х.-ний нөхцөлт тархалтын хуулийг ол. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралтай эсэхийг тогтоо.</p>
-<p><span id="p17-12-61"><strong>17.12.61.</strong></span> Саванд <span class="math inline">\(5\)</span> цагаан, <span class="math inline">\(3\)</span> хар бөмбөг бий. Түүнээс буцаалтгүйгээр <span class="math inline">\(2\)</span> бөмбөг авна. <span class="math inline">\(X\)</span> с.х. — түүвэр дэх цагаан, <span class="math inline">\(Y\)</span> с.х. — түүвэр дэх хар бөмбөгийн тоо байг. <span class="math inline">\((X,Y)\)</span> санамсаргүй векторын хамтын тархалтын хуулийг зохио. Дараахыг ол: а) <span class="math inline">\(P\{X\ge2,Y=1\}\)</span>; б) <span class="math inline">\(D(X)\)</span> ба <span class="math inline">\(D(Y)\)</span>; в) <span class="math inline">\(r_{XY}\)</span> корреляцийн коэффициент.</p>
+\]</span> <span class="math inline">\(F_{X,Y}(x,y)\)</span> тархалтын функцийг зохио. <span class="math inline">\(X=20\)</span> үеийн <span class="math inline">\(Y\)</span> с.х.-ний нөхцөлт тархалтын хуулийг ол. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралтай эсэхийг тогтоо. <a href="./ans-17.html#h17-12-60" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-61"><strong>17.12.61.</strong></span> Саванд <span class="math inline">\(5\)</span> цагаан, <span class="math inline">\(3\)</span> хар бөмбөг бий. Түүнээс буцаалтгүйгээр <span class="math inline">\(2\)</span> бөмбөг авна. <span class="math inline">\(X\)</span> с.х. — түүвэр дэх цагаан, <span class="math inline">\(Y\)</span> с.х. — түүвэр дэх хар бөмбөгийн тоо байг. <span class="math inline">\((X,Y)\)</span> санамсаргүй векторын хамтын тархалтын хуулийг зохио. Дараахыг ол: а) <span class="math inline">\(P\{X\ge2,Y=1\}\)</span>; б) <span class="math inline">\(D(X)\)</span> ба <span class="math inline">\(D(Y)\)</span>; в) <span class="math inline">\(r_{XY}\)</span> корреляцийн коэффициент. <a href="./ans-17.html#h17-12-61" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-62"><strong>17.12.62.</strong></span> <span class="math inline">\((X,Y)\)</span> санамсаргүй хэмжигдэхүүний систем өгөгдөв. Дараах нь мэдэгдэж байна: <span class="math display">\[
 M(X)=1,\quad M(Y)=-2,\quad D(X)=4,\quad D(Y)=2,\quad r_{XY}=\frac{\sqrt2}4.
-\]</span> Дараахыг ол: а) <span class="math inline">\(M(2X+Y)\)</span>; б) <span class="math inline">\(D(X-3Y)\)</span>.</p>
-<p><span id="p17-12-63"><strong>17.12.63.</strong></span> <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн <span class="math inline">\(Y=-X+1\)</span> хамаарлаар холбогдсон. <span class="math inline">\(r_{XY}=-1\)</span> болохыг үзүүл.</p>
+\]</span> Дараахыг ол: а) <span class="math inline">\(M(2X+Y)\)</span>; б) <span class="math inline">\(D(X-3Y)\)</span>. <a href="./ans-17.html#h17-12-62" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-63"><strong>17.12.63.</strong></span> <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн <span class="math inline">\(Y=-X+1\)</span> хамаарлаар холбогдсон. <span class="math inline">\(r_{XY}=-1\)</span> болохыг үзүүл. <a href="./ans-17.html#h17-12-63" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-64"><strong>17.12.64.</strong></span> <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст санамсаргүй хэмжигдэхүүний магадлалын тархалтын нягт өгөгдөв: <span class="math display">\[
 f(x,y)=\begin{cases}c\cdot\cos x\cos y,&amp;D\text{ мужид},\\ 0,&amp;D\text{ мужаас гадна},\end{cases}
-\]</span> энд <span class="math inline">\(D=\left\{(x,y):\ x\in\left(0;\dfrac\pi2\right),\ y\in\left(0;\dfrac\pi2\right)\right\}\)</span>. Дараахыг ол: а) <span class="math inline">\(F_{XY}(x,y)\)</span> тархалтын функц; б) <span class="math inline">\(f_X(x)\)</span> нягт; в) <span class="math inline">\(A=\{Y&lt;2X\}\)</span> үзэгдлийн магадлал.</p>
+\]</span> энд <span class="math inline">\(D=\left\{(x,y):\ x\in\left(0;\dfrac\pi2\right),\ y\in\left(0;\dfrac\pi2\right)\right\}\)</span>. Дараахыг ол: а) <span class="math inline">\(F_{XY}(x,y)\)</span> тархалтын функц; б) <span class="math inline">\(f_X(x)\)</span> нягт; в) <span class="math inline">\(A=\{Y&lt;2X\}\)</span> үзэгдлийн магадлал. <a href="./ans-17.html#h17-12-64" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-65"><strong>17.12.65.</strong></span> Хоёр хэмжээст санамсаргүй хэмжигдэхүүний тархалтын функц <span class="math display">\[
 F_{XY}(x,y)=\begin{cases}1-e^{-x}-e^{-y}+e^{-x-y},&amp;x\ge0,\ y\ge0,\\ 0,&amp;\text{бусад тохиолдолд}\end{cases}
-\]</span> хэлбэртэй. Дараахыг ол: а) <span class="math inline">\((X,Y)\)</span> системийн хоёр хэмжээст магадлалын нягт; б) <span class="math inline">\(A=\{X&lt;1,Y&lt;1\}\)</span> үзэгдлийн магадлал.</p>
+\]</span> хэлбэртэй. Дараахыг ол: а) <span class="math inline">\((X,Y)\)</span> системийн хоёр хэмжээст магадлалын нягт; б) <span class="math inline">\(A=\{X&lt;1,Y&lt;1\}\)</span> үзэгдлийн магадлал. <a href="./ans-17.html#h17-12-65" class="ans-btn">Хариу</a></p>
 <p><span id="p17-12-66"><strong>17.12.66.</strong></span> <span class="math inline">\((X,Y)\)</span> тасралтгүй с.х.-ний системийн тархалтын функц <span class="math display">\[
 F(x,y)=\begin{cases}0,&amp;x&lt;0\text{ эсвэл }y&lt;0,\\ 0{,}5(\sin x+\sin y-\sin(x+y)),&amp;0\le x\le\dfrac\pi2,\ 0\le y\le\dfrac\pi2,\\ 1,&amp;x&gt;\dfrac\pi2\text{ ба }y&gt;\dfrac\pi2\end{cases}
 \]</span> хэлбэрээр өгөгдөв.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> Дараахыг ол: а) <span class="math inline">\(P\{(X,Y)\in D\}\)</span>, энд <span class="math display">\[
 D=\left\{(x,y):\ \left[\begin{aligned}&amp;\begin{cases}\dfrac\pi6\le x\le\dfrac\pi3,\\ \dfrac\pi3\le y\le\dfrac\pi2,\end{cases}\\&amp;\begin{cases}\dfrac\pi3\le x\le\dfrac\pi2,\\ 0\le y\le\dfrac\pi2\end{cases}\end{aligned}\right.\right\};
-\]</span> б) <span class="math inline">\(f_{XY}(x,y)\)</span>.</p>
-<p><span id="p17-12-67"><strong>17.12.67.</strong></span> <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст санамсаргүй вектор <span class="math inline">\(D=\{(x,y):\ |x|+|y|\le1\}\)</span> мужид жигд тархсан (<span class="math inline">\(f(x,y)=c\)</span>; мужаас гадна <span class="math inline">\(f(x,y)=0\)</span>). Дараахыг ол: а) <span class="math inline">\(f_{XY}(x,y)\)</span>; б) <span class="math inline">\(f_X(x)\)</span> ба <span class="math inline">\(f_Y(y)\)</span>. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралтай юу?</p>
-<p><span id="p17-12-68"><strong>17.12.68.</strong></span> <span class="math inline">\(f(x,y)=K\cdot e^{-(ax^2+bx+cy^2)}\)</span> функц өгөгдөв. Энэ функц магадлалын тархалтын нягт болж чадахын тулд <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> тоо ямар нөхцөл хангах ёстой вэ?</p>
-<p><span id="p17-12-69"><strong>17.12.69.</strong></span> <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралгүй, нормал тархсан байг: <span class="math inline">\(X\sim N(0;1)\)</span> ба <span class="math inline">\(Y\sim N(0;1)\)</span>. Дараахыг ол: а) <span class="math inline">\(f_{XY}(x,y)\)</span> хамтын тархалтын нягт; б) <span class="math inline">\(P\{(X,Y)\in D\}\)</span>, энд <span class="math inline">\(D=\{(x,y):\ 2\le\sqrt{x^2+y^2}&lt;3\}\)</span>.</p>
-<p><span id="p17-12-70"><strong>17.12.70.</strong></span> Тасралтгүй с.х. <span class="math inline">\(X\sim R[-2;4]\)</span>, тасралтгүй с.х. <span class="math inline">\(Y\sim N(-1;2)\)</span>. <span class="math inline">\(r_{XY}=-0{,}5\)</span> нь мэдэгдэж байна. <span class="math inline">\(M(XY)\)</span>-ийг ол.</p>
-<p><span id="p17-12-71"><strong>17.12.71.</strong></span> <span class="math inline">\(f_X(x)=A\cdot e^{-x^2}\)</span> магадлалын тархалтын нягттай тасралтгүй <span class="math inline">\(X\)</span> с.х. өгөгдөв. Өөр нэг <span class="math inline">\(Y\)</span> с.х. <span class="math inline">\(X\)</span> с.х.-тэй <span class="math inline">\(Y=X^2\)</span> тэнцэтгэлээр холбогдсон нь мэдэгдэж байна. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х.-ний корреляцийн коэффициент хэдтэй тэнцүү вэ? Гарсан үр дүнгээс ямар дүгнэлт мөрдөх вэ?</p>
+\]</span> б) <span class="math inline">\(f_{XY}(x,y)\)</span>. <a href="./ans-17.html#h17-12-66" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-67"><strong>17.12.67.</strong></span> <span class="math inline">\((X,Y)\)</span> хоёр хэмжээст санамсаргүй вектор <span class="math inline">\(D=\{(x,y):\ |x|+|y|\le1\}\)</span> мужид жигд тархсан (<span class="math inline">\(f(x,y)=c\)</span>; мужаас гадна <span class="math inline">\(f(x,y)=0\)</span>). Дараахыг ол: а) <span class="math inline">\(f_{XY}(x,y)\)</span>; б) <span class="math inline">\(f_X(x)\)</span> ба <span class="math inline">\(f_Y(y)\)</span>. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралтай юу? <a href="./ans-17.html#h17-12-67" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-68"><strong>17.12.68.</strong></span> <span class="math inline">\(f(x,y)=K\cdot e^{-(ax^2+bx+cy^2)}\)</span> функц өгөгдөв. Энэ функц магадлалын тархалтын нягт болж чадахын тулд <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> тоо ямар нөхцөл хангах ёстой вэ? <a href="./ans-17.html#h17-12-68" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-69"><strong>17.12.69.</strong></span> <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> санамсаргүй хэмжигдэхүүн хамааралгүй, нормал тархсан байг: <span class="math inline">\(X\sim N(0;1)\)</span> ба <span class="math inline">\(Y\sim N(0;1)\)</span>. Дараахыг ол: а) <span class="math inline">\(f_{XY}(x,y)\)</span> хамтын тархалтын нягт; б) <span class="math inline">\(P\{(X,Y)\in D\}\)</span>, энд <span class="math inline">\(D=\{(x,y):\ 2\le\sqrt{x^2+y^2}&lt;3\}\)</span>. <a href="./ans-17.html#h17-12-69" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-70"><strong>17.12.70.</strong></span> Тасралтгүй с.х. <span class="math inline">\(X\sim R[-2;4]\)</span>, тасралтгүй с.х. <span class="math inline">\(Y\sim N(-1;2)\)</span>. <span class="math inline">\(r_{XY}=-0{,}5\)</span> нь мэдэгдэж байна. <span class="math inline">\(M(XY)\)</span>-ийг ол. <a href="./ans-17.html#h17-12-70" class="ans-btn">Хариу</a></p>
+<p><span id="p17-12-71"><strong>17.12.71.</strong></span> <span class="math inline">\(f_X(x)=A\cdot e^{-x^2}\)</span> магадлалын тархалтын нягттай тасралтгүй <span class="math inline">\(X\)</span> с.х. өгөгдөв. Өөр нэг <span class="math inline">\(Y\)</span> с.х. <span class="math inline">\(X\)</span> с.х.-тэй <span class="math inline">\(Y=X^2\)</span> тэнцэтгэлээр холбогдсон нь мэдэгдэж байна. <span class="math inline">\(X\)</span> ба <span class="math inline">\(Y\)</span> с.х.-ний корреляцийн коэффициент хэдтэй тэнцүү вэ? Гарсан үр дүнгээс ямар дүгнэлт мөрдөх вэ? <a href="./ans-17.html#h17-12-71" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1925,7 +1930,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1941,13 +1946,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1960,9 +1965,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1974,12 +1993,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1989,7 +2009,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1999,8 +2019,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -2008,6 +2033,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

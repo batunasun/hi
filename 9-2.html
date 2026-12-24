@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1331,17 +1336,17 @@ window.Quarto = {
 <p><em>Тэмдэглэл.</em> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{dx}{x^\alpha}\)</span> интеграл <span class="math inline">\(\alpha&gt;1\)</span> үед нийлж, <span class="math inline">\(\alpha\le1\)</span> үед сарнихыг харуулж болно.</p>
 </div>
 <p><em>Өргөтгөсөн интегралын утгыг ол эсвэл сарнихыг тогтоо:</em></p>
-<p><span id="p9-2-2"><strong>9.2.2.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}e^{-4x}\,dx\)</span>.</p>
-<p><span id="p9-2-3"><strong>9.2.3.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}xe^{-x^2}\,dx\)</span>.</p>
-<p><span id="p9-2-4"><strong>9.2.4.</strong></span> <span class="math inline">\(\displaystyle \int_{13}^{+\infty}\dfrac{dx}{x\ln x}\)</span>.</p>
-<p><span id="p9-2-5"><strong>9.2.5.</strong></span> <span class="math inline">\(\displaystyle \int_{e^2}^{+\infty}\dfrac{dx}{x\sqrt{\ln x}}\)</span>.</p>
+<p><span id="p9-2-2"><strong>9.2.2.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}e^{-4x}\,dx\)</span>. <a href="./ans-9.html#h9-2-2" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-3"><strong>9.2.3.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}xe^{-x^2}\,dx\)</span>. <a href="./ans-9.html#h9-2-3" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-4"><strong>9.2.4.</strong></span> <span class="math inline">\(\displaystyle \int_{13}^{+\infty}\dfrac{dx}{x\ln x}\)</span>. <a href="./ans-9.html#h9-2-4" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-5"><strong>9.2.5.</strong></span> <span class="math inline">\(\displaystyle \int_{e^2}^{+\infty}\dfrac{dx}{x\sqrt{\ln x}}\)</span>. <a href="./ans-9.html#h9-2-5" class="ans-btn">Хариу</a></p>
 <div id="p9-2-6" class="book-example">
 <p><strong>9.2.6.</strong> <span class="math inline">\(\displaystyle \int_{-\infty}^0x\cos x\,dx\)</span> өргөтгөсөн интегралын нийлэлтийг судал.</p>
 <p><strong>Бодолт.</strong> I төрлийн өргөтгөсөн интегралын тодорхойлолтоор <span class="math display">\[
 \begin{aligned}\int_{-\infty}^0x\cos x\,dx&amp;=\lim_{a\to-\infty}\int_a^0x\cos x\,dx=\left[\begin{array}{c|c}u=x&amp;du=dx\\ dv=\cos x\,dx&amp;v=\sin x\end{array}\right]=\\ &amp;=\lim_{a\to-\infty}\left(x\sin x\Big|_a^0+\cos x\Big|_a^0\right)=\\ &amp;=0-\lim_{a\to-\infty}a\sin a+1-\lim_{a\to-\infty}\cos a,\end{aligned}
 \]</span> <span class="math inline">\(\lim\limits_{a\to-\infty}a\sin a\)</span>, <span class="math inline">\(\lim\limits_{a\to-\infty}\cos a\)</span> оршин байхгүй (<a href="./6-4.html#p6-4-125">6.4.125</a> бодлого) тул интеграл сарнина.</p>
 </div>
-<p><span id="p9-2-7"><strong>9.2.7.</strong></span> <span class="math inline">\(\displaystyle \int_{-\infty}^0\cos3x\,dx\)</span> өргөтгөсөн интегралын нийлэлтийг судал.</p>
+<p><span id="p9-2-7"><strong>9.2.7.</strong></span> <span class="math inline">\(\displaystyle \int_{-\infty}^0\cos3x\,dx\)</span> өргөтгөсөн интегралын нийлэлтийг судал. <a href="./ans-9.html#h9-2-7" class="ans-btn">Хариу</a></p>
 <div id="p9-2-8" class="book-example">
 <p><strong>9.2.8.</strong> <span class="math inline">\(\displaystyle \int_{-\infty}^{+\infty}\dfrac{dx}{1+x^2}\)</span> өргөтгөсөн интегралыг бод.</p>
 <p><strong>Бодолт.</strong> Интегралын доорх <span class="math inline">\(f(x)=\dfrac1{1+x^2}\)</span> функц бүх тоон тэнхлэг дээр тодорхойлогдсон, тасралтгүй. Түүнээс гадна тэр тэгш функц. Иймд <span class="math display">\[
@@ -1351,19 +1356,19 @@ window.Quarto = {
 \int_0^{+\infty}\frac{dx}{1+x^2}=\lim_{a\to+\infty}\int_0^a\frac{dx}{1+x^2}=\lim_{a\to+\infty}\operatorname{arctg} x\Big|_0^a=\frac\pi2-0=\frac\pi2,
 \]</span> интеграл нийлнэ. Иймд анхны интеграл мөн нийлэх ба <span class="math inline">\(\pi\)</span>-тэй тэнцүү.</p>
 </div>
-<p><span id="p9-2-9"><strong>9.2.9.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{dx}{x^2+x}\)</span> өргөтгөсөн интегралын утгыг ол эсвэл сарнихыг тогтоо.</p>
+<p><span id="p9-2-9"><strong>9.2.9.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{dx}{x^2+x}\)</span> өргөтгөсөн интегралын утгыг ол эсвэл сарнихыг тогтоо. <a href="./ans-9.html#h9-2-9" class="ans-btn">Хариу</a></p>
 <div id="p9-2-10" class="book-example">
 <p><strong>9.2.10.</strong> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{x+2}{\sqrt[3]{x^2}}\,dx\)</span> интегралын нийлэлтийг судал.</p>
 <p><strong>Бодолт.</strong> Энд <span class="math inline">\(x\in[1;+\infty)\)</span> үед <span class="math inline">\(f(x)=\dfrac{x+2}{x^{\frac23}}&gt;0\)</span> бөгөөд <span class="math inline">\(\dfrac{x+2}{x^{\frac23}}&gt;\dfrac1{x^{\frac23}}=\varphi(x)\)</span>. Гэтэл <span class="math display">\[
 \int_1^\infty\frac{dx}{\sqrt[3]{x^2}}=\lim_{b\to\infty}3x^{\frac13}\Big|_1^b=3\lim_{b\to\infty}b^{\frac13}-3=\infty
 \]</span> тул <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{dx}{\sqrt[3]{x^2}}\)</span> интеграл сарнина. Иймд жиших шинжүүр ёсоор <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{x+2}{\sqrt[3]{x^2}}\,dx\)</span> интеграл сарнина.</p>
 </div>
-<p><span id="p9-2-11"><strong>9.2.11.</strong></span> Өргөтгөсөн интегралыг бод эсвэл сарнихыг тогтоо: <span class="math inline">\(\displaystyle \int_0^{+\infty}\dfrac{dx}{x^3+1}\)</span>.</p>
+<p><span id="p9-2-11"><strong>9.2.11.</strong></span> Өргөтгөсөн интегралыг бод эсвэл сарнихыг тогтоо: <span class="math inline">\(\displaystyle \int_0^{+\infty}\dfrac{dx}{x^3+1}\)</span>. <a href="./ans-9.html#h9-2-11" class="ans-btn">Хариу</a></p>
 <div id="p9-2-12" class="book-example">
 <p><strong>9.2.12.</strong> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{dx}{2+x+3x^5}\)</span> интегралын нийлэлтийг судал.</p>
 <p><strong>Бодолт.</strong> Энд <span class="math inline">\(f(x)=\dfrac1{2+x+3x^5}&gt;0\)</span>. Интеграл нь <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{dx}{x^5}\)</span> нийлдэг (<a href="#p9-2-1">9.2.1</a> жишээг үз) <span class="math inline">\(\varphi(x)=\dfrac1{x^5}\)</span> функцийг авч үзье. <span class="math inline">\(\lim\limits_{x\to+\infty}\dfrac{f(x)}{\varphi(x)}=\lim\limits_{x\to+\infty}\dfrac{x^5}{2+x+3x^5}=\dfrac13\ne0\)</span> хязгаар оршин байгаа тул анхны <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{dx}{2+x+3x^5}\)</span> интеграл мөн нийлнэ («хязгаарын жиших шинжүүр»).</p>
 </div>
-<p><span id="p9-2-13"><strong>9.2.13.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}\dfrac{x+2}{x^2+2x+2}\,dx\)</span> интегралын нийлэлтийг судал.</p>
+<p><span id="p9-2-13"><strong>9.2.13.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}\dfrac{x+2}{x^2+2x+2}\,dx\)</span> интегралын нийлэлтийг судал. <a href="./ans-9.html#h9-2-13" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1371,12 +1376,12 @@ window.Quarto = {
 <p><a href="./ans-9.html#ans-9-2">Хариу →</a></p>
 </div>
 <p><em>Дараах өргөтгөсөн интегралуудыг бод эсвэл сарнихыг тогтоо:</em></p>
-<p><span id="p9-2-14"><strong>9.2.14.</strong></span> <span class="math inline">\(\displaystyle \int_{\frac12}^{+\infty}\dfrac{dx}{x\sqrt{1+x^2}}\)</span>.</p>
-<p><span id="p9-2-15"><strong>9.2.15.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{dx}{(1+x)\sqrt x}\)</span>.</p>
-<p><span id="p9-2-16"><strong>9.2.16.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}2x\sin x\,dx\)</span>.</p>
-<p><span id="p9-2-17"><strong>9.2.17.</strong></span> <span class="math inline">\(\displaystyle \int_{-\infty}^0xe^x\,dx\)</span>.</p>
-<p><span id="p9-2-18"><strong>9.2.18.</strong></span> <span class="math inline">\(\displaystyle \int_{-\infty}^{+\infty}\dfrac{dx}{x^2+6x+12}\)</span>.</p>
-<p><span id="p9-2-19"><strong>9.2.19.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}2e^{-\sqrt x}\,dx\)</span>.</p>
+<p><span id="p9-2-14"><strong>9.2.14.</strong></span> <span class="math inline">\(\displaystyle \int_{\frac12}^{+\infty}\dfrac{dx}{x\sqrt{1+x^2}}\)</span>. <a href="./ans-9.html#h9-2-14" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-15"><strong>9.2.15.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{dx}{(1+x)\sqrt x}\)</span>. <a href="./ans-9.html#h9-2-15" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-16"><strong>9.2.16.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}2x\sin x\,dx\)</span>. <a href="./ans-9.html#h9-2-16" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-17"><strong>9.2.17.</strong></span> <span class="math inline">\(\displaystyle \int_{-\infty}^0xe^x\,dx\)</span>. <a href="./ans-9.html#h9-2-17" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-18"><strong>9.2.18.</strong></span> <span class="math inline">\(\displaystyle \int_{-\infty}^{+\infty}\dfrac{dx}{x^2+6x+12}\)</span>. <a href="./ans-9.html#h9-2-18" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-19"><strong>9.2.19.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}2e^{-\sqrt x}\,dx\)</span>. <a href="./ans-9.html#h9-2-19" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1384,33 +1389,33 @@ window.Quarto = {
 <p><a href="./ans-9.html#ans-9-2">Хариу →</a></p>
 </div>
 <p><em>Интегралын нийлэлтийг судал:</em></p>
-<p><span id="p9-2-20"><strong>9.2.20.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{x\,dx}{\sqrt{x^6+2}}\)</span>.</p>
-<p><span id="p9-2-21"><strong>9.2.21.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{\operatorname{arctg} x}x\,dx\)</span>.</p>
-<p><span id="p9-2-22"><strong>9.2.22.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}e^{-4x}\cos2x\,dx\)</span>.</p>
-<p><span id="p9-2-23"><strong>9.2.23.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\ln\dfrac{x^2+5}{x^2+2}\,dx\)</span>.</p>
-<p><span id="p9-2-24"><strong>9.2.24.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}\dfrac{dx}{\sqrt[3]{x^2+8}}\)</span>.</p>
-<p><span id="p9-2-25"><strong>9.2.25.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{2+3\cos x}{x^4}\,dx\)</span>.</p>
-<p><span id="p9-2-26"><strong>9.2.26.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}\dfrac{x\operatorname{arctg} x}{\sqrt{2+x^3}}\,dx\)</span>.</p>
-<p><span id="p9-2-27"><strong>9.2.27.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{dx}{x+\cos^2x}\)</span>.</p>
-<p><span id="p9-2-28"><strong>9.2.28.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{3x+\sqrt{9+x^2}}{\sqrt[3]{x^2+2x}+x^3}\,dx\)</span>.</p>
-<p><span id="p9-2-29"><strong>9.2.29.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{\ln(1+x)}x\,dx\)</span>.</p>
-<p><span id="p9-2-30"><strong>9.2.30.</strong></span> <span class="math inline">\(\displaystyle \int_{-2}^{+\infty}\dfrac{dx}{x^2+\sqrt[3]{x^4+2}}\)</span>.</p>
-<p><span id="p9-2-31"><strong>9.2.31.</strong></span> <span class="math inline">\(\displaystyle \int_{\frac\pi4}^{+\infty}\dfrac{\sin x}{x^2}\,dx\)</span>.</p>
-<p><span id="p9-2-32"><strong>9.2.32.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{x+2\sqrt{x+1}}{x^2+\sqrt[3]{x^2+1}}\,dx\)</span>.</p>
-<p><span id="p9-2-33"><strong>9.2.33.</strong></span> <span class="math inline">\(\displaystyle \int_5^{+\infty}\dfrac{dx}{\sqrt{(x-2)(x-3)(x-4)}}\)</span>.</p>
-<p><span id="p9-2-34"><strong>9.2.34.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{\ln x}{x^3}\,dx\)</span>.</p>
-<p><span id="p9-2-35"><strong>9.2.35.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}e^{-x}\sin x\,dx\)</span>.</p>
-<p><span id="p9-2-36"><strong>9.2.36.</strong></span> <span class="math inline">\(\displaystyle \int_{\sqrt3}^{+\infty}\dfrac{dx}{(1+x^2)^2}\)</span>.</p>
-<p><span id="p9-2-37"><strong>9.2.37.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac1{x^2}\operatorname{arctg} x\,dx\)</span>.</p>
-<p><span id="p9-2-38"><strong>9.2.38.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}\dfrac{1+x^2}{1+x^4}\,dx\)</span>.</p>
-<p><span id="p9-2-39"><strong>9.2.39.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}\dfrac{\ln x}{1+x^2}\,dx\)</span>.</p>
+<p><span id="p9-2-20"><strong>9.2.20.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{x\,dx}{\sqrt{x^6+2}}\)</span>. <a href="./ans-9.html#h9-2-20" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-21"><strong>9.2.21.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{\operatorname{arctg} x}x\,dx\)</span>. <a href="./ans-9.html#h9-2-21" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-22"><strong>9.2.22.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}e^{-4x}\cos2x\,dx\)</span>. <a href="./ans-9.html#h9-2-22" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-23"><strong>9.2.23.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\ln\dfrac{x^2+5}{x^2+2}\,dx\)</span>. <a href="./ans-9.html#h9-2-23" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-24"><strong>9.2.24.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}\dfrac{dx}{\sqrt[3]{x^2+8}}\)</span>. <a href="./ans-9.html#h9-2-24" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-25"><strong>9.2.25.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{2+3\cos x}{x^4}\,dx\)</span>. <a href="./ans-9.html#h9-2-25" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-26"><strong>9.2.26.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}\dfrac{x\operatorname{arctg} x}{\sqrt{2+x^3}}\,dx\)</span>. <a href="./ans-9.html#h9-2-26" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-27"><strong>9.2.27.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{dx}{x+\cos^2x}\)</span>. <a href="./ans-9.html#h9-2-27" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-28"><strong>9.2.28.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{3x+\sqrt{9+x^2}}{\sqrt[3]{x^2+2x}+x^3}\,dx\)</span>. <a href="./ans-9.html#h9-2-28" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-29"><strong>9.2.29.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{\ln(1+x)}x\,dx\)</span>. <a href="./ans-9.html#h9-2-29" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-30"><strong>9.2.30.</strong></span> <span class="math inline">\(\displaystyle \int_{-2}^{+\infty}\dfrac{dx}{x^2+\sqrt[3]{x^4+2}}\)</span>. <a href="./ans-9.html#h9-2-30" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-31"><strong>9.2.31.</strong></span> <span class="math inline">\(\displaystyle \int_{\frac\pi4}^{+\infty}\dfrac{\sin x}{x^2}\,dx\)</span>. <a href="./ans-9.html#h9-2-31" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-32"><strong>9.2.32.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{x+2\sqrt{x+1}}{x^2+\sqrt[3]{x^2+1}}\,dx\)</span>. <a href="./ans-9.html#h9-2-32" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-33"><strong>9.2.33.</strong></span> <span class="math inline">\(\displaystyle \int_5^{+\infty}\dfrac{dx}{\sqrt{(x-2)(x-3)(x-4)}}\)</span>. <a href="./ans-9.html#h9-2-33" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-34"><strong>9.2.34.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac{\ln x}{x^3}\,dx\)</span>. <a href="./ans-9.html#h9-2-34" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-35"><strong>9.2.35.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}e^{-x}\sin x\,dx\)</span>. <a href="./ans-9.html#h9-2-35" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-36"><strong>9.2.36.</strong></span> <span class="math inline">\(\displaystyle \int_{\sqrt3}^{+\infty}\dfrac{dx}{(1+x^2)^2}\)</span>. <a href="./ans-9.html#h9-2-36" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-37"><strong>9.2.37.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}\dfrac1{x^2}\operatorname{arctg} x\,dx\)</span>. <a href="./ans-9.html#h9-2-37" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-38"><strong>9.2.38.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}\dfrac{1+x^2}{1+x^4}\,dx\)</span>. <a href="./ans-9.html#h9-2-38" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-39"><strong>9.2.39.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}\dfrac{\ln x}{1+x^2}\,dx\)</span>. <a href="./ans-9.html#h9-2-39" class="ans-btn">Хариу</a></p>
 <p><span id="p9-2-40"><strong>9.2.40.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}\sin(x^2)\,dx\)</span> интеграл нийлэхийг батал.</p>
-<p><span id="p9-2-41"><strong>9.2.41.</strong></span> «Магадлалын» <span class="math inline">\(\displaystyle \int_0^{+\infty}e^{-x^2}\,dx\)</span> интеграл нийлэхийг батал.</p>
+<p><span id="p9-2-41"><strong>9.2.41.</strong></span> «Магадлалын» <span class="math inline">\(\displaystyle \int_0^{+\infty}e^{-x^2}\,dx\)</span> интеграл нийлэхийг батал. <a href="./ans-9.html#h9-2-41" class="ans-btn">Хариу</a></p>
 <p><em>Дараах интегралуудын нийлэлтийг судал:</em></p>
-<p><span id="p9-2-42"><strong>9.2.42.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}\sin\dfrac1x\,dx\)</span>.</p>
-<p><span id="p9-2-43"><strong>9.2.43.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}x^xe^{-x^2}\,dx\)</span>.</p>
-<p><span id="p9-2-44"><strong>9.2.44.</strong></span> <span class="math inline">\(\displaystyle \int_{e^2}^{+\infty}\dfrac{dx}{x\ln x\ln\ln x}\)</span>.</p>
-<p><span id="p9-2-45"><strong>9.2.45.</strong></span> <span class="math inline">\(\alpha\)</span>-гийн ямар утганд <span class="math inline">\(\displaystyle \int_0^{+\infty}x^\alpha\,dx\)</span> интеграл нийлэх вэ?</p>
+<p><span id="p9-2-42"><strong>9.2.42.</strong></span> <span class="math inline">\(\displaystyle \int_0^{+\infty}\sin\dfrac1x\,dx\)</span>. <a href="./ans-9.html#h9-2-42" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-43"><strong>9.2.43.</strong></span> <span class="math inline">\(\displaystyle \int_1^{+\infty}x^xe^{-x^2}\,dx\)</span>. <a href="./ans-9.html#h9-2-43" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-44"><strong>9.2.44.</strong></span> <span class="math inline">\(\displaystyle \int_{e^2}^{+\infty}\dfrac{dx}{x\ln x\ln\ln x}\)</span>. <a href="./ans-9.html#h9-2-44" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-45"><strong>9.2.45.</strong></span> <span class="math inline">\(\alpha\)</span>-гийн ямар утганд <span class="math inline">\(\displaystyle \int_0^{+\infty}x^\alpha\,dx\)</span> интеграл нийлэх вэ? <a href="./ans-9.html#h9-2-45" class="ans-btn">Хариу</a></p>
 </section>
 <section id="зааглагдаагүй-функцийн-интеграл-ii-төрлийн" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="зааглагдаагүй-функцийн-интеграл-ii-төрлийн">Зааглагдаагүй функцийн интеграл (II төрлийн)</h2>
@@ -1462,9 +1467,9 @@ window.Quarto = {
 <p>Интеграл нийлэх бөгөөд <span class="math inline">\(-1\)</span>-тэй тэнцүү.</p>
 </div>
 <p><em>Өргөтгөсөн интегралыг бод эсвэл сарнихыг тогтоо:</em></p>
-<p><span id="p9-2-48"><strong>9.2.48.</strong></span> <span class="math inline">\(\displaystyle \int_0^{\frac\pi4}\dfrac{dx}{1-\cos2x}\)</span>.</p>
-<p><span id="p9-2-49"><strong>9.2.49.</strong></span> <span class="math inline">\(\displaystyle \int_0^1x\ln x\,dx\)</span>.</p>
-<p><span id="p9-2-50"><strong>9.2.50.</strong></span> <span class="math inline">\(\displaystyle \int_0^{\frac14}\dfrac{dx}{x\ln x}\)</span>.</p>
+<p><span id="p9-2-48"><strong>9.2.48.</strong></span> <span class="math inline">\(\displaystyle \int_0^{\frac\pi4}\dfrac{dx}{1-\cos2x}\)</span>. <a href="./ans-9.html#h9-2-48" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-49"><strong>9.2.49.</strong></span> <span class="math inline">\(\displaystyle \int_0^1x\ln x\,dx\)</span>. <a href="./ans-9.html#h9-2-49" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-50"><strong>9.2.50.</strong></span> <span class="math inline">\(\displaystyle \int_0^{\frac14}\dfrac{dx}{x\ln x}\)</span>. <a href="./ans-9.html#h9-2-50" class="ans-btn">Хариу</a></p>
 <div id="p9-2-51" class="book-example">
 <p><strong>9.2.51.</strong> <span class="math inline">\(\displaystyle \int_{-1}^1\dfrac{dx}{x^2}\)</span> интегралын нийлэлтийг судал.</p>
 <p><strong>Бодолт.</strong> Интегралчлалын <span class="math inline">\([-1;1]\)</span> хэрчмийн дотор <span class="math inline">\(\dfrac1{x^2}\)</span> функц <span class="math inline">\(x\to0\)</span> үед хязгааргүй өснө. <a href="#e9-2-4">(2.4)</a> томьёо ёсоор <span class="math display">\[
@@ -1472,9 +1477,9 @@ window.Quarto = {
 \]</span> интеграл сарнина.</p>
 </div>
 <p><em>Өргөтгөсөн интегралыг бод эсвэл сарнихыг тогтоо:</em></p>
-<p><span id="p9-2-52"><strong>9.2.52.</strong></span> <span class="math inline">\(\displaystyle \int_1^3\dfrac{dx}{\sqrt{3-x}}\)</span>.</p>
-<p><span id="p9-2-53"><strong>9.2.53.</strong></span> <span class="math inline">\(\displaystyle \int_2^5\dfrac{dx}{(x-4)^2}\)</span>.</p>
-<p><span id="p9-2-54"><strong>9.2.54.</strong></span> <span class="math inline">\(\displaystyle \int_2^4\dfrac{dx}{\sqrt[3]{(3-x)^2}}\)</span>.</p>
+<p><span id="p9-2-52"><strong>9.2.52.</strong></span> <span class="math inline">\(\displaystyle \int_1^3\dfrac{dx}{\sqrt{3-x}}\)</span>. <a href="./ans-9.html#h9-2-52" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-53"><strong>9.2.53.</strong></span> <span class="math inline">\(\displaystyle \int_2^5\dfrac{dx}{(x-4)^2}\)</span>. <a href="./ans-9.html#h9-2-53" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-54"><strong>9.2.54.</strong></span> <span class="math inline">\(\displaystyle \int_2^4\dfrac{dx}{\sqrt[3]{(3-x)^2}}\)</span>. <a href="./ans-9.html#h9-2-54" class="ans-btn">Хариу</a></p>
 <div id="p9-2-55" class="book-example">
 <p><strong>9.2.55.</strong> <span class="math inline">\(\displaystyle \int_0^1\dfrac{\cos^2x}{\sqrt[3]{(1-x^2)^2}}\,dx\)</span> интегралын нийлэлтийг судал.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(f(x)=\dfrac{\cos^2x}{\sqrt[3]{(1-x^2)^2}}\)</span> функц <span class="math inline">\(x=1\)</span> цэгт төгсгөлгүй тасралттай. Түүнийг <span class="math inline">\(f(x)=\dfrac{\cos^2x}{\sqrt[3]{(1+x)^2}}\cdot\dfrac1{(1-x)^{\frac23}}\)</span> хэлбэрээр бичээд <span class="math inline">\(\varphi(x)=\dfrac1{(1-x)^{\frac23}}\)</span> функцтэй жишье. <a href="#e9-2-5">(2.5)</a> ёсоор <span class="math inline">\(\displaystyle \int_0^1\dfrac1{(1-x)^{\frac23}}\,dx\)</span> интеграл нийлдэг <span class="math inline">\(\left(\alpha=\dfrac23&lt;1\right)\)</span>. <span class="math display">\[
@@ -1482,15 +1487,15 @@ window.Quarto = {
 \]</span> тул хязгаарын жиших шинжүүр ёсоор анхны интеграл мөн нийлнэ.</p>
 </div>
 <p><em>Өргөтгөсөн интегралын нийлэлтийг судал:</em></p>
-<p><span id="p9-2-56"><strong>9.2.56.</strong></span> <span class="math inline">\(\displaystyle \int_0^2\dfrac{x^3}{\sqrt{4-x^2}}\,dx\)</span>.</p>
-<p><span id="p9-2-57"><strong>9.2.57.</strong></span> <span class="math inline">\(\displaystyle \int_0^4\dfrac{\cos x}{\sqrt{4-x}}\,dx\)</span>.</p>
+<p><span id="p9-2-56"><strong>9.2.56.</strong></span> <span class="math inline">\(\displaystyle \int_0^2\dfrac{x^3}{\sqrt{4-x^2}}\,dx\)</span>. <a href="./ans-9.html#h9-2-56" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-57"><strong>9.2.57.</strong></span> <span class="math inline">\(\displaystyle \int_0^4\dfrac{\cos x}{\sqrt{4-x}}\,dx\)</span>. <a href="./ans-9.html#h9-2-57" class="ans-btn">Хариу</a></p>
 <div id="p9-2-58" class="book-example">
 <p><strong>9.2.58.</strong> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{3x^2+\sqrt[3]x}\)</span> интегралын нийлэлтийг судал.</p>
 <p><strong>Бодолт.</strong> Интегралын доорх <span class="math inline">\(f(x)=\dfrac1{3x^2+\sqrt[3]x}\)</span> функц <span class="math inline">\(x=0\)</span> цэгт тасралттай. Түүнийг <span class="math inline">\(\varphi(x)=\dfrac1{\sqrt[3]x}\)</span> функцтэй жишье: <span class="math inline">\(\dfrac1{3x^2+\sqrt[3]x}&lt;\dfrac1{\sqrt[3]x}\)</span>. Гэтэл <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{\sqrt[3]x}\)</span> өргөтгөсөн интеграл нийлдэг (<a href="#e9-2-5">(2.5)</a>-г үз). Иймд <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{3x^2+\sqrt[3]x}\)</span> интеграл жиших шинжүүр ёсоор мөн нийлнэ.</p>
 </div>
 <p><em>Өргөтгөсөн интегралын нийлэлтийг судал:</em></p>
-<p><span id="p9-2-59"><strong>9.2.59.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{\sqrt{x-x^2}}\)</span>.</p>
-<p><span id="p9-2-60"><strong>9.2.60.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{\sqrt[3]{1-x^4}}\)</span>.</p>
+<p><span id="p9-2-59"><strong>9.2.59.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{\sqrt{x-x^2}}\)</span>. <a href="./ans-9.html#h9-2-59" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-60"><strong>9.2.60.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{\sqrt[3]{1-x^4}}\)</span>. <a href="./ans-9.html#h9-2-60" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого-үргэлжлэл" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого-үргэлжлэл">Нэмэлт бодлого (үргэлжлэл)</h2>
@@ -1498,14 +1503,14 @@ window.Quarto = {
 <p><a href="./ans-9.html#ans-9-2">Хариу →</a></p>
 </div>
 <p><em>Өргөтгөсөн интегралыг бод эсвэл сарнихыг тогтоо:</em></p>
-<p><span id="p9-2-61"><strong>9.2.61.</strong></span> <span class="math inline">\(\displaystyle \int_{\frac{3\pi}4}^\pi\dfrac{dx}{1+\cos x}\)</span>.</p>
-<p><span id="p9-2-62"><strong>9.2.62.</strong></span> <span class="math inline">\(\displaystyle \int_{\frac\pi6}^{\frac\pi2}\operatorname{tg} x\,dx\)</span>.</p>
-<p><span id="p9-2-63"><strong>9.2.63.</strong></span> <span class="math inline">\(\displaystyle \int_{-1}^{2{,}5}\dfrac{dx}{x^2-5x+6}\)</span>.</p>
-<p><span id="p9-2-64"><strong>9.2.64.</strong></span> <span class="math inline">\(\displaystyle \int_{-2}^2\dfrac{dx}{x^2-1}\)</span>.</p>
-<p><span id="p9-2-65"><strong>9.2.65.</strong></span> <span class="math inline">\(\displaystyle \int_{-\frac1{\ln2}}^0\dfrac{e^{\frac1x}\,dx}{x^3}\)</span>.</p>
-<p><span id="p9-2-66"><strong>9.2.66.</strong></span> <span class="math inline">\(\displaystyle \int_0^{\frac1{\ln2}}\dfrac{e^{\frac1x}\,dx}{x^3}\)</span>.</p>
-<p><span id="p9-2-67"><strong>9.2.67.</strong></span> <span class="math inline">\(\displaystyle \int_1^2\dfrac{dx}{x\sqrt{3x^2-2x-1}}\)</span>.</p>
-<p><span id="p9-2-68"><strong>9.2.68.</strong></span> <span class="math inline">\(\displaystyle \int_1^2\dfrac{2\,dx}{\sqrt{(x-1)(2-x)}}\)</span>.</p>
+<p><span id="p9-2-61"><strong>9.2.61.</strong></span> <span class="math inline">\(\displaystyle \int_{\frac{3\pi}4}^\pi\dfrac{dx}{1+\cos x}\)</span>. <a href="./ans-9.html#h9-2-61" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-62"><strong>9.2.62.</strong></span> <span class="math inline">\(\displaystyle \int_{\frac\pi6}^{\frac\pi2}\operatorname{tg} x\,dx\)</span>. <a href="./ans-9.html#h9-2-62" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-63"><strong>9.2.63.</strong></span> <span class="math inline">\(\displaystyle \int_{-1}^{2{,}5}\dfrac{dx}{x^2-5x+6}\)</span>. <a href="./ans-9.html#h9-2-63" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-64"><strong>9.2.64.</strong></span> <span class="math inline">\(\displaystyle \int_{-2}^2\dfrac{dx}{x^2-1}\)</span>. <a href="./ans-9.html#h9-2-64" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-65"><strong>9.2.65.</strong></span> <span class="math inline">\(\displaystyle \int_{-\frac1{\ln2}}^0\dfrac{e^{\frac1x}\,dx}{x^3}\)</span>. <a href="./ans-9.html#h9-2-65" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-66"><strong>9.2.66.</strong></span> <span class="math inline">\(\displaystyle \int_0^{\frac1{\ln2}}\dfrac{e^{\frac1x}\,dx}{x^3}\)</span>. <a href="./ans-9.html#h9-2-66" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-67"><strong>9.2.67.</strong></span> <span class="math inline">\(\displaystyle \int_1^2\dfrac{dx}{x\sqrt{3x^2-2x-1}}\)</span>. <a href="./ans-9.html#h9-2-67" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-68"><strong>9.2.68.</strong></span> <span class="math inline">\(\displaystyle \int_1^2\dfrac{2\,dx}{\sqrt{(x-1)(2-x)}}\)</span>. <a href="./ans-9.html#h9-2-68" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-үргэлжлэл" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-үргэлжлэл">Хяналтын асуулт ба хүндэвтэр бодлого (үргэлжлэл)</h2>
@@ -1513,22 +1518,22 @@ window.Quarto = {
 <p><a href="./ans-9.html#ans-9-2">Хариу →</a></p>
 </div>
 <p><em>Өргөтгөсөн интегралын нийлэлтийг судал:</em></p>
-<p><span id="p9-2-69"><strong>9.2.69.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{e^x}{\sin\frac x2}\,dx\)</span>.</p>
-<p><span id="p9-2-70"><strong>9.2.70.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{\sin2x}{\sqrt[3]{x^2}}\,dx\)</span>.</p>
-<p><span id="p9-2-71"><strong>9.2.71.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{\operatorname{tg} x-x}\)</span>.</p>
-<p><span id="p9-2-72"><strong>9.2.72.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{e^x-\cos x}\)</span>.</p>
-<p><span id="p9-2-73"><strong>9.2.73.</strong></span> <span class="math inline">\(\displaystyle \int_1^3\dfrac{dx}{\ln x}\)</span>.</p>
-<p><span id="p9-2-74"><strong>9.2.74.</strong></span> <span class="math inline">\(\displaystyle \int_0^7\dfrac{dx}{\sqrt x+2\sqrt[3]x+3\sqrt[4]x}\)</span>.</p>
-<p><span id="p9-2-75"><strong>9.2.75.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{\cos\left(x-\frac\pi4\right)}{\sqrt[3]x}\,dx\)</span>.</p>
-<p><span id="p9-2-76"><strong>9.2.76.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{e^{\sqrt[3]x}-1}\)</span>.</p>
-<p><span id="p9-2-77"><strong>9.2.77.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{x^\alpha}\)</span>, <span class="math inline">\(\alpha&gt;0\)</span>.</p>
-<p><span id="p9-2-78"><strong>9.2.78.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{x^3-2x^2}\)</span>.</p>
-<p><span id="p9-2-79"><strong>9.2.79.</strong></span> <span class="math inline">\(\displaystyle \int_0^{\frac2{\sqrt\pi}}\sin\dfrac1{x^2}\cdot\dfrac{dx}{x^3}\)</span>.</p>
-<p><span id="p9-2-80"><strong>9.2.80.</strong></span> <span class="math inline">\(\displaystyle J_n=\int_0^1(\ln x)^n\,dx\)</span>, <span class="math inline">\(n\in\mathbb N\)</span>.</p>
-<p><span id="p9-2-81"><strong>9.2.81.</strong></span> <span class="math inline">\(\displaystyle J=\int_0^{\frac\pi2}\ln\sin x\,dx\)</span>.</p>
-<p><span id="p9-2-82"><strong>9.2.82.</strong></span> <span class="math inline">\(\displaystyle \int_{\frac12}^{\frac65}\dfrac{\sin x}{\sqrt{|1-x^2|}}\,dx\)</span>.</p>
+<p><span id="p9-2-69"><strong>9.2.69.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{e^x}{\sin\frac x2}\,dx\)</span>. <a href="./ans-9.html#h9-2-69" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-70"><strong>9.2.70.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{\sin2x}{\sqrt[3]{x^2}}\,dx\)</span>. <a href="./ans-9.html#h9-2-70" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-71"><strong>9.2.71.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{\operatorname{tg} x-x}\)</span>. <a href="./ans-9.html#h9-2-71" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-72"><strong>9.2.72.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{e^x-\cos x}\)</span>. <a href="./ans-9.html#h9-2-72" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-73"><strong>9.2.73.</strong></span> <span class="math inline">\(\displaystyle \int_1^3\dfrac{dx}{\ln x}\)</span>. <a href="./ans-9.html#h9-2-73" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-74"><strong>9.2.74.</strong></span> <span class="math inline">\(\displaystyle \int_0^7\dfrac{dx}{\sqrt x+2\sqrt[3]x+3\sqrt[4]x}\)</span>. <a href="./ans-9.html#h9-2-74" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-75"><strong>9.2.75.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{\cos\left(x-\frac\pi4\right)}{\sqrt[3]x}\,dx\)</span>. <a href="./ans-9.html#h9-2-75" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-76"><strong>9.2.76.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{e^{\sqrt[3]x}-1}\)</span>. <a href="./ans-9.html#h9-2-76" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-77"><strong>9.2.77.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{x^\alpha}\)</span>, <span class="math inline">\(\alpha&gt;0\)</span>. <a href="./ans-9.html#h9-2-77" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-78"><strong>9.2.78.</strong></span> <span class="math inline">\(\displaystyle \int_0^1\dfrac{dx}{x^3-2x^2}\)</span>. <a href="./ans-9.html#h9-2-78" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-79"><strong>9.2.79.</strong></span> <span class="math inline">\(\displaystyle \int_0^{\frac2{\sqrt\pi}}\sin\dfrac1{x^2}\cdot\dfrac{dx}{x^3}\)</span>. <a href="./ans-9.html#h9-2-79" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-80"><strong>9.2.80.</strong></span> <span class="math inline">\(\displaystyle J_n=\int_0^1(\ln x)^n\,dx\)</span>, <span class="math inline">\(n\in\mathbb N\)</span>. <a href="./ans-9.html#h9-2-80" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-81"><strong>9.2.81.</strong></span> <span class="math inline">\(\displaystyle J=\int_0^{\frac\pi2}\ln\sin x\,dx\)</span>. <a href="./ans-9.html#h9-2-81" class="ans-btn">Хариу</a></p>
+<p><span id="p9-2-82"><strong>9.2.82.</strong></span> <span class="math inline">\(\displaystyle \int_{\frac12}^{\frac65}\dfrac{\sin x}{\sqrt{|1-x^2|}}\,dx\)</span>. <a href="./ans-9.html#h9-2-82" class="ans-btn">Хариу</a></p>
 <p><span id="p9-2-83"><strong>9.2.83.</strong></span> <span class="math inline">\(a&lt;b\)</span> бол <span class="math inline">\(\displaystyle \int_a^b\dfrac{dx}{(x-a)(x-b)}\)</span> интеграл сарнихыг батал.</p>
-<p><span id="p9-2-84"><strong>9.2.84.</strong></span> <span class="math inline">\(\alpha\)</span>-гийн ямар утганд <span class="math inline">\(\displaystyle \int_0^\pi\dfrac{dx}{\sin^\alpha x}\)</span> интеграл нийлэх вэ?</p>
+<p><span id="p9-2-84"><strong>9.2.84.</strong></span> <span class="math inline">\(\alpha\)</span>-гийн ямар утганд <span class="math inline">\(\displaystyle \int_0^\pi\dfrac{dx}{\sin^\alpha x}\)</span> интеграл нийлэх вэ? <a href="./ans-9.html#h9-2-84" class="ans-btn">Хариу</a></p>
 <p><span id="p9-2-85"><strong>9.2.85.</strong></span> <span class="math inline">\(\alpha&gt;0\)</span> үед <span class="math inline">\(\displaystyle \Gamma(\alpha)=\int_0^{+\infty}e^{-x}x^{\alpha-1}\,dx\)</span> Эйлерийн интеграл нийлэхийг батал.</p>
 
 
@@ -1558,7 +1563,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1574,13 +1579,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1593,9 +1598,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1607,12 +1626,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1622,7 +1642,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1632,8 +1652,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1641,6 +1666,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

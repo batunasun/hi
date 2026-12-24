@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1293,169 +1298,169 @@ window.Quarto = {
 <div class="ans">
 <section id="ans-2-1" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="ans-2-1">2.1 Шугаман тэгшитгэлийн системийн шинжилгээ. Кронеккер–Капеллийн теорем. Гауссын арга</h2>
-<p><a href="./2-1.html#p2-1-5"><strong>2.1.5.</strong></a> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((1;2)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-6"><strong>2.1.6.</strong></a> Нийцгүй.</p>
-<p><a href="./2-1.html#p2-1-7"><strong>2.1.7.</strong></a> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((t+1;t)\)</span>; тухайн шийд <span class="math inline">\((1;0)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-8"><strong>2.1.8.</strong></a> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((3-t_1-t_2;t_1;t_2)\)</span>; тухайн шийд <span class="math inline">\((3;0;0)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-9"><strong>2.1.9.</strong></a> Нийцгүй.</p>
-<p><a href="./2-1.html#p2-1-10"><strong>2.1.10.</strong></a> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((-3t;t;5t)\)</span>; тухайн шийд <span class="math inline">\((0;0;0)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-11"><strong>2.1.11.</strong></a> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((0;0;0)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-12"><strong>2.1.12.</strong></a> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((2;3;5)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-13"><strong>2.1.13.</strong></a> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((0{,}5;1)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-14"><strong>2.1.14.</strong></a> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((-3t;t;5t+1)\)</span>; тухайн шийд <span class="math inline">\((0;0;1)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-15"><strong>2.1.15.</strong></a> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((-1-8t;-3-13t;t;0)\)</span>; тухайн шийд <span class="math inline">\((-1;-3;0;0)\)</span>.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
-<p><a href="./2-1.html#p2-1-16"><strong>2.1.16.</strong></a> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((2+t_1-t_2;3-2t_1+t_2;t_1;t_2)\)</span>; тухайн шийд <span class="math inline">\((2;2;1;1)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-17"><strong>2.1.17.</strong></a> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((t_1;t_2;5-8t_1+4t_2;-3;1+2t_1-t_2)\)</span>; тухайн шийд <span class="math inline">\((0;0;5;-3;1)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-18"><strong>2.1.18.</strong></a> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((3;0;-5;11)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-19"><strong>2.1.19.</strong></a> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((1+2t_1+t_2-3t_3;t_1;1;t_2;t_3)\)</span>; тухайн шийд <span class="math inline">\((1;0;1;0;0)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-20"><strong>2.1.20.</strong></a> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((t;3t-13;-7;0)\)</span>; тухайн шийд <span class="math inline">\((1;-10;-7;0)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-22"><strong>2.1.22.</strong></a> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((n-t_1-t_2-\dots-t_{n-1};t_1;t_2;\dots;t_{n-1})\)</span>; тухайн шийд <span class="math inline">\((n;0;0;\dots;0)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-23"><strong>2.1.23.</strong></a> Нийцгүй.</p>
-<p><a href="./2-1.html#p2-1-24"><strong>2.1.24.</strong></a> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{n(3-n)}{2};1;2;3;\dots;n-1\right)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-25"><strong>2.1.25.</strong></a> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((n;0;0;\dots;0)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-27"><strong>2.1.27.</strong></a> Дурын <span class="math inline">\(\lambda\)</span>-ийн хувьд систем нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((0{,}25\lambda+2;0{,}5\lambda-4)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-28"><strong>2.1.28.</strong></a> <span class="math inline">\(\lambda=-4\)</span> үед систем нийцгүй; <span class="math inline">\(\lambda=4\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((3-2t;t)\)</span>, тухайн шийд <span class="math inline">\((3;0)\)</span>; <span class="math inline">\(\lambda\neq-4\)</span>, <span class="math inline">\(\lambda\neq4\)</span> үед нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{12}{\lambda+4};\dfrac{6}{\lambda+4}\right)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-29"><strong>2.1.29.</strong></a> <span class="math inline">\(\lambda=2\)</span> үед систем нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((5+t_1-2t_2;t_1;t_2)\)</span>, тухайн шийд <span class="math inline">\((6;1;0)\)</span>; <span class="math inline">\(\lambda\neq2\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((0;2t-5;t)\)</span>, тухайн шийд <span class="math inline">\((0;-5;0)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-30"><strong>2.1.30.</strong></a> <span class="math inline">\(\lambda\neq8\)</span> үед систем нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\((3;-1;0)\)</span>; <span class="math inline">\(\lambda=8\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((3+2t;-1-t;t)\)</span>, тухайн шийд <span class="math inline">\((3;-1;0)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-31"><strong>2.1.31.</strong></a> <span class="math inline">\(\lambda=0\)</span> эсвэл <span class="math inline">\(\lambda=-3\)</span> үед систем нийцгүй; <span class="math inline">\(\lambda\neq0\)</span>, <span class="math inline">\(\lambda\neq-3\)</span> үед нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{2-\lambda^2}{\lambda(\lambda+3)};\dfrac{2\lambda-1}{\lambda(\lambda+3)};\dfrac{\lambda^3+2\lambda^2-\lambda-1}{\lambda(\lambda+3)}\right)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-32"><strong>2.1.32.</strong></a> Нийцгүй.</p>
-<p><a href="./2-1.html#p2-1-33"><strong>2.1.33.</strong></a> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\(\left(\frac53-\frac23t;t\right)\)</span>; тухайн шийд <span class="math inline">\(\left(\frac53;0\right)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-34"><strong>2.1.34.</strong></a> Нийцгүй.</p>
-<p><a href="./2-1.html#p2-1-35"><strong>2.1.35.</strong></a> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((1+t\sqrt3;t)\)</span>; тухайн шийд <span class="math inline">\((1;0)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-36"><strong>2.1.36.</strong></a> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((-1;2)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-37"><strong>2.1.37.</strong></a> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((2;-1;3)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-38"><strong>2.1.38.</strong></a> Нийцгүй.</p>
-<p><a href="./2-1.html#p2-1-39"><strong>2.1.39.</strong></a> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((0;0;0)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-40"><strong>2.1.40.</strong></a> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((11t;2t;7t)\)</span>; тухайн шийд <span class="math inline">\((11;2;7)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-41"><strong>2.1.41.</strong></a> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((2;-2;3)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-42"><strong>2.1.42.</strong></a> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\(\left(\dfrac{1+t_1-t_2\sqrt5}{2\sqrt5};t_1;t_2\right)\)</span>; тухайн шийд <span class="math inline">\((-1;-1;2)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-43"><strong>2.1.43.</strong></a> Тодорхойгүй; ерөнхий шийд <span class="math inline">\(\left(\dfrac{1-4t_1-t_2}{3};t_1;t_2;1\right)\)</span>; тухайн шийд <span class="math inline">\((-1;1;0;1)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-44"><strong>2.1.44.</strong></a> Тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((1;-1;0;1)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-45"><strong>2.1.45.</strong></a> Тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((1;2;-4;-3)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-46"><strong>2.1.46.</strong></a> Тодорхойгүй; ерөнхий шийд <span class="math inline">\((t_1;t_2;13;19-3t_1-2t_2;-34)\)</span>; тухайн шийд <span class="math inline">\((1;8;13;0;-34)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-47"><strong>2.1.47.</strong></a> Нийцгүй.</p>
-<p><a href="./2-1.html#p2-1-48"><strong>2.1.48.</strong></a> Тодорхойгүй; ерөнхий шийд <span class="math inline">\((1-2t_1-3t_2-\dots-nt_{n-1};t_1;t_2;\dots;t_{n-1})\)</span>.</p>
-<p><a href="./2-1.html#p2-1-49"><strong>2.1.49.</strong></a> Нийцгүй.</p>
-<p><a href="./2-1.html#p2-1-50"><strong>2.1.50.</strong></a> Тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{n(n-1)}{2};-(n-1);\dots;-3;-2;-1\right)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-51"><strong>2.1.51.</strong></a> Тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((2;1;1;\dots;1)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-52"><strong>2.1.52.</strong></a> Тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((-1;1;1;\dots;1;2)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-53"><strong>2.1.53.</strong></a> <span class="math inline">\(\lambda\neq-2\)</span> үед систем нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\((1;2-\lambda)\)</span>; <span class="math inline">\(\lambda=-2\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((0{,}5t-1;t)\)</span>, тухайн шийд <span class="math inline">\((-1;0)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-54"><strong>2.1.54.</strong></a> <span class="math inline">\(\lambda=2\)</span> үед систем нийцгүй; <span class="math inline">\(\lambda=-2\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((-2t-1;t)\)</span>, тухайн шийд <span class="math inline">\((-1;0)\)</span>; <span class="math inline">\(\lambda\neq2\)</span>, <span class="math inline">\(\lambda\neq-2\)</span> үед нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{2}{\lambda-2};\dfrac{1}{\lambda-2}\right)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-55"><strong>2.1.55.</strong></a> <span class="math inline">\(\lambda=-2\)</span> үед систем нийцгүй; <span class="math inline">\(\lambda=2\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((2t+1;t)\)</span>, тухайн шийд <span class="math inline">\((1;0)\)</span>; <span class="math inline">\(\lambda\neq\pm2\)</span> үед нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{2}{\lambda+2};-\dfrac{1}{\lambda+2}\right)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-56"><strong>2.1.56.</strong></a> Дурын <span class="math inline">\(\lambda\)</span>-ийн хувьд систем нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((30-2\lambda-21t;9t+\lambda-12;t)\)</span>, тухайн шийд <span class="math inline">\((30-2\lambda;\lambda-12;0)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-57"><strong>2.1.57.</strong></a> <span class="math inline">\(\lambda=-2\)</span> үед систем нийцгүй; <span class="math inline">\(\lambda=1\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((3-t_1-t_2;t_1;t_2)\)</span>, тухайн шийд <span class="math inline">\((2;0;1)\)</span>; <span class="math inline">\(\lambda\neq-2\)</span>, <span class="math inline">\(\lambda\neq1\)</span> үед нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{3}{2+\lambda};\dfrac{3}{2+\lambda};\dfrac{3}{2+\lambda}\right)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-58"><strong>2.1.58.</strong></a> <span class="math inline">\(\lambda=-3\)</span> үед систем нийцгүй; <span class="math inline">\(\lambda=1\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((4-t_1-t_2-t_3;t_1;t_2;t_3)\)</span>, тухайн шийд <span class="math inline">\((1;1;1;1)\)</span>; <span class="math inline">\(\lambda\neq-3\)</span>, <span class="math inline">\(\lambda\neq1\)</span> үед нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{4}{3+\lambda};\dfrac{4}{3+\lambda};\dfrac{4}{3+\lambda};\dfrac{4}{3+\lambda}\right)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-59"><strong>2.1.59.</strong></a> Өөрчлөгдөхгүй эсвэл багасна.</p>
-<p><a href="./2-1.html#p2-1-60"><strong>2.1.60.</strong></a> Нийцтэй болж ч, нийцгүй хэвээр үлдэж ч болно.</p>
-<p><a href="./2-1.html#p2-1-61"><strong>2.1.61.</strong></a> Матрицууд заавал тэнцүү байх албагүй; матрицуудын ранг тэнцүү.</p>
-<p><a href="./2-1.html#p2-1-62"><strong>2.1.62.</strong></a> Болно.</p>
-<p><a href="./2-1.html#p2-1-63"><strong>2.1.63.</strong></a> Оршин байна; нэгэн төрлийн бус.</p>
-<p><a href="./2-1.html#p2-1-64"><strong>2.1.64.</strong></a> Шийдийн олонлог нь хувьсагчдын утгын бүх боломжит багц.</p>
-<p><a href="./2-1.html#p2-1-65"><strong>2.1.65.</strong></a> Тийм систем оршин байхгүй.</p>
-<p><a href="./2-1.html#p2-1-66"><strong>2.1.66.</strong></a> Болно.</p>
-<p><a href="./2-1.html#p2-1-67"><strong>2.1.67.</strong></a> <strong>а)</strong> Болно. <strong>б)</strong> Болно. <strong>в)</strong> Болно. <strong>г)</strong> Болно.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
-<p><a href="./2-1.html#p2-1-68"><strong>2.1.68.</strong></a> Болно; болохгүй; болохгүй.</p>
-<p><a href="./2-1.html#p2-1-71"><strong>2.1.71.</strong></a> Дурын шийдэд <span class="math inline">\(x_1=0\)</span>. <span class="math inline">\(x_1\)</span> ба <span class="math inline">\(x_i\)</span> (<span class="math inline">\(i\neq1\)</span>)-ээс бусад бүх үл мэдэгдэгчийн коэффициент тэгтэй тэнцүү бол дурын шийдэд <span class="math inline">\(x_i=\mathrm{const}\)</span>, үлдсэн бүх үл мэдэгдэгч <span class="math inline">\(x_j\)</span> (<span class="math inline">\(j\neq1\)</span>, <span class="math inline">\(j\neq i\)</span>) дурын утга авч болно. <span class="math inline">\(x_1\)</span>, <span class="math inline">\(x_i\)</span>, <span class="math inline">\(x_j\)</span> (<span class="math inline">\(1\)</span>, <span class="math inline">\(i\)</span>, <span class="math inline">\(j\)</span> нь гурван өөр тоо)-ийн коэффициентүүд тэгтэй тэнцүү биш бол <span class="math inline">\(x_1\)</span>-ээс бусад бүх үл мэдэгдэгч дурын утга авч болно.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
-<p><a href="./2-1.html#p2-1-72"><strong>2.1.72.</strong></a> <span class="math inline">\(k\)</span>-р багана нь системийн матрицын бусад баганын шугаман эвлүүлэг биш.</p>
-<p><a href="./2-1.html#p2-1-73"><strong>2.1.73.</strong></a> <span class="math inline">\(k\)</span>-р багана нь системийн өргөтгөсөн матрицын бусад баганын шугаман эвлүүлэг биш.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
-<p><a href="./2-1.html#p2-1-75"><strong>2.1.75.</strong></a> <span class="math inline">\((1;4;0{,}5)\)</span>. <em>Заавар.</em> Бүх тэгшитгэлийн зүүн ба баруун талаас логарифм ав.</p>
-<p><a href="./2-1.html#p2-1-76"><strong>2.1.76.</strong></a> <span class="math inline">\(x=\dfrac{b^2+c^2-a^2}{2bc}\)</span>, <span class="math inline">\(y=\dfrac{a^2+c^2-b^2}{2ac}\)</span>, <span class="math inline">\(z=\dfrac{a^2+b^2-c^2}{2ab}\)</span>.</p>
-<p><a href="./2-1.html#p2-1-78"><strong>2.1.78.</strong></a> <span class="math inline">\(x=\dfrac{f(d)}{(d-a)f'(a)}\)</span>; <span class="math inline">\(y=\dfrac{f(d)}{(d-b)f'(b)}\)</span>; <span class="math inline">\(z=\dfrac{f(d)}{(d-c)f'(c)}\)</span>, энд <span class="math inline">\(f(x)=(x-a)(x-b)(x-c)\)</span>.</p>
-<p><a href="./2-1.html#p2-1-79"><strong>2.1.79.</strong></a> <span class="math inline">\(D=abc-a-b-c+2\neq0\)</span> бол систем цор ганц шийдтэй: <span class="math inline">\(x=\frac1D(D+2b+2c-2bc-2)\)</span>, <span class="math inline">\(y=\frac1D(D+2a+2c-2ac-2)\)</span>, <span class="math inline">\(z=\frac1D(D+2a+2b-2ab-2)\)</span>. <span class="math inline">\(D=0\)</span> бөгөөд <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> тоо бүгд 1-ээс ялгаатай бол систем нийцгүй. <span class="math inline">\(D=0\)</span>, <span class="math inline">\(a=b=c=1\)</span> бол ерөнхий шийд <span class="math inline">\(x=1-y-z\)</span> хэлбэртэй, энд <span class="math inline">\(y\)</span> ба <span class="math inline">\(z\)</span> нь чөлөөт үл мэдэгдэгч. <span class="math inline">\(D=0\)</span> бөгөөд <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>-ийн хоёр нь 1-тэй тэнцүү, гурав дахь нь тэнцүү биш, жишээлбэл <span class="math inline">\(a\neq b=c=1\)</span> бол ерөнхий шийд <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=-z\)</span> хэлбэртэй, энд <span class="math inline">\(z\)</span> нь чөлөөт үл мэдэгдэгч.</p>
+<p><span id="h2-1-5"><a href="./2-1.html#p2-1-5"><strong>2.1.5.</strong></a></span> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((1;2)\)</span>.</p>
+<p><span id="h2-1-6"><a href="./2-1.html#p2-1-6"><strong>2.1.6.</strong></a></span> Нийцгүй.</p>
+<p><span id="h2-1-7"><a href="./2-1.html#p2-1-7"><strong>2.1.7.</strong></a></span> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((t+1;t)\)</span>; тухайн шийд <span class="math inline">\((1;0)\)</span>.</p>
+<p><span id="h2-1-8"><a href="./2-1.html#p2-1-8"><strong>2.1.8.</strong></a></span> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((3-t_1-t_2;t_1;t_2)\)</span>; тухайн шийд <span class="math inline">\((3;0;0)\)</span>.</p>
+<p><span id="h2-1-9"><a href="./2-1.html#p2-1-9"><strong>2.1.9.</strong></a></span> Нийцгүй.</p>
+<p><span id="h2-1-10"><a href="./2-1.html#p2-1-10"><strong>2.1.10.</strong></a></span> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((-3t;t;5t)\)</span>; тухайн шийд <span class="math inline">\((0;0;0)\)</span>.</p>
+<p><span id="h2-1-11"><a href="./2-1.html#p2-1-11"><strong>2.1.11.</strong></a></span> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((0;0;0)\)</span>.</p>
+<p><span id="h2-1-12"><a href="./2-1.html#p2-1-12"><strong>2.1.12.</strong></a></span> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((2;3;5)\)</span>.</p>
+<p><span id="h2-1-13"><a href="./2-1.html#p2-1-13"><strong>2.1.13.</strong></a></span> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((0{,}5;1)\)</span>.</p>
+<p><span id="h2-1-14"><a href="./2-1.html#p2-1-14"><strong>2.1.14.</strong></a></span> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((-3t;t;5t+1)\)</span>; тухайн шийд <span class="math inline">\((0;0;1)\)</span>.</p>
+<p><span id="h2-1-15"><a href="./2-1.html#p2-1-15"><strong>2.1.15.</strong></a></span> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((-1-8t;-3-13t;t;0)\)</span>; тухайн шийд <span class="math inline">\((-1;-3;0;0)\)</span>.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p><span id="h2-1-16"><a href="./2-1.html#p2-1-16"><strong>2.1.16.</strong></a></span> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((2+t_1-t_2;3-2t_1+t_2;t_1;t_2)\)</span>; тухайн шийд <span class="math inline">\((2;2;1;1)\)</span>.</p>
+<p><span id="h2-1-17"><a href="./2-1.html#p2-1-17"><strong>2.1.17.</strong></a></span> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((t_1;t_2;5-8t_1+4t_2;-3;1+2t_1-t_2)\)</span>; тухайн шийд <span class="math inline">\((0;0;5;-3;1)\)</span>.</p>
+<p><span id="h2-1-18"><a href="./2-1.html#p2-1-18"><strong>2.1.18.</strong></a></span> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((3;0;-5;11)\)</span>.</p>
+<p><span id="h2-1-19"><a href="./2-1.html#p2-1-19"><strong>2.1.19.</strong></a></span> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((1+2t_1+t_2-3t_3;t_1;1;t_2;t_3)\)</span>; тухайн шийд <span class="math inline">\((1;0;1;0;0)\)</span>.</p>
+<p><span id="h2-1-20"><a href="./2-1.html#p2-1-20"><strong>2.1.20.</strong></a></span> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((t;3t-13;-7;0)\)</span>; тухайн шийд <span class="math inline">\((1;-10;-7;0)\)</span>.</p>
+<p><span id="h2-1-22"><a href="./2-1.html#p2-1-22"><strong>2.1.22.</strong></a></span> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((n-t_1-t_2-\dots-t_{n-1};t_1;t_2;\dots;t_{n-1})\)</span>; тухайн шийд <span class="math inline">\((n;0;0;\dots;0)\)</span>.</p>
+<p><span id="h2-1-23"><a href="./2-1.html#p2-1-23"><strong>2.1.23.</strong></a></span> Нийцгүй.</p>
+<p><span id="h2-1-24"><a href="./2-1.html#p2-1-24"><strong>2.1.24.</strong></a></span> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{n(3-n)}{2};1;2;3;\dots;n-1\right)\)</span>.</p>
+<p><span id="h2-1-25"><a href="./2-1.html#p2-1-25"><strong>2.1.25.</strong></a></span> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((n;0;0;\dots;0)\)</span>.</p>
+<p><span id="h2-1-27"><a href="./2-1.html#p2-1-27"><strong>2.1.27.</strong></a></span> Дурын <span class="math inline">\(\lambda\)</span>-ийн хувьд систем нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((0{,}25\lambda+2;0{,}5\lambda-4)\)</span>.</p>
+<p><span id="h2-1-28"><a href="./2-1.html#p2-1-28"><strong>2.1.28.</strong></a></span> <span class="math inline">\(\lambda=-4\)</span> үед систем нийцгүй; <span class="math inline">\(\lambda=4\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((3-2t;t)\)</span>, тухайн шийд <span class="math inline">\((3;0)\)</span>; <span class="math inline">\(\lambda\neq-4\)</span>, <span class="math inline">\(\lambda\neq4\)</span> үед нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{12}{\lambda+4};\dfrac{6}{\lambda+4}\right)\)</span>.</p>
+<p><span id="h2-1-29"><a href="./2-1.html#p2-1-29"><strong>2.1.29.</strong></a></span> <span class="math inline">\(\lambda=2\)</span> үед систем нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((5+t_1-2t_2;t_1;t_2)\)</span>, тухайн шийд <span class="math inline">\((6;1;0)\)</span>; <span class="math inline">\(\lambda\neq2\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((0;2t-5;t)\)</span>, тухайн шийд <span class="math inline">\((0;-5;0)\)</span>.</p>
+<p><span id="h2-1-30"><a href="./2-1.html#p2-1-30"><strong>2.1.30.</strong></a></span> <span class="math inline">\(\lambda\neq8\)</span> үед систем нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\((3;-1;0)\)</span>; <span class="math inline">\(\lambda=8\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((3+2t;-1-t;t)\)</span>, тухайн шийд <span class="math inline">\((3;-1;0)\)</span>.</p>
+<p><span id="h2-1-31"><a href="./2-1.html#p2-1-31"><strong>2.1.31.</strong></a></span> <span class="math inline">\(\lambda=0\)</span> эсвэл <span class="math inline">\(\lambda=-3\)</span> үед систем нийцгүй; <span class="math inline">\(\lambda\neq0\)</span>, <span class="math inline">\(\lambda\neq-3\)</span> үед нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{2-\lambda^2}{\lambda(\lambda+3)};\dfrac{2\lambda-1}{\lambda(\lambda+3)};\dfrac{\lambda^3+2\lambda^2-\lambda-1}{\lambda(\lambda+3)}\right)\)</span>.</p>
+<p><span id="h2-1-32"><a href="./2-1.html#p2-1-32"><strong>2.1.32.</strong></a></span> Нийцгүй.</p>
+<p><span id="h2-1-33"><a href="./2-1.html#p2-1-33"><strong>2.1.33.</strong></a></span> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\(\left(\frac53-\frac23t;t\right)\)</span>; тухайн шийд <span class="math inline">\(\left(\frac53;0\right)\)</span>.</p>
+<p><span id="h2-1-34"><a href="./2-1.html#p2-1-34"><strong>2.1.34.</strong></a></span> Нийцгүй.</p>
+<p><span id="h2-1-35"><a href="./2-1.html#p2-1-35"><strong>2.1.35.</strong></a></span> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((1+t\sqrt3;t)\)</span>; тухайн шийд <span class="math inline">\((1;0)\)</span>.</p>
+<p><span id="h2-1-36"><a href="./2-1.html#p2-1-36"><strong>2.1.36.</strong></a></span> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((-1;2)\)</span>.</p>
+<p><span id="h2-1-37"><a href="./2-1.html#p2-1-37"><strong>2.1.37.</strong></a></span> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((2;-1;3)\)</span>.</p>
+<p><span id="h2-1-38"><a href="./2-1.html#p2-1-38"><strong>2.1.38.</strong></a></span> Нийцгүй.</p>
+<p><span id="h2-1-39"><a href="./2-1.html#p2-1-39"><strong>2.1.39.</strong></a></span> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((0;0;0)\)</span>.</p>
+<p><span id="h2-1-40"><a href="./2-1.html#p2-1-40"><strong>2.1.40.</strong></a></span> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((11t;2t;7t)\)</span>; тухайн шийд <span class="math inline">\((11;2;7)\)</span>.</p>
+<p><span id="h2-1-41"><a href="./2-1.html#p2-1-41"><strong>2.1.41.</strong></a></span> Нийцтэй ба тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((2;-2;3)\)</span>.</p>
+<p><span id="h2-1-42"><a href="./2-1.html#p2-1-42"><strong>2.1.42.</strong></a></span> Нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\(\left(\dfrac{1+t_1-t_2\sqrt5}{2\sqrt5};t_1;t_2\right)\)</span>; тухайн шийд <span class="math inline">\((-1;-1;2)\)</span>.</p>
+<p><span id="h2-1-43"><a href="./2-1.html#p2-1-43"><strong>2.1.43.</strong></a></span> Тодорхойгүй; ерөнхий шийд <span class="math inline">\(\left(\dfrac{1-4t_1-t_2}{3};t_1;t_2;1\right)\)</span>; тухайн шийд <span class="math inline">\((-1;1;0;1)\)</span>.</p>
+<p><span id="h2-1-44"><a href="./2-1.html#p2-1-44"><strong>2.1.44.</strong></a></span> Тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((1;-1;0;1)\)</span>.</p>
+<p><span id="h2-1-45"><a href="./2-1.html#p2-1-45"><strong>2.1.45.</strong></a></span> Тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((1;2;-4;-3)\)</span>.</p>
+<p><span id="h2-1-46"><a href="./2-1.html#p2-1-46"><strong>2.1.46.</strong></a></span> Тодорхойгүй; ерөнхий шийд <span class="math inline">\((t_1;t_2;13;19-3t_1-2t_2;-34)\)</span>; тухайн шийд <span class="math inline">\((1;8;13;0;-34)\)</span>.</p>
+<p><span id="h2-1-47"><a href="./2-1.html#p2-1-47"><strong>2.1.47.</strong></a></span> Нийцгүй.</p>
+<p><span id="h2-1-48"><a href="./2-1.html#p2-1-48"><strong>2.1.48.</strong></a></span> Тодорхойгүй; ерөнхий шийд <span class="math inline">\((1-2t_1-3t_2-\dots-nt_{n-1};t_1;t_2;\dots;t_{n-1})\)</span>.</p>
+<p><span id="h2-1-49"><a href="./2-1.html#p2-1-49"><strong>2.1.49.</strong></a></span> Нийцгүй.</p>
+<p><span id="h2-1-50"><a href="./2-1.html#p2-1-50"><strong>2.1.50.</strong></a></span> Тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{n(n-1)}{2};-(n-1);\dots;-3;-2;-1\right)\)</span>.</p>
+<p><span id="h2-1-51"><a href="./2-1.html#p2-1-51"><strong>2.1.51.</strong></a></span> Тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((2;1;1;\dots;1)\)</span>.</p>
+<p><span id="h2-1-52"><a href="./2-1.html#p2-1-52"><strong>2.1.52.</strong></a></span> Тодорхой; ерөнхий шийд = тухайн шийд <span class="math inline">\((-1;1;1;\dots;1;2)\)</span>.</p>
+<p><span id="h2-1-53"><a href="./2-1.html#p2-1-53"><strong>2.1.53.</strong></a></span> <span class="math inline">\(\lambda\neq-2\)</span> үед систем нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\((1;2-\lambda)\)</span>; <span class="math inline">\(\lambda=-2\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((0{,}5t-1;t)\)</span>, тухайн шийд <span class="math inline">\((-1;0)\)</span>.</p>
+<p><span id="h2-1-54"><a href="./2-1.html#p2-1-54"><strong>2.1.54.</strong></a></span> <span class="math inline">\(\lambda=2\)</span> үед систем нийцгүй; <span class="math inline">\(\lambda=-2\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((-2t-1;t)\)</span>, тухайн шийд <span class="math inline">\((-1;0)\)</span>; <span class="math inline">\(\lambda\neq2\)</span>, <span class="math inline">\(\lambda\neq-2\)</span> үед нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{2}{\lambda-2};\dfrac{1}{\lambda-2}\right)\)</span>.</p>
+<p><span id="h2-1-55"><a href="./2-1.html#p2-1-55"><strong>2.1.55.</strong></a></span> <span class="math inline">\(\lambda=-2\)</span> үед систем нийцгүй; <span class="math inline">\(\lambda=2\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((2t+1;t)\)</span>, тухайн шийд <span class="math inline">\((1;0)\)</span>; <span class="math inline">\(\lambda\neq\pm2\)</span> үед нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{2}{\lambda+2};-\dfrac{1}{\lambda+2}\right)\)</span>.</p>
+<p><span id="h2-1-56"><a href="./2-1.html#p2-1-56"><strong>2.1.56.</strong></a></span> Дурын <span class="math inline">\(\lambda\)</span>-ийн хувьд систем нийцтэй ба тодорхойгүй; ерөнхий шийд <span class="math inline">\((30-2\lambda-21t;9t+\lambda-12;t)\)</span>, тухайн шийд <span class="math inline">\((30-2\lambda;\lambda-12;0)\)</span>.</p>
+<p><span id="h2-1-57"><a href="./2-1.html#p2-1-57"><strong>2.1.57.</strong></a></span> <span class="math inline">\(\lambda=-2\)</span> үед систем нийцгүй; <span class="math inline">\(\lambda=1\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((3-t_1-t_2;t_1;t_2)\)</span>, тухайн шийд <span class="math inline">\((2;0;1)\)</span>; <span class="math inline">\(\lambda\neq-2\)</span>, <span class="math inline">\(\lambda\neq1\)</span> үед нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{3}{2+\lambda};\dfrac{3}{2+\lambda};\dfrac{3}{2+\lambda}\right)\)</span>.</p>
+<p><span id="h2-1-58"><a href="./2-1.html#p2-1-58"><strong>2.1.58.</strong></a></span> <span class="math inline">\(\lambda=-3\)</span> үед систем нийцгүй; <span class="math inline">\(\lambda=1\)</span> үед нийцтэй ба тодорхойгүй, ерөнхий шийд <span class="math inline">\((4-t_1-t_2-t_3;t_1;t_2;t_3)\)</span>, тухайн шийд <span class="math inline">\((1;1;1;1)\)</span>; <span class="math inline">\(\lambda\neq-3\)</span>, <span class="math inline">\(\lambda\neq1\)</span> үед нийцтэй ба тодорхой, ерөнхий шийд = тухайн шийд <span class="math inline">\(\left(\dfrac{4}{3+\lambda};\dfrac{4}{3+\lambda};\dfrac{4}{3+\lambda};\dfrac{4}{3+\lambda}\right)\)</span>.</p>
+<p><span id="h2-1-59"><a href="./2-1.html#p2-1-59"><strong>2.1.59.</strong></a></span> Өөрчлөгдөхгүй эсвэл багасна.</p>
+<p><span id="h2-1-60"><a href="./2-1.html#p2-1-60"><strong>2.1.60.</strong></a></span> Нийцтэй болж ч, нийцгүй хэвээр үлдэж ч болно.</p>
+<p><span id="h2-1-61"><a href="./2-1.html#p2-1-61"><strong>2.1.61.</strong></a></span> Матрицууд заавал тэнцүү байх албагүй; матрицуудын ранг тэнцүү.</p>
+<p><span id="h2-1-62"><a href="./2-1.html#p2-1-62"><strong>2.1.62.</strong></a></span> Болно.</p>
+<p><span id="h2-1-63"><a href="./2-1.html#p2-1-63"><strong>2.1.63.</strong></a></span> Оршин байна; нэгэн төрлийн бус.</p>
+<p><span id="h2-1-64"><a href="./2-1.html#p2-1-64"><strong>2.1.64.</strong></a></span> Шийдийн олонлог нь хувьсагчдын утгын бүх боломжит багц.</p>
+<p><span id="h2-1-65"><a href="./2-1.html#p2-1-65"><strong>2.1.65.</strong></a></span> Тийм систем оршин байхгүй.</p>
+<p><span id="h2-1-66"><a href="./2-1.html#p2-1-66"><strong>2.1.66.</strong></a></span> Болно.</p>
+<p><span id="h2-1-67"><a href="./2-1.html#p2-1-67"><strong>2.1.67.</strong></a></span> <strong>а)</strong> Болно. <strong>б)</strong> Болно. <strong>в)</strong> Болно. <strong>г)</strong> Болно.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p><span id="h2-1-68"><a href="./2-1.html#p2-1-68"><strong>2.1.68.</strong></a></span> Болно; болохгүй; болохгүй.</p>
+<p><span id="h2-1-71"><a href="./2-1.html#p2-1-71"><strong>2.1.71.</strong></a></span> Дурын шийдэд <span class="math inline">\(x_1=0\)</span>. <span class="math inline">\(x_1\)</span> ба <span class="math inline">\(x_i\)</span> (<span class="math inline">\(i\neq1\)</span>)-ээс бусад бүх үл мэдэгдэгчийн коэффициент тэгтэй тэнцүү бол дурын шийдэд <span class="math inline">\(x_i=\mathrm{const}\)</span>, үлдсэн бүх үл мэдэгдэгч <span class="math inline">\(x_j\)</span> (<span class="math inline">\(j\neq1\)</span>, <span class="math inline">\(j\neq i\)</span>) дурын утга авч болно. <span class="math inline">\(x_1\)</span>, <span class="math inline">\(x_i\)</span>, <span class="math inline">\(x_j\)</span> (<span class="math inline">\(1\)</span>, <span class="math inline">\(i\)</span>, <span class="math inline">\(j\)</span> нь гурван өөр тоо)-ийн коэффициентүүд тэгтэй тэнцүү биш бол <span class="math inline">\(x_1\)</span>-ээс бусад бүх үл мэдэгдэгч дурын утга авч болно.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
+<p><span id="h2-1-72"><a href="./2-1.html#p2-1-72"><strong>2.1.72.</strong></a></span> <span class="math inline">\(k\)</span>-р багана нь системийн матрицын бусад баганын шугаман эвлүүлэг биш.</p>
+<p><span id="h2-1-73"><a href="./2-1.html#p2-1-73"><strong>2.1.73.</strong></a></span> <span class="math inline">\(k\)</span>-р багана нь системийн өргөтгөсөн матрицын бусад баганын шугаман эвлүүлэг биш.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
+<p><span id="h2-1-75"><a href="./2-1.html#p2-1-75"><strong>2.1.75.</strong></a></span> <span class="math inline">\((1;4;0{,}5)\)</span>. <em>Заавар.</em> Бүх тэгшитгэлийн зүүн ба баруун талаас логарифм ав.</p>
+<p><span id="h2-1-76"><a href="./2-1.html#p2-1-76"><strong>2.1.76.</strong></a></span> <span class="math inline">\(x=\dfrac{b^2+c^2-a^2}{2bc}\)</span>, <span class="math inline">\(y=\dfrac{a^2+c^2-b^2}{2ac}\)</span>, <span class="math inline">\(z=\dfrac{a^2+b^2-c^2}{2ab}\)</span>.</p>
+<p><span id="h2-1-78"><a href="./2-1.html#p2-1-78"><strong>2.1.78.</strong></a></span> <span class="math inline">\(x=\dfrac{f(d)}{(d-a)f'(a)}\)</span>; <span class="math inline">\(y=\dfrac{f(d)}{(d-b)f'(b)}\)</span>; <span class="math inline">\(z=\dfrac{f(d)}{(d-c)f'(c)}\)</span>, энд <span class="math inline">\(f(x)=(x-a)(x-b)(x-c)\)</span>.</p>
+<p><span id="h2-1-79"><a href="./2-1.html#p2-1-79"><strong>2.1.79.</strong></a></span> <span class="math inline">\(D=abc-a-b-c+2\neq0\)</span> бол систем цор ганц шийдтэй: <span class="math inline">\(x=\frac1D(D+2b+2c-2bc-2)\)</span>, <span class="math inline">\(y=\frac1D(D+2a+2c-2ac-2)\)</span>, <span class="math inline">\(z=\frac1D(D+2a+2b-2ab-2)\)</span>. <span class="math inline">\(D=0\)</span> бөгөөд <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> тоо бүгд 1-ээс ялгаатай бол систем нийцгүй. <span class="math inline">\(D=0\)</span>, <span class="math inline">\(a=b=c=1\)</span> бол ерөнхий шийд <span class="math inline">\(x=1-y-z\)</span> хэлбэртэй, энд <span class="math inline">\(y\)</span> ба <span class="math inline">\(z\)</span> нь чөлөөт үл мэдэгдэгч. <span class="math inline">\(D=0\)</span> бөгөөд <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>-ийн хоёр нь 1-тэй тэнцүү, гурав дахь нь тэнцүү биш, жишээлбэл <span class="math inline">\(a\neq b=c=1\)</span> бол ерөнхий шийд <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=-z\)</span> хэлбэртэй, энд <span class="math inline">\(z\)</span> нь чөлөөт үл мэдэгдэгч.</p>
 </section>
 <section id="ans-2-2" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="ans-2-2">2.2 Шугаман тэгшитгэлийн системийг урвуу матрицаар бодох. Крамерын томьёо</h2>
-<p><a href="./2-2.html#p2-2-4"><strong>2.2.4.</strong></a> <span class="math inline">\((-3;1)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-5"><strong>2.2.5.</strong></a> <span class="math inline">\((\sqrt3;4)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-6"><strong>2.2.6.</strong></a> <span class="math inline">\(ab\neq0\)</span> үед <span class="math inline">\(\left(-b;-\frac23a\right)\)</span>; <span class="math inline">\(ab=0\)</span> үед бодох боломжгүй.</p>
-<p><a href="./2-2.html#p2-2-7"><strong>2.2.7.</strong></a> <span class="math inline">\(ad-bc\neq0\)</span> үед <span class="math inline">\(\left(\dfrac{f_1d-f_2b}{ad-bc};\dfrac{af_2-cf_1}{ad-bc}\right)\)</span>; <span class="math inline">\(ad-bc=0\)</span> үед бодох боломжгүй.</p>
-<p><a href="./2-2.html#p2-2-8"><strong>2.2.8.</strong></a> <span class="math inline">\((-2;2;1)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-9"><strong>2.2.9.</strong></a> <span class="math inline">\((1;2;-3)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-10"><strong>2.2.10.</strong></a> Бодох боломжгүй.</p>
-<p><a href="./2-2.html#p2-2-11"><strong>2.2.11.</strong></a> <span class="math inline">\((-17;4;4)\)</span>.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
-<p><a href="./2-2.html#p2-2-12"><strong>2.2.12.</strong></a> <span class="math inline">\(a\neq1\)</span>, <span class="math inline">\(a\neq-2\)</span> үед <span class="math inline">\(\left(-\dfrac{a+1}{a+2};\dfrac{1}{a+2};\dfrac{(a+1)^2}{a+2}\right)\)</span>; <span class="math inline">\(a=1\)</span> эсвэл <span class="math inline">\(a=-2\)</span> үед бодох боломжгүй.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
-<p><a href="./2-2.html#p2-2-13"><strong>2.2.13.</strong></a> <span class="math inline">\((-2;0;1;-1)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-14"><strong>2.2.14.</strong></a> <span class="math inline">\((2;-3;2;-1)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-15"><strong>2.2.15.</strong></a> <span class="math inline">\((0;0;0;0)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-16"><strong>2.2.16.</strong></a> <span class="math inline">\(a=-3\)</span>, <span class="math inline">\(b=1\)</span>, <span class="math inline">\(c=6\)</span>.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a></p>
-<p><a href="./2-2.html#p2-2-17"><strong>2.2.17.</strong></a> Ийм коэффициент оршин байхгүй (систем нийцгүй).<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a></p>
-<p><a href="./2-2.html#p2-2-18"><strong>2.2.18.</strong></a> <span class="math inline">\((2;-3)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-19"><strong>2.2.19.</strong></a> <span class="math inline">\((-2\sqrt5;-2)\)</span>.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a></p>
-<p><a href="./2-2.html#p2-2-20"><strong>2.2.20.</strong></a> <span class="math inline">\(\left(\dfrac{2\alpha+1}{\alpha^2+2};\dfrac{\alpha-4}{\alpha^2+2}\right)\)</span>.<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a></p>
-<p><a href="./2-2.html#p2-2-21"><strong>2.2.21.</strong></a> <span class="math inline">\(a\neq\pm b\)</span> үед <span class="math inline">\(\left(\dfrac{1}{a+b};\dfrac{1}{3(a+b)}\right)\)</span>; <span class="math inline">\(a=\pm b\)</span> үед бодох боломжгүй.</p>
-<p><a href="./2-2.html#p2-2-22"><strong>2.2.22.</strong></a> <span class="math inline">\((-1;1;3)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-23"><strong>2.2.23.</strong></a> <span class="math inline">\((2;-3;2)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-24"><strong>2.2.24.</strong></a> Бодох боломжгүй.</p>
-<p><a href="./2-2.html#p2-2-25"><strong>2.2.25.</strong></a> <span class="math inline">\((-4;1;2)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-26"><strong>2.2.26.</strong></a> <span class="math inline">\(b(a-1)(a+2)\neq0\)</span> үед <span class="math inline">\(\left(\dfrac{a-b}{(a-1)(a+2)};\dfrac{ab+b-2}{b(a-1)(a+2)};\dfrac{a-b}{(a-1)(a+2)}\right)\)</span>; <span class="math inline">\(b(a-1)(a+2)=0\)</span> үед бодох боломжгүй.</p>
-<p><a href="./2-2.html#p2-2-27"><strong>2.2.27.</strong></a> <span class="math inline">\((0;0;0;0)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-28"><strong>2.2.28.</strong></a> <span class="math inline">\((-1;1;2;-2)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-29"><strong>2.2.29.</strong></a> <span class="math inline">\((3;-2;0;1)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-30"><strong>2.2.30.</strong></a> <span class="math inline">\(a=-1\)</span>, <span class="math inline">\(b=-3\)</span>, <span class="math inline">\(c=5\)</span>.</p>
-<p><a href="./2-2.html#p2-2-31"><strong>2.2.31.</strong></a> <span class="math inline">\(a=-1\)</span>, <span class="math inline">\(b=2\)</span>, <span class="math inline">\(c=3\)</span>.</p>
-<p><a href="./2-2.html#p2-2-32"><strong>2.2.32.</strong></a> Үгүй.</p>
-<p><a href="./2-2.html#p2-2-33"><strong>2.2.33.</strong></a> Болно.</p>
-<p><a href="./2-2.html#p2-2-34"><strong>2.2.34.</strong></a> Үгүй.</p>
-<p><a href="./2-2.html#p2-2-35"><strong>2.2.35.</strong></a> Өөрчлөгдөнө; өөрчлөгдөхгүй.</p>
-<p><a href="./2-2.html#p2-2-36"><strong>2.2.36.</strong></a> <em>Заавар.</em> <span class="math inline">\(D_i\)</span> тодорхойлогчийг <span class="math inline">\(i\)</span>-р баганаар нь (<span class="math inline">\(i=1,2,\dots,n\)</span>) задалж бич.</p>
-<p><a href="./2-2.html#p2-2-37"><strong>2.2.37.</strong></a> <span class="math inline">\(x_i=\dfrac{f(b)}{(b-a_i)f'(a_i)}\)</span>, энд <span class="math inline">\(f(x)=(x-a_1)(x-a_2)\dots(x-a_n)\)</span>.</p>
-<p><a href="./2-2.html#p2-2-38"><strong>2.2.38.</strong></a> <span class="math inline">\(C^TA^{-1}B\)</span>, энд <span class="math inline">\(C\)</span> ба <span class="math inline">\(B\)</span> нь харгалзан <span class="math inline">\(\{c_i\}\)</span> ба <span class="math inline">\(\{b_i\}\)</span> тооноос тогтсон багана вектор.</p>
+<p><span id="h2-2-4"><a href="./2-2.html#p2-2-4"><strong>2.2.4.</strong></a></span> <span class="math inline">\((-3;1)\)</span>.</p>
+<p><span id="h2-2-5"><a href="./2-2.html#p2-2-5"><strong>2.2.5.</strong></a></span> <span class="math inline">\((\sqrt3;4)\)</span>.</p>
+<p><span id="h2-2-6"><a href="./2-2.html#p2-2-6"><strong>2.2.6.</strong></a></span> <span class="math inline">\(ab\neq0\)</span> үед <span class="math inline">\(\left(-b;-\frac23a\right)\)</span>; <span class="math inline">\(ab=0\)</span> үед бодох боломжгүй.</p>
+<p><span id="h2-2-7"><a href="./2-2.html#p2-2-7"><strong>2.2.7.</strong></a></span> <span class="math inline">\(ad-bc\neq0\)</span> үед <span class="math inline">\(\left(\dfrac{f_1d-f_2b}{ad-bc};\dfrac{af_2-cf_1}{ad-bc}\right)\)</span>; <span class="math inline">\(ad-bc=0\)</span> үед бодох боломжгүй.</p>
+<p><span id="h2-2-8"><a href="./2-2.html#p2-2-8"><strong>2.2.8.</strong></a></span> <span class="math inline">\((-2;2;1)\)</span>.</p>
+<p><span id="h2-2-9"><a href="./2-2.html#p2-2-9"><strong>2.2.9.</strong></a></span> <span class="math inline">\((1;2;-3)\)</span>.</p>
+<p><span id="h2-2-10"><a href="./2-2.html#p2-2-10"><strong>2.2.10.</strong></a></span> Бодох боломжгүй.</p>
+<p><span id="h2-2-11"><a href="./2-2.html#p2-2-11"><strong>2.2.11.</strong></a></span> <span class="math inline">\((-17;4;4)\)</span>.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
+<p><span id="h2-2-12"><a href="./2-2.html#p2-2-12"><strong>2.2.12.</strong></a></span> <span class="math inline">\(a\neq1\)</span>, <span class="math inline">\(a\neq-2\)</span> үед <span class="math inline">\(\left(-\dfrac{a+1}{a+2};\dfrac{1}{a+2};\dfrac{(a+1)^2}{a+2}\right)\)</span>; <span class="math inline">\(a=1\)</span> эсвэл <span class="math inline">\(a=-2\)</span> үед бодох боломжгүй.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
+<p><span id="h2-2-13"><a href="./2-2.html#p2-2-13"><strong>2.2.13.</strong></a></span> <span class="math inline">\((-2;0;1;-1)\)</span>.</p>
+<p><span id="h2-2-14"><a href="./2-2.html#p2-2-14"><strong>2.2.14.</strong></a></span> <span class="math inline">\((2;-3;2;-1)\)</span>.</p>
+<p><span id="h2-2-15"><a href="./2-2.html#p2-2-15"><strong>2.2.15.</strong></a></span> <span class="math inline">\((0;0;0;0)\)</span>.</p>
+<p><span id="h2-2-16"><a href="./2-2.html#p2-2-16"><strong>2.2.16.</strong></a></span> <span class="math inline">\(a=-3\)</span>, <span class="math inline">\(b=1\)</span>, <span class="math inline">\(c=6\)</span>.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a></p>
+<p><span id="h2-2-17"><a href="./2-2.html#p2-2-17"><strong>2.2.17.</strong></a></span> Ийм коэффициент оршин байхгүй (систем нийцгүй).<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a></p>
+<p><span id="h2-2-18"><a href="./2-2.html#p2-2-18"><strong>2.2.18.</strong></a></span> <span class="math inline">\((2;-3)\)</span>.</p>
+<p><span id="h2-2-19"><a href="./2-2.html#p2-2-19"><strong>2.2.19.</strong></a></span> <span class="math inline">\((-2\sqrt5;-2)\)</span>.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a></p>
+<p><span id="h2-2-20"><a href="./2-2.html#p2-2-20"><strong>2.2.20.</strong></a></span> <span class="math inline">\(\left(\dfrac{2\alpha+1}{\alpha^2+2};\dfrac{\alpha-4}{\alpha^2+2}\right)\)</span>.<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a></p>
+<p><span id="h2-2-21"><a href="./2-2.html#p2-2-21"><strong>2.2.21.</strong></a></span> <span class="math inline">\(a\neq\pm b\)</span> үед <span class="math inline">\(\left(\dfrac{1}{a+b};\dfrac{1}{3(a+b)}\right)\)</span>; <span class="math inline">\(a=\pm b\)</span> үед бодох боломжгүй.</p>
+<p><span id="h2-2-22"><a href="./2-2.html#p2-2-22"><strong>2.2.22.</strong></a></span> <span class="math inline">\((-1;1;3)\)</span>.</p>
+<p><span id="h2-2-23"><a href="./2-2.html#p2-2-23"><strong>2.2.23.</strong></a></span> <span class="math inline">\((2;-3;2)\)</span>.</p>
+<p><span id="h2-2-24"><a href="./2-2.html#p2-2-24"><strong>2.2.24.</strong></a></span> Бодох боломжгүй.</p>
+<p><span id="h2-2-25"><a href="./2-2.html#p2-2-25"><strong>2.2.25.</strong></a></span> <span class="math inline">\((-4;1;2)\)</span>.</p>
+<p><span id="h2-2-26"><a href="./2-2.html#p2-2-26"><strong>2.2.26.</strong></a></span> <span class="math inline">\(b(a-1)(a+2)\neq0\)</span> үед <span class="math inline">\(\left(\dfrac{a-b}{(a-1)(a+2)};\dfrac{ab+b-2}{b(a-1)(a+2)};\dfrac{a-b}{(a-1)(a+2)}\right)\)</span>; <span class="math inline">\(b(a-1)(a+2)=0\)</span> үед бодох боломжгүй.</p>
+<p><span id="h2-2-27"><a href="./2-2.html#p2-2-27"><strong>2.2.27.</strong></a></span> <span class="math inline">\((0;0;0;0)\)</span>.</p>
+<p><span id="h2-2-28"><a href="./2-2.html#p2-2-28"><strong>2.2.28.</strong></a></span> <span class="math inline">\((-1;1;2;-2)\)</span>.</p>
+<p><span id="h2-2-29"><a href="./2-2.html#p2-2-29"><strong>2.2.29.</strong></a></span> <span class="math inline">\((3;-2;0;1)\)</span>.</p>
+<p><span id="h2-2-30"><a href="./2-2.html#p2-2-30"><strong>2.2.30.</strong></a></span> <span class="math inline">\(a=-1\)</span>, <span class="math inline">\(b=-3\)</span>, <span class="math inline">\(c=5\)</span>.</p>
+<p><span id="h2-2-31"><a href="./2-2.html#p2-2-31"><strong>2.2.31.</strong></a></span> <span class="math inline">\(a=-1\)</span>, <span class="math inline">\(b=2\)</span>, <span class="math inline">\(c=3\)</span>.</p>
+<p><span id="h2-2-32"><a href="./2-2.html#p2-2-32"><strong>2.2.32.</strong></a></span> Үгүй.</p>
+<p><span id="h2-2-33"><a href="./2-2.html#p2-2-33"><strong>2.2.33.</strong></a></span> Болно.</p>
+<p><span id="h2-2-34"><a href="./2-2.html#p2-2-34"><strong>2.2.34.</strong></a></span> Үгүй.</p>
+<p><span id="h2-2-35"><a href="./2-2.html#p2-2-35"><strong>2.2.35.</strong></a></span> Өөрчлөгдөнө; өөрчлөгдөхгүй.</p>
+<p><span id="h2-2-36"><a href="./2-2.html#p2-2-36"><strong>2.2.36.</strong></a></span> <em>Заавар.</em> <span class="math inline">\(D_i\)</span> тодорхойлогчийг <span class="math inline">\(i\)</span>-р баганаар нь (<span class="math inline">\(i=1,2,\dots,n\)</span>) задалж бич.</p>
+<p><span id="h2-2-37"><a href="./2-2.html#p2-2-37"><strong>2.2.37.</strong></a></span> <span class="math inline">\(x_i=\dfrac{f(b)}{(b-a_i)f'(a_i)}\)</span>, энд <span class="math inline">\(f(x)=(x-a_1)(x-a_2)\dots(x-a_n)\)</span>.</p>
+<p><span id="h2-2-38"><a href="./2-2.html#p2-2-38"><strong>2.2.38.</strong></a></span> <span class="math inline">\(C^TA^{-1}B\)</span>, энд <span class="math inline">\(C\)</span> ба <span class="math inline">\(B\)</span> нь харгалзан <span class="math inline">\(\{c_i\}\)</span> ба <span class="math inline">\(\{b_i\}\)</span> тооноос тогтсон багана вектор.</p>
 </section>
 <section id="ans-2-3" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="ans-2-3">2.3 Нэгэн төрлийн ба нэгэн төрлийн бус шугаман тэгшитгэлийн систем</h2>
-<p><a href="./2-3.html#p2-3-4"><strong>2.3.4.</strong></a> Ерөнхий шийд <span class="math inline">\((0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
-<p><a href="./2-3.html#p2-3-5"><strong>2.3.5.</strong></a> <span class="math inline">\((-t;t)\)</span>, <span class="math inline">\((-1;1)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-6"><strong>2.3.6.</strong></a> <span class="math inline">\((3t;2t)\)</span>, <span class="math inline">\((3;2)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-7"><strong>2.3.7.</strong></a> <span class="math inline">\((0;t;t)\)</span>, <span class="math inline">\((0;1;1)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-8"><strong>2.3.8.</strong></a> <span class="math inline">\((\sqrt3t;t)\)</span>, <span class="math inline">\((\sqrt3;1)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-9"><strong>2.3.9.</strong></a> <span class="math inline">\((t;2t)\)</span>, <span class="math inline">\((1;2)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-10"><strong>2.3.10.</strong></a> <span class="math inline">\((t_2-t_1;t_1;t_2)\)</span>, <span class="math inline">\((-1;1;0)\)</span>, <span class="math inline">\((1;0;1)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-11"><strong>2.3.11.</strong></a> <span class="math inline">\((t;-2t;t)\)</span>, <span class="math inline">\((1;-2;1)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-12"><strong>2.3.12.</strong></a> Ерөнхий шийд <span class="math inline">\((0;0;0;0;0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
-<p><a href="./2-3.html#p2-3-13"><strong>2.3.13.</strong></a> <span class="math inline">\((2t_1-3t_2;t_1;t_2)\)</span>, <span class="math inline">\((2;1;0)\)</span>, <span class="math inline">\((-3;0;1)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-14"><strong>2.3.14.</strong></a> <span class="math inline">\((t_1;t_2;t_2-2t_1)\)</span>, <span class="math inline">\((1;0;-2)\)</span>, <span class="math inline">\((0;1;1)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-15"><strong>2.3.15.</strong></a> Ерөнхий шийд <span class="math inline">\((0;0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
-<p><a href="./2-3.html#p2-3-16"><strong>2.3.16.</strong></a> <span class="math inline">\((8t_1-7t_2;-6t_1+5t_2;t_1;t_2)\)</span>, <span class="math inline">\((8;-6;1;0)\)</span>, <span class="math inline">\((-7;5;0;1)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-17"><strong>2.3.17.</strong></a> <span class="math inline">\((-2t;7t;0;3t)\)</span>, <span class="math inline">\((-2;7;0;3)\)</span>.<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a></p>
-<p><a href="./2-3.html#p2-3-18"><strong>2.3.18.</strong></a> <span class="math inline">\((-3t_1-5t_2;2t_1+3t_2;t_1;0;t_2)\)</span>, <span class="math inline">\((-3;2;1;0;0)\)</span>, <span class="math inline">\((-5;3;0;0;1)\)</span>.<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a></p>
-<p><a href="./2-3.html#p2-3-19"><strong>2.3.19.</strong></a> <span class="math inline">\(\lambda=6\)</span> үед ерөнхий шийд <span class="math inline">\((7t;2t;3t)\)</span>, суурь шийдүүдийн систем <span class="math inline">\((7;2;3)\)</span>. <span class="math inline">\(\lambda\neq6\)</span> үед ерөнхий шийд <span class="math inline">\((0;0;0)\)</span>; суурь шийдүүдийн систем байхгүй.<a href="#fn13" class="footnote-ref" id="fnref13" role="doc-noteref"><sup>13</sup></a></p>
-<p><a href="./2-3.html#p2-3-20"><strong>2.3.20.</strong></a> <span class="math inline">\(\lambda=2\)</span> үед ерөнхий шийд <span class="math inline">\((t;0;-2t)\)</span>, суурь шийдүүдийн систем <span class="math inline">\((1;0;-2)\)</span>. <span class="math inline">\(\lambda=-4\)</span> үед ерөнхий шийд <span class="math inline">\((5t;-24t;-4t)\)</span>, суурь шийдүүдийн систем <span class="math inline">\((5;-24;-4)\)</span>. <span class="math inline">\(\lambda\neq2\)</span>, <span class="math inline">\(\lambda\neq-4\)</span> үед ерөнхий шийд <span class="math inline">\((0;0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
-<p><a href="./2-3.html#p2-3-22"><strong>2.3.22.</strong></a> <strong>а)</strong> <span class="math inline">\(\bar a_1\)</span> ба <span class="math inline">\(\bar a_2\)</span>; <strong>б)</strong> <span class="math inline">\(B_2\)</span>; <strong>в)</strong> нэгэн төрлийн системийн ерөнхий шийд <span class="math inline">\((2t;-t)\)</span>; нэгэн төрлийн бус системийн ерөнхий шийд <span class="math inline">\((2t-2;3-t)\)</span> эсвэл <span class="math inline">\((2t;2-t)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-23"><strong>2.3.23.</strong></a> <strong>а)</strong> Систем нийцгүй; <strong>б)</strong> <span class="math inline">\(B_3\)</span>; <strong>в)</strong> нэгэн төрлийн системийн ерөнхий шийд <span class="math inline">\((13t;2t;7t)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-24"><strong>2.3.24.</strong></a> <strong>а)</strong> <span class="math inline">\(\bar a_1\)</span> ба <span class="math inline">\(\bar a_3\)</span>; <strong>б)</strong> <span class="math inline">\(B_2\)</span> ба <span class="math inline">\(B_3\)</span>; <strong>в)</strong> нэгэн төрлийн системийн ерөнхий шийд <span class="math inline">\((t_1;t_2;t_1+t_2)\)</span> эсвэл <span class="math inline">\((2t_1-t_2;-t_1+2t_2;t_1+t_2)\)</span>; нэгэн төрлийн бус системийн ерөнхий шийд <span class="math inline">\((1+t_1;1+t_2;1+t_1+t_2)\)</span> эсвэл <span class="math inline">\((1+2t_1-t_2;1-t_1+2t_2;1+t_1+t_2)\)</span> эсвэл <span class="math inline">\((t_1;1+t_2;t_1+t_2)\)</span> эсвэл <span class="math inline">\((2t_1-t_2;1-t_1+2t_2;t_1+t_2)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-25"><strong>2.3.25.</strong></a> <strong>а)</strong> <span class="math inline">\(\bar a_1\)</span>, <span class="math inline">\(\bar a_2\)</span>, <span class="math inline">\(\bar a_3\)</span>; <strong>б)</strong> <span class="math inline">\(B_3\)</span>; <strong>в)</strong> нэгэн төрлийн системийн ерөнхий шийд <span class="math inline">\((3t;0;4t;0)\)</span>; нэгэн төрлийн бус системийн ерөнхий шийд <span class="math inline">\((3t-1;-2;4t+1;2)\)</span> эсвэл <span class="math inline">\((3t+2;-2;4t+5;2)\)</span> эсвэл <span class="math inline">\((3t-4;-2;4t-3;2)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-26"><strong>2.3.26.</strong></a> <span class="math inline">\((t;2t)\)</span>, <span class="math inline">\((1;2)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-27"><strong>2.3.27.</strong></a> <span class="math inline">\((t\sqrt3;t)\)</span>, <span class="math inline">\((\sqrt3;1)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-28"><strong>2.3.28.</strong></a> <span class="math inline">\((0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
-<p><a href="./2-3.html#p2-3-29"><strong>2.3.29.</strong></a> <span class="math inline">\((-2t;t)\)</span>, <span class="math inline">\((-2;1)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-30"><strong>2.3.30.</strong></a> <span class="math inline">\((t_1+t_2;2t_1;2t_2)\)</span>, <span class="math inline">\((1;2;0)\)</span>, <span class="math inline">\((1;0;2)\)</span>.<a href="#fn14" class="footnote-ref" id="fnref14" role="doc-noteref"><sup>14</sup></a></p>
-<p><a href="./2-3.html#p2-3-31"><strong>2.3.31.</strong></a> <span class="math inline">\((t;7t;-5t)\)</span>, <span class="math inline">\((1;7;-5)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-32"><strong>2.3.32.</strong></a> <span class="math inline">\((0;0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
-<p><a href="./2-3.html#p2-3-33"><strong>2.3.33.</strong></a> <span class="math inline">\((t;-t;t)\)</span>, <span class="math inline">\((1;-1;1)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-34"><strong>2.3.34.</strong></a> <span class="math inline">\((2t_1-3t_2;t_1;t_2)\)</span>, <span class="math inline">\((2;1;0)\)</span>, <span class="math inline">\((-3;0;1)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-35"><strong>2.3.35.</strong></a> <span class="math inline">\((t;3t;5t)\)</span>, <span class="math inline">\((1;3;5)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-36"><strong>2.3.36.</strong></a> <span class="math inline">\((t_1-t_2;t_1-t_3;t_1;t_1;t_2;t_3)\)</span>, <span class="math inline">\((1;1;1;1;0;0)\)</span>, <span class="math inline">\((-1;0;0;0;1;0)\)</span>, <span class="math inline">\((0;-1;0;0;0;1)\)</span>.<a href="#fn15" class="footnote-ref" id="fnref15" role="doc-noteref"><sup>15</sup></a></p>
-<p><a href="./2-3.html#p2-3-37"><strong>2.3.37.</strong></a> <span class="math inline">\((0;0;0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
-<p><a href="./2-3.html#p2-3-38"><strong>2.3.38.</strong></a> <span class="math inline">\((2t_1+2t_2;t_1;-5t_2;7t_2)\)</span>, <span class="math inline">\((2;1;0;0)\)</span>, <span class="math inline">\((2;0;-5;7)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-39"><strong>2.3.39.</strong></a> <span class="math inline">\((0;t_1-2t_2;3t_1;0;3t_2)\)</span>, <span class="math inline">\((0;1;3;0;0)\)</span>, <span class="math inline">\((0;-2;0;0;3)\)</span>.</p>
-<p><a href="./2-3.html#p2-3-40"><strong>2.3.40.</strong></a> <span class="math inline">\(a=-1\)</span> үед ерөнхий шийд <span class="math inline">\((-5t;t;3t)\)</span>, суурь шийдүүдийн систем <span class="math inline">\((-5;1;3)\)</span>. <span class="math inline">\(a\neq-1\)</span> үед ерөнхий шийд <span class="math inline">\((0;0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
-<p><a href="./2-3.html#p2-3-41"><strong>2.3.41.</strong></a> <span class="math inline">\(\lambda=3\)</span> үед ерөнхий шийд <span class="math inline">\((2t_1+5t_2;3t_1-3t_2;7t_1;7t_2)\)</span>, суурь шийдүүдийн систем <span class="math inline">\((2;3;7;0)\)</span>, <span class="math inline">\((5;-3;0;7)\)</span>. <span class="math inline">\(\lambda\neq3\)</span> үед ерөнхий шийд <span class="math inline">\((5t;-3t;0;7t)\)</span>, суурь шийдүүдийн систем <span class="math inline">\((5;-3;0;7)\)</span>.<a href="#fn16" class="footnote-ref" id="fnref16" role="doc-noteref"><sup>16</sup></a></p>
-<p><a href="./2-3.html#p2-3-42"><strong>2.3.42.</strong></a> Болохгүй; болно; болно.</p>
-<p><a href="./2-3.html#p2-3-43"><strong>2.3.43.</strong></a> Болно.</p>
-<p><a href="./2-3.html#p2-3-44"><strong>2.3.44.</strong></a> Болно; болохгүй; болохгүй.</p>
-<p><a href="./2-3.html#p2-3-45"><strong>2.3.45.</strong></a> Үгүй; тийм.</p>
-<p><a href="./2-3.html#p2-3-46"><strong>2.3.46.</strong></a> Үгүй; тийм.</p>
-<p><a href="./2-3.html#p2-3-47"><strong>2.3.47.</strong></a> Тийм.</p>
-<p><a href="./2-3.html#p2-3-48"><strong>2.3.48.</strong></a> <strong>а)</strong> Тийм. <strong>б)</strong> Үгүй.</p>
-<p><a href="./2-3.html#p2-3-49"><strong>2.3.49.</strong></a> Үгүй.</p>
-<p><a href="./2-3.html#p2-3-50"><strong>2.3.50.</strong></a> Болно: систем тодорхой үед.</p>
-<p><a href="./2-3.html#p2-3-51"><strong>2.3.51.</strong></a> <strong>а)</strong> Тийм. <strong>б)</strong> Үгүй.</p>
-<p><a href="./2-3.html#p2-3-52"><strong>2.3.52.</strong></a> Үгүй.</p>
-<p><a href="./2-3.html#p2-3-53"><strong>2.3.53.</strong></a> Үгүй; тийм.</p>
-<p><a href="./2-3.html#p2-3-54"><strong>2.3.54.</strong></a> <span class="math inline">\(m&gt;n\)</span> үед юу ч хэлж болохгүй; <span class="math inline">\(m\leqslant n\)</span> үед суурь шийдүүдийн систем ядаж нэг шийдтэй (энд <span class="math inline">\(m\)</span> нь тэгшитгэлийн тоо, <span class="math inline">\(n\)</span> нь системийн үл мэдэгдэгчийн тоо).</p>
-<p><a href="./2-3.html#p2-3-55"><strong>2.3.55.</strong></a> Нэгдүгээр системийн шийдийн олонлог хоёр дахь системийн шийдийн олонлогийг агуулна.</p>
-<p><a href="./2-3.html#p2-3-56"><strong>2.3.56.</strong></a> <span class="math inline">\(\alpha_1+\alpha_2+\dots+\alpha_n=1\)</span>.</p>
-<p><a href="./2-3.html#p2-3-57"><strong>2.3.57.</strong></a> <span class="math inline">\(e=ad-bc\)</span>.</p>
+<p><span id="h2-3-4"><a href="./2-3.html#p2-3-4"><strong>2.3.4.</strong></a></span> Ерөнхий шийд <span class="math inline">\((0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
+<p><span id="h2-3-5"><a href="./2-3.html#p2-3-5"><strong>2.3.5.</strong></a></span> <span class="math inline">\((-t;t)\)</span>, <span class="math inline">\((-1;1)\)</span>.</p>
+<p><span id="h2-3-6"><a href="./2-3.html#p2-3-6"><strong>2.3.6.</strong></a></span> <span class="math inline">\((3t;2t)\)</span>, <span class="math inline">\((3;2)\)</span>.</p>
+<p><span id="h2-3-7"><a href="./2-3.html#p2-3-7"><strong>2.3.7.</strong></a></span> <span class="math inline">\((0;t;t)\)</span>, <span class="math inline">\((0;1;1)\)</span>.</p>
+<p><span id="h2-3-8"><a href="./2-3.html#p2-3-8"><strong>2.3.8.</strong></a></span> <span class="math inline">\((\sqrt3t;t)\)</span>, <span class="math inline">\((\sqrt3;1)\)</span>.</p>
+<p><span id="h2-3-9"><a href="./2-3.html#p2-3-9"><strong>2.3.9.</strong></a></span> <span class="math inline">\((t;2t)\)</span>, <span class="math inline">\((1;2)\)</span>.</p>
+<p><span id="h2-3-10"><a href="./2-3.html#p2-3-10"><strong>2.3.10.</strong></a></span> <span class="math inline">\((t_2-t_1;t_1;t_2)\)</span>, <span class="math inline">\((-1;1;0)\)</span>, <span class="math inline">\((1;0;1)\)</span>.</p>
+<p><span id="h2-3-11"><a href="./2-3.html#p2-3-11"><strong>2.3.11.</strong></a></span> <span class="math inline">\((t;-2t;t)\)</span>, <span class="math inline">\((1;-2;1)\)</span>.</p>
+<p><span id="h2-3-12"><a href="./2-3.html#p2-3-12"><strong>2.3.12.</strong></a></span> Ерөнхий шийд <span class="math inline">\((0;0;0;0;0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
+<p><span id="h2-3-13"><a href="./2-3.html#p2-3-13"><strong>2.3.13.</strong></a></span> <span class="math inline">\((2t_1-3t_2;t_1;t_2)\)</span>, <span class="math inline">\((2;1;0)\)</span>, <span class="math inline">\((-3;0;1)\)</span>.</p>
+<p><span id="h2-3-14"><a href="./2-3.html#p2-3-14"><strong>2.3.14.</strong></a></span> <span class="math inline">\((t_1;t_2;t_2-2t_1)\)</span>, <span class="math inline">\((1;0;-2)\)</span>, <span class="math inline">\((0;1;1)\)</span>.</p>
+<p><span id="h2-3-15"><a href="./2-3.html#p2-3-15"><strong>2.3.15.</strong></a></span> Ерөнхий шийд <span class="math inline">\((0;0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
+<p><span id="h2-3-16"><a href="./2-3.html#p2-3-16"><strong>2.3.16.</strong></a></span> <span class="math inline">\((8t_1-7t_2;-6t_1+5t_2;t_1;t_2)\)</span>, <span class="math inline">\((8;-6;1;0)\)</span>, <span class="math inline">\((-7;5;0;1)\)</span>.</p>
+<p><span id="h2-3-17"><a href="./2-3.html#p2-3-17"><strong>2.3.17.</strong></a></span> <span class="math inline">\((-2t;7t;0;3t)\)</span>, <span class="math inline">\((-2;7;0;3)\)</span>.<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a></p>
+<p><span id="h2-3-18"><a href="./2-3.html#p2-3-18"><strong>2.3.18.</strong></a></span> <span class="math inline">\((-3t_1-5t_2;2t_1+3t_2;t_1;0;t_2)\)</span>, <span class="math inline">\((-3;2;1;0;0)\)</span>, <span class="math inline">\((-5;3;0;0;1)\)</span>.<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a></p>
+<p><span id="h2-3-19"><a href="./2-3.html#p2-3-19"><strong>2.3.19.</strong></a></span> <span class="math inline">\(\lambda=6\)</span> үед ерөнхий шийд <span class="math inline">\((7t;2t;3t)\)</span>, суурь шийдүүдийн систем <span class="math inline">\((7;2;3)\)</span>. <span class="math inline">\(\lambda\neq6\)</span> үед ерөнхий шийд <span class="math inline">\((0;0;0)\)</span>; суурь шийдүүдийн систем байхгүй.<a href="#fn13" class="footnote-ref" id="fnref13" role="doc-noteref"><sup>13</sup></a></p>
+<p><span id="h2-3-20"><a href="./2-3.html#p2-3-20"><strong>2.3.20.</strong></a></span> <span class="math inline">\(\lambda=2\)</span> үед ерөнхий шийд <span class="math inline">\((t;0;-2t)\)</span>, суурь шийдүүдийн систем <span class="math inline">\((1;0;-2)\)</span>. <span class="math inline">\(\lambda=-4\)</span> үед ерөнхий шийд <span class="math inline">\((5t;-24t;-4t)\)</span>, суурь шийдүүдийн систем <span class="math inline">\((5;-24;-4)\)</span>. <span class="math inline">\(\lambda\neq2\)</span>, <span class="math inline">\(\lambda\neq-4\)</span> үед ерөнхий шийд <span class="math inline">\((0;0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
+<p><span id="h2-3-22"><a href="./2-3.html#p2-3-22"><strong>2.3.22.</strong></a></span> <strong>а)</strong> <span class="math inline">\(\bar a_1\)</span> ба <span class="math inline">\(\bar a_2\)</span>; <strong>б)</strong> <span class="math inline">\(B_2\)</span>; <strong>в)</strong> нэгэн төрлийн системийн ерөнхий шийд <span class="math inline">\((2t;-t)\)</span>; нэгэн төрлийн бус системийн ерөнхий шийд <span class="math inline">\((2t-2;3-t)\)</span> эсвэл <span class="math inline">\((2t;2-t)\)</span>.</p>
+<p><span id="h2-3-23"><a href="./2-3.html#p2-3-23"><strong>2.3.23.</strong></a></span> <strong>а)</strong> Систем нийцгүй; <strong>б)</strong> <span class="math inline">\(B_3\)</span>; <strong>в)</strong> нэгэн төрлийн системийн ерөнхий шийд <span class="math inline">\((13t;2t;7t)\)</span>.</p>
+<p><span id="h2-3-24"><a href="./2-3.html#p2-3-24"><strong>2.3.24.</strong></a></span> <strong>а)</strong> <span class="math inline">\(\bar a_1\)</span> ба <span class="math inline">\(\bar a_3\)</span>; <strong>б)</strong> <span class="math inline">\(B_2\)</span> ба <span class="math inline">\(B_3\)</span>; <strong>в)</strong> нэгэн төрлийн системийн ерөнхий шийд <span class="math inline">\((t_1;t_2;t_1+t_2)\)</span> эсвэл <span class="math inline">\((2t_1-t_2;-t_1+2t_2;t_1+t_2)\)</span>; нэгэн төрлийн бус системийн ерөнхий шийд <span class="math inline">\((1+t_1;1+t_2;1+t_1+t_2)\)</span> эсвэл <span class="math inline">\((1+2t_1-t_2;1-t_1+2t_2;1+t_1+t_2)\)</span> эсвэл <span class="math inline">\((t_1;1+t_2;t_1+t_2)\)</span> эсвэл <span class="math inline">\((2t_1-t_2;1-t_1+2t_2;t_1+t_2)\)</span>.</p>
+<p><span id="h2-3-25"><a href="./2-3.html#p2-3-25"><strong>2.3.25.</strong></a></span> <strong>а)</strong> <span class="math inline">\(\bar a_1\)</span>, <span class="math inline">\(\bar a_2\)</span>, <span class="math inline">\(\bar a_3\)</span>; <strong>б)</strong> <span class="math inline">\(B_3\)</span>; <strong>в)</strong> нэгэн төрлийн системийн ерөнхий шийд <span class="math inline">\((3t;0;4t;0)\)</span>; нэгэн төрлийн бус системийн ерөнхий шийд <span class="math inline">\((3t-1;-2;4t+1;2)\)</span> эсвэл <span class="math inline">\((3t+2;-2;4t+5;2)\)</span> эсвэл <span class="math inline">\((3t-4;-2;4t-3;2)\)</span>.</p>
+<p><span id="h2-3-26"><a href="./2-3.html#p2-3-26"><strong>2.3.26.</strong></a></span> <span class="math inline">\((t;2t)\)</span>, <span class="math inline">\((1;2)\)</span>.</p>
+<p><span id="h2-3-27"><a href="./2-3.html#p2-3-27"><strong>2.3.27.</strong></a></span> <span class="math inline">\((t\sqrt3;t)\)</span>, <span class="math inline">\((\sqrt3;1)\)</span>.</p>
+<p><span id="h2-3-28"><a href="./2-3.html#p2-3-28"><strong>2.3.28.</strong></a></span> <span class="math inline">\((0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
+<p><span id="h2-3-29"><a href="./2-3.html#p2-3-29"><strong>2.3.29.</strong></a></span> <span class="math inline">\((-2t;t)\)</span>, <span class="math inline">\((-2;1)\)</span>.</p>
+<p><span id="h2-3-30"><a href="./2-3.html#p2-3-30"><strong>2.3.30.</strong></a></span> <span class="math inline">\((t_1+t_2;2t_1;2t_2)\)</span>, <span class="math inline">\((1;2;0)\)</span>, <span class="math inline">\((1;0;2)\)</span>.<a href="#fn14" class="footnote-ref" id="fnref14" role="doc-noteref"><sup>14</sup></a></p>
+<p><span id="h2-3-31"><a href="./2-3.html#p2-3-31"><strong>2.3.31.</strong></a></span> <span class="math inline">\((t;7t;-5t)\)</span>, <span class="math inline">\((1;7;-5)\)</span>.</p>
+<p><span id="h2-3-32"><a href="./2-3.html#p2-3-32"><strong>2.3.32.</strong></a></span> <span class="math inline">\((0;0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
+<p><span id="h2-3-33"><a href="./2-3.html#p2-3-33"><strong>2.3.33.</strong></a></span> <span class="math inline">\((t;-t;t)\)</span>, <span class="math inline">\((1;-1;1)\)</span>.</p>
+<p><span id="h2-3-34"><a href="./2-3.html#p2-3-34"><strong>2.3.34.</strong></a></span> <span class="math inline">\((2t_1-3t_2;t_1;t_2)\)</span>, <span class="math inline">\((2;1;0)\)</span>, <span class="math inline">\((-3;0;1)\)</span>.</p>
+<p><span id="h2-3-35"><a href="./2-3.html#p2-3-35"><strong>2.3.35.</strong></a></span> <span class="math inline">\((t;3t;5t)\)</span>, <span class="math inline">\((1;3;5)\)</span>.</p>
+<p><span id="h2-3-36"><a href="./2-3.html#p2-3-36"><strong>2.3.36.</strong></a></span> <span class="math inline">\((t_1-t_2;t_1-t_3;t_1;t_1;t_2;t_3)\)</span>, <span class="math inline">\((1;1;1;1;0;0)\)</span>, <span class="math inline">\((-1;0;0;0;1;0)\)</span>, <span class="math inline">\((0;-1;0;0;0;1)\)</span>.<a href="#fn15" class="footnote-ref" id="fnref15" role="doc-noteref"><sup>15</sup></a></p>
+<p><span id="h2-3-37"><a href="./2-3.html#p2-3-37"><strong>2.3.37.</strong></a></span> <span class="math inline">\((0;0;0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
+<p><span id="h2-3-38"><a href="./2-3.html#p2-3-38"><strong>2.3.38.</strong></a></span> <span class="math inline">\((2t_1+2t_2;t_1;-5t_2;7t_2)\)</span>, <span class="math inline">\((2;1;0;0)\)</span>, <span class="math inline">\((2;0;-5;7)\)</span>.</p>
+<p><span id="h2-3-39"><a href="./2-3.html#p2-3-39"><strong>2.3.39.</strong></a></span> <span class="math inline">\((0;t_1-2t_2;3t_1;0;3t_2)\)</span>, <span class="math inline">\((0;1;3;0;0)\)</span>, <span class="math inline">\((0;-2;0;0;3)\)</span>.</p>
+<p><span id="h2-3-40"><a href="./2-3.html#p2-3-40"><strong>2.3.40.</strong></a></span> <span class="math inline">\(a=-1\)</span> үед ерөнхий шийд <span class="math inline">\((-5t;t;3t)\)</span>, суурь шийдүүдийн систем <span class="math inline">\((-5;1;3)\)</span>. <span class="math inline">\(a\neq-1\)</span> үед ерөнхий шийд <span class="math inline">\((0;0;0)\)</span>; суурь шийдүүдийн систем байхгүй.</p>
+<p><span id="h2-3-41"><a href="./2-3.html#p2-3-41"><strong>2.3.41.</strong></a></span> <span class="math inline">\(\lambda=3\)</span> үед ерөнхий шийд <span class="math inline">\((2t_1+5t_2;3t_1-3t_2;7t_1;7t_2)\)</span>, суурь шийдүүдийн систем <span class="math inline">\((2;3;7;0)\)</span>, <span class="math inline">\((5;-3;0;7)\)</span>. <span class="math inline">\(\lambda\neq3\)</span> үед ерөнхий шийд <span class="math inline">\((5t;-3t;0;7t)\)</span>, суурь шийдүүдийн систем <span class="math inline">\((5;-3;0;7)\)</span>.<a href="#fn16" class="footnote-ref" id="fnref16" role="doc-noteref"><sup>16</sup></a></p>
+<p><span id="h2-3-42"><a href="./2-3.html#p2-3-42"><strong>2.3.42.</strong></a></span> Болохгүй; болно; болно.</p>
+<p><span id="h2-3-43"><a href="./2-3.html#p2-3-43"><strong>2.3.43.</strong></a></span> Болно.</p>
+<p><span id="h2-3-44"><a href="./2-3.html#p2-3-44"><strong>2.3.44.</strong></a></span> Болно; болохгүй; болохгүй.</p>
+<p><span id="h2-3-45"><a href="./2-3.html#p2-3-45"><strong>2.3.45.</strong></a></span> Үгүй; тийм.</p>
+<p><span id="h2-3-46"><a href="./2-3.html#p2-3-46"><strong>2.3.46.</strong></a></span> Үгүй; тийм.</p>
+<p><span id="h2-3-47"><a href="./2-3.html#p2-3-47"><strong>2.3.47.</strong></a></span> Тийм.</p>
+<p><span id="h2-3-48"><a href="./2-3.html#p2-3-48"><strong>2.3.48.</strong></a></span> <strong>а)</strong> Тийм. <strong>б)</strong> Үгүй.</p>
+<p><span id="h2-3-49"><a href="./2-3.html#p2-3-49"><strong>2.3.49.</strong></a></span> Үгүй.</p>
+<p><span id="h2-3-50"><a href="./2-3.html#p2-3-50"><strong>2.3.50.</strong></a></span> Болно: систем тодорхой үед.</p>
+<p><span id="h2-3-51"><a href="./2-3.html#p2-3-51"><strong>2.3.51.</strong></a></span> <strong>а)</strong> Тийм. <strong>б)</strong> Үгүй.</p>
+<p><span id="h2-3-52"><a href="./2-3.html#p2-3-52"><strong>2.3.52.</strong></a></span> Үгүй.</p>
+<p><span id="h2-3-53"><a href="./2-3.html#p2-3-53"><strong>2.3.53.</strong></a></span> Үгүй; тийм.</p>
+<p><span id="h2-3-54"><a href="./2-3.html#p2-3-54"><strong>2.3.54.</strong></a></span> <span class="math inline">\(m&gt;n\)</span> үед юу ч хэлж болохгүй; <span class="math inline">\(m\leqslant n\)</span> үед суурь шийдүүдийн систем ядаж нэг шийдтэй (энд <span class="math inline">\(m\)</span> нь тэгшитгэлийн тоо, <span class="math inline">\(n\)</span> нь системийн үл мэдэгдэгчийн тоо).</p>
+<p><span id="h2-3-55"><a href="./2-3.html#p2-3-55"><strong>2.3.55.</strong></a></span> Нэгдүгээр системийн шийдийн олонлог хоёр дахь системийн шийдийн олонлогийг агуулна.</p>
+<p><span id="h2-3-56"><a href="./2-3.html#p2-3-56"><strong>2.3.56.</strong></a></span> <span class="math inline">\(\alpha_1+\alpha_2+\dots+\alpha_n=1\)</span>.</p>
+<p><span id="h2-3-57"><a href="./2-3.html#p2-3-57"><strong>2.3.57.</strong></a></span> <span class="math inline">\(e=ad-bc\)</span>.</p>
 </section>
 </div>
 
@@ -1500,7 +1505,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1516,13 +1521,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1535,9 +1540,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1549,12 +1568,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1564,7 +1584,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1574,8 +1594,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1583,6 +1608,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

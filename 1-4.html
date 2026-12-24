@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1368,13 +1373,13 @@ A\cdot A^{-1}&amp;=\begin{pmatrix}1 &amp; 2 &amp; 3 \\ 4 &amp; 5 &amp; 6 \\ 7 &a
 \]</span></p>
 </div>
 <p><em>Урвуу матрицыг уялдсан матрицын аргаар ол:</em></p>
-<p><span id="p1-4-2"><strong>1.4.2.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 1 &amp; 0\end{pmatrix}\)</span>.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
-<p><span id="p1-4-3"><strong>1.4.3.</strong></span> <span class="math inline">\(\begin{pmatrix}1/3 &amp; 2/3 &amp; 2/3 \\ 2/3 &amp; 1/3 &amp; -2/3 \\ 2/3 &amp; -2/3 &amp; 1/3\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-4"><strong>1.4.4.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; -3 \\ 3 &amp; 2 &amp; -4 \\ 2 &amp; -1 &amp; 0\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-5"><strong>1.4.5.</strong></span> <span class="math inline">\(\begin{pmatrix}2 &amp; -3 &amp; 1 \\ 4 &amp; -5 &amp; 2 \\ 5 &amp; -7 &amp; 3\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-6"><strong>1.4.6.</strong></span> <span class="math inline">\(\begin{pmatrix}3 &amp; 2 &amp; 1 \\ 2 &amp; 3 &amp; 1 \\ 2 &amp; 1 &amp; 3\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-7"><strong>1.4.7.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; 3 \\ 4 &amp; 5 &amp; 6 \\ 7 &amp; 8 &amp; 9\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-8"><strong>1.4.8.</strong></span> <span class="math inline">\(\begin{pmatrix}5 &amp; 3 &amp; 1 \\ 1 &amp; -3 &amp; -2 \\ -5 &amp; 2 &amp; 1\end{pmatrix}\)</span>.</p>
+<p><span id="p1-4-2"><strong>1.4.2.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 1 &amp; 0\end{pmatrix}\)</span>.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> <a href="./ans-1.html#h1-4-2" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-3"><strong>1.4.3.</strong></span> <span class="math inline">\(\begin{pmatrix}1/3 &amp; 2/3 &amp; 2/3 \\ 2/3 &amp; 1/3 &amp; -2/3 \\ 2/3 &amp; -2/3 &amp; 1/3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-3" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-4"><strong>1.4.4.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; -3 \\ 3 &amp; 2 &amp; -4 \\ 2 &amp; -1 &amp; 0\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-4" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-5"><strong>1.4.5.</strong></span> <span class="math inline">\(\begin{pmatrix}2 &amp; -3 &amp; 1 \\ 4 &amp; -5 &amp; 2 \\ 5 &amp; -7 &amp; 3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-5" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-6"><strong>1.4.6.</strong></span> <span class="math inline">\(\begin{pmatrix}3 &amp; 2 &amp; 1 \\ 2 &amp; 3 &amp; 1 \\ 2 &amp; 1 &amp; 3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-6" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-7"><strong>1.4.7.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; 3 \\ 4 &amp; 5 &amp; 6 \\ 7 &amp; 8 &amp; 9\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-7" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-8"><strong>1.4.8.</strong></span> <span class="math inline">\(\begin{pmatrix}5 &amp; 3 &amp; 1 \\ 1 &amp; -3 &amp; -2 \\ -5 &amp; 2 &amp; 1\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-8" class="ans-btn">Хариу</a></p>
 <div id="p1-4-9" class="book-example">
 <p><strong>1.4.9.</strong> <span class="math inline">\(A=\begin{pmatrix}a_{11} &amp; a_{12} \\ a_{21} &amp; a_{22}\end{pmatrix}\)</span> матрицын урвуу матрицыг ол.</p>
 <p><strong>Бодолт.</strong> 1) <span class="math inline">\(\det A=\begin{vmatrix}a_{11} &amp; a_{12} \\ a_{21} &amp; a_{22}\end{vmatrix}=a_{11}a_{22}-a_{12}a_{21}\)</span>. Зөвхөн <span class="math inline">\(\det A\neq0\)</span> үед <span class="math inline">\(A^{-1}\)</span> матриц оршин байна.</p>
@@ -1396,10 +1401,10 @@ A^{-1}=\frac{1}{\det A}\cdot\widetilde{A}=\frac{1}{a_{11}a_{22}-a_{12}a_{21}}\be
 </ol>
 </div>
 <p><em>Бодлого <a href="#p1-4-9">1.4.9</a>-ийн үр дүнг ашиглан урвуу матрицыг ол:</em></p>
-<p><span id="p1-4-10"><strong>1.4.10.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 \\ 1 &amp; 3\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-11"><strong>1.4.11.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 \\ 3 &amp; 4\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-12"><strong>1.4.12.</strong></span> <span class="math inline">\(\begin{pmatrix}x &amp; z \\ y &amp; -x\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-13"><strong>1.4.13.</strong></span> <span class="math inline">\(\begin{pmatrix}a &amp; -b \\ -a &amp; b\end{pmatrix}\)</span>.</p>
+<p><span id="p1-4-10"><strong>1.4.10.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 \\ 1 &amp; 3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-10" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-11"><strong>1.4.11.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 \\ 3 &amp; 4\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-11" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-12"><strong>1.4.12.</strong></span> <span class="math inline">\(\begin{pmatrix}x &amp; z \\ y &amp; -x\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-12" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-13"><strong>1.4.13.</strong></span> <span class="math inline">\(\begin{pmatrix}a &amp; -b \\ -a &amp; b\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-13" class="ans-btn">Хариу</a></p>
 <div id="p1-4-14" class="book-example">
 <p><strong>1.4.14.</strong> Өгөгдсөн матрицын урвуу матрицыг (элементар хувиргалтын аргаар) ол: <span class="math display">\[
 A=\begin{pmatrix}1 &amp; 1 &amp; 1 \\ 1 &amp; 2 &amp; -1 \\ 2 &amp; 2 &amp; 4\end{pmatrix}.
@@ -1420,12 +1425,12 @@ A^{-1}\cdot A&amp;=\begin{pmatrix}5 &amp; -1 &amp; -3/2 \\ -3 &amp; 1 &amp; 1 \\
 \]</span></p>
 </div>
 <p><em>Урвуу матрицыг элементар хувиргалтын аргаар ол:</em></p>
-<p><span id="p1-4-15"><strong>1.4.15.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 &amp; 1 \\ 1 &amp; 2 &amp; 1 \\ 1 &amp; 1 &amp; 2\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-16"><strong>1.4.16.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 &amp; 1 \\ -2 &amp; -1 &amp; -2 \\ 2 &amp; 3 &amp; 3\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-17"><strong>1.4.17.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; 3 \\ 2 &amp; 6 &amp; 4 \\ 3 &amp; 10 &amp; 8\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-18"><strong>1.4.18.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; 3 \\ 2 &amp; 6 &amp; 4 \\ -4 &amp; -14 &amp; -6\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-19"><strong>1.4.19.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; -3 &amp; 4 \\ 5 &amp; 6 &amp; 7 &amp; -2 \\ -1 &amp; 0 &amp; 1 &amp; 2 \\ 3 &amp; 4 &amp; 5 &amp; 6\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-20"><strong>1.4.20.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; 3 &amp; -2 &amp; 4 \\ 2 &amp; 6 &amp; 2 &amp; 1 &amp; 0 \\ 3 &amp; 0 &amp; -1 &amp; 1 &amp; 2 \\ -1 &amp; 4 &amp; 0 &amp; 5 &amp; -4 \\ 5 &amp; -4 &amp; -1 &amp; -1 &amp; 8\end{pmatrix}\)</span>.</p>
+<p><span id="p1-4-15"><strong>1.4.15.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 &amp; 1 \\ 1 &amp; 2 &amp; 1 \\ 1 &amp; 1 &amp; 2\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-15" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-16"><strong>1.4.16.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 &amp; 1 \\ -2 &amp; -1 &amp; -2 \\ 2 &amp; 3 &amp; 3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-16" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-17"><strong>1.4.17.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; 3 \\ 2 &amp; 6 &amp; 4 \\ 3 &amp; 10 &amp; 8\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-17" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-18"><strong>1.4.18.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; 3 \\ 2 &amp; 6 &amp; 4 \\ -4 &amp; -14 &amp; -6\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-18" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-19"><strong>1.4.19.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; -3 &amp; 4 \\ 5 &amp; 6 &amp; 7 &amp; -2 \\ -1 &amp; 0 &amp; 1 &amp; 2 \\ 3 &amp; 4 &amp; 5 &amp; 6\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-19" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-20"><strong>1.4.20.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; 3 &amp; -2 &amp; 4 \\ 2 &amp; 6 &amp; 2 &amp; 1 &amp; 0 \\ 3 &amp; 0 &amp; -1 &amp; 1 &amp; 2 \\ -1 &amp; 4 &amp; 0 &amp; 5 &amp; -4 \\ 5 &amp; -4 &amp; -1 &amp; -1 &amp; 8\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-20" class="ans-btn">Хариу</a></p>
 <div id="p1-4-21" class="book-example">
 <p><strong>1.4.21.</strong> <span class="math inline">\(n\times n\)</span> хэмжээст өгөгдсөн матрицын урвуу матрицыг элементар хувиргалтын аргаар ол: <span class="math display">\[
 A=\begin{pmatrix}1 &amp; 1 &amp; 1 &amp; \dots &amp; 1 \\ 1 &amp; 0 &amp; 1 &amp; \dots &amp; 1 \\ 1 &amp; 1 &amp; 0 &amp; \dots &amp; 1 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ 1 &amp; 1 &amp; 1 &amp; \dots &amp; 0\end{pmatrix}.
@@ -1443,11 +1448,11 @@ A^{-1}=\begin{pmatrix}2-n &amp; 1 &amp; 1 &amp; \dots &amp; 1 \\ 1 &amp; -1 &amp
 \]</span></p>
 </div>
 <p><em><span class="math inline">\(n\times n\)</span> хэмжээст өгөгдсөн матрицын урвуу матрицыг элементар хувиргалтын аргаар ол:</em></p>
-<p><span id="p1-4-22"><strong>1.4.22.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 0 &amp; 0 &amp; \dots &amp; 0 &amp; 0 \\ 1 &amp; 1 &amp; 0 &amp; \dots &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 1 &amp; \dots &amp; 0 &amp; 0 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; \dots &amp; 1 &amp; 1\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-23"><strong>1.4.23.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 &amp; 0 &amp; \dots &amp; 0 \\ 0 &amp; 1 &amp; 1 &amp; \dots &amp; 0 \\ 0 &amp; 0 &amp; 1 &amp; \dots &amp; 0 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; \dots &amp; 1\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-24"><strong>1.4.24.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 0 &amp; 0 &amp; \dots &amp; 0 \\ 1 &amp; 1 &amp; 0 &amp; \dots &amp; 0 \\ 1 &amp; 1 &amp; 1 &amp; \dots &amp; 0 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ 1 &amp; 1 &amp; 1 &amp; \dots &amp; 1\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-25"><strong>1.4.25.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 &amp; 1 &amp; \dots &amp; 1 \\ 0 &amp; 1 &amp; 1 &amp; \dots &amp; 1 \\ 0 &amp; 0 &amp; 1 &amp; \dots &amp; 1 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; \dots &amp; 1\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-26"><strong>1.4.26.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -1 &amp; 0 &amp; \dots &amp; 0 &amp; 0 \\ -1 &amp; 2 &amp; -1 &amp; \dots &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 2 &amp; \dots &amp; 0 &amp; 0 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; \dots &amp; 2 &amp; -1 \\ 0 &amp; 0 &amp; 0 &amp; \dots &amp; -1 &amp; 2\end{pmatrix}\)</span>.</p>
+<p><span id="p1-4-22"><strong>1.4.22.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 0 &amp; 0 &amp; \dots &amp; 0 &amp; 0 \\ 1 &amp; 1 &amp; 0 &amp; \dots &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 1 &amp; \dots &amp; 0 &amp; 0 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; \dots &amp; 1 &amp; 1\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-22" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-23"><strong>1.4.23.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 &amp; 0 &amp; \dots &amp; 0 \\ 0 &amp; 1 &amp; 1 &amp; \dots &amp; 0 \\ 0 &amp; 0 &amp; 1 &amp; \dots &amp; 0 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; \dots &amp; 1\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-23" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-24"><strong>1.4.24.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 0 &amp; 0 &amp; \dots &amp; 0 \\ 1 &amp; 1 &amp; 0 &amp; \dots &amp; 0 \\ 1 &amp; 1 &amp; 1 &amp; \dots &amp; 0 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ 1 &amp; 1 &amp; 1 &amp; \dots &amp; 1\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-24" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-25"><strong>1.4.25.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 &amp; 1 &amp; \dots &amp; 1 \\ 0 &amp; 1 &amp; 1 &amp; \dots &amp; 1 \\ 0 &amp; 0 &amp; 1 &amp; \dots &amp; 1 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; \dots &amp; 1\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-25" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-26"><strong>1.4.26.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -1 &amp; 0 &amp; \dots &amp; 0 &amp; 0 \\ -1 &amp; 2 &amp; -1 &amp; \dots &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 2 &amp; \dots &amp; 0 &amp; 0 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; \dots &amp; 2 &amp; -1 \\ 0 &amp; 0 &amp; 0 &amp; \dots &amp; -1 &amp; 2\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-26" class="ans-btn">Хариу</a></p>
 <div id="p1-4-27" class="book-example">
 <p><strong>1.4.27.</strong> Матрицан тэгшитгэлийг бод: <span class="math display">\[
 \begin{pmatrix}-1 &amp; 2 \\ 2 &amp; -3\end{pmatrix}\cdot X=\begin{pmatrix}-2 &amp; 3 \\ 1 &amp; -4\end{pmatrix}.
@@ -1486,14 +1491,14 @@ X=A^{-1}BC^{-1}=\begin{pmatrix}1 &amp; 0 \\ -1/2 &amp; 1/2\end{pmatrix}\begin{pm
 </ol>
 </div>
 <p><em>Матрицан тэгшитгэлүүдийг бод:</em></p>
-<p><span id="p1-4-29"><strong>1.4.29.</strong></span> <span class="math inline">\(\begin{pmatrix}-1 &amp; 1 \\ 0 &amp; 1\end{pmatrix}\cdot X=\begin{pmatrix}2 &amp; 0 \\ -1 &amp; 3\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-30"><strong>1.4.30.</strong></span> <span class="math inline">\(X\cdot\begin{pmatrix}-1 &amp; 1 \\ 0 &amp; 1\end{pmatrix}=\begin{pmatrix}2 &amp; 0 \\ -1 &amp; 3\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-31"><strong>1.4.31.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -1 \\ -2 &amp; 2\end{pmatrix}\cdot X=\begin{pmatrix}2 &amp; -1 \\ 0 &amp; 3\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-32"><strong>1.4.32.</strong></span> <span class="math inline">\(\begin{pmatrix}-1 &amp; 1 \\ 0 &amp; 2\end{pmatrix}\cdot X\cdot\begin{pmatrix}-1 &amp; 1/2 \\ 0 &amp; 1/2\end{pmatrix}=\begin{pmatrix}1 &amp; 2 \\ -2 &amp; 4\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-33"><strong>1.4.33.</strong></span> <span class="math inline">\(X\cdot\begin{pmatrix}1 &amp; 2 &amp; -3 \\ 3 &amp; 2 &amp; -4 \\ 2 &amp; -1 &amp; 0\end{pmatrix}=\begin{pmatrix}1 &amp; -3 &amp; 0 \\ 2 &amp; 2 &amp; -1 \\ -1 &amp; -2 &amp; 4\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-34"><strong>1.4.34.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -2 &amp; 3 \\ 2 &amp; 3 &amp; -1 \\ 0 &amp; -2 &amp; 1\end{pmatrix}\cdot X=\begin{pmatrix}7 \\ 0 \\ 7\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-35"><strong>1.4.35.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; 3 \\ 2 &amp; 4 &amp; 6 \\ 3 &amp; 6 &amp; 9\end{pmatrix}\cdot X=\begin{pmatrix}1 \\ 2 \\ 10\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-36"><strong>1.4.36.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -2 &amp; -1 \\ -3 &amp; 2 &amp; 2 \\ 3 &amp; -1 &amp; -2\end{pmatrix}\cdot X=\begin{pmatrix}1 &amp; 0 \\ 2 &amp; -2 \\ -3 &amp; 1\end{pmatrix}\)</span>.</p>
+<p><span id="p1-4-29"><strong>1.4.29.</strong></span> <span class="math inline">\(\begin{pmatrix}-1 &amp; 1 \\ 0 &amp; 1\end{pmatrix}\cdot X=\begin{pmatrix}2 &amp; 0 \\ -1 &amp; 3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-29" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-30"><strong>1.4.30.</strong></span> <span class="math inline">\(X\cdot\begin{pmatrix}-1 &amp; 1 \\ 0 &amp; 1\end{pmatrix}=\begin{pmatrix}2 &amp; 0 \\ -1 &amp; 3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-30" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-31"><strong>1.4.31.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -1 \\ -2 &amp; 2\end{pmatrix}\cdot X=\begin{pmatrix}2 &amp; -1 \\ 0 &amp; 3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-31" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-32"><strong>1.4.32.</strong></span> <span class="math inline">\(\begin{pmatrix}-1 &amp; 1 \\ 0 &amp; 2\end{pmatrix}\cdot X\cdot\begin{pmatrix}-1 &amp; 1/2 \\ 0 &amp; 1/2\end{pmatrix}=\begin{pmatrix}1 &amp; 2 \\ -2 &amp; 4\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-32" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-33"><strong>1.4.33.</strong></span> <span class="math inline">\(X\cdot\begin{pmatrix}1 &amp; 2 &amp; -3 \\ 3 &amp; 2 &amp; -4 \\ 2 &amp; -1 &amp; 0\end{pmatrix}=\begin{pmatrix}1 &amp; -3 &amp; 0 \\ 2 &amp; 2 &amp; -1 \\ -1 &amp; -2 &amp; 4\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-33" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-34"><strong>1.4.34.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -2 &amp; 3 \\ 2 &amp; 3 &amp; -1 \\ 0 &amp; -2 &amp; 1\end{pmatrix}\cdot X=\begin{pmatrix}7 \\ 0 \\ 7\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-34" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-35"><strong>1.4.35.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; 3 \\ 2 &amp; 4 &amp; 6 \\ 3 &amp; 6 &amp; 9\end{pmatrix}\cdot X=\begin{pmatrix}1 \\ 2 \\ 10\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-35" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-36"><strong>1.4.36.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -2 &amp; -1 \\ -3 &amp; 2 &amp; 2 \\ 3 &amp; -1 &amp; -2\end{pmatrix}\cdot X=\begin{pmatrix}1 &amp; 0 \\ 2 &amp; -2 \\ -3 &amp; 1\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-36" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1501,38 +1506,38 @@ X=A^{-1}BC^{-1}=\begin{pmatrix}1 &amp; 0 \\ -1/2 &amp; 1/2\end{pmatrix}\begin{pm
 <p><a href="./ans-1.html#ans-1-4">Хариу →</a></p>
 </div>
 <p><em>Өгөгдсөн матрицын урвуу матрицыг (уялдсан матрицын аргаар) ол:</em></p>
-<p><span id="p1-4-37"><strong>1.4.37.</strong></span> <span class="math inline">\(\begin{pmatrix}-1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 2 \\ 0 &amp; 0{,}5 &amp; 0\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-38"><strong>1.4.38.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 &amp; -1 \\ 8 &amp; 3 &amp; -6 \\ -4 &amp; -1 &amp; 3\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-39"><strong>1.4.39.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 &amp; 2 \\ 2 &amp; -1 &amp; 2 \\ 4 &amp; 1 &amp; 4\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-40"><strong>1.4.40.</strong></span> <span class="math inline">\(\begin{pmatrix}3 &amp; 4 &amp; 2 \\ 2 &amp; -4 &amp; -3 \\ 1 &amp; 5 &amp; 1\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-41"><strong>1.4.41.</strong></span> <span class="math inline">\(\begin{pmatrix}3 &amp; -1 &amp; 2 \\ 4 &amp; -3 &amp; 3 \\ 1 &amp; 3 &amp; 0\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-42"><strong>1.4.42.</strong></span> <span class="math inline">\(\begin{pmatrix}5 &amp; 8 &amp; -1 \\ 2 &amp; -3 &amp; 2 \\ 1 &amp; 2 &amp; 3\end{pmatrix}\)</span>.</p>
+<p><span id="p1-4-37"><strong>1.4.37.</strong></span> <span class="math inline">\(\begin{pmatrix}-1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 2 \\ 0 &amp; 0{,}5 &amp; 0\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-37" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-38"><strong>1.4.38.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 &amp; -1 \\ 8 &amp; 3 &amp; -6 \\ -4 &amp; -1 &amp; 3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-38" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-39"><strong>1.4.39.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 &amp; 2 \\ 2 &amp; -1 &amp; 2 \\ 4 &amp; 1 &amp; 4\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-39" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-40"><strong>1.4.40.</strong></span> <span class="math inline">\(\begin{pmatrix}3 &amp; 4 &amp; 2 \\ 2 &amp; -4 &amp; -3 \\ 1 &amp; 5 &amp; 1\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-40" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-41"><strong>1.4.41.</strong></span> <span class="math inline">\(\begin{pmatrix}3 &amp; -1 &amp; 2 \\ 4 &amp; -3 &amp; 3 \\ 1 &amp; 3 &amp; 0\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-41" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-42"><strong>1.4.42.</strong></span> <span class="math inline">\(\begin{pmatrix}5 &amp; 8 &amp; -1 \\ 2 &amp; -3 &amp; 2 \\ 1 &amp; 2 &amp; 3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-42" class="ans-btn">Хариу</a></p>
 <p><em>Өгөгдсөн матрицын урвуу матрицыг (элементар хувиргалтын аргаар) ол:</em></p>
-<p><span id="p1-4-43"><strong>1.4.43.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -1 &amp; -1 \\ -1 &amp; 2 &amp; 1 \\ -1 &amp; 1 &amp; 2\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-44"><strong>1.4.44.</strong></span> <span class="math inline">\(\begin{pmatrix}2 &amp; 7 &amp; 3 \\ 3 &amp; 9 &amp; 4 \\ 1 &amp; 5 &amp; 3\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-45"><strong>1.4.45.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; -2 &amp; 4 \\ 2 &amp; 6 &amp; 1 &amp; 0 \\ 3 &amp; 0 &amp; 1 &amp; 2 \\ -1 &amp; 4 &amp; 5 &amp; -4\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-46"><strong>1.4.46.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 0 &amp; 0 &amp; 0 &amp; \dots &amp; 0 &amp; 0 \\ a &amp; 1 &amp; 0 &amp; 0 &amp; \dots &amp; 0 &amp; 0 \\ 0 &amp; a &amp; 1 &amp; 0 &amp; \dots &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; a &amp; 1 &amp; \dots &amp; 0 &amp; 0 \\ \vdots &amp; \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; \dots &amp; a &amp; 1\end{pmatrix}\)</span> (<span class="math inline">\(n\times n\)</span> хэмжээст).</p>
-<p><span id="p1-4-47"><strong>1.4.47.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; a &amp; a^2 &amp; a^3 &amp; \dots &amp; a^n \\ 0 &amp; 1 &amp; a &amp; a^2 &amp; \dots &amp; a^{n-1} \\ 0 &amp; 0 &amp; 1 &amp; a &amp; \dots &amp; a^{n-2} \\ \vdots &amp; \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; \dots &amp; 1\end{pmatrix}\)</span> (<span class="math inline">\((n+1)\times(n+1)\)</span> хэмжээст).</p>
-<p><span id="p1-4-48"><strong>1.4.48.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; 3 &amp; 4 &amp; \dots &amp; n-1 &amp; n \\ 0 &amp; 1 &amp; 2 &amp; 3 &amp; \dots &amp; n-2 &amp; n-1 \\ 0 &amp; 0 &amp; 1 &amp; 2 &amp; \dots &amp; n-3 &amp; n-2 \\ \vdots &amp; \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; \dots &amp; 1 &amp; 2 \\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; \dots &amp; 0 &amp; 1\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-49"><strong>1.4.49.</strong></span> <span class="math inline">\(\begin{pmatrix}0 &amp; 1 &amp; 1 &amp; \dots &amp; 1 \\ 1 &amp; 0 &amp; 1 &amp; \dots &amp; 1 \\ 1 &amp; 1 &amp; 0 &amp; \dots &amp; 1 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ 1 &amp; 1 &amp; 1 &amp; \dots &amp; 0\end{pmatrix}\)</span> (<span class="math inline">\(n\times n\)</span> хэмжээст).</p>
+<p><span id="p1-4-43"><strong>1.4.43.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -1 &amp; -1 \\ -1 &amp; 2 &amp; 1 \\ -1 &amp; 1 &amp; 2\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-43" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-44"><strong>1.4.44.</strong></span> <span class="math inline">\(\begin{pmatrix}2 &amp; 7 &amp; 3 \\ 3 &amp; 9 &amp; 4 \\ 1 &amp; 5 &amp; 3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-44" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-45"><strong>1.4.45.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; -2 &amp; 4 \\ 2 &amp; 6 &amp; 1 &amp; 0 \\ 3 &amp; 0 &amp; 1 &amp; 2 \\ -1 &amp; 4 &amp; 5 &amp; -4\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-45" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-46"><strong>1.4.46.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 0 &amp; 0 &amp; 0 &amp; \dots &amp; 0 &amp; 0 \\ a &amp; 1 &amp; 0 &amp; 0 &amp; \dots &amp; 0 &amp; 0 \\ 0 &amp; a &amp; 1 &amp; 0 &amp; \dots &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; a &amp; 1 &amp; \dots &amp; 0 &amp; 0 \\ \vdots &amp; \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; \dots &amp; a &amp; 1\end{pmatrix}\)</span> (<span class="math inline">\(n\times n\)</span> хэмжээст). <a href="./ans-1.html#h1-4-46" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-47"><strong>1.4.47.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; a &amp; a^2 &amp; a^3 &amp; \dots &amp; a^n \\ 0 &amp; 1 &amp; a &amp; a^2 &amp; \dots &amp; a^{n-1} \\ 0 &amp; 0 &amp; 1 &amp; a &amp; \dots &amp; a^{n-2} \\ \vdots &amp; \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; \dots &amp; 1\end{pmatrix}\)</span> (<span class="math inline">\((n+1)\times(n+1)\)</span> хэмжээст). <a href="./ans-1.html#h1-4-47" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-48"><strong>1.4.48.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 2 &amp; 3 &amp; 4 &amp; \dots &amp; n-1 &amp; n \\ 0 &amp; 1 &amp; 2 &amp; 3 &amp; \dots &amp; n-2 &amp; n-1 \\ 0 &amp; 0 &amp; 1 &amp; 2 &amp; \dots &amp; n-3 &amp; n-2 \\ \vdots &amp; \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; \dots &amp; 1 &amp; 2 \\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; \dots &amp; 0 &amp; 1\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-48" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-49"><strong>1.4.49.</strong></span> <span class="math inline">\(\begin{pmatrix}0 &amp; 1 &amp; 1 &amp; \dots &amp; 1 \\ 1 &amp; 0 &amp; 1 &amp; \dots &amp; 1 \\ 1 &amp; 1 &amp; 0 &amp; \dots &amp; 1 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ 1 &amp; 1 &amp; 1 &amp; \dots &amp; 0\end{pmatrix}\)</span> (<span class="math inline">\(n\times n\)</span> хэмжээст). <a href="./ans-1.html#h1-4-49" class="ans-btn">Хариу</a></p>
 <p><em>Матрицан тэгшитгэлийг бод:</em></p>
-<p><span id="p1-4-50"><strong>1.4.50.</strong></span> <span class="math inline">\(X\cdot\begin{pmatrix}1 &amp; 2 \\ 3 &amp; 4\end{pmatrix}=\begin{pmatrix}0 &amp; 0 \\ 0 &amp; 0\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-51"><strong>1.4.51.</strong></span> <span class="math inline">\(X\cdot\begin{pmatrix}4 &amp; 3 \\ -5 &amp; -4\end{pmatrix}=\begin{pmatrix}1 &amp; 0 \\ 0 &amp; 1\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-52"><strong>1.4.52.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 \\ 1 &amp; 1\end{pmatrix}\cdot X=\begin{pmatrix}2 \\ 3\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-53"><strong>1.4.53.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 \\ 1 &amp; 1\end{pmatrix}\cdot X=\begin{pmatrix}2 \\ 2\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-54"><strong>1.4.54.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -1 \\ 2 &amp; 3\end{pmatrix}\cdot X\cdot\begin{pmatrix}-5 &amp; 6 \\ -4 &amp; 5\end{pmatrix}=\begin{pmatrix}1 &amp; -1 \\ 2 &amp; 3\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-55"><strong>1.4.55.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -1 \\ 2 &amp; 3\end{pmatrix}\cdot X\cdot\begin{pmatrix}2 &amp; -2 \\ -4 &amp; 5\end{pmatrix}=\begin{pmatrix}1 &amp; -1 \\ 2 &amp; 3\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-56"><strong>1.4.56.</strong></span> <span class="math inline">\(X\cdot\begin{pmatrix}1 &amp; 0 &amp; 0 \\ 0 &amp; 2 &amp; 0 \\ 0 &amp; 0 &amp; 3\end{pmatrix}=\begin{pmatrix}0 &amp; 0 &amp; 1 \\ 0 &amp; 2 &amp; 0 \\ 3 &amp; 0 &amp; 0\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-57"><strong>1.4.57.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -2 &amp; 3 \\ 2 &amp; 3 &amp; -1 \\ 0 &amp; -2 &amp; 1\end{pmatrix}\cdot X=\begin{pmatrix}2 \\ -1 \\ 3\end{pmatrix}\)</span>.</p>
-<p><span id="p1-4-58"><strong>1.4.58.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -2 &amp; 3 \\ 2 &amp; 3 &amp; -1 \\ 0 &amp; -2 &amp; 1\end{pmatrix}\cdot X\cdot\begin{pmatrix}1 &amp; 2 &amp; 3 \\ 4 &amp; 5 &amp; 6 \\ 7 &amp; 8 &amp; 0\end{pmatrix}=\begin{pmatrix}1 &amp; 2 &amp; 3 \\ 4 &amp; 5 &amp; 6 \\ 7 &amp; 8 &amp; 0\end{pmatrix}\)</span>.</p>
+<p><span id="p1-4-50"><strong>1.4.50.</strong></span> <span class="math inline">\(X\cdot\begin{pmatrix}1 &amp; 2 \\ 3 &amp; 4\end{pmatrix}=\begin{pmatrix}0 &amp; 0 \\ 0 &amp; 0\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-50" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-51"><strong>1.4.51.</strong></span> <span class="math inline">\(X\cdot\begin{pmatrix}4 &amp; 3 \\ -5 &amp; -4\end{pmatrix}=\begin{pmatrix}1 &amp; 0 \\ 0 &amp; 1\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-51" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-52"><strong>1.4.52.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 \\ 1 &amp; 1\end{pmatrix}\cdot X=\begin{pmatrix}2 \\ 3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-52" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-53"><strong>1.4.53.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; 1 \\ 1 &amp; 1\end{pmatrix}\cdot X=\begin{pmatrix}2 \\ 2\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-53" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-54"><strong>1.4.54.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -1 \\ 2 &amp; 3\end{pmatrix}\cdot X\cdot\begin{pmatrix}-5 &amp; 6 \\ -4 &amp; 5\end{pmatrix}=\begin{pmatrix}1 &amp; -1 \\ 2 &amp; 3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-54" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-55"><strong>1.4.55.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -1 \\ 2 &amp; 3\end{pmatrix}\cdot X\cdot\begin{pmatrix}2 &amp; -2 \\ -4 &amp; 5\end{pmatrix}=\begin{pmatrix}1 &amp; -1 \\ 2 &amp; 3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-55" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-56"><strong>1.4.56.</strong></span> <span class="math inline">\(X\cdot\begin{pmatrix}1 &amp; 0 &amp; 0 \\ 0 &amp; 2 &amp; 0 \\ 0 &amp; 0 &amp; 3\end{pmatrix}=\begin{pmatrix}0 &amp; 0 &amp; 1 \\ 0 &amp; 2 &amp; 0 \\ 3 &amp; 0 &amp; 0\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-56" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-57"><strong>1.4.57.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -2 &amp; 3 \\ 2 &amp; 3 &amp; -1 \\ 0 &amp; -2 &amp; 1\end{pmatrix}\cdot X=\begin{pmatrix}2 \\ -1 \\ 3\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-57" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-58"><strong>1.4.58.</strong></span> <span class="math inline">\(\begin{pmatrix}1 &amp; -2 &amp; 3 \\ 2 &amp; 3 &amp; -1 \\ 0 &amp; -2 &amp; 1\end{pmatrix}\cdot X\cdot\begin{pmatrix}1 &amp; 2 &amp; 3 \\ 4 &amp; 5 &amp; 6 \\ 7 &amp; 8 &amp; 0\end{pmatrix}=\begin{pmatrix}1 &amp; 2 &amp; 3 \\ 4 &amp; 5 &amp; 6 \\ 7 &amp; 8 &amp; 0\end{pmatrix}\)</span>. <a href="./ans-1.html#h1-4-58" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-1.html#ans-1-4">Хариу →</a></p>
 </div>
-<p><span id="p1-4-59"><strong>1.4.59.</strong></span> <span class="math inline">\(A\)</span> матриц квадрат биш бол дараах нөхцөлийг хангах <span class="math inline">\(B\)</span> матриц оршин байж болох уу: <strong>а)</strong> <span class="math inline">\(BA=E\)</span>; <strong>б)</strong> <span class="math inline">\(AB=E\)</span>?</p>
-<p><span id="p1-4-60"><strong>1.4.60.</strong></span> Квадрат матриц <span class="math inline">\(A\)</span>-ийн хувьд <span class="math inline">\(BA=AC=E\)</span> байх <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> матрицууд олддог бол <span class="math inline">\(B=C\)</span> болохыг батал.</p>
+<p><span id="p1-4-59"><strong>1.4.59.</strong></span> <span class="math inline">\(A\)</span> матриц квадрат биш бол дараах нөхцөлийг хангах <span class="math inline">\(B\)</span> матриц оршин байж болох уу: <strong>а)</strong> <span class="math inline">\(BA=E\)</span>; <strong>б)</strong> <span class="math inline">\(AB=E\)</span>? <a href="./ans-1.html#h1-4-59" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-60"><strong>1.4.60.</strong></span> Квадрат матриц <span class="math inline">\(A\)</span>-ийн хувьд <span class="math inline">\(BA=AC=E\)</span> байх <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> матрицууд олддог бол <span class="math inline">\(B=C\)</span> болохыг батал. <a href="./ans-1.html#h1-4-60" class="ans-btn">Хариу</a></p>
 <p><span id="p1-4-61"><strong>1.4.61.</strong></span> Дараах нь үнэн үү:</p>
 <ul>
 <li><strong>а)</strong> <span class="math inline">\((2A)^{-1}=0{,}5\cdot A^{-1}\)</span> <span class="math inline">\(\left(\text{тоон тэнцлийн аналог: }\dfrac{1}{2a}=\dfrac12\cdot\dfrac1a\right)\)</span>;</li>
@@ -1540,50 +1545,50 @@ X=A^{-1}BC^{-1}=\begin{pmatrix}1 &amp; 0 \\ -1/2 &amp; 1/2\end{pmatrix}\begin{pm
 <li><strong>в)</strong> <span class="math inline">\((-E)^{-1}=-E\)</span> <span class="math inline">\(\left(\text{аналог: }\dfrac{1}{-1}=-1\right)\)</span>;</li>
 <li><strong>г)</strong> <span class="math inline">\((AB)^{-1}=A^{-1}B^{-1}\)</span> <span class="math inline">\(\left(\text{аналог: }\dfrac{1}{ab}=\dfrac1a\cdot\dfrac1b\right)\)</span>;</li>
 <li><strong>д)</strong> <span class="math inline">\((A^T)^{-1}=(A^{-1})^T\)</span>;</li>
-<li><strong>е)</strong> <span class="math inline">\((A^2)^{-1}=(A^{-1})^2\)</span> <span class="math inline">\(\left(\text{аналог: }\dfrac{1}{a^2}=\dfrac1a\cdot\dfrac1a\right)\)</span>?</li>
+<li><strong>е)</strong> <span class="math inline">\((A^2)^{-1}=(A^{-1})^2\)</span> <span class="math inline">\(\left(\text{аналог: }\dfrac{1}{a^2}=\dfrac1a\cdot\dfrac1a\right)\)</span>? <a href="./ans-1.html#h1-4-61" class="ans-btn">Хариу</a></li>
 </ul>
 <p><span id="p1-4-62"><strong>1.4.62.</strong></span> Дараах нь үнэн үү:</p>
 <ul>
 <li><strong>а)</strong> <span class="math inline">\(|A|=0\)</span> бол <span class="math inline">\(|A^{-1}|=0\)</span>;</li>
 <li><strong>б)</strong> <span class="math inline">\(|A|=2\)</span> бол <span class="math inline">\(|A^{-1}|=-2\)</span>;</li>
 <li><strong>в)</strong> <span class="math inline">\(|A|=2\)</span> бол <span class="math inline">\(|A^{-1}|=0{,}5\)</span>;</li>
-<li><strong>г)</strong> <span class="math inline">\(|A|\cdot|A^{-1}|=1\)</span>?</li>
+<li><strong>г)</strong> <span class="math inline">\(|A|\cdot|A^{-1}|=1\)</span>? <a href="./ans-1.html#h1-4-62" class="ans-btn">Хариу</a></li>
 </ul>
-<p><span id="p1-4-63"><strong>1.4.63.</strong></span> <span class="math inline">\(A^{-1}\)</span> матриц <span class="math inline">\(A\)</span> матрицтай ижил хэмжээтэй байдаг нь үнэн үү?</p>
+<p><span id="p1-4-63"><strong>1.4.63.</strong></span> <span class="math inline">\(A^{-1}\)</span> матриц <span class="math inline">\(A\)</span> матрицтай ижил хэмжээтэй байдаг нь үнэн үү? <a href="./ans-1.html#h1-4-63" class="ans-btn">Хариу</a></p>
 <p><span id="p1-4-64"><strong>1.4.64.</strong></span> Эхний өгүүлбэрээс хоёр дахь нь мөрдөн гарах уу (<span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> нь дурын матриц):</p>
 <ul>
 <li><strong>а)</strong> <span class="math inline">\(AB=E\)</span>; <span class="math inline">\(BA=E\)</span>;</li>
 <li><strong>б)</strong> <span class="math inline">\(AB=2E\)</span>; <span class="math inline">\(BA=2E\)</span>;</li>
-<li><strong>в)</strong> <span class="math inline">\(A\cdot A=E\)</span>; <span class="math inline">\(A=E\)</span> эсвэл <span class="math inline">\(A=-E\)</span>?</li>
+<li><strong>в)</strong> <span class="math inline">\(A\cdot A=E\)</span>; <span class="math inline">\(A=E\)</span> эсвэл <span class="math inline">\(A=-E\)</span>? <a href="./ans-1.html#h1-4-64" class="ans-btn">Хариу</a></li>
 </ul>
 <p><span id="p1-4-65"><strong>1.4.65.</strong></span> Эхний өгүүлбэрээс хоёр дахь нь мөрдөн гарах уу (<span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> нь квадрат матриц):</p>
 <ul>
 <li><strong>а)</strong> <span class="math inline">\(AB=E\)</span>; <span class="math inline">\(BA=E\)</span>;</li>
-<li><strong>б)</strong> <span class="math inline">\(AB=2E\)</span>; <span class="math inline">\(BA=2E\)</span>?</li>
+<li><strong>б)</strong> <span class="math inline">\(AB=2E\)</span>; <span class="math inline">\(BA=2E\)</span>? <a href="./ans-1.html#h1-4-65" class="ans-btn">Хариу</a></li>
 </ul>
-<p><span id="p1-4-66"><strong>1.4.66.</strong></span> <span class="math inline">\(AX=B\)</span> матрицан тэгшитгэл: <strong>а)</strong> нэг шийдтэй; <strong>б)</strong> хоёр шийдтэй; <strong>в)</strong> 17 шийдтэй; <strong>г)</strong> шийдгүй байж болох уу?</p>
-<p><span id="p1-4-67"><strong>1.4.67.</strong></span> Дараах тэгшитгэлүүд эквивалент уу: <strong>а)</strong> <span class="math inline">\(AX=B\)</span> ба <span class="math inline">\(X=A^{-1}B\)</span>; <strong>б)</strong> <span class="math inline">\(AX=B\)</span> ба <span class="math inline">\(X=BA^{-1}\)</span>; <strong>в)</strong> <span class="math inline">\(AX=B\)</span> ба <span class="math inline">\(X=AB^{-1}\)</span>; <strong>г)</strong> <span class="math inline">\(AX=B\)</span> ба <span class="math inline">\(X=B^{-1}A\)</span>?</p>
+<p><span id="p1-4-66"><strong>1.4.66.</strong></span> <span class="math inline">\(AX=B\)</span> матрицан тэгшитгэл: <strong>а)</strong> нэг шийдтэй; <strong>б)</strong> хоёр шийдтэй; <strong>в)</strong> 17 шийдтэй; <strong>г)</strong> шийдгүй байж болох уу? <a href="./ans-1.html#h1-4-66" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-67"><strong>1.4.67.</strong></span> Дараах тэгшитгэлүүд эквивалент уу: <strong>а)</strong> <span class="math inline">\(AX=B\)</span> ба <span class="math inline">\(X=A^{-1}B\)</span>; <strong>б)</strong> <span class="math inline">\(AX=B\)</span> ба <span class="math inline">\(X=BA^{-1}\)</span>; <strong>в)</strong> <span class="math inline">\(AX=B\)</span> ба <span class="math inline">\(X=AB^{-1}\)</span>; <strong>г)</strong> <span class="math inline">\(AX=B\)</span> ба <span class="math inline">\(X=B^{-1}A\)</span>? <a href="./ans-1.html#h1-4-67" class="ans-btn">Хариу</a></p>
 <p><span id="p1-4-68"><strong>1.4.68.</strong></span> <span class="math inline">\(A\)</span> матрицад дараах үйлдлийг хийвэл <span class="math inline">\(A^{-1}\)</span> матриц хэрхэн өөрчлөгдөх вэ:</p>
 <ul>
 <li><strong>а)</strong> <span class="math inline">\(i\)</span>-р ба <span class="math inline">\(j\)</span>-р мөрийн (<span class="math inline">\(i\)</span>-р ба <span class="math inline">\(j\)</span>-р баганын) байрыг солих;</li>
 <li><strong>б)</strong> <span class="math inline">\(i\)</span>-р мөрийг (баганыг) <span class="math inline">\(\lambda\neq0\)</span> тоогоор үржүүлэх;</li>
-<li><strong>в)</strong> <span class="math inline">\(i\)</span>-р мөр (багана) дээр <span class="math inline">\(\lambda\)</span> тоогоор үржүүлсэн <span class="math inline">\(j\)</span>-р мөрийг (баганыг) нэмэх?</li>
+<li><strong>в)</strong> <span class="math inline">\(i\)</span>-р мөр (багана) дээр <span class="math inline">\(\lambda\)</span> тоогоор үржүүлсэн <span class="math inline">\(j\)</span>-р мөрийг (баганыг) нэмэх? <a href="./ans-1.html#h1-4-68" class="ans-btn">Хариу</a></li>
 </ul>
-<p><span id="p1-4-69"><strong>1.4.69.</strong></span> <span class="math inline">\(A\cdot X=0\)</span> матрицан тэгшитгэл (<span class="math inline">\(A\)</span> нь квадрат матриц) <span class="math inline">\(|A|=0\)</span> үед, зөвхөн тэр үед л тэг биш шийдтэй болохыг батал.</p>
-<p><span id="p1-4-70"><strong>1.4.70.</strong></span> <span class="math inline">\(a_{ij}=a_{ji}\)</span> (<span class="math inline">\(\forall\, i,j\)</span>) бол квадрат матриц <span class="math inline">\(A=(a_{ij})\)</span>-г <em>тэгш хэмтэй</em> гэнэ. Тэгш хэмтэй матрицын урвуу матриц тэгш хэмтэй байхыг батал.</p>
+<p><span id="p1-4-69"><strong>1.4.69.</strong></span> <span class="math inline">\(A\cdot X=0\)</span> матрицан тэгшитгэл (<span class="math inline">\(A\)</span> нь квадрат матриц) <span class="math inline">\(|A|=0\)</span> үед, зөвхөн тэр үед л тэг биш шийдтэй болохыг батал. <a href="./ans-1.html#h1-4-69" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-70"><strong>1.4.70.</strong></span> <span class="math inline">\(a_{ij}=a_{ji}\)</span> (<span class="math inline">\(\forall\, i,j\)</span>) бол квадрат матриц <span class="math inline">\(A=(a_{ij})\)</span>-г <em>тэгш хэмтэй</em> гэнэ. Тэгш хэмтэй матрицын урвуу матриц тэгш хэмтэй байхыг батал. <a href="./ans-1.html#h1-4-70" class="ans-btn">Хариу</a></p>
 <p><span id="p1-4-71"><strong>1.4.71.</strong></span> Матрицан тэгшитгэлийг бод: <span class="math display">\[
 \begin{pmatrix}1 &amp; 1 &amp; 1 &amp; \dots &amp; 1 \\ 0 &amp; 1 &amp; 1 &amp; \dots &amp; 1 \\ 0 &amp; 0 &amp; 1 &amp; \dots &amp; 1 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; \dots &amp; 1\end{pmatrix}\cdot X=\begin{pmatrix}1 &amp; 2 &amp; 3 &amp; \dots &amp; n \\ 0 &amp; 1 &amp; 2 &amp; \dots &amp; n-1 \\ 0 &amp; 0 &amp; 1 &amp; \dots &amp; n-2 \\ \vdots &amp; \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ 0 &amp; 0 &amp; 0 &amp; \dots &amp; 1\end{pmatrix}.
-\]</span></p>
+\]</span> <a href="./ans-1.html#h1-4-71" class="ans-btn">Хариу</a></p>
 <p><span id="p1-4-72"><strong>1.4.72.</strong></span> Квадрат матриц <span class="math inline">\(A\)</span>-ийн хувьд ямар нэг натурал <span class="math inline">\(k\)</span>-д <span class="math inline">\(A^k=0\)</span> тэнцэл биелдэг бол <span class="math display">\[
 (E-A)^{-1}=E+A+\dots+A^{k-1}
-\]</span> болохыг батал.</p>
-<p><span id="p1-4-73"><strong>1.4.73.</strong></span> <span class="math inline">\((k+l)\times(k+l)\)</span> хэмжээст <span class="math inline">\(\begin{pmatrix}E_k &amp; A \\ 0 &amp; E_l\end{pmatrix}\)</span> матрицын урвуу матрицыг ол. Энд <span class="math inline">\(E_k\)</span> ба <span class="math inline">\(E_l\)</span> нь харгалзан <span class="math inline">\(k\times k\)</span> ба <span class="math inline">\(l\times l\)</span> хэмжээст нэгж матриц, <span class="math inline">\(A\)</span> нь <span class="math inline">\(k\times l\)</span> хэмжээст дурын матриц.</p>
+\]</span> болохыг батал. <a href="./ans-1.html#h1-4-72" class="ans-btn">Хариу</a></p>
+<p><span id="p1-4-73"><strong>1.4.73.</strong></span> <span class="math inline">\((k+l)\times(k+l)\)</span> хэмжээст <span class="math inline">\(\begin{pmatrix}E_k &amp; A \\ 0 &amp; E_l\end{pmatrix}\)</span> матрицын урвуу матрицыг ол. Энд <span class="math inline">\(E_k\)</span> ба <span class="math inline">\(E_l\)</span> нь харгалзан <span class="math inline">\(k\times k\)</span> ба <span class="math inline">\(l\times l\)</span> хэмжээст нэгж матриц, <span class="math inline">\(A\)</span> нь <span class="math inline">\(k\times l\)</span> хэмжээст дурын матриц. <a href="./ans-1.html#h1-4-73" class="ans-btn">Хариу</a></p>
 <p><span id="p1-4-74"><strong>1.4.74.</strong></span> <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> матрицууд нь <span class="math inline">\(\begin{pmatrix}A &amp; B \\ 0 &amp; C\end{pmatrix}\)</span> матрицыг зохиож болох хэмжээтэй бөгөөд <span class="math inline">\(A^{-1}\)</span> ба <span class="math inline">\(C^{-1}\)</span> матрицууд оршин байдаг бол <span class="math display">\[
 \begin{pmatrix}A &amp; B \\ 0 &amp; C\end{pmatrix}^{-1}=\begin{pmatrix}A^{-1} &amp; -A^{-1}BC^{-1} \\ 0 &amp; C^{-1}\end{pmatrix}
 \]</span> болохыг батал.</p>
-<p><span id="p1-4-75"><strong>1.4.75.</strong></span> <span class="math inline">\(A\)</span> матрицыг <span class="math inline">\(90^\circ\)</span> эргүүлэхэд <span class="math inline">\(A_1\)</span> матриц гардаг бол <span class="math inline">\(A^{-1}\)</span> матрицыг эсрэг чиглэлд <span class="math inline">\(90^\circ\)</span> эргүүлэхэд урвуу матриц <span class="math inline">\(A_1^{-1}\)</span> гарахыг батал.</p>
+<p><span id="p1-4-75"><strong>1.4.75.</strong></span> <span class="math inline">\(A\)</span> матрицыг <span class="math inline">\(90^\circ\)</span> эргүүлэхэд <span class="math inline">\(A_1\)</span> матриц гардаг бол <span class="math inline">\(A^{-1}\)</span> матрицыг эсрэг чиглэлд <span class="math inline">\(90^\circ\)</span> эргүүлэхэд урвуу матриц <span class="math inline">\(A_1^{-1}\)</span> гарахыг батал. <a href="./ans-1.html#h1-4-75" class="ans-btn">Хариу</a></p>
 <p><span id="p1-4-76"><strong>1.4.76*.</strong></span> <span class="math inline">\(r\)</span> рангтай дурын <span class="math inline">\((m\times n)\)</span> матриц <span class="math inline">\(A\)</span>-г <span class="math inline">\(A=A_1\cdot E_r\cdot A_2\)</span> үржвэр хэлбэрт бичиж болохыг батал. Энд <span class="math inline">\(A_1\)</span> ба <span class="math inline">\(A_2\)</span> (харгалзан <span class="math inline">\(m\times m\)</span> ба <span class="math inline">\(n\times n\)</span> хэмжээст) нь үл бөхөх матриц, <span class="math inline">\(E_r\)</span> матрицын <span class="math inline">\(a_{11}=a_{22}=\dots=a_{rr}=1\)</span>, бусад бүх элемент нь 0-тэй тэнцүү.</p>
-<p><span id="p1-4-77"><strong>1.4.77*.</strong></span> Дурын (квадрат биш ч байж болох) <span class="math inline">\(A\)</span> матрицын хувьд <span class="math inline">\(AXA=A\)</span> тэгшитгэл шийдтэй болохыг батал.</p>
+<p><span id="p1-4-77"><strong>1.4.77*.</strong></span> Дурын (квадрат биш ч байж болох) <span class="math inline">\(A\)</span> матрицын хувьд <span class="math inline">\(AXA=A\)</span> тэгшитгэл шийдтэй болохыг батал. <a href="./ans-1.html#h1-4-77" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1613,7 +1618,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1629,13 +1634,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1648,9 +1653,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1662,12 +1681,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1677,7 +1697,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1687,8 +1707,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1696,6 +1721,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

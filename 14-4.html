@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1429,12 +1434,12 @@ J=\frac12\int\limits_{0}^{1}x^2\,dx\int\limits_{0}^{1-x}y(1-x-y)^2\,dy=\\
 \]</span></p>
 </div>
 <p><em>Дараах гурвалсан интегралуудыг тэгш өнцөгт координатад бод:</em></p>
-<p><span id="p14-4-2"><strong>14.4.2.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V (x+y+z)\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=1\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span> хавтгайгаар хязгаарлагдсан куб.</p>
-<p><span id="p14-4-3"><strong>14.4.3.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V (1-y)xz\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(x+y+z=1\)</span> хавтгайгаар хязгаарлагдсан.</p>
-<p><span id="p14-4-4"><strong>14.4.4.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  x^2y^2z\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=1\)</span>, <span class="math inline">\(x=3\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=2\)</span>, <span class="math inline">\(z=2\)</span>, <span class="math inline">\(z=5\)</span> хавтгайгаар хязгаарлагдсан параллелепипед.</p>
-<p><span id="p14-4-5"><strong>14.4.5.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V \dfrac{dx\,dy\,dz}{(x+y+z+1)^3}\)</span>, энд <span class="math inline">\(V\)</span> нь координатын хавтгайнууд ба <span class="math inline">\(x+y+z=1\)</span> хавтгайгаар хязгаарлагдсан.</p>
-<p><span id="p14-4-6"><strong>14.4.6.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  x\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x^2+y^2=1\)</span> цилиндр ба <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=3\)</span> хавтгайгаар хязгаарлагдсан.</p>
-<p><span id="p14-4-7"><strong>14.4.7.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  xyz\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь координатын хавтгайнууд ба <span class="math inline">\(x^2+y^2+z^2=1\)</span> бөмбөрцгөөр хязгаарлагдсан, нэгдүгээр октантад оршино.</p>
+<p><span id="p14-4-2"><strong>14.4.2.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V (x+y+z)\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=1\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span> хавтгайгаар хязгаарлагдсан куб. <a href="./ans-14.html#h14-4-2" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-3"><strong>14.4.3.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V (1-y)xz\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(x+y+z=1\)</span> хавтгайгаар хязгаарлагдсан. <a href="./ans-14.html#h14-4-3" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-4"><strong>14.4.4.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  x^2y^2z\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=1\)</span>, <span class="math inline">\(x=3\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=2\)</span>, <span class="math inline">\(z=2\)</span>, <span class="math inline">\(z=5\)</span> хавтгайгаар хязгаарлагдсан параллелепипед. <a href="./ans-14.html#h14-4-4" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-5"><strong>14.4.5.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V \dfrac{dx\,dy\,dz}{(x+y+z+1)^3}\)</span>, энд <span class="math inline">\(V\)</span> нь координатын хавтгайнууд ба <span class="math inline">\(x+y+z=1\)</span> хавтгайгаар хязгаарлагдсан. <a href="./ans-14.html#h14-4-5" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-6"><strong>14.4.6.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  x\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x^2+y^2=1\)</span> цилиндр ба <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=3\)</span> хавтгайгаар хязгаарлагдсан. <a href="./ans-14.html#h14-4-6" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-7"><strong>14.4.7.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  xyz\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь координатын хавтгайнууд ба <span class="math inline">\(x^2+y^2+z^2=1\)</span> бөмбөрцгөөр хязгаарлагдсан, нэгдүгээр октантад оршино. <a href="./ans-14.html#h14-4-7" class="ans-btn">Хариу</a></p>
 <div id="p14-4-8" class="book-example">
 <p><strong>14.4.8.</strong> <span class="math inline">\(V\)</span> муж <span class="math inline">\(z=2\)</span> хавтгай ба <span class="math inline">\(2z=x^2+y^2\)</span> параболоидоор хязгаарлагдсан бол <span class="math display">\[
 \iiint\limits_V (x^2+y^2)\,dx\,dy\,dz
@@ -1453,9 +1458,9 @@ J=\iiint\limits_V (x^2+y^2)\,dx\,dy\,dz=\iiint\limits_V  r^3\,dr\,d\varphi\,dz=\
 \]</span></p>
 </div>
 <p><em>Цилиндр координатад шилжиж дараах гурвалсан интегралуудыг бод:</em></p>
-<p><span id="p14-4-9"><strong>14.4.9.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x^2+y^2+z^2=2Rz\)</span> бөмбөрцөг, <span class="math inline">\(x^2+y^2=z^2\)</span> конусоор хязгаарлагдсан бөгөөд <span class="math inline">\((0,0,R)\)</span> цэгийг агуулна.</p>
-<p><span id="p14-4-10"><strong>14.4.10.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{2}dx\int\limits_{0}^{\sqrt{2x-x^2}}dy\int\limits_{0}^{a}z\sqrt{x^2+y^2}\,dz\)</span> (эхлээд гурвалсан интегралд хувирга).</p>
-<p><span id="p14-4-11"><strong>14.4.11.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{2r}dx\int\limits_{-\sqrt{2rx-x^2}}^{\sqrt{2rx-x^2}}dy\int\limits_{0}^{\sqrt{4r^2-x^2-y^2}}dz\)</span> (эхлээд гурвалсан интегралд шилжүүл).<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p><span id="p14-4-9"><strong>14.4.9.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x^2+y^2+z^2=2Rz\)</span> бөмбөрцөг, <span class="math inline">\(x^2+y^2=z^2\)</span> конусоор хязгаарлагдсан бөгөөд <span class="math inline">\((0,0,R)\)</span> цэгийг агуулна. <a href="./ans-14.html#h14-4-9" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-10"><strong>14.4.10.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{2}dx\int\limits_{0}^{\sqrt{2x-x^2}}dy\int\limits_{0}^{a}z\sqrt{x^2+y^2}\,dz\)</span> (эхлээд гурвалсан интегралд хувирга). <a href="./ans-14.html#h14-4-10" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-11"><strong>14.4.11.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{2r}dx\int\limits_{-\sqrt{2rx-x^2}}^{\sqrt{2rx-x^2}}dy\int\limits_{0}^{\sqrt{4r^2-x^2-y^2}}dz\)</span> (эхлээд гурвалсан интегралд шилжүүл).<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> <a href="./ans-14.html#h14-4-11" class="ans-btn">Хариу</a></p>
 <div id="p14-4-12" class="book-example">
 <p><strong>14.4.12.</strong> Дараалсан интегралыг бод: <span class="math display">\[
 \int\limits_{0}^{1}dx\int\limits_{0}^{\sqrt{1-x^2}}dy\int\limits_{0}^{\sqrt{1-x^2-y^2}}(x^2+y^2+z^2)\,dz.
@@ -1479,11 +1484,11 @@ J=\iiint\limits_V (x^2+y^2+z^2)\,dx\,dy\,dz=\int\limits_{0}^{\frac\pi2}\sin\varp
 \]</span></p>
 </div>
 <p><em>Дараалсан интегралуудыг бод:</em></p>
-<p><span id="p14-4-13"><strong>14.4.13.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{1}dx\int\limits_{x^2}^{x}dy\int\limits_{x^2+y^2}^{2(x^2+y^2)}dz\)</span>.</p>
-<p><span id="p14-4-14"><strong>14.4.14.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{1}dx\int\limits_{0}^{1-x}dy\int\limits_{xy}^{x+y}dz\)</span>.</p>
-<p><span id="p14-4-15"><strong>14.4.15.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{a}dx\int\limits_{0}^{\sqrt{a^2-x^2}}dy\int\limits_{\frac{x^2+y^2}a}^{\sqrt{x^2+y^2}}dz\)</span>.</p>
-<p><span id="p14-4-16"><strong>14.4.16.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{a}dx\int\limits_{0}^{a-x}dy\int\limits_{0}^{\sqrt{a^2-x^2}}dz\)</span>.</p>
-<p><span id="p14-4-17"><strong>14.4.17.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{\frac\pi2}d\varphi\int\limits_{0}^{a}\rho\,d\rho\int\limits_{\rho}^{a+\sqrt{a^2-\rho^2}}dz\)</span>.</p>
+<p><span id="p14-4-13"><strong>14.4.13.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{1}dx\int\limits_{x^2}^{x}dy\int\limits_{x^2+y^2}^{2(x^2+y^2)}dz\)</span>. <a href="./ans-14.html#h14-4-13" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-14"><strong>14.4.14.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{1}dx\int\limits_{0}^{1-x}dy\int\limits_{xy}^{x+y}dz\)</span>. <a href="./ans-14.html#h14-4-14" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-15"><strong>14.4.15.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{a}dx\int\limits_{0}^{\sqrt{a^2-x^2}}dy\int\limits_{\frac{x^2+y^2}a}^{\sqrt{x^2+y^2}}dz\)</span>. <a href="./ans-14.html#h14-4-15" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-16"><strong>14.4.16.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{a}dx\int\limits_{0}^{a-x}dy\int\limits_{0}^{\sqrt{a^2-x^2}}dz\)</span>. <a href="./ans-14.html#h14-4-16" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-17"><strong>14.4.17.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{\frac\pi2}d\varphi\int\limits_{0}^{a}\rho\,d\rho\int\limits_{\rho}^{a+\sqrt{a^2-\rho^2}}dz\)</span>. <a href="./ans-14.html#h14-4-17" class="ans-btn">Хариу</a></p>
 <div id="p14-4-18" class="book-example">
 <p><strong>14.4.18.</strong> <span class="math inline">\(x^2+y^2+z^2=22\)</span> бөмбөрцөг ба <span class="math inline">\(9z=x^2+y^2\)</span> параболоидын гадаргуугаар хязгаарлагдсан биеийн эзлэхүүнийг бод.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(V\)</span> бие <span class="math inline">\(Oxy\)</span> хавтгайн дээр, <span class="math inline">\(z_2=\sqrt{22-x^2-y^2}\)</span> хагас бөмбөрцөг ба <span class="math inline">\(z_1=\dfrac19(x^2+y^2)\)</span> параболоидын хооронд оршино (Зураг 173).</p>
@@ -1509,10 +1514,10 @@ v=4\int\limits_{0}^{\frac\pi2}d\varphi\int\limits_{0}^{\sqrt{18}}\left(r\sqrt{22
 \]</span></p>
 </div>
 <p><em>Дараах гадаргуунуудаар хязгаарлагдсан биеийн эзлэхүүнийг бод:</em></p>
-<p><span id="p14-4-19"><strong>14.4.19.</strong></span> <span class="math inline">\(z=x^2+y^2\)</span>, <span class="math inline">\(z=2(x^2+y^2)\)</span>, <span class="math inline">\(y=x\)</span>, <span class="math inline">\(y=x^2\)</span>.</p>
-<p><span id="p14-4-20"><strong>14.4.20.</strong></span> <span class="math inline">\(z=\sqrt{x^2+y^2}\)</span>, <span class="math inline">\(3z=x^2+y^2\)</span>.</p>
-<p><span id="p14-4-21"><strong>14.4.21.</strong></span> <span class="math inline">\(4z=16-x^2-y^2\)</span>, <span class="math inline">\(z=4-x-y\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
-<p><span id="p14-4-22"><strong>14.4.22.</strong></span> <span class="math inline">\(\dfrac{x^2}4+\dfrac{y^2}9+\dfrac{z^2}1=1\)</span>, <span class="math inline">\(\dfrac{x^2}4+\dfrac{y^2}9=z\)</span>.</p>
+<p><span id="p14-4-19"><strong>14.4.19.</strong></span> <span class="math inline">\(z=x^2+y^2\)</span>, <span class="math inline">\(z=2(x^2+y^2)\)</span>, <span class="math inline">\(y=x\)</span>, <span class="math inline">\(y=x^2\)</span>. <a href="./ans-14.html#h14-4-19" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-20"><strong>14.4.20.</strong></span> <span class="math inline">\(z=\sqrt{x^2+y^2}\)</span>, <span class="math inline">\(3z=x^2+y^2\)</span>. <a href="./ans-14.html#h14-4-20" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-21"><strong>14.4.21.</strong></span> <span class="math inline">\(4z=16-x^2-y^2\)</span>, <span class="math inline">\(z=4-x-y\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> <a href="./ans-14.html#h14-4-21" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-22"><strong>14.4.22.</strong></span> <span class="math inline">\(\dfrac{x^2}4+\dfrac{y^2}9+\dfrac{z^2}1=1\)</span>, <span class="math inline">\(\dfrac{x^2}4+\dfrac{y^2}9=z\)</span>. <a href="./ans-14.html#h14-4-22" class="ans-btn">Хариу</a></p>
 <div id="p14-4-23" class="book-example">
 <p><strong>14.4.23.</strong> Координатын эхэд төвтэй, <span class="math inline">\(R\)</span> радиустай бөмбөлгийн дээд хагасын нягт тогтмол бөгөөд <span class="math inline">\(\rho_0\)</span>-тэй тэнцүү бол хүндийн төвийн координатыг бод.</p>
 <p><strong>Бодолт.</strong> Эхлээд зургийг хийе (Зураг 174).</p>
@@ -1535,10 +1540,10 @@ x_c=\frac1v\iiint\limits_V  x\,dx\,dy\,dz,\quad y_c=\frac1v\iiint\limits_V  y\,d
 z_c=\frac1v\iiint\limits_V  z\,dx\,dy\,dz=\frac{\dfrac{\pi R^4}4}{\dfrac{2\pi R^3}3}=\frac{3R}8.
 \]</span></p>
 </div>
-<p><span id="p14-4-24"><strong>14.4.24.</strong></span> <span class="math inline">\(4x=y^2+z^2\)</span> параболоид ба <span class="math inline">\(x=2\)</span> хавтгайгаар хязгаарлагдсан биеийн хүндийн төвийн координатыг бод.</p>
-<p><span id="p14-4-25"><strong>14.4.25.</strong></span> <span class="math inline">\(\dfrac{x^2}9+\dfrac{y^2}{16}=\dfrac{z^2}{25}\)</span> конус ба <span class="math inline">\(z=5\)</span> хавтгайгаар хязгаарлагдсан биеийн хүндийн төвийн координатыг бод.</p>
-<p><span id="p14-4-26"><strong>14.4.26.</strong></span> <span class="math inline">\(z=x^2+y^2\)</span> параболоид, <span class="math inline">\(x+y=5\)</span> хавтгай ба координатын хавтгайнуудаар хязгаарлагдсан биеийн хүндийн төвийн координатыг бод.</p>
-<p><span id="p14-4-27"><strong>14.4.27.</strong></span> <span class="math inline">\(\dfrac{x^2}{64}+\dfrac{y^2}{49}+\dfrac{z^2}{36}=1\)</span> эллипсоид ба <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> (<span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(z\ge0\)</span>) координатын хавтгайнуудаар хязгаарлагдсан биеийн хүндийн төвийн координатыг бод.</p>
+<p><span id="p14-4-24"><strong>14.4.24.</strong></span> <span class="math inline">\(4x=y^2+z^2\)</span> параболоид ба <span class="math inline">\(x=2\)</span> хавтгайгаар хязгаарлагдсан биеийн хүндийн төвийн координатыг бод. <a href="./ans-14.html#h14-4-24" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-25"><strong>14.4.25.</strong></span> <span class="math inline">\(\dfrac{x^2}9+\dfrac{y^2}{16}=\dfrac{z^2}{25}\)</span> конус ба <span class="math inline">\(z=5\)</span> хавтгайгаар хязгаарлагдсан биеийн хүндийн төвийн координатыг бод. <a href="./ans-14.html#h14-4-25" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-26"><strong>14.4.26.</strong></span> <span class="math inline">\(z=x^2+y^2\)</span> параболоид, <span class="math inline">\(x+y=5\)</span> хавтгай ба координатын хавтгайнуудаар хязгаарлагдсан биеийн хүндийн төвийн координатыг бод. <a href="./ans-14.html#h14-4-26" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-27"><strong>14.4.27.</strong></span> <span class="math inline">\(\dfrac{x^2}{64}+\dfrac{y^2}{49}+\dfrac{z^2}{36}=1\)</span> эллипсоид ба <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> (<span class="math inline">\(x\ge0\)</span>, <span class="math inline">\(y\ge0\)</span>, <span class="math inline">\(z\ge0\)</span>) координатын хавтгайнуудаар хязгаарлагдсан биеийн хүндийн төвийн координатыг бод. <a href="./ans-14.html#h14-4-27" class="ans-btn">Хариу</a></p>
 <div id="p14-4-28" class="book-example">
 <p><strong>14.4.28.</strong> <span class="math inline">\(4\)</span> радиустай, <span class="math inline">\(6\)</span> өндөртэй шулуун дугуй цилиндрийн нягт тогтмол бөгөөд <span class="math inline">\(\rho_0\)</span>-тэй тэнцүү. Цилиндрийн тэгш хэмийн төвийг дайрсан огтлолын диаметртэй харьцангуй инерцийн моментыг бод.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(Oxyz\)</span> тэгш өнцөгт координатын системийг Зураг 175-д үзүүлсэн шиг авъя: цилиндрийн тэнхлэг <span class="math inline">\(Oz\)</span> тэнхлэг дээр, цилиндрийн дунд огтлол <span class="math inline">\(Oxy\)</span> хавтгайд оршино. Тэгвэл бодлого цилиндрийн <span class="math inline">\(Ox\)</span> тэнхлэгтэй харьцангуй <span class="math inline">\(J_x\)</span> инерцийн моментыг бодоход шилжинэ.</p>
@@ -1560,9 +1565,9 @@ J_x=\rho_0\int\limits_{0}^{2\pi}d\varphi\int\limits_{-3}^{3}dz\int\limits_{0}^{4
 \rho_0\int\limits_{0}^{2\pi}d\varphi\int\limits_{0}^{4}r\,dr\int\limits_{-3}^{3}(r^2\sin^2\varphi+z^2)\,dz.
 \]</span></p>
 </div>
-<p><span id="p14-4-29"><strong>14.4.29.</strong></span> <span class="math inline">\(H\)</span> өндөртэй, <span class="math inline">\(R\)</span> суурийн радиустай шулуун цилиндрийн суурийн диаметрийг агуулсан тэнхлэгтэй харьцангуй инерцийн моментыг бод.</p>
-<p><span id="p14-4-30"><strong>14.4.30.</strong></span> <span class="math inline">\(H\)</span> өндөртэй, <span class="math inline">\(R\)</span> суурийн радиустай дугуй конусын суурийн диаметртэй харьцангуй инерцийн моментыг ол.</p>
-<p><span id="p14-4-31"><strong>14.4.31.</strong></span> <span class="math inline">\(\dfrac x3+\dfrac y4+\dfrac z5=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> хавтгайгаар хязгаарлагдсан биеийн координатын хавтгайнуудтай харьцангуй инерцийн моментуудыг ол.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a></p>
+<p><span id="p14-4-29"><strong>14.4.29.</strong></span> <span class="math inline">\(H\)</span> өндөртэй, <span class="math inline">\(R\)</span> суурийн радиустай шулуун цилиндрийн суурийн диаметрийг агуулсан тэнхлэгтэй харьцангуй инерцийн моментыг бод. <a href="./ans-14.html#h14-4-29" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-30"><strong>14.4.30.</strong></span> <span class="math inline">\(H\)</span> өндөртэй, <span class="math inline">\(R\)</span> суурийн радиустай дугуй конусын суурийн диаметртэй харьцангуй инерцийн моментыг ол. <a href="./ans-14.html#h14-4-30" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-31"><strong>14.4.31.</strong></span> <span class="math inline">\(\dfrac x3+\dfrac y4+\dfrac z5=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> хавтгайгаар хязгаарлагдсан биеийн координатын хавтгайнуудтай харьцангуй инерцийн моментуудыг ол.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> <a href="./ans-14.html#h14-4-31" class="ans-btn">Хариу</a></p>
 <div id="p14-4-32" class="book-example">
 <p><strong>14.4.32.</strong> <span class="math inline">\(x^2+y^2=z^2\)</span> конус ба <span class="math inline">\(z=1\)</span> хавтгайгаар хязгаарлагдсан <span class="math inline">\(V\)</span> биеийн <span class="math inline">\(\rho(x,y,z)\)</span> нягт нь <span class="math inline">\(z\)</span> координаттай <span class="math inline">\(k\)</span> (<span class="math inline">\(k&gt;0\)</span>) коэффициентээр пропорционал бол уг биеийн <span class="math inline">\(v\)</span> эзлэхүүн ба <span class="math inline">\(m\)</span> массыг бод.</p>
 <p><strong>Бодолт.</strong></p>
@@ -1579,10 +1584,10 @@ m=k\int\limits_{0}^{2\pi}d\varphi\int\limits_{0}^{1}r\,dr\int\limits_{r}^{1}z\,d
 \end{gathered}
 \]</span></p>
 </div>
-<p><span id="p14-4-33"><strong>14.4.33.</strong></span> <span class="math inline">\(0\le x\le a\)</span>, <span class="math inline">\(0\le y\le b\)</span>, <span class="math inline">\(0\le z\le c\)</span> тэгш өнцөгт параллелепипедийн <span class="math inline">\((x,y,z)\)</span> цэг дэх нягт нь уг цэгийн координатуудын нийлбэртэй пропорционал бол массыг нь бод.</p>
-<p><span id="p14-4-34"><strong>14.4.34.</strong></span> <span class="math inline">\(R\)</span> радиустай бөмбөлгийн нягт нь төв хүртэлх зайтай пропорционал бөгөөд төвөөс нэгж зайд нягт нь хоёртой тэнцүү бол массыг нь тодорхойл.</p>
-<p><span id="p14-4-35"><strong>14.4.35.</strong></span> <span class="math inline">\(z=h\)</span> ба <span class="math inline">\(x^2+y^2=z^2\)</span> гадаргуугаар хязгаарлагдсан биеийн цэг бүр дэх нягт нь уг цэгийн аппликаттай пропорционал бол массыг нь ол.</p>
-<p><span id="p14-4-36"><strong>14.4.36.</strong></span> <span class="math inline">\(x^2+y^2+z^2=a^2\)</span> ба <span class="math inline">\(x^2+y^2+z^2=4a^2\)</span> бөмбөрцгийн хоорондох бөмбөрцөг үеийн цэг бүр дэх нягт нь цэгээс координатын эх хүртэлх зайтай урвуу пропорционал бол массыг нь ол.</p>
+<p><span id="p14-4-33"><strong>14.4.33.</strong></span> <span class="math inline">\(0\le x\le a\)</span>, <span class="math inline">\(0\le y\le b\)</span>, <span class="math inline">\(0\le z\le c\)</span> тэгш өнцөгт параллелепипедийн <span class="math inline">\((x,y,z)\)</span> цэг дэх нягт нь уг цэгийн координатуудын нийлбэртэй пропорционал бол массыг нь бод. <a href="./ans-14.html#h14-4-33" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-34"><strong>14.4.34.</strong></span> <span class="math inline">\(R\)</span> радиустай бөмбөлгийн нягт нь төв хүртэлх зайтай пропорционал бөгөөд төвөөс нэгж зайд нягт нь хоёртой тэнцүү бол массыг нь тодорхойл. <a href="./ans-14.html#h14-4-34" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-35"><strong>14.4.35.</strong></span> <span class="math inline">\(z=h\)</span> ба <span class="math inline">\(x^2+y^2=z^2\)</span> гадаргуугаар хязгаарлагдсан биеийн цэг бүр дэх нягт нь уг цэгийн аппликаттай пропорционал бол массыг нь ол. <a href="./ans-14.html#h14-4-35" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-36"><strong>14.4.36.</strong></span> <span class="math inline">\(x^2+y^2+z^2=a^2\)</span> ба <span class="math inline">\(x^2+y^2+z^2=4a^2\)</span> бөмбөрцгийн хоорондох бөмбөрцөг үеийн цэг бүр дэх нягт нь цэгээс координатын эх хүртэлх зайтай урвуу пропорционал бол массыг нь ол. <a href="./ans-14.html#h14-4-36" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1590,49 +1595,49 @@ m=k\int\limits_{0}^{2\pi}d\varphi\int\limits_{0}^{1}r\,dr\int\limits_{r}^{1}z\,d
 <p><a href="./ans-14.html#ans-14-4">Хариу →</a></p>
 </div>
 <p><em>Дараах гадаргуунуудаар хязгаарлагдсан биеийн эзлэхүүнийг бод:</em></p>
-<p><span id="p14-4-37"><strong>14.4.37.</strong></span> <span class="math inline">\(z=x+y\)</span>, <span class="math inline">\(z=xy\)</span>, <span class="math inline">\(x+y=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>.</p>
-<p><span id="p14-4-38"><strong>14.4.38.</strong></span> <span class="math inline">\(x^2+z^2=a^2\)</span>, <span class="math inline">\(x+y=\pm a\)</span>, <span class="math inline">\(x-y=\pm a\)</span>.</p>
-<p><span id="p14-4-39"><strong>14.4.39.</strong></span> <span class="math inline">\(az=x^2+y^2\)</span>, <span class="math inline">\(z=\sqrt{x^2+y^2}\)</span>, <span class="math inline">\(a&gt;0\)</span>.</p>
-<p><span id="p14-4-40"><strong>14.4.40.</strong></span> <span class="math inline">\((x^2+y^2+z^2)^2=2a^3z\)</span>, <span class="math inline">\(x^2+y^2=z^2\)</span>.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a></p>
-<p><span id="p14-4-41"><strong>14.4.41.</strong></span> <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(2x-3y-12=0\)</span>, <span class="math inline">\(2z=y^2\)</span>.</p>
-<p><span id="p14-4-42"><strong>14.4.42.</strong></span> <span class="math inline">\(x^2+y^2=R^2\)</span>, <span class="math inline">\(z=\dfrac{x^3}{a^2}\)</span>, <span class="math inline">\(z=0\)</span> (<span class="math inline">\(z\ge0\)</span>).</p>
-<p><span id="p14-4-43"><strong>14.4.43.</strong></span> <span class="math inline">\(z=4-y^2\)</span>, <span class="math inline">\(y=\dfrac{x^2}2\)</span>, <span class="math inline">\(z=0\)</span>.</p>
-<p><span id="p14-4-44"><strong>14.4.44.</strong></span> <span class="math inline">\(z=\dfrac{17}2-x^2-y^2\)</span>, <span class="math inline">\(z=\dfrac{15}2\sqrt{x^2+y^2}\)</span>.</p>
-<p><span id="p14-4-45"><strong>14.4.45.</strong></span> <span class="math inline">\(z=\sqrt{4-x^2-y^2}\)</span>, <span class="math inline">\(z=\sqrt{\dfrac{x^2+y^2}{255}}\)</span>.</p>
-<p><span id="p14-4-46"><strong>14.4.46.</strong></span> <span class="math inline">\(z=\sqrt{64-x^2-y^2}\)</span>, <span class="math inline">\(x^2+y^2\le60\)</span>, <span class="math inline">\(z=1\)</span>.</p>
-<p><span id="p14-4-47"><strong>14.4.47.</strong></span> <span class="math inline">\(x^2+y^2=y\)</span>, <span class="math inline">\(x^2+y^2=4y\)</span>, <span class="math inline">\(z=\sqrt{x^2+y^2}\)</span>, <span class="math inline">\(z=0\)</span>.</p>
-<p><span id="p14-4-48"><strong>14.4.48.</strong></span> <span class="math inline">\(x^2+y^2=18\)</span>, <span class="math inline">\(x=\sqrt{3y}\)</span>, <span class="math inline">\(z=\dfrac{10y}{11}\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(z=0\)</span>.</p>
+<p><span id="p14-4-37"><strong>14.4.37.</strong></span> <span class="math inline">\(z=x+y\)</span>, <span class="math inline">\(z=xy\)</span>, <span class="math inline">\(x+y=1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>. <a href="./ans-14.html#h14-4-37" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-38"><strong>14.4.38.</strong></span> <span class="math inline">\(x^2+z^2=a^2\)</span>, <span class="math inline">\(x+y=\pm a\)</span>, <span class="math inline">\(x-y=\pm a\)</span>. <a href="./ans-14.html#h14-4-38" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-39"><strong>14.4.39.</strong></span> <span class="math inline">\(az=x^2+y^2\)</span>, <span class="math inline">\(z=\sqrt{x^2+y^2}\)</span>, <span class="math inline">\(a&gt;0\)</span>. <a href="./ans-14.html#h14-4-39" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-40"><strong>14.4.40.</strong></span> <span class="math inline">\((x^2+y^2+z^2)^2=2a^3z\)</span>, <span class="math inline">\(x^2+y^2=z^2\)</span>.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> <a href="./ans-14.html#h14-4-40" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-41"><strong>14.4.41.</strong></span> <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(2x-3y-12=0\)</span>, <span class="math inline">\(2z=y^2\)</span>. <a href="./ans-14.html#h14-4-41" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-42"><strong>14.4.42.</strong></span> <span class="math inline">\(x^2+y^2=R^2\)</span>, <span class="math inline">\(z=\dfrac{x^3}{a^2}\)</span>, <span class="math inline">\(z=0\)</span> (<span class="math inline">\(z\ge0\)</span>). <a href="./ans-14.html#h14-4-42" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-43"><strong>14.4.43.</strong></span> <span class="math inline">\(z=4-y^2\)</span>, <span class="math inline">\(y=\dfrac{x^2}2\)</span>, <span class="math inline">\(z=0\)</span>. <a href="./ans-14.html#h14-4-43" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-44"><strong>14.4.44.</strong></span> <span class="math inline">\(z=\dfrac{17}2-x^2-y^2\)</span>, <span class="math inline">\(z=\dfrac{15}2\sqrt{x^2+y^2}\)</span>. <a href="./ans-14.html#h14-4-44" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-45"><strong>14.4.45.</strong></span> <span class="math inline">\(z=\sqrt{4-x^2-y^2}\)</span>, <span class="math inline">\(z=\sqrt{\dfrac{x^2+y^2}{255}}\)</span>. <a href="./ans-14.html#h14-4-45" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-46"><strong>14.4.46.</strong></span> <span class="math inline">\(z=\sqrt{64-x^2-y^2}\)</span>, <span class="math inline">\(x^2+y^2\le60\)</span>, <span class="math inline">\(z=1\)</span>. <a href="./ans-14.html#h14-4-46" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-47"><strong>14.4.47.</strong></span> <span class="math inline">\(x^2+y^2=y\)</span>, <span class="math inline">\(x^2+y^2=4y\)</span>, <span class="math inline">\(z=\sqrt{x^2+y^2}\)</span>, <span class="math inline">\(z=0\)</span>. <a href="./ans-14.html#h14-4-47" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-48"><strong>14.4.48.</strong></span> <span class="math inline">\(x^2+y^2=18\)</span>, <span class="math inline">\(x=\sqrt{3y}\)</span>, <span class="math inline">\(z=\dfrac{10y}{11}\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(z=0\)</span>. <a href="./ans-14.html#h14-4-48" class="ans-btn">Хариу</a></p>
 <p><em>Дараалсан интегралуудыг бод:</em></p>
-<p><span id="p14-4-49"><strong>14.4.49.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{\sqrt3}dx\int\limits_{0}^{\sqrt{3-x^2}}dy\int\limits_{\frac{x^2+y^2}3}^{\sqrt{4-x^2-y^2}}dz\)</span>.</p>
-<p><span id="p14-4-50"><strong>14.4.50.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{-2}^{2}dz\int\limits_{-\sqrt{4-z^2}}^{\sqrt{4-z^2}}dy\int\limits_{\frac{z^2+y^2}2}^{2}(z^2+y^2)\,dx\)</span>.</p>
-<p><span id="p14-4-51"><strong>14.4.51.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{-a}^{a}dy\int\limits_{-\sqrt{a^2-y^2}}^{\sqrt{a^2-y^2}}dz\int\limits_{\frac h{a^2}(y^2+z^2)}^{h}\sqrt{y^2+z^2}\,dx\)</span>.</p>
-<p><span id="p14-4-52"><strong>14.4.52.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{-R}^{R}dx\int\limits_{-\sqrt{R^2-x^2}}^{\sqrt{R^2-x^2}}dy\int\limits_{0}^{\sqrt{R^2-x^2-y^2}}\sqrt z\,dz\)</span>.</p>
+<p><span id="p14-4-49"><strong>14.4.49.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{0}^{\sqrt3}dx\int\limits_{0}^{\sqrt{3-x^2}}dy\int\limits_{\frac{x^2+y^2}3}^{\sqrt{4-x^2-y^2}}dz\)</span>. <a href="./ans-14.html#h14-4-49" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-50"><strong>14.4.50.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{-2}^{2}dz\int\limits_{-\sqrt{4-z^2}}^{\sqrt{4-z^2}}dy\int\limits_{\frac{z^2+y^2}2}^{2}(z^2+y^2)\,dx\)</span>. <a href="./ans-14.html#h14-4-50" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-51"><strong>14.4.51.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{-a}^{a}dy\int\limits_{-\sqrt{a^2-y^2}}^{\sqrt{a^2-y^2}}dz\int\limits_{\frac h{a^2}(y^2+z^2)}^{h}\sqrt{y^2+z^2}\,dx\)</span>. <a href="./ans-14.html#h14-4-51" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-52"><strong>14.4.52.</strong></span> <span class="math inline">\(\displaystyle \int\limits_{-R}^{R}dx\int\limits_{-\sqrt{R^2-x^2}}^{\sqrt{R^2-x^2}}dy\int\limits_{0}^{\sqrt{R^2-x^2-y^2}}\sqrt z\,dz\)</span>. <a href="./ans-14.html#h14-4-52" class="ans-btn">Хариу</a></p>
 <p><em>Гурвалсан интегралуудыг бод:</em></p>
-<p><span id="p14-4-53"><strong>14.4.53.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  z\sqrt{x^2+y^2}\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> муж <span class="math inline">\(0\le x\le2\)</span>, <span class="math inline">\(0\le y\le\sqrt{2x-x^2}\)</span>, <span class="math inline">\(0\le z\le a\)</span> тэнцэтгэл бишээр өгөгдсөн.</p>
-<p><span id="p14-4-54"><strong>14.4.54.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  xyz^2\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь I октантад орших бөгөөд <span class="math inline">\(x^2+y^2+z^2=1\)</span> нэгж бөмбөрцөг ба <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> координатын хавтгайнуудаар хязгаарлагдсан.</p>
-<p><span id="p14-4-55"><strong>14.4.55.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V 2y^2e^{xy}\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=1\)</span>, <span class="math inline">\(y=x\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span> хавтгайгаар хязгаарлагдсан.</p>
-<p><span id="p14-4-56"><strong>14.4.56.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  x\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=10x\)</span>, <span class="math inline">\(z=0\)</span> хавтгай ба <span class="math inline">\(z=xy\)</span> параболоидоор хязгаарлагдсан.</p>
-<p><span id="p14-4-57"><strong>14.4.57.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  x^2z\sin(xyz)\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=2\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=\pi\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span> хавтгайгаар хязгаарлагдсан.</p>
-<p><span id="p14-4-58"><strong>14.4.58.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V 8y^2ze^{xyz}\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=-1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=2\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span> хавтгайгаар хязгаарлагдсан.</p>
-<p><span id="p14-4-59"><strong>14.4.59.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V (x+y+z)\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(0\le x\le a\)</span>, <span class="math inline">\(0\le y\le b\)</span>, <span class="math inline">\(0\le z\le c\)</span> тэнцэтгэл бишээр өгөгдсөн.</p>
-<p><span id="p14-4-60"><strong>14.4.60.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V \rho\sin\theta\,d\rho\,d\varphi\,d\theta\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(0\le\varphi\le\dfrac\pi2\)</span>, <span class="math inline">\(0\le\rho\le2\)</span>, <span class="math inline">\(0\le\theta\le\dfrac\pi2\)</span> тэнцэтгэл бишээр өгөгдсөн.</p>
-<p><span id="p14-4-61"><strong>14.4.61.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  x\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(y=h\)</span>, <span class="math inline">\(x+z=a\)</span> хавтгайгаар хязгаарлагдсан.</p>
-<p><span id="p14-4-62"><strong>14.4.62.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V \dfrac{dx\,dy\,dz}{\left(1+\dfrac x3+\dfrac y4+\dfrac z8\right)^4}\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=8\left(1-\dfrac x3-\dfrac y4\right)\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span> хавтгайгаар хязгаарлагдсан.</p>
+<p><span id="p14-4-53"><strong>14.4.53.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  z\sqrt{x^2+y^2}\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> муж <span class="math inline">\(0\le x\le2\)</span>, <span class="math inline">\(0\le y\le\sqrt{2x-x^2}\)</span>, <span class="math inline">\(0\le z\le a\)</span> тэнцэтгэл бишээр өгөгдсөн. <a href="./ans-14.html#h14-4-53" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-54"><strong>14.4.54.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  xyz^2\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь I октантад орших бөгөөд <span class="math inline">\(x^2+y^2+z^2=1\)</span> нэгж бөмбөрцөг ба <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> координатын хавтгайнуудаар хязгаарлагдсан. <a href="./ans-14.html#h14-4-54" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-55"><strong>14.4.55.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V 2y^2e^{xy}\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=1\)</span>, <span class="math inline">\(y=x\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span> хавтгайгаар хязгаарлагдсан. <a href="./ans-14.html#h14-4-55" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-56"><strong>14.4.56.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  x\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=10x\)</span>, <span class="math inline">\(z=0\)</span> хавтгай ба <span class="math inline">\(z=xy\)</span> параболоидоор хязгаарлагдсан. <a href="./ans-14.html#h14-4-56" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-57"><strong>14.4.57.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  x^2z\sin(xyz)\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x=2\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=\pi\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span> хавтгайгаар хязгаарлагдсан. <a href="./ans-14.html#h14-4-57" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-58"><strong>14.4.58.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V 8y^2ze^{xyz}\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=-1\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(y=2\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=1\)</span> хавтгайгаар хязгаарлагдсан. <a href="./ans-14.html#h14-4-58" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-59"><strong>14.4.59.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V (x+y+z)\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(0\le x\le a\)</span>, <span class="math inline">\(0\le y\le b\)</span>, <span class="math inline">\(0\le z\le c\)</span> тэнцэтгэл бишээр өгөгдсөн. <a href="./ans-14.html#h14-4-59" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-60"><strong>14.4.60.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V \rho\sin\theta\,d\rho\,d\varphi\,d\theta\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(0\le\varphi\le\dfrac\pi2\)</span>, <span class="math inline">\(0\le\rho\le2\)</span>, <span class="math inline">\(0\le\theta\le\dfrac\pi2\)</span> тэнцэтгэл бишээр өгөгдсөн. <a href="./ans-14.html#h14-4-60" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-61"><strong>14.4.61.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  x\,dx\,dy\,dz\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(y=h\)</span>, <span class="math inline">\(x+z=a\)</span> хавтгайгаар хязгаарлагдсан. <a href="./ans-14.html#h14-4-61" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-62"><strong>14.4.62.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V \dfrac{dx\,dy\,dz}{\left(1+\dfrac x3+\dfrac y4+\dfrac z8\right)^4}\)</span>, энд <span class="math inline">\(V\)</span> нь <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=8\left(1-\dfrac x3-\dfrac y4\right)\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span> хавтгайгаар хязгаарлагдсан. <a href="./ans-14.html#h14-4-62" class="ans-btn">Хариу</a></p>
 <p><em>Дараах гадаргуунуудаар хязгаарлагдсан нэгэн төрлийн биеийн массыг бод:</em></p>
-<p><span id="p14-4-63"><strong>14.4.63.</strong></span> <span class="math inline">\(x^2+y^2+4z^2=1\)</span>.</p>
-<p><span id="p14-4-64"><strong>14.4.64.</strong></span> <span class="math inline">\(x+y+z=a\)</span>, <span class="math inline">\(x+y+z=2a\)</span>, <span class="math inline">\(x+y=z\)</span>, <span class="math inline">\(x+y=2z\)</span>.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a></p>
-<p><span id="p14-4-65"><strong>14.4.65.</strong></span> <span class="math inline">\(y^2=4a^2-3ax\)</span>, <span class="math inline">\(y^2=ax\)</span>, <span class="math inline">\(z=\pm h\)</span>.</p>
-<p><span id="p14-4-66"><strong>14.4.66.</strong></span> <span class="math inline">\(\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=2\dfrac xa\)</span>, <span class="math inline">\(x=a\)</span>.</p>
+<p><span id="p14-4-63"><strong>14.4.63.</strong></span> <span class="math inline">\(x^2+y^2+4z^2=1\)</span>. <a href="./ans-14.html#h14-4-63" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-64"><strong>14.4.64.</strong></span> <span class="math inline">\(x+y+z=a\)</span>, <span class="math inline">\(x+y+z=2a\)</span>, <span class="math inline">\(x+y=z\)</span>, <span class="math inline">\(x+y=2z\)</span>.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a> <a href="./ans-14.html#h14-4-64" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-65"><strong>14.4.65.</strong></span> <span class="math inline">\(y^2=4a^2-3ax\)</span>, <span class="math inline">\(y^2=ax\)</span>, <span class="math inline">\(z=\pm h\)</span>. <a href="./ans-14.html#h14-4-65" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-66"><strong>14.4.66.</strong></span> <span class="math inline">\(\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=2\dfrac xa\)</span>, <span class="math inline">\(x=a\)</span>. <a href="./ans-14.html#h14-4-66" class="ans-btn">Хариу</a></p>
 <p><em>Дараах гадаргуунуудаар хязгаарлагдсан нэгэн төрлийн биеийн хүндийн төвийн координатыг ол:</em></p>
-<p><span id="p14-4-67"><strong>14.4.67.</strong></span> <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(2x+3y-12=0\)</span> хавтгай ба <span class="math inline">\(z=\dfrac{y^2}2\)</span> цилиндрээр.</p>
-<p><span id="p14-4-68"><strong>14.4.68.</strong></span> <span class="math inline">\(z=0\)</span>, <span class="math inline">\(x+z=6\)</span> хавтгай ба <span class="math inline">\(y=\sqrt x\)</span>, <span class="math inline">\(y=2\sqrt x\)</span> цилиндрээр.<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a></p>
-<p><span id="p14-4-69"><strong>14.4.69.</strong></span> <span class="math inline">\(x^2+y^2+z^2=3a^2\)</span> бөмбөрцөг ба <span class="math inline">\(z=\dfrac{x^2+y^2}{2a}\)</span> параболоидоор (параболоидын дээр).</p>
-<p><span id="p14-4-70"><strong>14.4.70.</strong></span> <span class="math inline">\(x^2+y^2+z^2=R^2\)</span> бөмбөрцөг ба <span class="math inline">\(z\operatorname{tg}\alpha=\sqrt{x^2+y^2}\)</span>, <span class="math inline">\(\operatorname{tg}\alpha&gt;0\)</span> конусоор (конусын дээр).</p>
+<p><span id="p14-4-67"><strong>14.4.67.</strong></span> <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(2x+3y-12=0\)</span> хавтгай ба <span class="math inline">\(z=\dfrac{y^2}2\)</span> цилиндрээр. <a href="./ans-14.html#h14-4-67" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-68"><strong>14.4.68.</strong></span> <span class="math inline">\(z=0\)</span>, <span class="math inline">\(x+z=6\)</span> хавтгай ба <span class="math inline">\(y=\sqrt x\)</span>, <span class="math inline">\(y=2\sqrt x\)</span> цилиндрээр.<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a> <a href="./ans-14.html#h14-4-68" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-69"><strong>14.4.69.</strong></span> <span class="math inline">\(x^2+y^2+z^2=3a^2\)</span> бөмбөрцөг ба <span class="math inline">\(z=\dfrac{x^2+y^2}{2a}\)</span> параболоидоор (параболоидын дээр). <a href="./ans-14.html#h14-4-69" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-70"><strong>14.4.70.</strong></span> <span class="math inline">\(x^2+y^2+z^2=R^2\)</span> бөмбөрцөг ба <span class="math inline">\(z\operatorname{tg}\alpha=\sqrt{x^2+y^2}\)</span>, <span class="math inline">\(\operatorname{tg}\alpha&gt;0\)</span> конусоор (конусын дээр). <a href="./ans-14.html#h14-4-70" class="ans-btn">Хариу</a></p>
 <p><em>Өгсөн <span class="math inline">\(M\)</span> масстай нэгэн төрлийн биеийн инерцийн моментыг ол:</em></p>
-<p><span id="p14-4-71"><strong>14.4.71.</strong></span> <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> ирмэгтэй тэгш өнцөгт параллелепипедийн ирмэг тус бүртэй нь болон хүндийн төвтэй нь харьцангуй.</p>
-<p><span id="p14-4-72"><strong>14.4.72.</strong></span> <span class="math inline">\(R\)</span> радиустай бөмбөлгийн түүнийг шүргэсэн шулуунтай харьцангуй.</p>
-<p><span id="p14-4-73"><strong>14.4.73.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1\)</span> эллипсоидын гурван тэнхлэг тус бүртэй нь харьцангуй.</p>
-<p><span id="p14-4-74"><strong>14.4.74.</strong></span> <span class="math inline">\(z=3-x^2-y^2\)</span> параболоид ба <span class="math inline">\(z=0\)</span> хавтгайгаар хязгаарлагдсан нэгэн төрлийн биеийн координатын хавтгайнуудтай харьцангуй статик момент ба хүндийн төвийн координатыг ол.</p>
+<p><span id="p14-4-71"><strong>14.4.71.</strong></span> <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> ирмэгтэй тэгш өнцөгт параллелепипедийн ирмэг тус бүртэй нь болон хүндийн төвтэй нь харьцангуй. <a href="./ans-14.html#h14-4-71" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-72"><strong>14.4.72.</strong></span> <span class="math inline">\(R\)</span> радиустай бөмбөлгийн түүнийг шүргэсэн шулуунтай харьцангуй. <a href="./ans-14.html#h14-4-72" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-73"><strong>14.4.73.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1\)</span> эллипсоидын гурван тэнхлэг тус бүртэй нь харьцангуй. <a href="./ans-14.html#h14-4-73" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-74"><strong>14.4.74.</strong></span> <span class="math inline">\(z=3-x^2-y^2\)</span> параболоид ба <span class="math inline">\(z=0\)</span> хавтгайгаар хязгаарлагдсан нэгэн төрлийн биеийн координатын хавтгайнуудтай харьцангуй статик момент ба хүндийн төвийн координатыг ол. <a href="./ans-14.html#h14-4-74" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
@@ -1640,33 +1645,33 @@ m=k\int\limits_{0}^{2\pi}d\varphi\int\limits_{0}^{1}r\,dr\int\limits_{r}^{1}z\,d
 <p><a href="./ans-14.html#ans-14-4">Хариу →</a></p>
 </div>
 <p><em>Дараах гадаргуунуудаар хязгаарлагдсан биеийн эзлэхүүнийг бод:</em></p>
-<p><span id="p14-4-75"><strong>14.4.75.</strong></span> <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x+y=2\)</span>, <span class="math inline">\(x-y=2\)</span> хавтгай ба <span class="math inline">\(z=\ln(x+2)\)</span>, <span class="math inline">\(z=\ln(6-x)\)</span> цилиндрээр.</p>
-<p><span id="p14-4-76"><strong>14.4.76.</strong></span> <span class="math inline">\(z=x+y\)</span> хавтгай ба <span class="math inline">\(z=x^2+y^2\)</span> параболоидоор.</p>
-<p><span id="p14-4-77"><strong>14.4.77.</strong></span> <span class="math inline">\(2x+z=2\)</span> хавтгай ба <span class="math inline">\((x-1)^2+y^2=z\)</span> параболоидоор.</p>
-<p><span id="p14-4-78"><strong>14.4.78.</strong></span> <span class="math inline">\((x^2+y^2+z^2)^2=a^2(x^2+y^2-z^2)\)</span>.</p>
-<p><span id="p14-4-79"><strong>14.4.79.</strong></span> <span class="math inline">\((x^2+y^2+z^2)^3=3xyz\)</span>.<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a></p>
-<p><span id="p14-4-80"><strong>14.4.80.</strong></span> <span class="math inline">\(x^2+y^2+z^2=4\)</span> бөмбөрцөг ба <span class="math inline">\(x^2+y^2=3z\)</span> параболоидоор.</p>
-<p><span id="p14-4-81"><strong>14.4.81.</strong></span> <span class="math inline">\((x^2+y^2+z^2)^2=axyz\)</span>.</p>
+<p><span id="p14-4-75"><strong>14.4.75.</strong></span> <span class="math inline">\(x=0\)</span>, <span class="math inline">\(x+y=2\)</span>, <span class="math inline">\(x-y=2\)</span> хавтгай ба <span class="math inline">\(z=\ln(x+2)\)</span>, <span class="math inline">\(z=\ln(6-x)\)</span> цилиндрээр. <a href="./ans-14.html#h14-4-75" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-76"><strong>14.4.76.</strong></span> <span class="math inline">\(z=x+y\)</span> хавтгай ба <span class="math inline">\(z=x^2+y^2\)</span> параболоидоор. <a href="./ans-14.html#h14-4-76" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-77"><strong>14.4.77.</strong></span> <span class="math inline">\(2x+z=2\)</span> хавтгай ба <span class="math inline">\((x-1)^2+y^2=z\)</span> параболоидоор. <a href="./ans-14.html#h14-4-77" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-78"><strong>14.4.78.</strong></span> <span class="math inline">\((x^2+y^2+z^2)^2=a^2(x^2+y^2-z^2)\)</span>. <a href="./ans-14.html#h14-4-78" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-79"><strong>14.4.79.</strong></span> <span class="math inline">\((x^2+y^2+z^2)^3=3xyz\)</span>.<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a> <a href="./ans-14.html#h14-4-79" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-80"><strong>14.4.80.</strong></span> <span class="math inline">\(x^2+y^2+z^2=4\)</span> бөмбөрцөг ба <span class="math inline">\(x^2+y^2=3z\)</span> параболоидоор. <a href="./ans-14.html#h14-4-80" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-81"><strong>14.4.81.</strong></span> <span class="math inline">\((x^2+y^2+z^2)^2=axyz\)</span>. <a href="./ans-14.html#h14-4-81" class="ans-btn">Хариу</a></p>
 <p><em>Гурвалсан интегралуудыг бод:</em></p>
-<p><span id="p14-4-82"><strong>14.4.82.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  y^2(e^{xy}-e^{-xy})\,dx\,dy\,dz\)</span>, <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=-2\)</span>, <span class="math inline">\(y=4x\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=2\)</span> гадаргуугаар хязгаарлагдсан.</p>
-<p><span id="p14-4-83"><strong>14.4.83.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V (y^2+z^2)\,dx\,dy\,dz\)</span>, <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(x+y=1\)</span>, <span class="math inline">\(z=x+y\)</span> хавтгайгаар хязгаарлагдсан.</p>
-<p><span id="p14-4-84"><strong>14.4.84.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  xy^2z^3\,dx\,dy\,dz\)</span>, <span class="math inline">\(V\)</span> нь <span class="math inline">\(z=xy\)</span>, <span class="math inline">\(y=x\)</span>, <span class="math inline">\(x=1\)</span>, <span class="math inline">\(z=0\)</span> гадаргуугаар хязгаарлагдсан.<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a></p>
-<p><span id="p14-4-85"><strong>14.4.85.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V \left(\dfrac{x^2}{p^2}+\dfrac{y^2}{q^2}+\dfrac{z^2}{r^2}\right)dx\,dy\,dz\)</span>, <span class="math inline">\(V\)</span>: <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}\le1\)</span>.</p>
-<p><span id="p14-4-86"><strong>14.4.86.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V \dfrac{dx\,dy\,dz}{1+\sqrt{(x^2+y^2+z^2)^3}}\)</span>, <span class="math inline">\(V\)</span>: <span class="math inline">\(x^2+y^2+z^2\le1\)</span>.</p>
+<p><span id="p14-4-82"><strong>14.4.82.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  y^2(e^{xy}-e^{-xy})\,dx\,dy\,dz\)</span>, <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=-2\)</span>, <span class="math inline">\(y=4x\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=2\)</span> гадаргуугаар хязгаарлагдсан. <a href="./ans-14.html#h14-4-82" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-83"><strong>14.4.83.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V (y^2+z^2)\,dx\,dy\,dz\)</span>, <span class="math inline">\(V\)</span> нь <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(x+y=1\)</span>, <span class="math inline">\(z=x+y\)</span> хавтгайгаар хязгаарлагдсан. <a href="./ans-14.html#h14-4-83" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-84"><strong>14.4.84.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V  xy^2z^3\,dx\,dy\,dz\)</span>, <span class="math inline">\(V\)</span> нь <span class="math inline">\(z=xy\)</span>, <span class="math inline">\(y=x\)</span>, <span class="math inline">\(x=1\)</span>, <span class="math inline">\(z=0\)</span> гадаргуугаар хязгаарлагдсан.<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a> <a href="./ans-14.html#h14-4-84" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-85"><strong>14.4.85.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V \left(\dfrac{x^2}{p^2}+\dfrac{y^2}{q^2}+\dfrac{z^2}{r^2}\right)dx\,dy\,dz\)</span>, <span class="math inline">\(V\)</span>: <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}\le1\)</span>. <a href="./ans-14.html#h14-4-85" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-86"><strong>14.4.86.</strong></span> <span class="math inline">\(\displaystyle \iiint\limits_V \dfrac{dx\,dy\,dz}{1+\sqrt{(x^2+y^2+z^2)^3}}\)</span>, <span class="math inline">\(V\)</span>: <span class="math inline">\(x^2+y^2+z^2\le1\)</span>. <a href="./ans-14.html#h14-4-86" class="ans-btn">Хариу</a></p>
 <p><em>Дараах гадаргуугаар хязгаарлагдсан биеийн эзлэхүүнийг бод:<a href="#fn13" class="footnote-ref" id="fnref13" role="doc-noteref"><sup>13</sup></a></em></p>
-<p><span id="p14-4-87"><strong>14.4.87.</strong></span> <span class="math inline">\((x^2+y^2+z^2)^2=a^3x\)</span>.</p>
-<p><span id="p14-4-88"><strong>14.4.88.</strong></span> <span class="math inline">\((x^2+y^2+z^2)^3=a^2z^4\)</span>.<a href="#fn14" class="footnote-ref" id="fnref14" role="doc-noteref"><sup>14</sup></a></p>
-<p><span id="p14-4-89"><strong>14.4.89.</strong></span> <span class="math inline">\((x^2+y^2+z^2)^3=a^2(x^2+y^2)^2\)</span>.</p>
-<p><span id="p14-4-90"><strong>14.4.90.</strong></span> <span class="math inline">\((x^2+y^2)^2+z^4=a^3z\)</span>.</p>
+<p><span id="p14-4-87"><strong>14.4.87.</strong></span> <span class="math inline">\((x^2+y^2+z^2)^2=a^3x\)</span>. <a href="./ans-14.html#h14-4-87" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-88"><strong>14.4.88.</strong></span> <span class="math inline">\((x^2+y^2+z^2)^3=a^2z^4\)</span>.<a href="#fn14" class="footnote-ref" id="fnref14" role="doc-noteref"><sup>14</sup></a> <a href="./ans-14.html#h14-4-88" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-89"><strong>14.4.89.</strong></span> <span class="math inline">\((x^2+y^2+z^2)^3=a^2(x^2+y^2)^2\)</span>. <a href="./ans-14.html#h14-4-89" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-90"><strong>14.4.90.</strong></span> <span class="math inline">\((x^2+y^2)^2+z^4=a^3z\)</span>. <a href="./ans-14.html#h14-4-90" class="ans-btn">Хариу</a></p>
 <p><em>Дараах гадаргуунуудаар хязгаарлагдсан нэгэн төрлийн биеийн координатын хавтгайнуудтай харьцангуй инерцийн моментыг ол:</em></p>
-<p><span id="p14-4-91"><strong>14.4.91.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=2\dfrac zc\)</span>, <span class="math inline">\(\dfrac xa+\dfrac yb=\dfrac zc\)</span> (<span class="math inline">\(a&gt;0\)</span>, <span class="math inline">\(b&gt;0\)</span>, <span class="math inline">\(c&gt;0\)</span>).</p>
-<p><span id="p14-4-92"><strong>14.4.92.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1\)</span>, <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=\dfrac xa\)</span> (<span class="math inline">\(a&gt;0\)</span>).</p>
-<p><span id="p14-4-93"><strong>14.4.93.</strong></span> <span class="math inline">\(y=\dfrac b{a^2}x^2\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=\dfrac hb(b-y)\)</span> (<span class="math inline">\(a&gt;0\)</span>, <span class="math inline">\(b&gt;0\)</span>, <span class="math inline">\(h&gt;0\)</span>) гадаргуугаар хязгаарлагдсан нэгэн төрлийн биеийн <span class="math inline">\(Oz\)</span> тэнхлэгтэй харьцангуй инерцийн моментыг ол.</p>
-<p><span id="p14-4-94"><strong>14.4.94.</strong></span> <span class="math inline">\(z=\dfrac h{a^2}(y^2-x^2)\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(y=\pm a\)</span> гадаргуугаар хязгаарлагдсан нэгэн төрлийн биеийн <span class="math inline">\(Oz\)</span> тэнхлэгтэй харьцангуй инерцийн моментыг ол.</p>
+<p><span id="p14-4-91"><strong>14.4.91.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=2\dfrac zc\)</span>, <span class="math inline">\(\dfrac xa+\dfrac yb=\dfrac zc\)</span> (<span class="math inline">\(a&gt;0\)</span>, <span class="math inline">\(b&gt;0\)</span>, <span class="math inline">\(c&gt;0\)</span>). <a href="./ans-14.html#h14-4-91" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-92"><strong>14.4.92.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1\)</span>, <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=\dfrac xa\)</span> (<span class="math inline">\(a&gt;0\)</span>). <a href="./ans-14.html#h14-4-92" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-93"><strong>14.4.93.</strong></span> <span class="math inline">\(y=\dfrac b{a^2}x^2\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(z=\dfrac hb(b-y)\)</span> (<span class="math inline">\(a&gt;0\)</span>, <span class="math inline">\(b&gt;0\)</span>, <span class="math inline">\(h&gt;0\)</span>) гадаргуугаар хязгаарлагдсан нэгэн төрлийн биеийн <span class="math inline">\(Oz\)</span> тэнхлэгтэй харьцангуй инерцийн моментыг ол. <a href="./ans-14.html#h14-4-93" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-94"><strong>14.4.94.</strong></span> <span class="math inline">\(z=\dfrac h{a^2}(y^2-x^2)\)</span>, <span class="math inline">\(z=0\)</span>, <span class="math inline">\(y=\pm a\)</span> гадаргуугаар хязгаарлагдсан нэгэн төрлийн биеийн <span class="math inline">\(Oz\)</span> тэнхлэгтэй харьцангуй инерцийн моментыг ол. <a href="./ans-14.html#h14-4-94" class="ans-btn">Хариу</a></p>
 <p><em>Дараах гадаргуунуудаар хязгаарлагдсан нэгэн төрлийн биеийн хүндийн төвийн координатыг ол:</em></p>
-<p><span id="p14-4-95"><strong>14.4.95.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=\dfrac{z^2}{c^2}\)</span>, <span class="math inline">\(z=c\)</span>.</p>
-<p><span id="p14-4-96"><strong>14.4.96.</strong></span> <span class="math inline">\(x^2+y^2=z\)</span>, <span class="math inline">\(x+y=a\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>.</p>
-<p><span id="p14-4-97"><strong>14.4.97.</strong></span> <span class="math inline">\(y^2+z^2=2cx\)</span> параболоидын <span class="math inline">\(x=c\)</span> хавтгайгаар таслагдсан хэсгийн <span class="math inline">\(Ox\)</span> тэнхлэгтэй харьцангуй инерцийн моментыг ол (массыг нэгтэй тэнцүү гэж ав).</p>
+<p><span id="p14-4-95"><strong>14.4.95.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=\dfrac{z^2}{c^2}\)</span>, <span class="math inline">\(z=c\)</span>. <a href="./ans-14.html#h14-4-95" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-96"><strong>14.4.96.</strong></span> <span class="math inline">\(x^2+y^2=z\)</span>, <span class="math inline">\(x+y=a\)</span>, <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span>. <a href="./ans-14.html#h14-4-96" class="ans-btn">Хариу</a></p>
+<p><span id="p14-4-97"><strong>14.4.97.</strong></span> <span class="math inline">\(y^2+z^2=2cx\)</span> параболоидын <span class="math inline">\(x=c\)</span> хавтгайгаар таслагдсан хэсгийн <span class="math inline">\(Ox\)</span> тэнхлэгтэй харьцангуй инерцийн моментыг ол (массыг нэгтэй тэнцүү гэж ав). <a href="./ans-14.html#h14-4-97" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1708,7 +1713,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1724,13 +1729,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1743,9 +1748,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1757,12 +1776,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1772,7 +1792,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1782,8 +1802,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1791,6 +1816,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

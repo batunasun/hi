@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1437,7 +1442,7 @@ y_{xx}''=\frac{y_t''\cdot x_t'-x_t''\cdot y_t'}{(x_t')^3}
 <p><em>Тодорхойлолтыг ашиглан функцийн уламжлалыг ол:</em></p>
 <p><span id="p7-1-2"><strong>7.1.2.</strong></span> <span class="math inline">\(y=5x-2\)</span>.</p>
 <p><span id="p7-1-3"><strong>7.1.3.</strong></span> <span class="math inline">\(y=x^3\)</span>.</p>
-<p><span id="p7-1-4"><strong>7.1.4.</strong></span> <span class="math inline">\(y=\sqrt x\)</span>.</p>
+<p><span id="p7-1-4"><strong>7.1.4.</strong></span> <span class="math inline">\(y=\sqrt x\)</span>. <a href="./ans-7.html#h7-1-4" class="ans-btn">Хариу</a></p>
 <p><span id="p7-1-5"><strong>7.1.5.</strong></span> <span class="math inline">\(y=\dfrac1x\)</span>.</p>
 <div id="p7-1-6" class="book-example">
 <p><strong>7.1.6.</strong> Дифференциалчлах үндсэн дүрмүүдийг ашиглан <span class="math inline">\(f'(x)\)</span>-ийг ол: <strong>1)</strong> <span class="math inline">\(f(x)=\dfrac9{\sqrt[3]{x^2}}-5^{x+1}\)</span>; <strong>2)</strong> <span class="math inline">\(f(x)=(x^4-x)\cdot(3\operatorname{tg} x-1)\)</span>.</p>
@@ -1454,27 +1459,27 @@ f(x)=9\cdot x^{-2/3}-5\cdot5^x.
 </ol>
 </div>
 <p><em>Дараах функцүүдийн уламжлалыг ол:</em></p>
-<p><span id="p7-1-7"><strong>7.1.7.</strong></span> <span class="math inline">\(y=x^3-\dfrac15x^2+2x-4\)</span>.</p>
-<p><span id="p7-1-8"><strong>7.1.8.</strong></span> <span class="math inline">\(y=ax^2+bx+c\)</span>.</p>
-<p><span id="p7-1-9"><strong>7.1.9.</strong></span> <span class="math inline">\(y=6x^7+4x^3-\dfrac18x\)</span>.</p>
-<p><span id="p7-1-10"><strong>7.1.10.</strong></span> <span class="math inline">\(y=\sqrt[5]x-\sqrt[5]3\)</span>.</p>
-<p><span id="p7-1-11"><strong>7.1.11.</strong></span> <span class="math inline">\(y=\sqrt x-\dfrac3x+\dfrac9{x^2}\)</span>.</p>
-<p><span id="p7-1-12"><strong>7.1.12.</strong></span> <span class="math inline">\(y=\dfrac1{\sqrt[3]{x^2}}-\dfrac2{x^3}+\sqrt7\cdot x\)</span>.</p>
-<p><span id="p7-1-13"><strong>7.1.13.</strong></span> <span class="math inline">\(y=x\sqrt[4]x+3\sin1\)</span>.</p>
-<p><span id="p7-1-14"><strong>7.1.14.</strong></span> <span class="math inline">\(y=5\cdot2^x+\dfrac34\operatorname{ctg} x\)</span>.</p>
-<p><span id="p7-1-15"><strong>7.1.15.</strong></span> <span class="math inline">\(y=\operatorname{tg} x-\operatorname{ctg} x\)</span>.</p>
-<p><span id="p7-1-16"><strong>7.1.16.</strong></span> <span class="math inline">\(y=-10\operatorname{arctg} x+7\cdot e^x\)</span>.</p>
-<p><span id="p7-1-17"><strong>7.1.17.</strong></span> <span class="math inline">\(y=x^3\log_2x\)</span>.</p>
-<p><span id="p7-1-18"><strong>7.1.18.</strong></span> <span class="math inline">\(y=(x^2+x+1)(x^2-x+1)\)</span>.</p>
-<p><span id="p7-1-19"><strong>7.1.19.</strong></span> <span class="math inline">\(f(t)=\dfrac{1+e^t}{1-e^t}\)</span>.</p>
-<p><span id="p7-1-20"><strong>7.1.20.</strong></span> <span class="math inline">\(z=(\sqrt y+1)\arcsin y\)</span>.</p>
-<p><span id="p7-1-21"><strong>7.1.21.</strong></span> <span class="math inline">\(u=\dfrac{21^v}{21^v+1}\)</span>.</p>
-<p><span id="p7-1-22"><strong>7.1.22.</strong></span> <span class="math inline">\(f(x)=\sqrt[5]x\arccos x-\dfrac{\log_6x}{x^2}\)</span>.</p>
+<p><span id="p7-1-7"><strong>7.1.7.</strong></span> <span class="math inline">\(y=x^3-\dfrac15x^2+2x-4\)</span>. <a href="./ans-7.html#h7-1-7" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-8"><strong>7.1.8.</strong></span> <span class="math inline">\(y=ax^2+bx+c\)</span>. <a href="./ans-7.html#h7-1-8" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-9"><strong>7.1.9.</strong></span> <span class="math inline">\(y=6x^7+4x^3-\dfrac18x\)</span>. <a href="./ans-7.html#h7-1-9" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-10"><strong>7.1.10.</strong></span> <span class="math inline">\(y=\sqrt[5]x-\sqrt[5]3\)</span>. <a href="./ans-7.html#h7-1-10" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-11"><strong>7.1.11.</strong></span> <span class="math inline">\(y=\sqrt x-\dfrac3x+\dfrac9{x^2}\)</span>. <a href="./ans-7.html#h7-1-11" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-12"><strong>7.1.12.</strong></span> <span class="math inline">\(y=\dfrac1{\sqrt[3]{x^2}}-\dfrac2{x^3}+\sqrt7\cdot x\)</span>. <a href="./ans-7.html#h7-1-12" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-13"><strong>7.1.13.</strong></span> <span class="math inline">\(y=x\sqrt[4]x+3\sin1\)</span>. <a href="./ans-7.html#h7-1-13" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-14"><strong>7.1.14.</strong></span> <span class="math inline">\(y=5\cdot2^x+\dfrac34\operatorname{ctg} x\)</span>. <a href="./ans-7.html#h7-1-14" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-15"><strong>7.1.15.</strong></span> <span class="math inline">\(y=\operatorname{tg} x-\operatorname{ctg} x\)</span>. <a href="./ans-7.html#h7-1-15" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-16"><strong>7.1.16.</strong></span> <span class="math inline">\(y=-10\operatorname{arctg} x+7\cdot e^x\)</span>. <a href="./ans-7.html#h7-1-16" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-17"><strong>7.1.17.</strong></span> <span class="math inline">\(y=x^3\log_2x\)</span>. <a href="./ans-7.html#h7-1-17" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-18"><strong>7.1.18.</strong></span> <span class="math inline">\(y=(x^2+x+1)(x^2-x+1)\)</span>. <a href="./ans-7.html#h7-1-18" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-19"><strong>7.1.19.</strong></span> <span class="math inline">\(f(t)=\dfrac{1+e^t}{1-e^t}\)</span>. <a href="./ans-7.html#h7-1-19" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-20"><strong>7.1.20.</strong></span> <span class="math inline">\(z=(\sqrt y+1)\arcsin y\)</span>. <a href="./ans-7.html#h7-1-20" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-21"><strong>7.1.21.</strong></span> <span class="math inline">\(u=\dfrac{21^v}{21^v+1}\)</span>. <a href="./ans-7.html#h7-1-21" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-22"><strong>7.1.22.</strong></span> <span class="math inline">\(f(x)=\sqrt[5]x\arccos x-\dfrac{\log_6x}{x^2}\)</span>. <a href="./ans-7.html#h7-1-22" class="ans-btn">Хариу</a></p>
 <p><em>Өгөгдсөн функцийн <span class="math inline">\(x_0\)</span> цэг дэх уламжлалыг ол:</em></p>
-<p><span id="p7-1-23"><strong>7.1.23.</strong></span> <span class="math inline">\(y=x\cdot\operatorname{arctg} x\)</span>, <span class="math inline">\(x_0=0\)</span>.</p>
-<p><span id="p7-1-24"><strong>7.1.24.</strong></span> <span class="math inline">\(y=x^4+x^3-17^5\)</span>, <span class="math inline">\(x_0=1\)</span>.</p>
-<p><span id="p7-1-25"><strong>7.1.25.</strong></span> <span class="math inline">\(y=\dfrac{\ln x}x\)</span>, <span class="math inline">\(x_0=e\)</span>.</p>
-<p><span id="p7-1-26"><strong>7.1.26.</strong></span> <span class="math inline">\(y=\dfrac{\sqrt x}{\sqrt x+1}\)</span>, <span class="math inline">\(x_0=9\)</span>.</p>
+<p><span id="p7-1-23"><strong>7.1.23.</strong></span> <span class="math inline">\(y=x\cdot\operatorname{arctg} x\)</span>, <span class="math inline">\(x_0=0\)</span>. <a href="./ans-7.html#h7-1-23" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-24"><strong>7.1.24.</strong></span> <span class="math inline">\(y=x^4+x^3-17^5\)</span>, <span class="math inline">\(x_0=1\)</span>. <a href="./ans-7.html#h7-1-24" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-25"><strong>7.1.25.</strong></span> <span class="math inline">\(y=\dfrac{\ln x}x\)</span>, <span class="math inline">\(x_0=e\)</span>. <a href="./ans-7.html#h7-1-25" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-26"><strong>7.1.26.</strong></span> <span class="math inline">\(y=\dfrac{\sqrt x}{\sqrt x+1}\)</span>, <span class="math inline">\(x_0=9\)</span>. <a href="./ans-7.html#h7-1-26" class="ans-btn">Хариу</a></p>
 <div id="p7-1-27" class="book-example">
 <p><strong>7.1.27.</strong> Давхар функцийг дифференциалчлах дүрмийг хэрэглэн <span class="math inline">\(y\)</span> функцийн уламжлалыг ол: <strong>1)</strong> <span class="math inline">\(y=\sin^2x\)</span>; <strong>2)</strong> <span class="math inline">\(y=\ln(\operatorname{arctg}3x)\)</span>.</p>
 <p><strong>Бодолт.</strong> 1) Өгөгдсөн функц нь уламжлалтай <span class="math inline">\(u=\sin x\)</span> ба <span class="math inline">\(f(u)=u^2\)</span> хоёр функцийн композиц юм. <span class="math inline">\(u'=\cos x\)</span>, <span class="math inline">\(f'(u)=2u\)</span> тул давхар функцийг дифференциалчлах дүрмийг харгалзвал <span class="math display">\[
@@ -1493,36 +1498,36 @@ y'=\frac1{\operatorname{arctg}3x}\cdot(\operatorname{arctg}3x)'=\frac3{(1+9x^2)\
 \]</span></p>
 </div>
 <p><em>Функцийн уламжлалыг ол:</em></p>
-<p><span id="p7-1-28"><strong>7.1.28.</strong></span> <span class="math inline">\(y=\cos5x\)</span>.</p>
-<p><span id="p7-1-29"><strong>7.1.29.</strong></span> <span class="math inline">\(y=7^{3x-1}\)</span>.</p>
-<p><span id="p7-1-30"><strong>7.1.30.</strong></span> <span class="math inline">\(y=\cos^3x\)</span>.</p>
-<p><span id="p7-1-31"><strong>7.1.31.</strong></span> <span class="math inline">\(y=(x+1)^{100}\)</span>.</p>
-<p><span id="p7-1-32"><strong>7.1.32.</strong></span> <span class="math inline">\(y=\sqrt{\operatorname{tg} x}\)</span>.</p>
-<p><span id="p7-1-33"><strong>7.1.33.</strong></span> <span class="math inline">\(y=\arcsin\sqrt x\)</span>.</p>
-<p><span id="p7-1-34"><strong>7.1.34.</strong></span> <span class="math inline">\(y=\dfrac1{\ln x}\)</span>.</p>
-<p><span id="p7-1-35"><strong>7.1.35.</strong></span> <span class="math inline">\(y=\ln\sin x\)</span>.</p>
-<p><span id="p7-1-36"><strong>7.1.36.</strong></span> <span class="math inline">\(y=e^{\operatorname{ctg} x}\)</span>.</p>
-<p><span id="p7-1-37"><strong>7.1.37.</strong></span> <span class="math inline">\(y=\arccos(e^x)\)</span>.</p>
-<p><span id="p7-1-38"><strong>7.1.38.</strong></span> <span class="math inline">\(y=\operatorname{arctg}^2\dfrac1x\)</span>.</p>
-<p><span id="p7-1-39"><strong>7.1.39.</strong></span> <span class="math inline">\(y=\sin^9\left(\dfrac x2\right)\)</span>.</p>
-<p><span id="p7-1-40"><strong>7.1.40.</strong></span> <span class="math inline">\(y=\sqrt[3]{(1-3x)^2}\)</span>.</p>
-<p><span id="p7-1-41"><strong>7.1.41.</strong></span> <span class="math inline">\(y=\arcsin\sqrt{\dfrac{1-x}{1+x}}\)</span>.</p>
-<p><span id="p7-1-42"><strong>7.1.42.</strong></span> <span class="math inline">\(y=\ln\sqrt{\dfrac{1+\operatorname{tg} x}{1-\operatorname{tg} x}}\)</span>.</p>
-<p><span id="p7-1-43"><strong>7.1.43.</strong></span> <span class="math inline">\(y=(1+\operatorname{tg}^23x)\cdot e^{-\frac x2}\)</span>.</p>
-<p><span id="p7-1-44"><strong>7.1.44.</strong></span> <span class="math inline">\(y=\ln(x+\sqrt{x^2-1})\)</span>.</p>
-<p><span id="p7-1-45"><strong>7.1.45.</strong></span> <span class="math inline">\(y=\operatorname{tg}4x+\dfrac23\operatorname{tg}^34x+\dfrac15\operatorname{tg}^54x\)</span>.</p>
-<p><span id="p7-1-46"><strong>7.1.46.</strong></span> <span class="math inline">\(y=x^3\cdot\sin(\cos x)\)</span>.</p>
-<p><span id="p7-1-47"><strong>7.1.47.</strong></span> <span class="math inline">\(y=3^{x^2}\cdot\sqrt{x^3-5x}\)</span>.</p>
-<p><span id="p7-1-48"><strong>7.1.48.</strong></span> <span class="math inline">\(y=\log_6\sin4x\)</span>.</p>
-<p><span id="p7-1-49"><strong>7.1.49.</strong></span> <span class="math inline">\(y=\cos\dfrac{1-\sqrt x}{1+\sqrt x}\)</span>.</p>
-<p><span id="p7-1-50"><strong>7.1.50.</strong></span> <span class="math inline">\(y=\ln\dfrac{(x+1)(x+3)^3}{(x+2)^3(x+4)}\)</span>.</p>
-<p><span id="p7-1-51"><strong>7.1.51.</strong></span> <span class="math inline">\(y=\operatorname{arctg}(x-2)+\dfrac{x-3}{x^2-4x+5}\)</span>.</p>
-<p><span id="p7-1-52"><strong>7.1.52.</strong></span> <span class="math inline">\(y=\sin^4\dfrac x2+\cos^4\dfrac x2\)</span>.</p>
-<p><span id="p7-1-53"><strong>7.1.53.</strong></span> <span class="math inline">\(y=e^{\operatorname{sh}^25x}\)</span>.</p>
-<p><span id="p7-1-54"><strong>7.1.54.</strong></span> <span class="math inline">\(y=\dfrac{x+e^{3x}}{x-e^{3x}}\)</span>.</p>
-<p><span id="p7-1-55"><strong>7.1.55.</strong></span> <span class="math inline">\(y=\arccos\sqrt x+\sqrt{x-x^2}\)</span>.</p>
-<p><span id="p7-1-56"><strong>7.1.56.</strong></span> <span class="math inline">\(y=\operatorname{arctg}\dfrac{x+1}{x-1}\)</span>.</p>
-<p><span id="p7-1-57"><strong>7.1.57.</strong></span> <span class="math inline">\(y=\dfrac{\sin^2x}{\operatorname{ctg} x+1}+\dfrac{\cos^2x}{\operatorname{tg} x+1}\)</span>.</p>
+<p><span id="p7-1-28"><strong>7.1.28.</strong></span> <span class="math inline">\(y=\cos5x\)</span>. <a href="./ans-7.html#h7-1-28" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-29"><strong>7.1.29.</strong></span> <span class="math inline">\(y=7^{3x-1}\)</span>. <a href="./ans-7.html#h7-1-29" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-30"><strong>7.1.30.</strong></span> <span class="math inline">\(y=\cos^3x\)</span>. <a href="./ans-7.html#h7-1-30" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-31"><strong>7.1.31.</strong></span> <span class="math inline">\(y=(x+1)^{100}\)</span>. <a href="./ans-7.html#h7-1-31" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-32"><strong>7.1.32.</strong></span> <span class="math inline">\(y=\sqrt{\operatorname{tg} x}\)</span>. <a href="./ans-7.html#h7-1-32" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-33"><strong>7.1.33.</strong></span> <span class="math inline">\(y=\arcsin\sqrt x\)</span>. <a href="./ans-7.html#h7-1-33" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-34"><strong>7.1.34.</strong></span> <span class="math inline">\(y=\dfrac1{\ln x}\)</span>. <a href="./ans-7.html#h7-1-34" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-35"><strong>7.1.35.</strong></span> <span class="math inline">\(y=\ln\sin x\)</span>. <a href="./ans-7.html#h7-1-35" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-36"><strong>7.1.36.</strong></span> <span class="math inline">\(y=e^{\operatorname{ctg} x}\)</span>. <a href="./ans-7.html#h7-1-36" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-37"><strong>7.1.37.</strong></span> <span class="math inline">\(y=\arccos(e^x)\)</span>. <a href="./ans-7.html#h7-1-37" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-38"><strong>7.1.38.</strong></span> <span class="math inline">\(y=\operatorname{arctg}^2\dfrac1x\)</span>. <a href="./ans-7.html#h7-1-38" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-39"><strong>7.1.39.</strong></span> <span class="math inline">\(y=\sin^9\left(\dfrac x2\right)\)</span>. <a href="./ans-7.html#h7-1-39" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-40"><strong>7.1.40.</strong></span> <span class="math inline">\(y=\sqrt[3]{(1-3x)^2}\)</span>. <a href="./ans-7.html#h7-1-40" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-41"><strong>7.1.41.</strong></span> <span class="math inline">\(y=\arcsin\sqrt{\dfrac{1-x}{1+x}}\)</span>. <a href="./ans-7.html#h7-1-41" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-42"><strong>7.1.42.</strong></span> <span class="math inline">\(y=\ln\sqrt{\dfrac{1+\operatorname{tg} x}{1-\operatorname{tg} x}}\)</span>. <a href="./ans-7.html#h7-1-42" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-43"><strong>7.1.43.</strong></span> <span class="math inline">\(y=(1+\operatorname{tg}^23x)\cdot e^{-\frac x2}\)</span>. <a href="./ans-7.html#h7-1-43" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-44"><strong>7.1.44.</strong></span> <span class="math inline">\(y=\ln(x+\sqrt{x^2-1})\)</span>. <a href="./ans-7.html#h7-1-44" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-45"><strong>7.1.45.</strong></span> <span class="math inline">\(y=\operatorname{tg}4x+\dfrac23\operatorname{tg}^34x+\dfrac15\operatorname{tg}^54x\)</span>. <a href="./ans-7.html#h7-1-45" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-46"><strong>7.1.46.</strong></span> <span class="math inline">\(y=x^3\cdot\sin(\cos x)\)</span>. <a href="./ans-7.html#h7-1-46" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-47"><strong>7.1.47.</strong></span> <span class="math inline">\(y=3^{x^2}\cdot\sqrt{x^3-5x}\)</span>. <a href="./ans-7.html#h7-1-47" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-48"><strong>7.1.48.</strong></span> <span class="math inline">\(y=\log_6\sin4x\)</span>. <a href="./ans-7.html#h7-1-48" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-49"><strong>7.1.49.</strong></span> <span class="math inline">\(y=\cos\dfrac{1-\sqrt x}{1+\sqrt x}\)</span>. <a href="./ans-7.html#h7-1-49" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-50"><strong>7.1.50.</strong></span> <span class="math inline">\(y=\ln\dfrac{(x+1)(x+3)^3}{(x+2)^3(x+4)}\)</span>. <a href="./ans-7.html#h7-1-50" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-51"><strong>7.1.51.</strong></span> <span class="math inline">\(y=\operatorname{arctg}(x-2)+\dfrac{x-3}{x^2-4x+5}\)</span>. <a href="./ans-7.html#h7-1-51" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-52"><strong>7.1.52.</strong></span> <span class="math inline">\(y=\sin^4\dfrac x2+\cos^4\dfrac x2\)</span>. <a href="./ans-7.html#h7-1-52" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-53"><strong>7.1.53.</strong></span> <span class="math inline">\(y=e^{\operatorname{sh}^25x}\)</span>. <a href="./ans-7.html#h7-1-53" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-54"><strong>7.1.54.</strong></span> <span class="math inline">\(y=\dfrac{x+e^{3x}}{x-e^{3x}}\)</span>. <a href="./ans-7.html#h7-1-54" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-55"><strong>7.1.55.</strong></span> <span class="math inline">\(y=\arccos\sqrt x+\sqrt{x-x^2}\)</span>. <a href="./ans-7.html#h7-1-55" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-56"><strong>7.1.56.</strong></span> <span class="math inline">\(y=\operatorname{arctg}\dfrac{x+1}{x-1}\)</span>. <a href="./ans-7.html#h7-1-56" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-57"><strong>7.1.57.</strong></span> <span class="math inline">\(y=\dfrac{\sin^2x}{\operatorname{ctg} x+1}+\dfrac{\cos^2x}{\operatorname{tg} x+1}\)</span>. <a href="./ans-7.html#h7-1-57" class="ans-btn">Хариу</a></p>
 <div id="p7-1-58" class="book-example">
 <p><strong>7.1.58.</strong> Логарифм уламжлалыг ашиглан функцийн уламжлалыг ол: <strong>1)</strong> <span class="math inline">\(y=x^{\sin x}\)</span>; <strong>2)</strong> <span class="math inline">\(y=\dfrac{(x-1)^3\cdot\sqrt{x+2}}{\sqrt[3]{(x+1)^2}}\)</span>.</p>
 <p><strong>Бодолт.</strong> 1) <span class="math inline">\(y=x^{\sin x}\)</span> тэнцэтгэлийн хоёр талыг логарифмчилъя. Тэгвэл <span class="math inline">\(\ln y=\ln x^{\sin x}\)</span>, өөрөөр хэлбэл <span class="math inline">\(\ln y=\sin x\cdot\ln x\)</span>. Одоо сүүлийн тэнцэтгэлийг дифференциалчлахдаа зүүн талд давхар функцийн уламжлалыг, баруун талд үржвэрийн уламжлалыг ашиглая: <span class="math inline">\((\ln y)'=(\sin x\cdot\ln x)'\)</span>, өөрөөр хэлбэл <span class="math inline">\(\dfrac{y'}y=(\sin x)'\ln x+\sin x(\ln x)'\)</span> буюу <span class="math inline">\(\dfrac{y'}y=\cos x\cdot\ln x+\dfrac{\sin x}x\)</span>.</p>
@@ -1550,12 +1555,12 @@ y'=\frac{(x-1)^3\sqrt{x+2}}{\sqrt[3]{(x+1)^2}}\left(\frac3{x-1}+\frac1{2(x+2)}-\
 \]</span></p>
 </div>
 <p><em>Уламжлалыг ол:</em></p>
-<p><span id="p7-1-59"><strong>7.1.59.</strong></span> <span class="math inline">\(y=x^x\)</span>.</p>
-<p><span id="p7-1-60"><strong>7.1.60.</strong></span> <span class="math inline">\(y=x^{\ln x}\)</span>.</p>
-<p><span id="p7-1-61"><strong>7.1.61.</strong></span> <span class="math inline">\(y=\sqrt[5]{\dfrac{(x^2+1)(x+3)}{(x-3)^3}}\)</span>.</p>
-<p><span id="p7-1-62"><strong>7.1.62.</strong></span> <span class="math inline">\(y=\dfrac{(x^3-2)\cdot\sqrt[3]{(x-1)}}{(x+5)^4}\)</span>.</p>
-<p><span id="p7-1-63"><strong>7.1.63.</strong></span> <span class="math inline">\(y=(\operatorname{tg} x)^{\cos x}\)</span>.</p>
-<p><span id="p7-1-64"><strong>7.1.64.</strong></span> <span class="math inline">\(y=\dfrac{(1-x^2)\cdot\cos^6x}{\sqrt[7]{x^5}}\)</span>.</p>
+<p><span id="p7-1-59"><strong>7.1.59.</strong></span> <span class="math inline">\(y=x^x\)</span>. <a href="./ans-7.html#h7-1-59" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-60"><strong>7.1.60.</strong></span> <span class="math inline">\(y=x^{\ln x}\)</span>. <a href="./ans-7.html#h7-1-60" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-61"><strong>7.1.61.</strong></span> <span class="math inline">\(y=\sqrt[5]{\dfrac{(x^2+1)(x+3)}{(x-3)^3}}\)</span>. <a href="./ans-7.html#h7-1-61" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-62"><strong>7.1.62.</strong></span> <span class="math inline">\(y=\dfrac{(x^3-2)\cdot\sqrt[3]{(x-1)}}{(x+5)^4}\)</span>. <a href="./ans-7.html#h7-1-62" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-63"><strong>7.1.63.</strong></span> <span class="math inline">\(y=(\operatorname{tg} x)^{\cos x}\)</span>. <a href="./ans-7.html#h7-1-63" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-64"><strong>7.1.64.</strong></span> <span class="math inline">\(y=\dfrac{(1-x^2)\cdot\cos^6x}{\sqrt[7]{x^5}}\)</span>. <a href="./ans-7.html#h7-1-64" class="ans-btn">Хариу</a></p>
 <div id="p7-1-65" class="book-example">
 <p><strong>7.1.65.</strong> Далд өгөгдсөн <span class="math inline">\(y\)</span> функцийн уламжлалыг ол: <span class="math inline">\(x^3+y^3=\sin(x-2y)\)</span>.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(y\)</span> нь <span class="math inline">\(x\)</span>-ийн функц гэдгийг харгалзан (иймд жишээлбэл <span class="math inline">\((y^3)_x'=3y^2\cdot y'\)</span>) тэгшитгэлийн хоёр талыг дифференциалчилбал <span class="math display">\[
@@ -1572,12 +1577,12 @@ y'=\frac{\cos(x-2y)-3x^2}{3y^2+2\cos(x-2y)}.
 \]</span></p>
 </div>
 <p><em>Далд өгөгдсөн <span class="math inline">\(y\)</span> функцийн уламжлалыг ол:</em></p>
-<p><span id="p7-1-66"><strong>7.1.66.</strong></span> <span class="math inline">\(e^{xy}-\cos(x^2+y^2)=0\)</span>.</p>
-<p><span id="p7-1-67"><strong>7.1.67.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span>.</p>
-<p><span id="p7-1-68"><strong>7.1.68.</strong></span> <span class="math inline">\(x^2+y^2=\ln\dfrac yx+7\)</span>.</p>
-<p><span id="p7-1-69"><strong>7.1.69.</strong></span> <span class="math inline">\(x\sin y+y\sin x=0\)</span>.</p>
-<p><span id="p7-1-70"><strong>7.1.70.</strong></span> <span class="math inline">\(x^4-y^4=x^2y^2\)</span>.</p>
-<p><span id="p7-1-71"><strong>7.1.71.</strong></span> <span class="math inline">\(e^y=e-xy\)</span>. <span class="math inline">\((0;1)\)</span> цэг дэх <span class="math inline">\(y'\)</span>-ийг ол.</p>
+<p><span id="p7-1-66"><strong>7.1.66.</strong></span> <span class="math inline">\(e^{xy}-\cos(x^2+y^2)=0\)</span>. <a href="./ans-7.html#h7-1-66" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-67"><strong>7.1.67.</strong></span> <span class="math inline">\(\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)</span>. <a href="./ans-7.html#h7-1-67" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-68"><strong>7.1.68.</strong></span> <span class="math inline">\(x^2+y^2=\ln\dfrac yx+7\)</span>. <a href="./ans-7.html#h7-1-68" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-69"><strong>7.1.69.</strong></span> <span class="math inline">\(x\sin y+y\sin x=0\)</span>. <a href="./ans-7.html#h7-1-69" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-70"><strong>7.1.70.</strong></span> <span class="math inline">\(x^4-y^4=x^2y^2\)</span>. <a href="./ans-7.html#h7-1-70" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-71"><strong>7.1.71.</strong></span> <span class="math inline">\(e^y=e-xy\)</span>. <span class="math inline">\((0;1)\)</span> цэг дэх <span class="math inline">\(y'\)</span>-ийг ол. <a href="./ans-7.html#h7-1-71" class="ans-btn">Хариу</a></p>
 <div id="p7-1-72" class="book-example">
 <p><strong>7.1.72.</strong> Параметрт хэлбэрээр өгөгдсөн <span class="math inline">\(x=2\cos t\)</span>, <span class="math inline">\(y=3\sin t\)</span> функцийн <span class="math inline">\(y'(x)\)</span> уламжлалыг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(y(x)\)</span> функцийн уламжлалыг <span class="math inline">\(y'(x)=\dfrac{y'(t)}{x'(t)}\)</span> томьёогоор олно. Эндээс манай тохиолдолд <span class="math display">\[
@@ -1585,11 +1590,11 @@ y'(x)=\frac{(3\sin t)'}{(2\cos t)'}=-\frac{3\cos t}{2\sin t}=-1{,}5\operatorname
 \]</span></p>
 </div>
 <p><em>Параметрт хэлбэрээр өгөгдсөн <span class="math inline">\(y=y(x)\)</span> функцийн хувьд <span class="math inline">\(y'(x)\)</span>-ийг ол:</em></p>
-<p><span id="p7-1-73"><strong>7.1.73.</strong></span> <span class="math inline">\(x=t^3+t\)</span>, <span class="math inline">\(y=t^2+t+1\)</span>.</p>
-<p><span id="p7-1-74"><strong>7.1.74.</strong></span> <span class="math inline">\(x=t-\sin t\)</span>, <span class="math inline">\(y=1-\cos t\)</span>.</p>
-<p><span id="p7-1-75"><strong>7.1.75.</strong></span> <span class="math inline">\(x=e^t\sin t\)</span>, <span class="math inline">\(y=e^t\cos t\)</span>.</p>
-<p><span id="p7-1-76"><strong>7.1.76.</strong></span> <span class="math inline">\(x=\sin^2t\)</span>, <span class="math inline">\(y=\cos^2t\)</span>.</p>
-<p><span id="p7-1-77"><strong>7.1.77.</strong></span> <span class="math inline">\(x=5\operatorname{ch} t\)</span>, <span class="math inline">\(y=4\operatorname{sh} t\)</span>.</p>
+<p><span id="p7-1-73"><strong>7.1.73.</strong></span> <span class="math inline">\(x=t^3+t\)</span>, <span class="math inline">\(y=t^2+t+1\)</span>. <a href="./ans-7.html#h7-1-73" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-74"><strong>7.1.74.</strong></span> <span class="math inline">\(x=t-\sin t\)</span>, <span class="math inline">\(y=1-\cos t\)</span>. <a href="./ans-7.html#h7-1-74" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-75"><strong>7.1.75.</strong></span> <span class="math inline">\(x=e^t\sin t\)</span>, <span class="math inline">\(y=e^t\cos t\)</span>. <a href="./ans-7.html#h7-1-75" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-76"><strong>7.1.76.</strong></span> <span class="math inline">\(x=\sin^2t\)</span>, <span class="math inline">\(y=\cos^2t\)</span>. <a href="./ans-7.html#h7-1-76" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-77"><strong>7.1.77.</strong></span> <span class="math inline">\(x=5\operatorname{ch} t\)</span>, <span class="math inline">\(y=4\operatorname{sh} t\)</span>. <a href="./ans-7.html#h7-1-77" class="ans-btn">Хариу</a></p>
 <div id="p7-1-78" class="book-example">
 <p><strong>7.1.78.</strong> <strong>1)</strong> <span class="math inline">\(y^2=4x\)</span> параболын <span class="math inline">\(M(1;2)\)</span> цэг дэх шүргэгч ба нормалийн тэгшитгэлийг бич. <strong>2)</strong> <span class="math inline">\(y=\dfrac1x\)</span> гиперболын графикийн шүргэгч нь <span class="math inline">\(y=-\dfrac14x+3\)</span> шулуунтай параллель байх цэгүүдийг ол. <strong>3)</strong> <span class="math inline">\(y=\dfrac8x\)</span> ба <span class="math inline">\(x^2-y^2=12\)</span> муруй ямар өнцгөөр огтлолцохыг ол.</p>
 <p><strong>Бодолт.</strong> 1) <span class="math inline">\(y'(x)\)</span>-ийг далд функцийн уламжлал болгон олъё: <span class="math inline">\((y^2)'=(4x)'\)</span>, өөрөөр хэлбэл <span class="math inline">\(2yy'=4\)</span>, эндээс <span class="math inline">\(y'=\dfrac2y\)</span>. Иймд <span class="math inline">\(y'(x_0)=y'(1)=1\)</span>. Эндээс <span class="math inline">\(M\)</span> цэг дэх шүргэгчийн тэгшитгэл гарна: <span class="math display">\[
@@ -1614,10 +1619,10 @@ y'(x_0)=-\frac14,\quad\text{өөрөөр хэлбэл}\quad -\frac1{x^2}=-\frac1
 <p>Үүнтэй адилаар муруйнуудын огтлолцлын хоёр дахь цэгт <span class="math inline">\(\varphi_2=\dfrac\pi2\)</span> өнцгийг олно.</p>
 </div>
 <p><em>Өгөгдсөн муруйн <span class="math inline">\(x_0\)</span> цэг дэх шүргэгч ба нормалийн тэгшитгэлийг ол:</em></p>
-<p><span id="p7-1-79"><strong>7.1.79.</strong></span> <span class="math inline">\(y=e^x\)</span>, <span class="math inline">\(x_0=0\)</span>.</p>
-<p><span id="p7-1-80"><strong>7.1.80.</strong></span> <span class="math inline">\(y=\sin x\)</span>, <span class="math inline">\(x_0=\dfrac\pi3\)</span>.</p>
-<p><span id="p7-1-81"><strong>7.1.81.</strong></span> <span class="math inline">\(y=\ln x\)</span> муруйн шүргэгч ямар цэгт дараах шулуунтай параллель байх вэ: <strong>а)</strong> <span class="math inline">\(y=2x+5\)</span>; <strong>б)</strong> <span class="math inline">\(y=x+\sqrt3\)</span>?</p>
-<p><span id="p7-1-82"><strong>7.1.82.</strong></span> <span class="math inline">\(y^2=2x\)</span> ба <span class="math inline">\(x^2+y^2=8\)</span> муруйн огтлолцох өнцгүүдийг ол.</p>
+<p><span id="p7-1-79"><strong>7.1.79.</strong></span> <span class="math inline">\(y=e^x\)</span>, <span class="math inline">\(x_0=0\)</span>. <a href="./ans-7.html#h7-1-79" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-80"><strong>7.1.80.</strong></span> <span class="math inline">\(y=\sin x\)</span>, <span class="math inline">\(x_0=\dfrac\pi3\)</span>. <a href="./ans-7.html#h7-1-80" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-81"><strong>7.1.81.</strong></span> <span class="math inline">\(y=\ln x\)</span> муруйн шүргэгч ямар цэгт дараах шулуунтай параллель байх вэ: <strong>а)</strong> <span class="math inline">\(y=2x+5\)</span>; <strong>б)</strong> <span class="math inline">\(y=x+\sqrt3\)</span>? <a href="./ans-7.html#h7-1-81" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-82"><strong>7.1.82.</strong></span> <span class="math inline">\(y^2=2x\)</span> ба <span class="math inline">\(x^2+y^2=8\)</span> муруйн огтлолцох өнцгүүдийг ол. <a href="./ans-7.html#h7-1-82" class="ans-btn">Хариу</a></p>
 <div id="p7-1-83" class="book-example">
 <p><strong>7.1.83.</strong> Ол: <strong>1)</strong> <span class="math inline">\(f(x)=\sin3x\)</span> бол <span class="math inline">\(f'''(x)\)</span>; <strong>2)</strong> <span class="math inline">\(x=t^2\)</span>, <span class="math inline">\(y=t^3\)</span> параметрт хэлбэрээр өгөгдсөн <span class="math inline">\(y=y(x)\)</span> функцийн <span class="math inline">\(y_{xx}''\)</span>.</p>
 <p><strong>Бодолт.</strong> 1) Нэгдүгээр уламжлалыг олъё: <span class="math display">\[
@@ -1637,14 +1642,14 @@ y_{xx}''=\frac{(t^2)'\cdot(t^3)''-(t^3)'\cdot(t^2)''}{[(t^2)']^3}=\frac{2t\cdot6
 </ol>
 </div>
 <p><em>Дараах функцийн заасан эрэмбийн уламжлалыг ол:</em></p>
-<p><span id="p7-1-84"><strong>7.1.84.</strong></span> <span class="math inline">\(y=\operatorname{tg}3x\)</span>, <span class="math inline">\(y''=?\)</span></p>
-<p><span id="p7-1-85"><strong>7.1.85.</strong></span> <span class="math inline">\(y=-x\cdot\cos x\)</span>, <span class="math inline">\(y''=?\)</span></p>
-<p><span id="p7-1-86"><strong>7.1.86.</strong></span> <span class="math inline">\(y=\ln^2x\)</span>, <span class="math inline">\(y''=?\)</span></p>
-<p><span id="p7-1-87"><strong>7.1.87.</strong></span> <span class="math inline">\(y=x\cdot\ln x\)</span>, <span class="math inline">\(y'''=?\)</span></p>
-<p><span id="p7-1-88"><strong>7.1.88.</strong></span> <span class="math inline">\(y=e^{2x}\)</span>, <span class="math inline">\(y^{(V)}=?\)</span></p>
-<p><span id="p7-1-89"><strong>7.1.89.</strong></span> <span class="math inline">\(y=\ln(1+x)\)</span>, <span class="math inline">\(y^{(n)}=?\)</span></p>
-<p><span id="p7-1-90"><strong>7.1.90.</strong></span> <span class="math inline">\(x=t^3\)</span>, <span class="math inline">\(y=t^2\)</span>, <span class="math inline">\(y_{xx}''=?\)</span></p>
-<p><span id="p7-1-91"><strong>7.1.91.</strong></span> <span class="math inline">\(x=\cos t\)</span>, <span class="math inline">\(y=\sin t\)</span>, <span class="math inline">\(y_{xx}''=?\)</span></p>
+<p><span id="p7-1-84"><strong>7.1.84.</strong></span> <span class="math inline">\(y=\operatorname{tg}3x\)</span>, <span class="math inline">\(y''=?\)</span> <a href="./ans-7.html#h7-1-84" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-85"><strong>7.1.85.</strong></span> <span class="math inline">\(y=-x\cdot\cos x\)</span>, <span class="math inline">\(y''=?\)</span> <a href="./ans-7.html#h7-1-85" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-86"><strong>7.1.86.</strong></span> <span class="math inline">\(y=\ln^2x\)</span>, <span class="math inline">\(y''=?\)</span> <a href="./ans-7.html#h7-1-86" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-87"><strong>7.1.87.</strong></span> <span class="math inline">\(y=x\cdot\ln x\)</span>, <span class="math inline">\(y'''=?\)</span> <a href="./ans-7.html#h7-1-87" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-88"><strong>7.1.88.</strong></span> <span class="math inline">\(y=e^{2x}\)</span>, <span class="math inline">\(y^{(V)}=?\)</span> <a href="./ans-7.html#h7-1-88" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-89"><strong>7.1.89.</strong></span> <span class="math inline">\(y=\ln(1+x)\)</span>, <span class="math inline">\(y^{(n)}=?\)</span> <a href="./ans-7.html#h7-1-89" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-90"><strong>7.1.90.</strong></span> <span class="math inline">\(x=t^3\)</span>, <span class="math inline">\(y=t^2\)</span>, <span class="math inline">\(y_{xx}''=?\)</span> <a href="./ans-7.html#h7-1-90" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-91"><strong>7.1.91.</strong></span> <span class="math inline">\(x=\cos t\)</span>, <span class="math inline">\(y=\sin t\)</span>, <span class="math inline">\(y_{xx}''=?\)</span> <a href="./ans-7.html#h7-1-91" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
@@ -1657,99 +1662,99 @@ y_{xx}''=\frac{(t^2)'\cdot(t^3)''-(t^3)'\cdot(t^2)''}{[(t^2)']^3}=\frac{2t\cdot6
 <p><span id="p7-1-94"><strong>7.1.94.</strong></span> <span class="math inline">\(y=5t^3-2t+7\)</span>.</p>
 <p><span id="p7-1-95"><strong>7.1.95.</strong></span> <span class="math inline">\(f(h)=\dfrac3{h^2+1}\)</span>.</p>
 <p><em>Уламжлалын тодорхойлолтоор <span class="math inline">\(f'(x_0)\)</span>-ийг ол:</em></p>
-<p><span id="p7-1-96"><strong>7.1.96.</strong></span> <span class="math inline">\(f(x)=4x^2-3x+8\)</span>, <span class="math inline">\(x_0=1\)</span>.</p>
-<p><span id="p7-1-97"><strong>7.1.97.</strong></span> <span class="math inline">\(f(x)=\cos2x\)</span>, <span class="math inline">\(x_0=0\)</span>.</p>
+<p><span id="p7-1-96"><strong>7.1.96.</strong></span> <span class="math inline">\(f(x)=4x^2-3x+8\)</span>, <span class="math inline">\(x_0=1\)</span>. <a href="./ans-7.html#h7-1-96" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-97"><strong>7.1.97.</strong></span> <span class="math inline">\(f(x)=\cos2x\)</span>, <span class="math inline">\(x_0=0\)</span>. <a href="./ans-7.html#h7-1-97" class="ans-btn">Хариу</a></p>
 <p><em>Функцийн уламжлалыг ол:</em></p>
-<p><span id="p7-1-98"><strong>7.1.98.</strong></span> <span class="math inline">\(y=5\sqrt x+\dfrac{13}{x^4}-\dfrac2{\sqrt[3]x}\)</span>.</p>
-<p><span id="p7-1-99"><strong>7.1.99.</strong></span> <span class="math inline">\(y=10x^6-\dfrac4x+3\sqrt[5]x\)</span>.</p>
-<p><span id="p7-1-100"><strong>7.1.100.</strong></span> <span class="math inline">\(y=2\operatorname{ctg} x-3\sin x\)</span>.</p>
-<p><span id="p7-1-101"><strong>7.1.101.</strong></span> <span class="math inline">\(y=\operatorname{arctg} x+7\cdot e^x\)</span>.</p>
-<p><span id="p7-1-102"><strong>7.1.102.</strong></span> <span class="math inline">\(y=19^x-8\arcsin x\)</span>.</p>
-<p><span id="p7-1-103"><strong>7.1.103.</strong></span> <span class="math inline">\(y=(x^2-1)(x^3+x)\)</span>.</p>
-<p><span id="p7-1-104"><strong>7.1.104.</strong></span> <span class="math inline">\(\varphi(\alpha)=3\arcsin\alpha-4\arccos\alpha+14\sqrt[7]\alpha\)</span>.</p>
-<p><span id="p7-1-105"><strong>7.1.105.</strong></span> <span class="math inline">\(f(t)=\dfrac t{1-t^2}\)</span>.</p>
-<p><span id="p7-1-106"><strong>7.1.106.</strong></span> <span class="math inline">\(y=3\sin^2x-\lg x+3\cos^2x\)</span>.</p>
-<p><span id="p7-1-107"><strong>7.1.107.</strong></span> <span class="math inline">\(y=\left(\dfrac12\right)^x-\dfrac1{3^x}+4^x\)</span>.</p>
-<p><span id="p7-1-108"><strong>7.1.108.</strong></span> <span class="math inline">\(y=\dfrac{e^x+\ln x}{e^x-\ln x}\)</span>.</p>
-<p><span id="p7-1-109"><strong>7.1.109.</strong></span> <span class="math inline">\(y=(x+1)(x+2)(x+3)\)</span>.</p>
-<p><span id="p7-1-110"><strong>7.1.110.</strong></span> <span class="math inline">\(y=(x^2-1)(x^2-3)(x^2-5)\)</span>.</p>
-<p><span id="p7-1-111"><strong>7.1.111.</strong></span> <span class="math inline">\(f(x)=\dfrac{x^2-x+2}{x^3+4}\)</span>.</p>
-<p><span id="p7-1-112"><strong>7.1.112.</strong></span> <span class="math inline">\(y=\dfrac3{x^4+2}\)</span>.</p>
-<p><span id="p7-1-113"><strong>7.1.113.</strong></span> <span class="math inline">\(y=\sqrt x(x^5+\sqrt x-2)\)</span>.</p>
-<p><span id="p7-1-114"><strong>7.1.114.</strong></span> <span class="math inline">\(y=\dfrac{3^{2x}}{2^{2x}}-\sqrt[5]x\cdot\ln x^5\)</span>.</p>
+<p><span id="p7-1-98"><strong>7.1.98.</strong></span> <span class="math inline">\(y=5\sqrt x+\dfrac{13}{x^4}-\dfrac2{\sqrt[3]x}\)</span>. <a href="./ans-7.html#h7-1-98" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-99"><strong>7.1.99.</strong></span> <span class="math inline">\(y=10x^6-\dfrac4x+3\sqrt[5]x\)</span>. <a href="./ans-7.html#h7-1-99" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-100"><strong>7.1.100.</strong></span> <span class="math inline">\(y=2\operatorname{ctg} x-3\sin x\)</span>. <a href="./ans-7.html#h7-1-100" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-101"><strong>7.1.101.</strong></span> <span class="math inline">\(y=\operatorname{arctg} x+7\cdot e^x\)</span>. <a href="./ans-7.html#h7-1-101" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-102"><strong>7.1.102.</strong></span> <span class="math inline">\(y=19^x-8\arcsin x\)</span>. <a href="./ans-7.html#h7-1-102" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-103"><strong>7.1.103.</strong></span> <span class="math inline">\(y=(x^2-1)(x^3+x)\)</span>. <a href="./ans-7.html#h7-1-103" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-104"><strong>7.1.104.</strong></span> <span class="math inline">\(\varphi(\alpha)=3\arcsin\alpha-4\arccos\alpha+14\sqrt[7]\alpha\)</span>. <a href="./ans-7.html#h7-1-104" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-105"><strong>7.1.105.</strong></span> <span class="math inline">\(f(t)=\dfrac t{1-t^2}\)</span>. <a href="./ans-7.html#h7-1-105" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-106"><strong>7.1.106.</strong></span> <span class="math inline">\(y=3\sin^2x-\lg x+3\cos^2x\)</span>. <a href="./ans-7.html#h7-1-106" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-107"><strong>7.1.107.</strong></span> <span class="math inline">\(y=\left(\dfrac12\right)^x-\dfrac1{3^x}+4^x\)</span>. <a href="./ans-7.html#h7-1-107" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-108"><strong>7.1.108.</strong></span> <span class="math inline">\(y=\dfrac{e^x+\ln x}{e^x-\ln x}\)</span>. <a href="./ans-7.html#h7-1-108" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-109"><strong>7.1.109.</strong></span> <span class="math inline">\(y=(x+1)(x+2)(x+3)\)</span>. <a href="./ans-7.html#h7-1-109" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-110"><strong>7.1.110.</strong></span> <span class="math inline">\(y=(x^2-1)(x^2-3)(x^2-5)\)</span>. <a href="./ans-7.html#h7-1-110" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-111"><strong>7.1.111.</strong></span> <span class="math inline">\(f(x)=\dfrac{x^2-x+2}{x^3+4}\)</span>. <a href="./ans-7.html#h7-1-111" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-112"><strong>7.1.112.</strong></span> <span class="math inline">\(y=\dfrac3{x^4+2}\)</span>. <a href="./ans-7.html#h7-1-112" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-113"><strong>7.1.113.</strong></span> <span class="math inline">\(y=\sqrt x(x^5+\sqrt x-2)\)</span>. <a href="./ans-7.html#h7-1-113" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-114"><strong>7.1.114.</strong></span> <span class="math inline">\(y=\dfrac{3^{2x}}{2^{2x}}-\sqrt[5]x\cdot\ln x^5\)</span>. <a href="./ans-7.html#h7-1-114" class="ans-btn">Хариу</a></p>
 <p><em>Өгөгдсөн функцийн <span class="math inline">\(x_0\)</span> цэг дэх уламжлалыг ол:</em></p>
-<p><span id="p7-1-115"><strong>7.1.115.</strong></span> <span class="math inline">\(f(x)=\dfrac{x^2}{x^3+1}\)</span>, <span class="math inline">\(x_0=1\)</span>.</p>
-<p><span id="p7-1-116"><strong>7.1.116.</strong></span> <span class="math inline">\(f(x)=4x+6\sqrt[3]x\)</span>, <span class="math inline">\(x_0=8\)</span>.</p>
-<p><span id="p7-1-117"><strong>7.1.117.</strong></span> <span class="math inline">\(f(x)=x^2+3\sin x-\pi x\)</span>, <span class="math inline">\(x_0=\dfrac\pi2\)</span>.</p>
-<p><span id="p7-1-118"><strong>7.1.118.</strong></span> <span class="math inline">\(f(x)=e^{x+1}\cdot(4x-5)\)</span>, <span class="math inline">\(x_0=\ln2\)</span>.</p>
+<p><span id="p7-1-115"><strong>7.1.115.</strong></span> <span class="math inline">\(f(x)=\dfrac{x^2}{x^3+1}\)</span>, <span class="math inline">\(x_0=1\)</span>. <a href="./ans-7.html#h7-1-115" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-116"><strong>7.1.116.</strong></span> <span class="math inline">\(f(x)=4x+6\sqrt[3]x\)</span>, <span class="math inline">\(x_0=8\)</span>. <a href="./ans-7.html#h7-1-116" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-117"><strong>7.1.117.</strong></span> <span class="math inline">\(f(x)=x^2+3\sin x-\pi x\)</span>, <span class="math inline">\(x_0=\dfrac\pi2\)</span>. <a href="./ans-7.html#h7-1-117" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-118"><strong>7.1.118.</strong></span> <span class="math inline">\(f(x)=e^{x+1}\cdot(4x-5)\)</span>, <span class="math inline">\(x_0=\ln2\)</span>. <a href="./ans-7.html#h7-1-118" class="ans-btn">Хариу</a></p>
 <p><em>Функцийн уламжлалыг ол:</em></p>
-<p><span id="p7-1-119"><strong>7.1.119.</strong></span> <span class="math inline">\(y=10^{x^2+1}\)</span>.</p>
-<p><span id="p7-1-120"><strong>7.1.120.</strong></span> <span class="math inline">\(y=\operatorname{tg}4x\)</span>.</p>
-<p><span id="p7-1-121"><strong>7.1.121.</strong></span> <span class="math inline">\(y=\operatorname{ch}^4\dfrac x2\)</span>.</p>
-<p><span id="p7-1-122"><strong>7.1.122.</strong></span> <span class="math inline">\(y=\ln(5x^3-x)\)</span>.</p>
-<p><span id="p7-1-123"><strong>7.1.123.</strong></span> <span class="math inline">\(y=\cos^4x-\sin^4x\)</span>.</p>
-<p><span id="p7-1-124"><strong>7.1.124.</strong></span> <span class="math inline">\(y=\sqrt{4-7x^2}\)</span>.</p>
-<p><span id="p7-1-125"><strong>7.1.125.</strong></span> <span class="math inline">\(y=\sqrt[5]{1+\operatorname{ctg}10x}\)</span>.</p>
-<p><span id="p7-1-126"><strong>7.1.126.</strong></span> <span class="math inline">\(y=(\sin3x-\cos3x)^2\)</span>.</p>
-<p><span id="p7-1-127"><strong>7.1.127.</strong></span> <span class="math inline">\(x=\ln^4\sin3t\)</span>.</p>
-<p><span id="p7-1-128"><strong>7.1.128.</strong></span> <span class="math inline">\(f(h)=\operatorname{arctg}\sqrt h\)</span>.</p>
-<p><span id="p7-1-129"><strong>7.1.129.</strong></span> <span class="math inline">\(y=\dfrac1{\arcsin x}\)</span>.</p>
-<p><span id="p7-1-130"><strong>7.1.130.</strong></span> <span class="math inline">\(y=\dfrac{\sin x}{1+\operatorname{tg} x}\)</span>.</p>
-<p><span id="p7-1-131"><strong>7.1.131.</strong></span> <span class="math inline">\(y=\dfrac{x\ln x}{x-1}\)</span>.</p>
-<p><span id="p7-1-132"><strong>7.1.132.</strong></span> <span class="math inline">\(y=\operatorname{sh}(\ln(\operatorname{tg}2x))\)</span>.</p>
-<p><span id="p7-1-133"><strong>7.1.133.</strong></span> <span class="math inline">\(y=x\arcsin x+\sqrt{1-x^2}\)</span>.</p>
-<p><span id="p7-1-134"><strong>7.1.134.</strong></span> <span class="math inline">\(y=3^{\sin^32x+4\sin2x}\)</span>.</p>
-<p><span id="p7-1-135"><strong>7.1.135.</strong></span> <span class="math inline">\(y=e^{-\ln\frac{x+2}{x-3}}-\dfrac{x-3}{x+2}\)</span>.</p>
-<p><span id="p7-1-136"><strong>7.1.136.</strong></span> <span class="math inline">\(y=\arcsin\sqrt{1-x^2}\)</span>.</p>
-<p><span id="p7-1-137"><strong>7.1.137.</strong></span> <span class="math inline">\(y=x\cdot2^{\sqrt x}\)</span>.</p>
-<p><span id="p7-1-138"><strong>7.1.138.</strong></span> <span class="math inline">\(y=5^{(1/\log_5x)}\)</span>.</p>
-<p><span id="p7-1-139"><strong>7.1.139.</strong></span> <span class="math inline">\(y=\dfrac16\ln\dfrac{x-3}{x+3}\)</span>.</p>
-<p><span id="p7-1-140"><strong>7.1.140.</strong></span> <span class="math inline">\(y=\ln(e^{2x}+1)-2\operatorname{arctg} e^x\)</span>.</p>
-<p><span id="p7-1-141"><strong>7.1.141.</strong></span> <span class="math inline">\(y=\dfrac{x^2}{2\sqrt{1-x^4}}\)</span>.</p>
-<p><span id="p7-1-142"><strong>7.1.142.</strong></span> <span class="math inline">\(y=\dfrac{\operatorname{tg}3x+\ln\cos^23x}3\)</span>.</p>
-<p><span id="p7-1-143"><strong>7.1.143.</strong></span> <span class="math inline">\(y=\ln\sqrt{\dfrac{1-\cos x}{1+\cos x}}\)</span>.</p>
-<p><span id="p7-1-144"><strong>7.1.144.</strong></span> <span class="math inline">\(f(x)=\dfrac{\operatorname{arctg} x}2-\dfrac x{2(1+x^2)}\)</span>.</p>
-<p><span id="p7-1-145"><strong>7.1.145.</strong></span> <span class="math inline">\(f(x)=\dfrac{\sqrt{x^2-1}}x+\operatorname{arctg}\dfrac1x\)</span>.</p>
-<p><span id="p7-1-146"><strong>7.1.146.</strong></span> <span class="math inline">\(y=14\arcsin\dfrac{x+1}2-\dfrac{(3x-19)\sqrt{3-2x-x^2}}2\)</span>.</p>
-<p><span id="p7-1-147"><strong>7.1.147.</strong></span> <span class="math inline">\(y=\dfrac{\ln(x^2+2)}2+\dfrac{2-x}{4(x^2+2)}-\dfrac1{4\sqrt2}\operatorname{arctg}\dfrac x{\sqrt2}\)</span>.</p>
+<p><span id="p7-1-119"><strong>7.1.119.</strong></span> <span class="math inline">\(y=10^{x^2+1}\)</span>. <a href="./ans-7.html#h7-1-119" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-120"><strong>7.1.120.</strong></span> <span class="math inline">\(y=\operatorname{tg}4x\)</span>. <a href="./ans-7.html#h7-1-120" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-121"><strong>7.1.121.</strong></span> <span class="math inline">\(y=\operatorname{ch}^4\dfrac x2\)</span>. <a href="./ans-7.html#h7-1-121" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-122"><strong>7.1.122.</strong></span> <span class="math inline">\(y=\ln(5x^3-x)\)</span>. <a href="./ans-7.html#h7-1-122" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-123"><strong>7.1.123.</strong></span> <span class="math inline">\(y=\cos^4x-\sin^4x\)</span>. <a href="./ans-7.html#h7-1-123" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-124"><strong>7.1.124.</strong></span> <span class="math inline">\(y=\sqrt{4-7x^2}\)</span>. <a href="./ans-7.html#h7-1-124" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-125"><strong>7.1.125.</strong></span> <span class="math inline">\(y=\sqrt[5]{1+\operatorname{ctg}10x}\)</span>. <a href="./ans-7.html#h7-1-125" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-126"><strong>7.1.126.</strong></span> <span class="math inline">\(y=(\sin3x-\cos3x)^2\)</span>. <a href="./ans-7.html#h7-1-126" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-127"><strong>7.1.127.</strong></span> <span class="math inline">\(x=\ln^4\sin3t\)</span>. <a href="./ans-7.html#h7-1-127" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-128"><strong>7.1.128.</strong></span> <span class="math inline">\(f(h)=\operatorname{arctg}\sqrt h\)</span>. <a href="./ans-7.html#h7-1-128" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-129"><strong>7.1.129.</strong></span> <span class="math inline">\(y=\dfrac1{\arcsin x}\)</span>. <a href="./ans-7.html#h7-1-129" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-130"><strong>7.1.130.</strong></span> <span class="math inline">\(y=\dfrac{\sin x}{1+\operatorname{tg} x}\)</span>. <a href="./ans-7.html#h7-1-130" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-131"><strong>7.1.131.</strong></span> <span class="math inline">\(y=\dfrac{x\ln x}{x-1}\)</span>. <a href="./ans-7.html#h7-1-131" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-132"><strong>7.1.132.</strong></span> <span class="math inline">\(y=\operatorname{sh}(\ln(\operatorname{tg}2x))\)</span>. <a href="./ans-7.html#h7-1-132" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-133"><strong>7.1.133.</strong></span> <span class="math inline">\(y=x\arcsin x+\sqrt{1-x^2}\)</span>. <a href="./ans-7.html#h7-1-133" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-134"><strong>7.1.134.</strong></span> <span class="math inline">\(y=3^{\sin^32x+4\sin2x}\)</span>. <a href="./ans-7.html#h7-1-134" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-135"><strong>7.1.135.</strong></span> <span class="math inline">\(y=e^{-\ln\frac{x+2}{x-3}}-\dfrac{x-3}{x+2}\)</span>. <a href="./ans-7.html#h7-1-135" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-136"><strong>7.1.136.</strong></span> <span class="math inline">\(y=\arcsin\sqrt{1-x^2}\)</span>. <a href="./ans-7.html#h7-1-136" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-137"><strong>7.1.137.</strong></span> <span class="math inline">\(y=x\cdot2^{\sqrt x}\)</span>. <a href="./ans-7.html#h7-1-137" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-138"><strong>7.1.138.</strong></span> <span class="math inline">\(y=5^{(1/\log_5x)}\)</span>. <a href="./ans-7.html#h7-1-138" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-139"><strong>7.1.139.</strong></span> <span class="math inline">\(y=\dfrac16\ln\dfrac{x-3}{x+3}\)</span>. <a href="./ans-7.html#h7-1-139" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-140"><strong>7.1.140.</strong></span> <span class="math inline">\(y=\ln(e^{2x}+1)-2\operatorname{arctg} e^x\)</span>. <a href="./ans-7.html#h7-1-140" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-141"><strong>7.1.141.</strong></span> <span class="math inline">\(y=\dfrac{x^2}{2\sqrt{1-x^4}}\)</span>. <a href="./ans-7.html#h7-1-141" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-142"><strong>7.1.142.</strong></span> <span class="math inline">\(y=\dfrac{\operatorname{tg}3x+\ln\cos^23x}3\)</span>. <a href="./ans-7.html#h7-1-142" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-143"><strong>7.1.143.</strong></span> <span class="math inline">\(y=\ln\sqrt{\dfrac{1-\cos x}{1+\cos x}}\)</span>. <a href="./ans-7.html#h7-1-143" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-144"><strong>7.1.144.</strong></span> <span class="math inline">\(f(x)=\dfrac{\operatorname{arctg} x}2-\dfrac x{2(1+x^2)}\)</span>. <a href="./ans-7.html#h7-1-144" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-145"><strong>7.1.145.</strong></span> <span class="math inline">\(f(x)=\dfrac{\sqrt{x^2-1}}x+\operatorname{arctg}\dfrac1x\)</span>. <a href="./ans-7.html#h7-1-145" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-146"><strong>7.1.146.</strong></span> <span class="math inline">\(y=14\arcsin\dfrac{x+1}2-\dfrac{(3x-19)\sqrt{3-2x-x^2}}2\)</span>. <a href="./ans-7.html#h7-1-146" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-147"><strong>7.1.147.</strong></span> <span class="math inline">\(y=\dfrac{\ln(x^2+2)}2+\dfrac{2-x}{4(x^2+2)}-\dfrac1{4\sqrt2}\operatorname{arctg}\dfrac x{\sqrt2}\)</span>. <a href="./ans-7.html#h7-1-147" class="ans-btn">Хариу</a></p>
 <p><em>Логарифм уламжлалыг ашиглан функцийн уламжлалыг ол:</em></p>
-<p><span id="p7-1-148"><strong>7.1.148.</strong></span> <span class="math inline">\(y=x^{\operatorname{arctg} x}\)</span>.</p>
-<p><span id="p7-1-149"><strong>7.1.149.</strong></span> <span class="math inline">\(y=(x^2+1)^{\sqrt x}\)</span>.</p>
-<p><span id="p7-1-150"><strong>7.1.150.</strong></span> <span class="math inline">\(y=\dfrac{e^x\cdot(x+4)^4}{\sqrt{5x-1}}\)</span>.</p>
-<p><span id="p7-1-151"><strong>7.1.151.</strong></span> <span class="math inline">\(y=\dfrac{x^3\sqrt{x-10}}{(x^2+4)^3\cdot\sqrt[7]{x-6}}\)</span>.</p>
-<p><span id="p7-1-152"><strong>7.1.152.</strong></span> <span class="math inline">\(y=3^x\cdot x^5\cdot\sqrt{x^4+x}\)</span>.</p>
-<p><span id="p7-1-153"><strong>7.1.153.</strong></span> <span class="math inline">\(f(t)=t^{\frac1{\ln t}}\)</span>.</p>
+<p><span id="p7-1-148"><strong>7.1.148.</strong></span> <span class="math inline">\(y=x^{\operatorname{arctg} x}\)</span>. <a href="./ans-7.html#h7-1-148" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-149"><strong>7.1.149.</strong></span> <span class="math inline">\(y=(x^2+1)^{\sqrt x}\)</span>. <a href="./ans-7.html#h7-1-149" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-150"><strong>7.1.150.</strong></span> <span class="math inline">\(y=\dfrac{e^x\cdot(x+4)^4}{\sqrt{5x-1}}\)</span>. <a href="./ans-7.html#h7-1-150" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-151"><strong>7.1.151.</strong></span> <span class="math inline">\(y=\dfrac{x^3\sqrt{x-10}}{(x^2+4)^3\cdot\sqrt[7]{x-6}}\)</span>. <a href="./ans-7.html#h7-1-151" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-152"><strong>7.1.152.</strong></span> <span class="math inline">\(y=3^x\cdot x^5\cdot\sqrt{x^4+x}\)</span>. <a href="./ans-7.html#h7-1-152" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-153"><strong>7.1.153.</strong></span> <span class="math inline">\(f(t)=t^{\frac1{\ln t}}\)</span>. <a href="./ans-7.html#h7-1-153" class="ans-btn">Хариу</a></p>
 <p><em>Далд өгөгдсөн <span class="math inline">\(y\)</span> функцийн уламжлалыг ол:</em></p>
-<p><span id="p7-1-154"><strong>7.1.154.</strong></span> <span class="math inline">\(\sqrt x+\sqrt y=\sqrt5\)</span>.</p>
-<p><span id="p7-1-155"><strong>7.1.155.</strong></span> <span class="math inline">\(x^2+3y^2-4xy+10=0\)</span>.</p>
-<p><span id="p7-1-156"><strong>7.1.156.</strong></span> <span class="math inline">\(\arcsin\dfrac xy=y\ln x\)</span>.</p>
-<p><span id="p7-1-157"><strong>7.1.157.</strong></span> <span class="math inline">\(\operatorname{arctg} y=x^2y\)</span>.</p>
-<p><span id="p7-1-158"><strong>7.1.158.</strong></span> <span class="math inline">\(x^y\cdot y^x=1\)</span>.</p>
-<p><span id="p7-1-159"><strong>7.1.159.</strong></span> <span class="math inline">\(x^2+y^2=4\)</span>. <span class="math inline">\((-\sqrt2;\sqrt2)\)</span> цэг дэх <span class="math inline">\(y'\)</span>-ийг ол.</p>
+<p><span id="p7-1-154"><strong>7.1.154.</strong></span> <span class="math inline">\(\sqrt x+\sqrt y=\sqrt5\)</span>. <a href="./ans-7.html#h7-1-154" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-155"><strong>7.1.155.</strong></span> <span class="math inline">\(x^2+3y^2-4xy+10=0\)</span>. <a href="./ans-7.html#h7-1-155" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-156"><strong>7.1.156.</strong></span> <span class="math inline">\(\arcsin\dfrac xy=y\ln x\)</span>. <a href="./ans-7.html#h7-1-156" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-157"><strong>7.1.157.</strong></span> <span class="math inline">\(\operatorname{arctg} y=x^2y\)</span>. <a href="./ans-7.html#h7-1-157" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-158"><strong>7.1.158.</strong></span> <span class="math inline">\(x^y\cdot y^x=1\)</span>. <a href="./ans-7.html#h7-1-158" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-159"><strong>7.1.159.</strong></span> <span class="math inline">\(x^2+y^2=4\)</span>. <span class="math inline">\((-\sqrt2;\sqrt2)\)</span> цэг дэх <span class="math inline">\(y'\)</span>-ийг ол. <a href="./ans-7.html#h7-1-159" class="ans-btn">Хариу</a></p>
 <p><em>Параметрт хэлбэрээр өгөгдсөн <span class="math inline">\(y=y(x)\)</span> функцийн хувьд <span class="math inline">\(y'(x)\)</span>-ийг ол:</em></p>
-<p><span id="p7-1-160"><strong>7.1.160.</strong></span> <span class="math inline">\(x=t^3\)</span>, <span class="math inline">\(y=3t\)</span>.</p>
-<p><span id="p7-1-161"><strong>7.1.161.</strong></span> <span class="math inline">\(x=\cos^3t\)</span>, <span class="math inline">\(y=\sin^3t\)</span>.</p>
-<p><span id="p7-1-162"><strong>7.1.162.</strong></span> <span class="math inline">\(x=\dfrac{t+1}t\)</span>, <span class="math inline">\(y=\dfrac{t-1}t\)</span>.</p>
-<p><span id="p7-1-163"><strong>7.1.163.</strong></span> <span class="math inline">\(x=t-\operatorname{arctg} t\)</span>, <span class="math inline">\(y=\dfrac{t^3}3+1\)</span>.</p>
+<p><span id="p7-1-160"><strong>7.1.160.</strong></span> <span class="math inline">\(x=t^3\)</span>, <span class="math inline">\(y=3t\)</span>. <a href="./ans-7.html#h7-1-160" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-161"><strong>7.1.161.</strong></span> <span class="math inline">\(x=\cos^3t\)</span>, <span class="math inline">\(y=\sin^3t\)</span>. <a href="./ans-7.html#h7-1-161" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-162"><strong>7.1.162.</strong></span> <span class="math inline">\(x=\dfrac{t+1}t\)</span>, <span class="math inline">\(y=\dfrac{t-1}t\)</span>. <a href="./ans-7.html#h7-1-162" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-163"><strong>7.1.163.</strong></span> <span class="math inline">\(x=t-\operatorname{arctg} t\)</span>, <span class="math inline">\(y=\dfrac{t^3}3+1\)</span>. <a href="./ans-7.html#h7-1-163" class="ans-btn">Хариу</a></p>
 <p><em>Өгөгдсөн муруйн өгөгдсөн цэг дэх шүргэгч ба нормалийн тэгшитгэлийг ол:</em></p>
-<p><span id="p7-1-164"><strong>7.1.164.</strong></span> <span class="math inline">\(y=x^3\)</span>, <span class="math inline">\(x_0=-2\)</span>.</p>
-<p><span id="p7-1-165"><strong>7.1.165.</strong></span> <span class="math inline">\(x^2+y^2=4\)</span>, <span class="math inline">\(M_0=(1;\sqrt3)\)</span>.</p>
-<p><span id="p7-1-166"><strong>7.1.166.</strong></span> <span class="math inline">\(y=2x-x^2\)</span>, <span class="math inline">\(Ox\)</span> тэнхлэгтэй огтлолцох цэгүүдэд.</p>
-<p><span id="p7-1-167"><strong>7.1.167.</strong></span> <span class="math inline">\(x=t^2\)</span>, <span class="math inline">\(y=t^3\)</span>, <span class="math inline">\(t_0=2\)</span>.</p>
-<p><span id="p7-1-168"><strong>7.1.168.</strong></span> <span class="math inline">\(y=-x^2+4x-6\)</span> параболын шүргэгч ямар цэгт абсцисс тэнхлэгтэй: <strong>а)</strong> <span class="math inline">\(0^\circ\)</span>; <strong>б)</strong> <span class="math inline">\(45^\circ\)</span> өнцөг үүсгэх вэ?</p>
+<p><span id="p7-1-164"><strong>7.1.164.</strong></span> <span class="math inline">\(y=x^3\)</span>, <span class="math inline">\(x_0=-2\)</span>. <a href="./ans-7.html#h7-1-164" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-165"><strong>7.1.165.</strong></span> <span class="math inline">\(x^2+y^2=4\)</span>, <span class="math inline">\(M_0=(1;\sqrt3)\)</span>. <a href="./ans-7.html#h7-1-165" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-166"><strong>7.1.166.</strong></span> <span class="math inline">\(y=2x-x^2\)</span>, <span class="math inline">\(Ox\)</span> тэнхлэгтэй огтлолцох цэгүүдэд. <a href="./ans-7.html#h7-1-166" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-167"><strong>7.1.167.</strong></span> <span class="math inline">\(x=t^2\)</span>, <span class="math inline">\(y=t^3\)</span>, <span class="math inline">\(t_0=2\)</span>. <a href="./ans-7.html#h7-1-167" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-168"><strong>7.1.168.</strong></span> <span class="math inline">\(y=-x^2+4x-6\)</span> параболын шүргэгч ямар цэгт абсцисс тэнхлэгтэй: <strong>а)</strong> <span class="math inline">\(0^\circ\)</span>; <strong>б)</strong> <span class="math inline">\(45^\circ\)</span> өнцөг үүсгэх вэ? <a href="./ans-7.html#h7-1-168" class="ans-btn">Хариу</a></p>
 <p><em>Муруйн хоорондох өнцгийг ол:</em></p>
-<p><span id="p7-1-169"><strong>7.1.169.</strong></span> <span class="math inline">\(y=x^3+3x^2+2x\)</span> ба <span class="math inline">\(y=-5x-5\)</span>.</p>
-<p><span id="p7-1-170"><strong>7.1.170.</strong></span> <span class="math inline">\(y=\sin x\)</span> ба <span class="math inline">\(y=\cos x\)</span>, <span class="math inline">\(0\le x\le\pi\)</span>.</p>
+<p><span id="p7-1-169"><strong>7.1.169.</strong></span> <span class="math inline">\(y=x^3+3x^2+2x\)</span> ба <span class="math inline">\(y=-5x-5\)</span>. <a href="./ans-7.html#h7-1-169" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-170"><strong>7.1.170.</strong></span> <span class="math inline">\(y=\sin x\)</span> ба <span class="math inline">\(y=\cos x\)</span>, <span class="math inline">\(0\le x\le\pi\)</span>. <a href="./ans-7.html#h7-1-170" class="ans-btn">Хариу</a></p>
 <p><em>Дараах функцийн заасан эрэмбийн уламжлалыг ол:</em></p>
-<p><span id="p7-1-171"><strong>7.1.171.</strong></span> <span class="math inline">\(y=\ln\cos x\)</span>, <span class="math inline">\(y''=?\)</span></p>
-<p><span id="p7-1-172"><strong>7.1.172.</strong></span> <span class="math inline">\(y=\sin^2x\)</span>, <span class="math inline">\(y''=?\)</span></p>
-<p><span id="p7-1-173"><strong>7.1.173.</strong></span> <span class="math inline">\(y=5^x\)</span>, <span class="math inline">\(y''=?\)</span></p>
-<p><span id="p7-1-174"><strong>7.1.174.</strong></span> <span class="math inline">\(y=\dfrac1{4x-1}\)</span>, <span class="math inline">\(y''=?\)</span></p>
-<p><span id="p7-1-175"><strong>7.1.175.</strong></span> <span class="math inline">\(f(x)=xe^x\)</span>, <span class="math inline">\(f'''(x)=?\)</span></p>
-<p><span id="p7-1-176"><strong>7.1.176.</strong></span> <span class="math inline">\(r(\varphi)=\cos\varphi\)</span>, <span class="math inline">\(r^{(IV)}(\varphi)=?\)</span></p>
-<p><span id="p7-1-177"><strong>7.1.177.</strong></span> <span class="math inline">\(y=\ln x\)</span>, <span class="math inline">\(y^{(n)}=?\)</span></p>
-<p><span id="p7-1-178"><strong>7.1.178.</strong></span> <span class="math inline">\(x=\cos^3t\)</span>, <span class="math inline">\(y=\sin^3t\)</span>, <span class="math inline">\(y_{xx}''=?\)</span></p>
-<p><span id="p7-1-179"><strong>7.1.179.</strong></span> <span class="math inline">\(x=e^{3t}\)</span>, <span class="math inline">\(y=e^{5t}\)</span>, <span class="math inline">\(y_{xx}''=?\)</span></p>
+<p><span id="p7-1-171"><strong>7.1.171.</strong></span> <span class="math inline">\(y=\ln\cos x\)</span>, <span class="math inline">\(y''=?\)</span> <a href="./ans-7.html#h7-1-171" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-172"><strong>7.1.172.</strong></span> <span class="math inline">\(y=\sin^2x\)</span>, <span class="math inline">\(y''=?\)</span> <a href="./ans-7.html#h7-1-172" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-173"><strong>7.1.173.</strong></span> <span class="math inline">\(y=5^x\)</span>, <span class="math inline">\(y''=?\)</span> <a href="./ans-7.html#h7-1-173" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-174"><strong>7.1.174.</strong></span> <span class="math inline">\(y=\dfrac1{4x-1}\)</span>, <span class="math inline">\(y''=?\)</span> <a href="./ans-7.html#h7-1-174" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-175"><strong>7.1.175.</strong></span> <span class="math inline">\(f(x)=xe^x\)</span>, <span class="math inline">\(f'''(x)=?\)</span> <a href="./ans-7.html#h7-1-175" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-176"><strong>7.1.176.</strong></span> <span class="math inline">\(r(\varphi)=\cos\varphi\)</span>, <span class="math inline">\(r^{(IV)}(\varphi)=?\)</span> <a href="./ans-7.html#h7-1-176" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-177"><strong>7.1.177.</strong></span> <span class="math inline">\(y=\ln x\)</span>, <span class="math inline">\(y^{(n)}=?\)</span> <a href="./ans-7.html#h7-1-177" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-178"><strong>7.1.178.</strong></span> <span class="math inline">\(x=\cos^3t\)</span>, <span class="math inline">\(y=\sin^3t\)</span>, <span class="math inline">\(y_{xx}''=?\)</span> <a href="./ans-7.html#h7-1-178" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-179"><strong>7.1.179.</strong></span> <span class="math inline">\(x=e^{3t}\)</span>, <span class="math inline">\(y=e^{5t}\)</span>, <span class="math inline">\(y_{xx}''=?\)</span> <a href="./ans-7.html#h7-1-179" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хүндэвтэр-бодлого">Хүндэвтэр бодлого</h2>
@@ -1758,19 +1763,20 @@ y_{xx}''=\frac{(t^2)'\cdot(t^3)''-(t^3)'\cdot(t^2)''}{[(t^2)']^3}=\frac{2t\cdot6
 </div>
 <p><span id="p7-1-180"><strong>7.1.180.</strong></span> Батал: <strong>1)</strong> тэгш функцийн уламжлал сондгой функц байна; <strong>2)</strong> сондгой функцийн уламжлал тэгш функц байна.</p>
 <p><span id="p7-1-181"><strong>7.1.181.</strong></span> <span class="math inline">\(f(x)\)</span> нь <span class="math inline">\(T\)</span> үетэй үет функц байг. <span class="math inline">\(f'(x)\)</span> (оршин байвал) мөн <span class="math inline">\(T\)</span> үетэй үет функц болохыг батал.</p>
-<p><span id="p7-1-182"><strong>7.1.182.</strong></span> <span class="math inline">\(y=|x|\)</span> функц <span class="math inline">\(x_0=0\)</span> цэгт уламжлалгүй болохыг батал.</p>
-<p><span id="p7-1-183"><strong>7.1.183*.</strong></span> Бүх бодит шулуун дээр тасралтгүй, 1 ба 2 цэгээс бусад газар уламжлалтай функцийн жишээ байгуул.</p>
+<p><span id="p7-1-182"><strong>7.1.182.</strong></span> <span class="math inline">\(y=|x|\)</span> функц <span class="math inline">\(x_0=0\)</span> цэгт уламжлалгүй болохыг батал. <a href="./ans-7.html#h7-1-182" class="ans-btn">Хариу</a></p>
+<p><span id="p7-1-183"><strong>7.1.183*.</strong></span> Бүх бодит шулуун дээр тасралтгүй, 1 ба 2 цэгээс бусад газар уламжлалтай функцийн жишээ байгуул. <a href="./ans-7.html#h7-1-183" class="ans-btn">Хариу</a></p>
 <p><span id="p7-1-184"><strong>7.1.184.</strong></span> Функцийн графикийг (зураг 81) үндэслэн функц уламжлалгүй эсвэл тасралттай цэгүүдийг заа.</p>
 <div class="book-figure">
 <p><img src="images/7-1-81.png" class="img-fluid"></p>
 <p>Зураг 81</p>
 </div>
+<p><a href="./ans-7.html#h7-1-184" class="ans-btn">Хариу</a></p>
 <p><span id="p7-1-185"><strong>7.1.185.</strong></span> Өгөгдсөн тригонометр адилтгалыг дифференциалчлан харгалзан <span class="math inline">\(\cos2x\)</span>, <span class="math inline">\(\cos3x\)</span> ба <span class="math inline">\(\cos(x+a)\)</span>, <span class="math inline">\(a=\mathrm{const}\)</span>-ын томьёог гарга: <strong>1)</strong> <span class="math inline">\(\sin2x=2\sin x\cos x\)</span>; <strong>2)</strong> <span class="math inline">\(\sin3x=3\cos^2x\sin x-\sin^3x\)</span>; <strong>3)</strong> <span class="math inline">\(\sin(x+a)=\sin x\cos a+\cos x\sin a\)</span>.</p>
 <p><span id="p7-1-186"><strong>7.1.186.</strong></span> Батал: <strong>1)</strong> <span class="math inline">\((a^x)^{(n)}=a^x\ln^na\)</span>; <strong>2)</strong> <span class="math inline">\((\sin x)^{(n)}=\sin\left(x+\dfrac{\pi n}2\right)\)</span>; <strong>3)</strong> <span class="math inline">\((\cos x)^{(n)}=\cos\left(x+\dfrac{\pi n}2\right)\)</span>.</p>
 <p><span id="p7-1-187"><strong>7.1.187.</strong></span> Үржвэрийн хоёрдугаар уламжлалын Лейбницийн томьёоны тухайн тохиолдлыг (<span class="math inline">\(n=2\)</span> үед) батал: <span class="math inline">\(u(x)\)</span> ба <span class="math inline">\(v(x)\)</span> хоёрдугаар уламжлалтай бол <span class="math display">\[
 (uv)''=u''v+2u'v'+uv''.
 \]</span></p>
-<p><span id="p7-1-188"><strong>7.1.188.</strong></span> <span class="math inline">\(f(x)\)</span> функц <span class="math inline">\(x_0\)</span> цэгт уламжлалтай, харин <span class="math inline">\(g(x)\)</span> функц уламжлалгүй бол <span class="math inline">\(f(x)g(x)\)</span> функц мөн <span class="math inline">\(x_0\)</span> цэгт уламжлалгүй гэдэг үнэн үү?</p>
+<p><span id="p7-1-188"><strong>7.1.188.</strong></span> <span class="math inline">\(f(x)\)</span> функц <span class="math inline">\(x_0\)</span> цэгт уламжлалтай, харин <span class="math inline">\(g(x)\)</span> функц уламжлалгүй бол <span class="math inline">\(f(x)g(x)\)</span> функц мөн <span class="math inline">\(x_0\)</span> цэгт уламжлалгүй гэдэг үнэн үү? <a href="./ans-7.html#h7-1-188" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1793,7 +1799,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1809,13 +1815,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1828,9 +1834,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1842,12 +1862,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1857,7 +1878,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1867,8 +1888,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1876,6 +1902,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

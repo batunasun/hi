@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1350,8 +1355,8 @@ S=\frac12|(x_2-x_1)(y_3-y_1)-(x_3-x_1)(y_2-y_1)| \tag{1.4}
 </div>
 <p>Дараах ерөнхий өгүүлбэр үнэн болохыг тэмдэглэе: <span class="math inline">\(A(a;b)\)</span> цэгтэй нэг ба гуравдугаар мөчийн биссектрисийн хувьд тэгш хэмтэй <span class="math inline">\(A_1\)</span> цэг <span class="math inline">\((b;a)\)</span> координаттай, өөрөөр хэлбэл <span class="math inline">\(A_1(b;a)\)</span>.</p>
 </div>
-<p><span id="p4-1-2"><strong>4.1.2.</strong></span> <span class="math inline">\(A(3;-2)\)</span> цэг өгөгдөв. <span class="math inline">\(A\)</span> цэгтэй <span class="math inline">\(Ox\)</span> тэнхлэг, <span class="math inline">\(Oy\)</span> тэнхлэг, координатын эхийн хувьд тэгш хэмтэй цэгүүдийн координатыг ол.</p>
-<p><span id="p4-1-3"><strong>4.1.3.</strong></span> <span class="math inline">\(A(2;4)\)</span> цэгтэй дараах биссектрисийн хувьд тэгш хэмтэй <span class="math inline">\(A_1\)</span> цэгийн координатыг ол: <strong>1)</strong> хоёр ба дөрөвдүгээр мөчийн; <strong>2)</strong> нэг ба гуравдугаар мөчийн.</p>
+<p><span id="p4-1-2"><strong>4.1.2.</strong></span> <span class="math inline">\(A(3;-2)\)</span> цэг өгөгдөв. <span class="math inline">\(A\)</span> цэгтэй <span class="math inline">\(Ox\)</span> тэнхлэг, <span class="math inline">\(Oy\)</span> тэнхлэг, координатын эхийн хувьд тэгш хэмтэй цэгүүдийн координатыг ол. <a href="./ans-4.html#h4-1-2" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-3"><strong>4.1.3.</strong></span> <span class="math inline">\(A(2;4)\)</span> цэгтэй дараах биссектрисийн хувьд тэгш хэмтэй <span class="math inline">\(A_1\)</span> цэгийн координатыг ол: <strong>1)</strong> хоёр ба дөрөвдүгээр мөчийн; <strong>2)</strong> нэг ба гуравдугаар мөчийн. <a href="./ans-4.html#h4-1-3" class="ans-btn">Хариу</a></p>
 <div id="p4-1-4" class="book-example">
 <p><strong>4.1.4.</strong> <span class="math inline">\(A(2;3)\)</span>, <span class="math inline">\(B(6;3)\)</span>, <span class="math inline">\(C(6;-5)\)</span> оройтой гурвалжны <span class="math inline">\(BM\)</span> биссектрисийн уртыг ол.</p>
 <p><strong>Бодолт.</strong> Гурвалжны дотоод өнцгийн биссектрисийн чанар ёсоор <span class="math inline">\(\dfrac{|CM|}{|MA|}=\dfrac{|BC|}{|BA|}\)</span> (зураг 14).</p>
@@ -1364,64 +1369,65 @@ BM=\sqrt{\left(\frac{10}{3}-6\right)^2+\left(\frac13-3\right)^2}=\sqrt{\frac{64}
 \]</span></p>
 </div>
 <p><span id="p4-1-5"><strong>4.1.5.</strong></span> <span class="math inline">\(A(-2;-1)\)</span>, <span class="math inline">\(B(6;1)\)</span>, <span class="math inline">\(C(3;4)\)</span> оройтой гурвалжин тэгш өнцөгт болохыг батал.</p>
-<p><span id="p4-1-6"><strong>4.1.6.</strong></span> <span class="math inline">\(A(2;4)\)</span>, <span class="math inline">\(B(-3;7)\)</span>, <span class="math inline">\(C(-6;6)\)</span> цэгүүд параллелограммын гурван орой бөгөөд <span class="math inline">\(A\)</span> ба <span class="math inline">\(C\)</span> нь эсрэг оройнууд. Дөрөв дэх оройг ол.</p>
-<p><span id="p4-1-7"><strong>4.1.7.</strong></span> <span class="math inline">\(A(-2;4)\)</span>, <span class="math inline">\(B(-6;8)\)</span>, <span class="math inline">\(C(5;-6)\)</span> оройтой гурвалжин өгөгдөв. Энэ гурвалжны талбайг ол.</p>
+<p><span id="p4-1-6"><strong>4.1.6.</strong></span> <span class="math inline">\(A(2;4)\)</span>, <span class="math inline">\(B(-3;7)\)</span>, <span class="math inline">\(C(-6;6)\)</span> цэгүүд параллелограммын гурван орой бөгөөд <span class="math inline">\(A\)</span> ба <span class="math inline">\(C\)</span> нь эсрэг оройнууд. Дөрөв дэх оройг ол. <a href="./ans-4.html#h4-1-6" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-7"><strong>4.1.7.</strong></span> <span class="math inline">\(A(-2;4)\)</span>, <span class="math inline">\(B(-6;8)\)</span>, <span class="math inline">\(C(5;-6)\)</span> оройтой гурвалжин өгөгдөв. Энэ гурвалжны талбайг ол. <a href="./ans-4.html#h4-1-7" class="ans-btn">Хариу</a></p>
 <div id="p4-1-8" class="book-example">
 <p><strong>4.1.8.</strong> <span class="math inline">\(A(5;5)\)</span> ба <span class="math inline">\(B(1;3)\)</span> цэгийг дайрсан шулуун <span class="math inline">\(Ox\)</span> тэнхлэгтэй огтлолцох цэгийг ол.</p>
 <p><strong>Бодолт.</strong> Хайж буй <span class="math inline">\(C\)</span> цэгийн координат <span class="math inline">\((x;0)\)</span>. <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> цэгүүд нэг шулуун дээр орших тул <span class="math inline">\((x_2-x_1)(y_3-y_1)-(x_3-x_1)(y_2-y_1)=0\)</span> нөхцөл биелэх ёстой (<a href="#e4-1-4">(1.4)</a> томьёо, <span class="math inline">\(ABC\)</span> гурвалжны талбай тэгтэй тэнцүү!), энд <span class="math inline">\((x_1;y_1)\)</span> нь <span class="math inline">\(A\)</span>, <span class="math inline">\((x_2;y_2)\)</span> нь <span class="math inline">\(B\)</span>, <span class="math inline">\((x_3;y_3)\)</span> нь <span class="math inline">\(C\)</span> цэгийн координат. Эндээс <span class="math inline">\((1-5)(0-5)-(x-5)(3-5)=0\)</span>, өөрөөр хэлбэл <span class="math inline">\(20+2(x-5)=0\)</span>, <span class="math inline">\(x-5=-10\)</span>, <span class="math inline">\(x=-5\)</span>. Иймд <span class="math inline">\(C\)</span> цэг <span class="math inline">\(x=-5\)</span>, <span class="math inline">\(y=0\)</span> координаттай: <span class="math inline">\(C(-5;0)\)</span>.</p>
 </div>
 <p><span id="p4-1-9"><strong>4.1.9.</strong></span> <span class="math inline">\((2;3)\)</span>, <span class="math inline">\((5;7)\)</span>, <span class="math inline">\((11;15)\)</span> гурван цэг нэг шулуун дээр оршихыг батал.</p>
-<p><span id="p4-1-10"><strong>4.1.10.</strong></span> <span class="math inline">\((0;2)\)</span> ба <span class="math inline">\((8;0)\)</span> цэгийн хоорондох хэрчмийг эдгээр цэгээс координатын эх хүртэлх зайнуудын харьцаагаар хуваа.</p>
-<p><span id="p4-1-11"><strong>4.1.11.</strong></span> Ордината тэнхлэг дээр <span class="math inline">\(A(3;-8)\)</span> цэгээс 5 нэгж зайд орших цэгийг ол.</p>
+<p><span id="p4-1-10"><strong>4.1.10.</strong></span> <span class="math inline">\((0;2)\)</span> ба <span class="math inline">\((8;0)\)</span> цэгийн хоорондох хэрчмийг эдгээр цэгээс координатын эх хүртэлх зайнуудын харьцаагаар хуваа. <a href="./ans-4.html#h4-1-10" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-11"><strong>4.1.11.</strong></span> Ордината тэнхлэг дээр <span class="math inline">\(A(3;-8)\)</span> цэгээс 5 нэгж зайд орших цэгийг ол. <a href="./ans-4.html#h4-1-11" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-4.html#ans-4-1">Хариу →</a></p>
 </div>
-<p><span id="p4-1-12"><strong>4.1.12.</strong></span> <span class="math inline">\(A(-4;5)\)</span> ба <span class="math inline">\(B(-6;7)\)</span> цэгийг холбосон <span class="math inline">\(\overline{AB}\)</span> векторын урт ба энэ векторын <span class="math inline">\(Ox\)</span> тэнхлэгийн эерэг чиглэлтэй үүсгэх өнцгийг ол.</p>
-<p><span id="p4-1-13"><strong>4.1.13.</strong></span> <span class="math inline">\(A(1;-5)\)</span> ба <span class="math inline">\(B(4;3)\)</span> төгсгөлтэй хэрчмийг гурван тэнцүү хэсэгт хуваав. Хуваалтын цэгүүдийн координатыг ол.</p>
-<p><span id="p4-1-14"><strong>4.1.14.</strong></span> <span class="math inline">\(A(x_1;y_1)\)</span>, <span class="math inline">\(B(x_2;y_2)\)</span>, <span class="math inline">\(C(x_3;y_3)\)</span> цэгт оройтой гурвалжин хэлбэрийн нэгэн төрлийн ялтасны хүндийн төвийн координатыг ол (гурвалжны хүндийн төв нь медиануудынх нь огтлолцлын цэгт байрлана).</p>
-<p><span id="p4-1-15"><strong>4.1.15.</strong></span> <span class="math inline">\(ABC\)</span> гурвалжны хүндийн төв <span class="math inline">\(Ox\)</span> тэнхлэг дээр оршино. <span class="math inline">\(A(3;1)\)</span>, <span class="math inline">\(B(1;-3)\)</span> бөгөөд гурвалжны талбай 3-тай тэнцүү бол <span class="math inline">\(C\)</span> оройн координатыг ол.</p>
-<p><span id="p4-1-16"><strong>4.1.16.</strong></span> Абсцисс тэнхлэг дээр <span class="math inline">\(A(1;4)\)</span> цэг хүртэлх зай нь 5-тай тэнцүү <span class="math inline">\(M\)</span> цэгийг ол.</p>
-<p><span id="p4-1-17"><strong>4.1.17.</strong></span> Координатын тэнхлэгүүд ба <span class="math inline">\(A(1;8)\)</span> цэгээс ижил зайд орших цэгийн координатыг ол.</p>
-<p><span id="p4-1-18"><strong>4.1.18.</strong></span> <span class="math inline">\(A(1;1)\)</span>, <span class="math inline">\(B(0;2)\)</span>, <span class="math inline">\(C(2;-1)\)</span> оройтой гурвалжны дотоод өнцгүүдийн дунд мохоо өнцөг байгаа эсэхийг тодорхойл.</p>
-<p><span id="p4-1-19"><strong>4.1.19.</strong></span> Гурвалжны <span class="math inline">\(A(7;2)\)</span>, <span class="math inline">\(B(1;9)\)</span>, <span class="math inline">\(C(-8;-11)\)</span> оройнууд өгөгдөв. Гурвалжны медиануудын огтлолцлын <span class="math inline">\(O\)</span> цэгээс <span class="math inline">\(B\)</span> орой хүртэлх зайг ол.</p>
-<p><span id="p4-1-20"><strong>4.1.20.</strong></span> Квадратын эсрэг хоёр орой <span class="math inline">\(A(3;5)\)</span> ба <span class="math inline">\(C(1;-3)\)</span> цэгт байрлана. Квадратын талбайг ол.</p>
-<p><span id="p4-1-21"><strong>4.1.21.</strong></span> <span class="math inline">\(A(-3;2)\)</span>, <span class="math inline">\(B(3;4)\)</span>, <span class="math inline">\(C(6;1)\)</span>, <span class="math inline">\(D(5;-2)\)</span> оройтой дөрвөн өнцөгтийн талбайг ол.</p>
-<p><span id="p4-1-22"><strong>4.1.22.</strong></span> Гурвалжны <span class="math inline">\(A(-3;6)\)</span>, <span class="math inline">\(B(9;-10)\)</span>, <span class="math inline">\(C(-5;4)\)</span> оройнууд өгөгдөв. Гурвалжныг багтаасан дугуйн төвийн координат ба радиусыг ол.</p>
-<p><span id="p4-1-23"><strong>4.1.23.</strong></span> <span class="math inline">\(ABC\)</span> гурвалжны <span class="math inline">\(A(2;1)\)</span>, <span class="math inline">\(B(-2;-2)\)</span>, <span class="math inline">\(C(-8;6)\)</span> оройнууд өгөгдөв. <span class="math inline">\(B\)</span> оройгоос буулгасан өндрийн уртыг ол.</p>
-<p><span id="p4-1-24"><strong>4.1.24.</strong></span> Параллелограммын зэргэлдээ хоёр орой <span class="math inline">\(A(-2;6)\)</span>, <span class="math inline">\(B(2;8)\)</span> ба диагоналиудын огтлолцлын цэг <span class="math inline">\(M(2;2)\)</span> өгөгдөв. Нөгөө хоёр оройн координатыг ол.</p>
-<p><span id="p4-1-25"><strong>4.1.25.</strong></span> Гурвалжны талуудын дундаж цэгүүд <span class="math inline">\(M(-1;5)\)</span>, <span class="math inline">\(N(1;1)\)</span>, <span class="math inline">\(P(4;3)\)</span> өгөгдөв. Оройнуудынх нь координатыг ол.</p>
-<p><span id="p4-1-26"><strong>4.1.26.</strong></span> <span class="math inline">\(O(0;0)\)</span>, <span class="math inline">\(A(8;0)\)</span>, <span class="math inline">\(B(0;6)\)</span> оройтой гурвалжны <span class="math inline">\(OC\)</span> медиан ба <span class="math inline">\(OD\)</span> биссектрисийн уртыг тодорхойл.</p>
-<p><span id="p4-1-27"><strong>4.1.27.</strong></span> <span class="math inline">\(A(-8;-8)\)</span> ба <span class="math inline">\(B(-2;-4)\)</span> төгсгөлтэй хэрчмийг дөрвөн тэнцүү хэсэгт хуваав. Хуваалтын цэгүүдийн координатыг ол. <span class="math inline">\(AB\)</span> хэрчмийн уртыг 3 дахин ихэсгэхийн тулд түүнийг аль цэг хүртэл үргэлжлүүлэх ёстой вэ?</p>
-<p><span id="p4-1-28"><strong>4.1.28.</strong></span> <span class="math inline">\(A(1;2)\)</span> ба <span class="math inline">\(B(4;4)\)</span> цэгүүд өгөгдөв. <span class="math inline">\(ABC\)</span> гурвалжны талбай 5-тай тэнцүү байх <span class="math inline">\(C\)</span> цэгийг <span class="math inline">\(Ox\)</span> тэнхлэг дээр ол.</p>
-<p><span id="p4-1-29"><strong>4.1.29.</strong></span> Квадратын эсрэг хоёр орой <span class="math inline">\(A(3;0)\)</span> ба <span class="math inline">\(C(-4;1)\)</span> өгөгдөв. Нөгөө хоёр оройн координатыг ол.</p>
-<p><span id="p4-1-30"><strong>4.1.30.</strong></span> <span class="math inline">\(A(-\sqrt3;1)\)</span>, <span class="math inline">\(B(0;2)\)</span>, <span class="math inline">\(C(-2\sqrt3;2)\)</span> оройтой гурвалжин өгөгдөв. <span class="math inline">\(A\)</span> оройн гадаад өнцгийг ол.</p>
-<p><span id="p4-1-31"><strong>4.1.31.</strong></span> Шулуун <span class="math inline">\(A(2;-3)\)</span> ба <span class="math inline">\(B(-6;5)\)</span> цэгийг дайрна. Энэ шулуун дээр ордината нь <span class="math inline">\(-5\)</span> байх цэгийн абсциссыг ол.</p>
+<p><span id="p4-1-12"><strong>4.1.12.</strong></span> <span class="math inline">\(A(-4;5)\)</span> ба <span class="math inline">\(B(-6;7)\)</span> цэгийг холбосон <span class="math inline">\(\overline{AB}\)</span> векторын урт ба энэ векторын <span class="math inline">\(Ox\)</span> тэнхлэгийн эерэг чиглэлтэй үүсгэх өнцгийг ол. <a href="./ans-4.html#h4-1-12" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-13"><strong>4.1.13.</strong></span> <span class="math inline">\(A(1;-5)\)</span> ба <span class="math inline">\(B(4;3)\)</span> төгсгөлтэй хэрчмийг гурван тэнцүү хэсэгт хуваав. Хуваалтын цэгүүдийн координатыг ол. <a href="./ans-4.html#h4-1-13" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-14"><strong>4.1.14.</strong></span> <span class="math inline">\(A(x_1;y_1)\)</span>, <span class="math inline">\(B(x_2;y_2)\)</span>, <span class="math inline">\(C(x_3;y_3)\)</span> цэгт оройтой гурвалжин хэлбэрийн нэгэн төрлийн ялтасны хүндийн төвийн координатыг ол (гурвалжны хүндийн төв нь медиануудынх нь огтлолцлын цэгт байрлана). <a href="./ans-4.html#h4-1-14" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-15"><strong>4.1.15.</strong></span> <span class="math inline">\(ABC\)</span> гурвалжны хүндийн төв <span class="math inline">\(Ox\)</span> тэнхлэг дээр оршино. <span class="math inline">\(A(3;1)\)</span>, <span class="math inline">\(B(1;-3)\)</span> бөгөөд гурвалжны талбай 3-тай тэнцүү бол <span class="math inline">\(C\)</span> оройн координатыг ол. <a href="./ans-4.html#h4-1-15" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-16"><strong>4.1.16.</strong></span> Абсцисс тэнхлэг дээр <span class="math inline">\(A(1;4)\)</span> цэг хүртэлх зай нь 5-тай тэнцүү <span class="math inline">\(M\)</span> цэгийг ол. <a href="./ans-4.html#h4-1-16" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-17"><strong>4.1.17.</strong></span> Координатын тэнхлэгүүд ба <span class="math inline">\(A(1;8)\)</span> цэгээс ижил зайд орших цэгийн координатыг ол. <a href="./ans-4.html#h4-1-17" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-18"><strong>4.1.18.</strong></span> <span class="math inline">\(A(1;1)\)</span>, <span class="math inline">\(B(0;2)\)</span>, <span class="math inline">\(C(2;-1)\)</span> оройтой гурвалжны дотоод өнцгүүдийн дунд мохоо өнцөг байгаа эсэхийг тодорхойл. <a href="./ans-4.html#h4-1-18" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-19"><strong>4.1.19.</strong></span> Гурвалжны <span class="math inline">\(A(7;2)\)</span>, <span class="math inline">\(B(1;9)\)</span>, <span class="math inline">\(C(-8;-11)\)</span> оройнууд өгөгдөв. Гурвалжны медиануудын огтлолцлын <span class="math inline">\(O\)</span> цэгээс <span class="math inline">\(B\)</span> орой хүртэлх зайг ол. <a href="./ans-4.html#h4-1-19" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-20"><strong>4.1.20.</strong></span> Квадратын эсрэг хоёр орой <span class="math inline">\(A(3;5)\)</span> ба <span class="math inline">\(C(1;-3)\)</span> цэгт байрлана. Квадратын талбайг ол. <a href="./ans-4.html#h4-1-20" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-21"><strong>4.1.21.</strong></span> <span class="math inline">\(A(-3;2)\)</span>, <span class="math inline">\(B(3;4)\)</span>, <span class="math inline">\(C(6;1)\)</span>, <span class="math inline">\(D(5;-2)\)</span> оройтой дөрвөн өнцөгтийн талбайг ол. <a href="./ans-4.html#h4-1-21" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-22"><strong>4.1.22.</strong></span> Гурвалжны <span class="math inline">\(A(-3;6)\)</span>, <span class="math inline">\(B(9;-10)\)</span>, <span class="math inline">\(C(-5;4)\)</span> оройнууд өгөгдөв. Гурвалжныг багтаасан дугуйн төвийн координат ба радиусыг ол. <a href="./ans-4.html#h4-1-22" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-23"><strong>4.1.23.</strong></span> <span class="math inline">\(ABC\)</span> гурвалжны <span class="math inline">\(A(2;1)\)</span>, <span class="math inline">\(B(-2;-2)\)</span>, <span class="math inline">\(C(-8;6)\)</span> оройнууд өгөгдөв. <span class="math inline">\(B\)</span> оройгоос буулгасан өндрийн уртыг ол. <a href="./ans-4.html#h4-1-23" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-24"><strong>4.1.24.</strong></span> Параллелограммын зэргэлдээ хоёр орой <span class="math inline">\(A(-2;6)\)</span>, <span class="math inline">\(B(2;8)\)</span> ба диагоналиудын огтлолцлын цэг <span class="math inline">\(M(2;2)\)</span> өгөгдөв. Нөгөө хоёр оройн координатыг ол. <a href="./ans-4.html#h4-1-24" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-25"><strong>4.1.25.</strong></span> Гурвалжны талуудын дундаж цэгүүд <span class="math inline">\(M(-1;5)\)</span>, <span class="math inline">\(N(1;1)\)</span>, <span class="math inline">\(P(4;3)\)</span> өгөгдөв. Оройнуудынх нь координатыг ол. <a href="./ans-4.html#h4-1-25" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-26"><strong>4.1.26.</strong></span> <span class="math inline">\(O(0;0)\)</span>, <span class="math inline">\(A(8;0)\)</span>, <span class="math inline">\(B(0;6)\)</span> оройтой гурвалжны <span class="math inline">\(OC\)</span> медиан ба <span class="math inline">\(OD\)</span> биссектрисийн уртыг тодорхойл. <a href="./ans-4.html#h4-1-26" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-27"><strong>4.1.27.</strong></span> <span class="math inline">\(A(-8;-8)\)</span> ба <span class="math inline">\(B(-2;-4)\)</span> төгсгөлтэй хэрчмийг дөрвөн тэнцүү хэсэгт хуваав. Хуваалтын цэгүүдийн координатыг ол. <span class="math inline">\(AB\)</span> хэрчмийн уртыг 3 дахин ихэсгэхийн тулд түүнийг аль цэг хүртэл үргэлжлүүлэх ёстой вэ? <a href="./ans-4.html#h4-1-27" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-28"><strong>4.1.28.</strong></span> <span class="math inline">\(A(1;2)\)</span> ба <span class="math inline">\(B(4;4)\)</span> цэгүүд өгөгдөв. <span class="math inline">\(ABC\)</span> гурвалжны талбай 5-тай тэнцүү байх <span class="math inline">\(C\)</span> цэгийг <span class="math inline">\(Ox\)</span> тэнхлэг дээр ол. <a href="./ans-4.html#h4-1-28" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-29"><strong>4.1.29.</strong></span> Квадратын эсрэг хоёр орой <span class="math inline">\(A(3;0)\)</span> ба <span class="math inline">\(C(-4;1)\)</span> өгөгдөв. Нөгөө хоёр оройн координатыг ол. <a href="./ans-4.html#h4-1-29" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-30"><strong>4.1.30.</strong></span> <span class="math inline">\(A(-\sqrt3;1)\)</span>, <span class="math inline">\(B(0;2)\)</span>, <span class="math inline">\(C(-2\sqrt3;2)\)</span> оройтой гурвалжин өгөгдөв. <span class="math inline">\(A\)</span> оройн гадаад өнцгийг ол. <a href="./ans-4.html#h4-1-30" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-31"><strong>4.1.31.</strong></span> Шулуун <span class="math inline">\(A(2;-3)\)</span> ба <span class="math inline">\(B(-6;5)\)</span> цэгийг дайрна. Энэ шулуун дээр ордината нь <span class="math inline">\(-5\)</span> байх цэгийн абсциссыг ол. <a href="./ans-4.html#h4-1-31" class="ans-btn">Хариу</a></p>
 <p><span id="p4-1-32"><strong>4.1.32.</strong></span> Зураг 15-д үзүүлсэн нэгэн төрлийн ялтасны хүндийн төвийг тодорхойл.</p>
 <div class="book-figure">
 <p><img src="images/4-1-15.png" class="img-fluid"></p>
 <p>Зураг 15</p>
 </div>
-<p><span id="p4-1-33"><strong>4.1.33.</strong></span> Гурван орой нь <span class="math inline">\(A(-2;3)\)</span>, <span class="math inline">\(B(4;-5)\)</span>, <span class="math inline">\(C(-3;1)\)</span> цэг болох параллелограммын талбайг тодорхойл.</p>
+<p><a href="./ans-4.html#h4-1-32" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-33"><strong>4.1.33.</strong></span> Гурван орой нь <span class="math inline">\(A(-2;3)\)</span>, <span class="math inline">\(B(4;-5)\)</span>, <span class="math inline">\(C(-3;1)\)</span> цэг болох параллелограммын талбайг тодорхойл. <a href="./ans-4.html#h4-1-33" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-4.html#ans-4-1">Хариу →</a></p>
 </div>
-<p><span id="p4-1-34"><strong>4.1.34.</strong></span> <span class="math inline">\(M_1(x_1;y_1)\)</span>, <span class="math inline">\(M_2(x_2;y_2)\)</span>, <span class="math inline">\(M_3(x_3;y_3)\)</span> цэгт харгалзан <span class="math inline">\(m_1\)</span>, <span class="math inline">\(m_2\)</span>, <span class="math inline">\(m_3\)</span> масс байрлуулав. Системийн хүндийн төвийг ол. <em>Заавар.</em> Хоёр массын системийн хүндийн төв хэрчмийг түүний төгсгөлүүдэд төвлөрсөн массуудад урвуу пропорционал хэсгүүдэд хуваана.</p>
-<p><span id="p4-1-35"><strong>4.1.35.</strong></span> <span class="math inline">\((0;0)\)</span>, <span class="math inline">\((0;3)\)</span>, <span class="math inline">\((4;0)\)</span> цэгт оройтой утсан гурвалжны хүндийн төвийн байрлалыг ол.</p>
+<p><span id="p4-1-34"><strong>4.1.34.</strong></span> <span class="math inline">\(M_1(x_1;y_1)\)</span>, <span class="math inline">\(M_2(x_2;y_2)\)</span>, <span class="math inline">\(M_3(x_3;y_3)\)</span> цэгт харгалзан <span class="math inline">\(m_1\)</span>, <span class="math inline">\(m_2\)</span>, <span class="math inline">\(m_3\)</span> масс байрлуулав. Системийн хүндийн төвийг ол. <em>Заавар.</em> Хоёр массын системийн хүндийн төв хэрчмийг түүний төгсгөлүүдэд төвлөрсөн массуудад урвуу пропорционал хэсгүүдэд хуваана. <a href="./ans-4.html#h4-1-34" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-35"><strong>4.1.35.</strong></span> <span class="math inline">\((0;0)\)</span>, <span class="math inline">\((0;3)\)</span>, <span class="math inline">\((4;0)\)</span> цэгт оройтой утсан гурвалжны хүндийн төвийн байрлалыг ол. <a href="./ans-4.html#h4-1-35" class="ans-btn">Хариу</a></p>
 <p><span id="p4-1-36"><strong>4.1.36.</strong></span> Нэгэн төрлийн гурвалжин ялтасны <span class="math inline">\(A(x_1;y_1)\)</span>, <span class="math inline">\(B(x_2;y_2)\)</span>, <span class="math inline">\(C(x_3;y_3)\)</span> оройнууд өгөгдөв. Талуудынх нь дундаж цэгүүдийг холбоход шинэ гурвалжин ялтас үүснэ. Хоёр ялтасны хүндийн төв давхцахыг батал.</p>
-<p><span id="p4-1-37"><strong>4.1.37.</strong></span> Квадратын зэргэлдээ хоёр орой <span class="math inline">\(A(2;-1)\)</span> ба <span class="math inline">\(B(-1;3)\)</span> өгөгдөв. Нөгөө хоёр оройн координатыг ол.</p>
-<p><span id="p4-1-38"><strong>4.1.38.</strong></span> Зөв зургаан өнцөгтийн зэргэлдээ хоёр орой <span class="math inline">\(A(2;0)\)</span> ба <span class="math inline">\(B(5;3\sqrt3)\)</span> мэдэгдэж байгаа бол төвийнх нь координатыг ол.</p>
-<p><span id="p4-1-39"><strong>4.1.39.</strong></span> <span class="math inline">\(A(-3;8)\)</span>, <span class="math inline">\(B(1;5)\)</span>, <span class="math inline">\(C(4;1)\)</span> цэгүүд ромбын гурван орой болж чадахыг харуулж, энэ ромбын талбайг бод.</p>
-<p><span id="p4-1-40"><strong>4.1.40.</strong></span> Шулуун <span class="math inline">\(Ox\)</span> тэнхлэгээс <span class="math inline">\(OA=4\)</span>, <span class="math inline">\(Oy\)</span> тэнхлэгээс <span class="math inline">\(OB=7\)</span> хэрчим таслана. Координатын эхээс энэ шулуунд буулгасан перпендикулярын суурийн координатыг ол. <em>Заавар.</em> <span class="math inline">\(\lambda=\frac{16}{49}\)</span>.</p>
-<p><span id="p4-1-41"><strong>4.1.41.</strong></span> Дараах нөхцөлд <span class="math inline">\(M(x;y)\)</span> цэгүүд аль мөчид байрлаж болох вэ: <strong>1)</strong> <span class="math inline">\(xy&gt;0\)</span>; <strong>2)</strong> <span class="math inline">\(xy&lt;0\)</span>; <strong>3)</strong> <span class="math inline">\(x-y=0\)</span>; <strong>4)</strong> <span class="math inline">\(x-y&gt;0\)</span>; <strong>5)</strong> <span class="math inline">\(x+y=0\)</span>?</p>
-<p><span id="p4-1-42"><strong>4.1.42.</strong></span> <span class="math inline">\(A(1;-1)\)</span> цэгээс <span class="math inline">\((-4;5)\)</span> цэг хүртэл хэрчим татав. Уртыг нь хоёр дахин ихэсгэхийн тулд түүнийг тэр чиглэлд нь үргэлжлүүлэн хүргэх цэгийн координатыг ол.</p>
+<p><span id="p4-1-37"><strong>4.1.37.</strong></span> Квадратын зэргэлдээ хоёр орой <span class="math inline">\(A(2;-1)\)</span> ба <span class="math inline">\(B(-1;3)\)</span> өгөгдөв. Нөгөө хоёр оройн координатыг ол. <a href="./ans-4.html#h4-1-37" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-38"><strong>4.1.38.</strong></span> Зөв зургаан өнцөгтийн зэргэлдээ хоёр орой <span class="math inline">\(A(2;0)\)</span> ба <span class="math inline">\(B(5;3\sqrt3)\)</span> мэдэгдэж байгаа бол төвийнх нь координатыг ол. <a href="./ans-4.html#h4-1-38" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-39"><strong>4.1.39.</strong></span> <span class="math inline">\(A(-3;8)\)</span>, <span class="math inline">\(B(1;5)\)</span>, <span class="math inline">\(C(4;1)\)</span> цэгүүд ромбын гурван орой болж чадахыг харуулж, энэ ромбын талбайг бод. <a href="./ans-4.html#h4-1-39" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-40"><strong>4.1.40.</strong></span> Шулуун <span class="math inline">\(Ox\)</span> тэнхлэгээс <span class="math inline">\(OA=4\)</span>, <span class="math inline">\(Oy\)</span> тэнхлэгээс <span class="math inline">\(OB=7\)</span> хэрчим таслана. Координатын эхээс энэ шулуунд буулгасан перпендикулярын суурийн координатыг ол. <em>Заавар.</em> <span class="math inline">\(\lambda=\frac{16}{49}\)</span>. <a href="./ans-4.html#h4-1-40" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-41"><strong>4.1.41.</strong></span> Дараах нөхцөлд <span class="math inline">\(M(x;y)\)</span> цэгүүд аль мөчид байрлаж болох вэ: <strong>1)</strong> <span class="math inline">\(xy&gt;0\)</span>; <strong>2)</strong> <span class="math inline">\(xy&lt;0\)</span>; <strong>3)</strong> <span class="math inline">\(x-y=0\)</span>; <strong>4)</strong> <span class="math inline">\(x-y&gt;0\)</span>; <strong>5)</strong> <span class="math inline">\(x+y=0\)</span>? <a href="./ans-4.html#h4-1-41" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-42"><strong>4.1.42.</strong></span> <span class="math inline">\(A(1;-1)\)</span> цэгээс <span class="math inline">\((-4;5)\)</span> цэг хүртэл хэрчим татав. Уртыг нь хоёр дахин ихэсгэхийн тулд түүнийг тэр чиглэлд нь үргэлжлүүлэн хүргэх цэгийн координатыг ол. <a href="./ans-4.html#h4-1-42" class="ans-btn">Хариу</a></p>
 <p><span id="p4-1-43"><strong>4.1.43.</strong></span> Дурын тэгш өнцөгт гурвалжны тэгш өнцгийн оройг гипотенузын дундаж цэгтэй холбосон медианы урт гипотенузын хагастай тэнцүү болохыг батал.</p>
-<p><span id="p4-1-44"><strong>4.1.44.</strong></span> <span class="math inline">\(A(x_1;y_1)\)</span> ба <span class="math inline">\(B(x_2;y_2)\)</span> цэгүүд диагоналиуд нь координатын тэнхлэгүүдтэй параллель ромбын зэргэлдээ оройнууд. Бусад оройн координатыг өгөгдсөн цэгүүдийн координатаар хэрхэн илэрхийлэх вэ?</p>
+<p><span id="p4-1-44"><strong>4.1.44.</strong></span> <span class="math inline">\(A(x_1;y_1)\)</span> ба <span class="math inline">\(B(x_2;y_2)\)</span> цэгүүд диагоналиуд нь координатын тэнхлэгүүдтэй параллель ромбын зэргэлдээ оройнууд. Бусад оройн координатыг өгөгдсөн цэгүүдийн координатаар хэрхэн илэрхийлэх вэ? <a href="./ans-4.html#h4-1-44" class="ans-btn">Хариу</a></p>
 <p><span id="p4-1-45"><strong>4.1.45.</strong></span> <span class="math inline">\(Ox\)</span> тэнхлэг дээр нэг ижил проекцтой цэгүүд хэрхэн байрлах вэ? <span class="math inline">\(Oy\)</span> тэнхлэг дээр бол?</p>
 </section>
 <section id="туйлын-координатын-систем" class="level2 unnumbered">
@@ -1461,12 +1467,12 @@ BM=\sqrt{\left(\frac{10}{3}-6\right)^2+\left(\frac13-3\right)^2}=\sqrt{\frac{64}
 <p><strong>4.1.46.</strong> <span class="math inline">\(\left(2;-\frac23\pi\right)\)</span> туйлын координаттай <span class="math inline">\(M\)</span> цэгийн тэгш өнцөгт координатыг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(r=2\)</span>, <span class="math inline">\(\varphi=-\frac23\pi\)</span>. <a href="#e4-1-5">(1.5)</a> томьёогоор <span class="math inline">\(x=2\cos\left(-\frac23\pi\right)=2\cdot\left(-\frac12\right)=-1\)</span>, <span class="math inline">\(y=2\sin\left(-\frac23\pi\right)=2\cdot\left(-\frac{\sqrt3}{2}\right)=-\sqrt3\)</span>. Ингээд <span class="math inline">\(M(-1;-\sqrt3)\)</span>.</p>
 </div>
-<p><span id="p4-1-47"><strong>4.1.47.</strong></span> Туйлын координат нь мэдэгдэж байгаа <span class="math inline">\(A(3;0)\)</span>, <span class="math inline">\(B\left(2;-\frac\pi3\right)\)</span>, <span class="math inline">\(C\left(5;\frac\pi2\right)\)</span>, <span class="math inline">\(D\left(0;-\frac\pi4\right)\)</span>, <span class="math inline">\(E\left(1;\frac23\pi\right)\)</span> цэгүүдийн тэгш өнцөгт координатыг ол.</p>
+<p><span id="p4-1-47"><strong>4.1.47.</strong></span> Туйлын координат нь мэдэгдэж байгаа <span class="math inline">\(A(3;0)\)</span>, <span class="math inline">\(B\left(2;-\frac\pi3\right)\)</span>, <span class="math inline">\(C\left(5;\frac\pi2\right)\)</span>, <span class="math inline">\(D\left(0;-\frac\pi4\right)\)</span>, <span class="math inline">\(E\left(1;\frac23\pi\right)\)</span> цэгүүдийн тэгш өнцөгт координатыг ол. <a href="./ans-4.html#h4-1-47" class="ans-btn">Хариу</a></p>
 <div id="p4-1-48" class="book-example">
 <p><strong>4.1.48.</strong> <span class="math inline">\((-\sqrt3;-1)\)</span> тэгш өнцөгт координаттай <span class="math inline">\(M\)</span> цэгийн туйлын координатыг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(x=-\sqrt3\)</span>, <span class="math inline">\(y=-1\)</span>. <a href="#e4-1-6">(1.6)</a> томьёогоор <span class="math inline">\(r=\sqrt{(-\sqrt3)^2+(-1)^2}=2\)</span>, <span class="math inline">\(\operatorname{tg}\varphi=\dfrac{-1}{-\sqrt3}=\dfrac{1}{\sqrt3}\)</span>. <span class="math inline">\(M\)</span> цэг III мөчид орших тул <span class="math inline">\(-\pi&lt;\varphi\leqslant\pi\)</span> гэдгийг тооцвол <span class="math inline">\(\varphi=\frac\pi6-\pi=-\frac56\pi\)</span>. Ингээд <span class="math inline">\(M\left(2;-\frac56\pi\right)\)</span>.</p>
 </div>
-<p><span id="p4-1-49"><strong>4.1.49.</strong></span> Тэгш өнцөгт координат нь мэдэгдэж байгаа <span class="math inline">\(A(-3;3)\)</span>, <span class="math inline">\(B(0;-5)\)</span>, <span class="math inline">\(C(-2;-2)\)</span>, <span class="math inline">\(D(-4;0)\)</span>, <span class="math inline">\(E(2\sqrt3;2)\)</span> цэгүүдийн туйлын координатыг ол.</p>
+<p><span id="p4-1-49"><strong>4.1.49.</strong></span> Тэгш өнцөгт координат нь мэдэгдэж байгаа <span class="math inline">\(A(-3;3)\)</span>, <span class="math inline">\(B(0;-5)\)</span>, <span class="math inline">\(C(-2;-2)\)</span>, <span class="math inline">\(D(-4;0)\)</span>, <span class="math inline">\(E(2\sqrt3;2)\)</span> цэгүүдийн туйлын координатыг ол. <a href="./ans-4.html#h4-1-49" class="ans-btn">Хариу</a></p>
 <div id="p4-1-50" class="book-example">
 <p><strong>4.1.50.</strong> Туйлын координатын системд <span class="math inline">\(M_1(r_1;\varphi_1)\)</span>, <span class="math inline">\(M_2(r_2;\varphi_2)\)</span> цэгүүд өгөгдөв. Ол: <strong>а)</strong> <span class="math inline">\(M_1\)</span> ба <span class="math inline">\(M_2\)</span> цэгийн хоорондох зай; <strong>б)</strong> <span class="math inline">\(OM_1M_2\)</span> гурвалжны талбай (<span class="math inline">\(O\)</span> нь туйл).</p>
 <p><strong>Бодолт.</strong> а) <a href="#e4-1-1">(1.1)</a> ба <a href="#e4-1-5">(1.5)</a> томьёог ашиглавал: <span class="math display">\[
@@ -1481,30 +1487,30 @@ d&amp;=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}=\\
 S=\frac12r_1r_2\sin(\varphi_2-\varphi_1).
 \]</span></p>
 </div>
-<p><span id="p4-1-51"><strong>4.1.51.</strong></span> Зөв зургаан өнцөгтийн тал 1-тэй тэнцүү. Нэг оройг нь туйл, түүнийг дайрсан талыг туйлын тэнхлэг болгон авч бусад таван оройн туйлын координатыг ол.</p>
-<p><span id="p4-1-52"><strong>4.1.52.</strong></span> Туйлын координатын системд <span class="math inline">\(ABCD\)</span> параллелограммын диагоналиудын огтлолцлын цэг туйлтай давхцана. <span class="math inline">\(A\left(3;-\frac49\pi\right)\)</span> ба <span class="math inline">\(B\left(5;\frac34\pi\right)\)</span> орой мэдэгдэж байгаа бол параллелограммын бусад оройг ол.</p>
+<p><span id="p4-1-51"><strong>4.1.51.</strong></span> Зөв зургаан өнцөгтийн тал 1-тэй тэнцүү. Нэг оройг нь туйл, түүнийг дайрсан талыг туйлын тэнхлэг болгон авч бусад таван оройн туйлын координатыг ол. <a href="./ans-4.html#h4-1-51" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-52"><strong>4.1.52.</strong></span> Туйлын координатын системд <span class="math inline">\(ABCD\)</span> параллелограммын диагоналиудын огтлолцлын цэг туйлтай давхцана. <span class="math inline">\(A\left(3;-\frac49\pi\right)\)</span> ба <span class="math inline">\(B\left(5;\frac34\pi\right)\)</span> орой мэдэгдэж байгаа бол параллелограммын бусад оройг ол. <a href="./ans-4.html#h4-1-52" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого-1" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого-1">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-4.html#ans-4-1">Хариу →</a></p>
 </div>
-<p><span id="p4-1-53"><strong>4.1.53.</strong></span> Туйлын координатын системд квадратын эсрэг хоёр орой <span class="math inline">\(A\left(2;-\frac\pi3\right)\)</span> ба <span class="math inline">\(C\left(2;\frac23\pi\right)\)</span> өгөгдөв. Талбайг нь ол.</p>
-<p><span id="p4-1-54"><strong>4.1.54.</strong></span> Гурвалжны нэг орой туйлын координатын системийн туйлд, бусад нь <span class="math inline">\(A(2;0)\)</span> ба <span class="math inline">\(B\left(4;\frac\pi3\right)\)</span> цэгт оршино. Гурвалжинд багтсан тойргийн радиусыг ол.</p>
-<p><span id="p4-1-55"><strong>4.1.55.</strong></span> Туйлын координатын системд <span class="math inline">\(A\left(8;-\frac23\pi\right)\)</span> ба <span class="math inline">\(B\left(6;\frac\pi3\right)\)</span> цэгүүд өгөгдөв. Эдгээр цэгийг холбосон хэрчмийн дундаж цэгийн туйлын координатыг ол.</p>
+<p><span id="p4-1-53"><strong>4.1.53.</strong></span> Туйлын координатын системд квадратын эсрэг хоёр орой <span class="math inline">\(A\left(2;-\frac\pi3\right)\)</span> ба <span class="math inline">\(C\left(2;\frac23\pi\right)\)</span> өгөгдөв. Талбайг нь ол. <a href="./ans-4.html#h4-1-53" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-54"><strong>4.1.54.</strong></span> Гурвалжны нэг орой туйлын координатын системийн туйлд, бусад нь <span class="math inline">\(A(2;0)\)</span> ба <span class="math inline">\(B\left(4;\frac\pi3\right)\)</span> цэгт оршино. Гурвалжинд багтсан тойргийн радиусыг ол. <a href="./ans-4.html#h4-1-54" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-55"><strong>4.1.55.</strong></span> Туйлын координатын системд <span class="math inline">\(A\left(8;-\frac23\pi\right)\)</span> ба <span class="math inline">\(B\left(6;\frac\pi3\right)\)</span> цэгүүд өгөгдөв. Эдгээр цэгийг холбосон хэрчмийн дундаж цэгийн туйлын координатыг ол. <a href="./ans-4.html#h4-1-55" class="ans-btn">Хариу</a></p>
 <p><span id="p4-1-56"><strong>4.1.56.</strong></span> <span class="math inline">\(ABC\)</span> гурвалжин оройнуудынхаа туйлын координатаар өгөгдөв: <span class="math inline">\(A\left(5;\frac\pi2\right)\)</span>, <span class="math inline">\(B\left(8;\frac56\pi\right)\)</span>, <span class="math inline">\(C\left(3;\frac76\pi\right)\)</span>. Энэ гурвалжин адил хажуут болохыг батал.</p>
-<p><span id="p4-1-57"><strong>4.1.57.</strong></span> <span class="math inline">\(\left(2;\frac\pi4\right)\)</span>, <span class="math inline">\(\left(1;-\frac\pi3\right)\)</span>, <span class="math inline">\((3;0)\)</span> цэгүүдтэй <strong>а)</strong> туйлын; <strong>б)</strong> туйлын тэнхлэгийн хувьд тэгш хэмтэй цэгүүдийн туйлын координатыг ол.</p>
-<p><span id="p4-1-58"><strong>4.1.58.</strong></span> Туйлын координатын системд квадратын зэргэлдээ хоёр орой <span class="math inline">\(A\left(2;-\frac\pi4\right)\)</span> ба <span class="math inline">\(B\left(3;\frac34\pi\right)\)</span> өгөгдөв. Талбайг нь ол.</p>
-<p><span id="p4-1-59"><strong>4.1.59.</strong></span> Туйлын координатын системд зөв гурвалжны хоёр орой <span class="math inline">\(A\left(5;\frac\pi4\right)\)</span>, <span class="math inline">\(B\left(8;-\frac{\pi}{12}\right)\)</span> өгөгдөв. Талбайг нь ол.</p>
-<p><span id="p4-1-60"><strong>4.1.60.</strong></span> Туйлын координатаар өгөгдсөн <span class="math inline">\(A\left(3;\frac\pi8\right)\)</span>, <span class="math inline">\(B\left(8;\frac{7}{24}\pi\right)\)</span>, <span class="math inline">\(C\left(6;\frac58\pi\right)\)</span> оройтой гурвалжны талбайг ол.</p>
+<p><span id="p4-1-57"><strong>4.1.57.</strong></span> <span class="math inline">\(\left(2;\frac\pi4\right)\)</span>, <span class="math inline">\(\left(1;-\frac\pi3\right)\)</span>, <span class="math inline">\((3;0)\)</span> цэгүүдтэй <strong>а)</strong> туйлын; <strong>б)</strong> туйлын тэнхлэгийн хувьд тэгш хэмтэй цэгүүдийн туйлын координатыг ол. <a href="./ans-4.html#h4-1-57" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-58"><strong>4.1.58.</strong></span> Туйлын координатын системд квадратын зэргэлдээ хоёр орой <span class="math inline">\(A\left(2;-\frac\pi4\right)\)</span> ба <span class="math inline">\(B\left(3;\frac34\pi\right)\)</span> өгөгдөв. Талбайг нь ол. <a href="./ans-4.html#h4-1-58" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-59"><strong>4.1.59.</strong></span> Туйлын координатын системд зөв гурвалжны хоёр орой <span class="math inline">\(A\left(5;\frac\pi4\right)\)</span>, <span class="math inline">\(B\left(8;-\frac{\pi}{12}\right)\)</span> өгөгдөв. Талбайг нь ол. <a href="./ans-4.html#h4-1-59" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-60"><strong>4.1.60.</strong></span> Туйлын координатаар өгөгдсөн <span class="math inline">\(A\left(3;\frac\pi8\right)\)</span>, <span class="math inline">\(B\left(8;\frac{7}{24}\pi\right)\)</span>, <span class="math inline">\(C\left(6;\frac58\pi\right)\)</span> оройтой гурвалжны талбайг ол. <a href="./ans-4.html#h4-1-60" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-1" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-1">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-4.html#ans-4-1">Хариу →</a></p>
 </div>
-<p><span id="p4-1-61"><strong>4.1.61.</strong></span> Туйлын координат нь дараах тэгшитгэлийг хангах цэгүүд хэрхэн байрлах вэ: <strong>а)</strong> <span class="math inline">\(r=2\)</span>; <strong>б)</strong> <span class="math inline">\(\varphi=-\frac\pi9\)</span>; <strong>в)</strong> <span class="math inline">\(\varphi=0\)</span>?</p>
-<p><span id="p4-1-62"><strong>4.1.62.</strong></span> Туйлын тэнхлэгийн <span class="math inline">\(A\left(7\sqrt2;\frac\pi4\right)\)</span> цэгээс 7 нэгж зайд орших <span class="math inline">\(B\)</span> цэгийн координат ямар вэ?</p>
+<p><span id="p4-1-61"><strong>4.1.61.</strong></span> Туйлын координат нь дараах тэгшитгэлийг хангах цэгүүд хэрхэн байрлах вэ: <strong>а)</strong> <span class="math inline">\(r=2\)</span>; <strong>б)</strong> <span class="math inline">\(\varphi=-\frac\pi9\)</span>; <strong>в)</strong> <span class="math inline">\(\varphi=0\)</span>? <a href="./ans-4.html#h4-1-61" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-62"><strong>4.1.62.</strong></span> Туйлын тэнхлэгийн <span class="math inline">\(A\left(7\sqrt2;\frac\pi4\right)\)</span> цэгээс 7 нэгж зайд орших <span class="math inline">\(B\)</span> цэгийн координат ямар вэ? <a href="./ans-4.html#h4-1-62" class="ans-btn">Хариу</a></p>
 <p><span id="p4-1-63"><strong>4.1.63*.</strong></span> Туйлын координат нь дараах тэгшитгэлийг хангах хавтгайн цэгүүдийн олонлогийг байгуул: <strong>а)</strong> <span class="math inline">\(r=2\varphi\)</span>; <strong>б)</strong> <span class="math inline">\(r=2\sin\varphi\)</span>; <strong>в)</strong> <span class="math inline">\(r=\dfrac{2}{\cos\varphi}\)</span>; <strong>г)</strong> <span class="math inline">\(r\sin\varphi=1\)</span>; <strong>д)</strong> <span class="math inline">\(\operatorname{tg}\varphi=-1\)</span>.</p>
 </section>
 <section id="хавтгай-дахь-шугамын-муруйн-тэгшитгэл" class="level2 unnumbered">
@@ -1541,8 +1547,8 @@ S=\frac12r_1r_2\sin(\varphi_2-\varphi_1).
 </div>
 <p><a href="#e4-1-1">(1.1)</a> томьёогоор <span class="math inline">\(|MA|\)</span> ба <span class="math inline">\(|MO|\)</span>-г олбол: <span class="math inline">\(|MA|=\sqrt{(x+2)^2+(y-4)^2}\)</span>, <span class="math inline">\(|MO|=\sqrt{x^2+y^2}\)</span>. Иймд <span class="math inline">\(\sqrt{(x+2)^2+(y-4)^2}=\sqrt{x^2+y^2}\)</span>, өөрөөр хэлбэл <span class="math inline">\(x^2+4x+4+y^2-8y+16=x^2+y^2\)</span>, эндээс <span class="math inline">\(4x-8y+20=0\)</span>. Эцэст нь <span class="math inline">\(x-2y+5=0\)</span>. Энэ нь <span class="math inline">\(OA\)</span> хэрчимд перпендикуляр, түүнийг таллан хуваах шулууны тэгшитгэл юм.</p>
 </div>
-<p><span id="p4-1-65"><strong>4.1.65.</strong></span> Цэгүүд нь өгөгдсөн <span class="math inline">\(A(-2;0)\)</span> ба <span class="math inline">\(B(4;2)\)</span> хоёр цэгээс ижил зайд орших шугамын тэгшитгэлийг зохио.</p>
-<p><span id="p4-1-66"><strong>4.1.66.</strong></span> <span class="math inline">\(x=2\)</span> шулуун ба <span class="math inline">\(F(4;0)\)</span> цэгээс ижил зайд орших цэгүүдийн геометр байрыг ол.</p>
+<p><span id="p4-1-65"><strong>4.1.65.</strong></span> Цэгүүд нь өгөгдсөн <span class="math inline">\(A(-2;0)\)</span> ба <span class="math inline">\(B(4;2)\)</span> хоёр цэгээс ижил зайд орших шугамын тэгшитгэлийг зохио. <a href="./ans-4.html#h4-1-65" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-66"><strong>4.1.66.</strong></span> <span class="math inline">\(x=2\)</span> шулуун ба <span class="math inline">\(F(4;0)\)</span> цэгээс ижил зайд орших цэгүүдийн геометр байрыг ол. <a href="./ans-4.html#h4-1-66" class="ans-btn">Хариу</a></p>
 <div id="p4-1-67" class="book-example">
 <p><strong>4.1.67.</strong> <span class="math inline">\(AB\)</span> саваа төгсгөлүүдээрээ координатын тэнхлэгүүдийн дагуу гулсана. <span class="math inline">\(M\)</span> цэг савааг <span class="math inline">\(AM=a\)</span> ба <span class="math inline">\(BM=b\)</span> хоёр хэсэгт хуваана. Параметрээр <span class="math inline">\(t=\angle OBA\)</span> өнцгийг авч <span class="math inline">\(M\)</span> цэгийн траекторын параметрт тэгшитгэлийг ол.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(MCB\)</span> гурвалжныг авч үзье (зураг 20): <span class="math inline">\(|CB|=b\cos t\)</span>, <span class="math inline">\(|CM|=b\sin t\)</span>. <span class="math inline">\(|OB|=(a+b)\cos t\)</span> нь илэрхий. Иймд <span class="math inline">\(x=|OB|-|CB|=(a+b)\cos t-b\cos t=a\cos t\)</span>, <span class="math inline">\(y=|MC|=b\sin t\)</span>.</p>
@@ -1558,8 +1564,8 @@ S=\frac12r_1r_2\sin(\varphi_2-\varphi_1).
 \]</span></p>
 <p>Энэ тэгшитгэлээр тодорхойлогдох шугамыг <em>эллипс</em> гэнэ.</p>
 </div>
-<p><span id="p4-1-68"><strong>4.1.68.</strong></span> Цэг бүрээс нь <span class="math inline">\(Ox\)</span> тэнхлэг хүртэлх зай <span class="math inline">\(Oy\)</span> тэнхлэг хүртэлх зайнаас гурав дахин бага байх шугамын тэгшитгэлийг зохио.</p>
-<p><span id="p4-1-69"><strong>4.1.69.</strong></span> <span class="math inline">\(M_0(2;-3)\)</span> цэг хүртэлх зай нь үргэлж 5-тай тэнцүү байхаар хөдлөх <span class="math inline">\(M\)</span> цэгийн траекторын тэгшитгэлийг ол.</p>
+<p><span id="p4-1-68"><strong>4.1.68.</strong></span> Цэг бүрээс нь <span class="math inline">\(Ox\)</span> тэнхлэг хүртэлх зай <span class="math inline">\(Oy\)</span> тэнхлэг хүртэлх зайнаас гурав дахин бага байх шугамын тэгшитгэлийг зохио. <a href="./ans-4.html#h4-1-68" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-69"><strong>4.1.69.</strong></span> <span class="math inline">\(M_0(2;-3)\)</span> цэг хүртэлх зай нь үргэлж 5-тай тэнцүү байхаар хөдлөх <span class="math inline">\(M\)</span> цэгийн траекторын тэгшитгэлийг ол. <a href="./ans-4.html#h4-1-69" class="ans-btn">Хариу</a></p>
 <div id="p4-1-70" class="book-example">
 <p><strong>4.1.70.</strong> Туйлын координатын системийн туйл <span class="math inline">\(a\)</span> диаметртэй тойрог дээр оршиж, туйлын тэнхлэг төвийг нь дайрдаг бол энэ тойргийн тэгшитгэлийг туйлын координатаар зохио.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(M(r;\varphi)\)</span> нь өгөгдсөн тойргийн дурын цэг байг. <span class="math inline">\(\triangle OMA\)</span>-г авч үзье (зураг 21).</p>
@@ -1569,9 +1575,9 @@ S=\frac12r_1r_2\sin(\varphi_2-\varphi_1).
 </div>
 <p>Энд <span class="math inline">\(|OM|=r\)</span>, <span class="math inline">\(\angle MOA=\varphi\)</span>, <span class="math inline">\(\angle OMA=\frac\pi2\)</span> (диаметрт тулсан багтсан өнцөг). Иймд <span class="math inline">\(\cos\varphi=\frac ra\)</span>. Эндээс <span class="math inline">\(r=a\cos\varphi\)</span> нь тойргийн хайж буй тэгшитгэл.</p>
 </div>
-<p><span id="p4-1-71"><strong>4.1.71.</strong></span> Тойргийн параметрт тэгшитгэлийг зохио. <span class="math inline">\(t\)</span> параметрээр <span class="math inline">\(Ox\)</span> тэнхлэг ба <span class="math inline">\(\overline{OM}\)</span> векторын хоорондох өнцгийг ав.</p>
-<p><span id="p4-1-72"><strong>4.1.72.</strong></span> Төв нь туйлын тэнхлэгт перпендикуляр шулуун дээр, координатын системийн туйл тойрог дээр орших <span class="math inline">\(R\)</span> радиустай тойргийн тэгшитгэлийг зохио.</p>
-<p><span id="p4-1-73"><strong>4.1.73.</strong></span> Цацраг туйлаас гарч, туйлын тэнхлэгтэй <span class="math inline">\(\frac\pi6\)</span> өнцөг үүсгэнэ. Энэ цацрагийн тэгшитгэлийг туйлын координатаар зохио.</p>
+<p><span id="p4-1-71"><strong>4.1.71.</strong></span> Тойргийн параметрт тэгшитгэлийг зохио. <span class="math inline">\(t\)</span> параметрээр <span class="math inline">\(Ox\)</span> тэнхлэг ба <span class="math inline">\(\overline{OM}\)</span> векторын хоорондох өнцгийг ав. <a href="./ans-4.html#h4-1-71" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-72"><strong>4.1.72.</strong></span> Төв нь туйлын тэнхлэгт перпендикуляр шулуун дээр, координатын системийн туйл тойрог дээр орших <span class="math inline">\(R\)</span> радиустай тойргийн тэгшитгэлийг зохио. <a href="./ans-4.html#h4-1-72" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-73"><strong>4.1.73.</strong></span> Цацраг туйлаас гарч, туйлын тэнхлэгтэй <span class="math inline">\(\frac\pi6\)</span> өнцөг үүсгэнэ. Энэ цацрагийн тэгшитгэлийг туйлын координатаар зохио. <a href="./ans-4.html#h4-1-73" class="ans-btn">Хариу</a></p>
 <div id="p4-1-74" class="book-example">
 <p><strong>4.1.74.</strong> <span class="math inline">\(x^2+y^2=9\)</span> тойрог өгөгдөв. <span class="math inline">\(M_1(2\sqrt2;1)\)</span>, <span class="math inline">\(M_2(2;3)\)</span> цэгүүд түүн дээр орших уу? Энэ тойрог <span class="math inline">\(y=3\)</span> шулуунтай огтлолцох уу?</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(M_1\)</span> цэгийн координатыг тойргийн тэгшитгэлд орлуулбал <span class="math inline">\((2\sqrt2)^2+1=9\)</span> адилтгал гарна. Иймд <span class="math inline">\(M_1\)</span> цэг тойрог дээр оршино. <span class="math inline">\(2^2+3^2\neq9\)</span> тул <span class="math inline">\(M_2\)</span> цэг тойрог дээр оршихгүй.</p>
@@ -1580,36 +1586,37 @@ S=\frac12r_1r_2\sin(\varphi_2-\varphi_1).
 \]</span></p>
 <p>Эндээс <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=3\)</span>. Ийнхүү тойрог ба шулуун <span class="math inline">\((0;3)\)</span> гэсэн нэг ерөнхий цэгтэй: шулуун тойргийг шүргэнэ.</p>
 </div>
-<p><span id="p4-1-75"><strong>4.1.75.</strong></span> <span class="math inline">\(A_1(1;1)\)</span>, <span class="math inline">\(A_2(2;2)\)</span>, <span class="math inline">\(A_3(\sqrt3;-1)\)</span>, <span class="math inline">\(A_4\left(-\frac12;\frac94\right)\)</span> цэгүүдийн аль нь <span class="math inline">\(y=2-x^2\)</span> муруй дээр оршихыг заа.</p>
-<p><span id="p4-1-76"><strong>4.1.76.</strong></span> <span class="math inline">\(y=6+5x-x^2\)</span> муруйн координатын тэнхлэгүүдтэй огтлолцох цэгүүдийг ол.</p>
-<p><span id="p4-1-77"><strong>4.1.77.</strong></span> <span class="math inline">\(x+7y=25\)</span> ба <span class="math inline">\(x^2+y^2=25\)</span> шугамын огтлолцлын цэгүүдийг ол.</p>
-<p><span id="p4-1-78"><strong>4.1.78.</strong></span> <span class="math inline">\(x^2+y^2=25\)</span> тойрог дээр <strong>а)</strong> <span class="math inline">\(x=3\)</span> абсцисстай; <strong>б)</strong> <span class="math inline">\(y=y_0\)</span> ординататай цэгүүдийг ол.</p>
+<p><span id="p4-1-75"><strong>4.1.75.</strong></span> <span class="math inline">\(A_1(1;1)\)</span>, <span class="math inline">\(A_2(2;2)\)</span>, <span class="math inline">\(A_3(\sqrt3;-1)\)</span>, <span class="math inline">\(A_4\left(-\frac12;\frac94\right)\)</span> цэгүүдийн аль нь <span class="math inline">\(y=2-x^2\)</span> муруй дээр оршихыг заа. <a href="./ans-4.html#h4-1-75" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-76"><strong>4.1.76.</strong></span> <span class="math inline">\(y=6+5x-x^2\)</span> муруйн координатын тэнхлэгүүдтэй огтлолцох цэгүүдийг ол. <a href="./ans-4.html#h4-1-76" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-77"><strong>4.1.77.</strong></span> <span class="math inline">\(x+7y=25\)</span> ба <span class="math inline">\(x^2+y^2=25\)</span> шугамын огтлолцлын цэгүүдийг ол. <a href="./ans-4.html#h4-1-77" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-78"><strong>4.1.78.</strong></span> <span class="math inline">\(x^2+y^2=25\)</span> тойрог дээр <strong>а)</strong> <span class="math inline">\(x=3\)</span> абсцисстай; <strong>б)</strong> <span class="math inline">\(y=y_0\)</span> ординататай цэгүүдийг ол. <a href="./ans-4.html#h4-1-78" class="ans-btn">Хариу</a></p>
 </section>
 <section id="нэмэлт-бодлого-2" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого-2">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-4.html#ans-4-1">Хариу →</a></p>
 </div>
-<p><span id="p4-1-79"><strong>4.1.79.</strong></span> Тэгш өнцөгт координатад муруйнуудын параметрт тэгшитгэл өгөгдөв: <strong>а)</strong> <span class="math inline">\(\begin{cases}x=2t,\\ y=t+1,\end{cases}\)</span> <span class="math inline">\(t\in\mathbb R\)</span>; <strong>б)</strong> <span class="math inline">\(\begin{cases}x=2\cos t,\\ y=3\sin t,\end{cases}\)</span> <span class="math inline">\(t\in[0;2\pi)\)</span>; <strong>в)</strong> <span class="math inline">\(\begin{cases}x=t^2-2t+1,\\ y=t-1,\end{cases}\)</span> <span class="math inline">\(t\in\mathbb R\)</span>. Өгөгдсөн муруйнуудын тэгшитгэлийг <span class="math inline">\(F(x;y)=0\)</span> хэлбэрээр ол.</p>
-<p><span id="p4-1-80"><strong>4.1.80.</strong></span> Цэг бүрээс нь <span class="math inline">\(F_1(-2;0)\)</span> ба <span class="math inline">\(F_2(2;0)\)</span> цэг хүртэлх зайнуудын нийлбэр <span class="math inline">\(2\sqrt5\)</span>-тай тэнцүү муруйн тэгшитгэлийг бич.</p>
-<p><span id="p4-1-81"><strong>4.1.81.</strong></span> <span class="math inline">\(F_1(-4;0)\)</span> ба <span class="math inline">\(F_2(4;0)\)</span> цэг хүртэлх зайнуудын ялгаврын модуль 4-тэй тэнцүү байх цэгүүдийн геометр байрын тэгшитгэлийг гарга.</p>
+<p><span id="p4-1-79"><strong>4.1.79.</strong></span> Тэгш өнцөгт координатад муруйнуудын параметрт тэгшитгэл өгөгдөв: <strong>а)</strong> <span class="math inline">\(\begin{cases}x=2t,\\ y=t+1,\end{cases}\)</span> <span class="math inline">\(t\in\mathbb R\)</span>; <strong>б)</strong> <span class="math inline">\(\begin{cases}x=2\cos t,\\ y=3\sin t,\end{cases}\)</span> <span class="math inline">\(t\in[0;2\pi)\)</span>; <strong>в)</strong> <span class="math inline">\(\begin{cases}x=t^2-2t+1,\\ y=t-1,\end{cases}\)</span> <span class="math inline">\(t\in\mathbb R\)</span>. Өгөгдсөн муруйнуудын тэгшитгэлийг <span class="math inline">\(F(x;y)=0\)</span> хэлбэрээр ол. <a href="./ans-4.html#h4-1-79" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-80"><strong>4.1.80.</strong></span> Цэг бүрээс нь <span class="math inline">\(F_1(-2;0)\)</span> ба <span class="math inline">\(F_2(2;0)\)</span> цэг хүртэлх зайнуудын нийлбэр <span class="math inline">\(2\sqrt5\)</span>-тай тэнцүү муруйн тэгшитгэлийг бич. <a href="./ans-4.html#h4-1-80" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-81"><strong>4.1.81.</strong></span> <span class="math inline">\(F_1(-4;0)\)</span> ба <span class="math inline">\(F_2(4;0)\)</span> цэг хүртэлх зайнуудын ялгаврын модуль 4-тэй тэнцүү байх цэгүүдийн геометр байрын тэгшитгэлийг гарга. <a href="./ans-4.html#h4-1-81" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-2" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого-2">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-4.html#ans-4-1">Хариу →</a></p>
 </div>
-<p><span id="p4-1-82"><strong>4.1.82.</strong></span> Өгөгдсөн <span class="math inline">\(F_1(a;0)\)</span> ба <span class="math inline">\(F_2(-a;0)\)</span> хоёр цэг хүртэлх зайнуудын үржвэр нь <span class="math inline">\(a^2\)</span>-тай тэнцүү тогтмол байх цэгүүдийн олонлогийн тэгшитгэлийг ол. Гарсан тэгшитгэлийг туйлын координатаар бич.</p>
-<p><span id="p4-1-83"><strong>4.1.83.</strong></span> <span class="math inline">\(a\)</span> радиустай тойрог координатын эхээс абсцисс тэнхлэгийн дагуу гулсалтгүй өнхрөнө. Анхны байрлалд координатын эхтэй давхцаж байсан тойргийн цэгийн зурах муруйн параметрт тэгшитгэлийг ол. (<span class="math inline">\(t\)</span> параметрээр тойргийн радиусын эргэлтийн өнцгийг ав.)</p>
-<p><span id="p4-1-84"><strong>4.1.84.</strong></span> <span class="math inline">\(2a\)</span> урттай <span class="math inline">\(AB\)</span> хэрчим төгсгөлүүдээрээ тэгш өнцгийн талуудын дагуу гулсана. Энэ өнцгийн оройгоос уг хэрчимд <span class="math inline">\(OC\)</span> перпендикуляр буулгав. Ийм перпендикуляруудын суурийн зурах муруйн тэгшитгэлийг ол. (<span class="math inline">\(O\)</span> туйлыг тэгш өнцгийн оройд байрлуулж, туйлын тэнхлэгийг өнцгийн талын дагуу чиглүүл.)</p>
-<p><span id="p4-1-85"><strong>4.1.85.</strong></span> <span class="math inline">\(Ox\)</span> тэнхлэгийг шүргэж, <span class="math inline">\(A(2;3)\)</span> цэгийг дайрах тойргуудын төвийн геометр байрын тэгшитгэлийг зохио.</p>
-<p><span id="p4-1-86"><strong>4.1.86.</strong></span> Шулуун хөдлөхдөө координатын тэнхлэгүүдтэй үүсгэх гурвалжин нь өөрчлөгдөх боловч талбай нь тогтмол <span class="math inline">\(S\)</span> хэвээр байна. Координатын тэнхлэгүүд энэ шулуунаас таслах хэрчмийн дундаж цэгийн хөдөлгөөний траекторыг ол.</p>
+<p><span id="p4-1-82"><strong>4.1.82.</strong></span> Өгөгдсөн <span class="math inline">\(F_1(a;0)\)</span> ба <span class="math inline">\(F_2(-a;0)\)</span> хоёр цэг хүртэлх зайнуудын үржвэр нь <span class="math inline">\(a^2\)</span>-тай тэнцүү тогтмол байх цэгүүдийн олонлогийн тэгшитгэлийг ол. Гарсан тэгшитгэлийг туйлын координатаар бич. <a href="./ans-4.html#h4-1-82" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-83"><strong>4.1.83.</strong></span> <span class="math inline">\(a\)</span> радиустай тойрог координатын эхээс абсцисс тэнхлэгийн дагуу гулсалтгүй өнхрөнө. Анхны байрлалд координатын эхтэй давхцаж байсан тойргийн цэгийн зурах муруйн параметрт тэгшитгэлийг ол. (<span class="math inline">\(t\)</span> параметрээр тойргийн радиусын эргэлтийн өнцгийг ав.) <a href="./ans-4.html#h4-1-83" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-84"><strong>4.1.84.</strong></span> <span class="math inline">\(2a\)</span> урттай <span class="math inline">\(AB\)</span> хэрчим төгсгөлүүдээрээ тэгш өнцгийн талуудын дагуу гулсана. Энэ өнцгийн оройгоос уг хэрчимд <span class="math inline">\(OC\)</span> перпендикуляр буулгав. Ийм перпендикуляруудын суурийн зурах муруйн тэгшитгэлийг ол. (<span class="math inline">\(O\)</span> туйлыг тэгш өнцгийн оройд байрлуулж, туйлын тэнхлэгийг өнцгийн талын дагуу чиглүүл.) <a href="./ans-4.html#h4-1-84" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-85"><strong>4.1.85.</strong></span> <span class="math inline">\(Ox\)</span> тэнхлэгийг шүргэж, <span class="math inline">\(A(2;3)\)</span> цэгийг дайрах тойргуудын төвийн геометр байрын тэгшитгэлийг зохио. <a href="./ans-4.html#h4-1-85" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-86"><strong>4.1.86.</strong></span> Шулуун хөдлөхдөө координатын тэнхлэгүүдтэй үүсгэх гурвалжин нь өөрчлөгдөх боловч талбай нь тогтмол <span class="math inline">\(S\)</span> хэвээр байна. Координатын тэнхлэгүүд энэ шулуунаас таслах хэрчмийн дундаж цэгийн хөдөлгөөний траекторыг ол. <a href="./ans-4.html#h4-1-86" class="ans-btn">Хариу</a></p>
 <p><span id="p4-1-87"><strong>4.1.87.</strong></span> Өгөгдсөн <span class="math inline">\(A\)</span> цэг (фокус) ба өгөгдсөн шулуунаас (директрис) ижил зайд орших хавтгайн цэгүүдийн олонлогийг дүрсэл. Фокусаас директрис хүртэлх зайг <span class="math inline">\(p\)</span> гэж тэмдэглээд муруйн тэгшитгэлийг зохио (координатын системийг зураг 22-т үзүүлснээр сонго).</p>
 <div class="book-figure">
 <p><img src="images/4-1-22.png" class="img-fluid"></p>
 <p>Зураг 22</p>
 </div>
-<p><span id="p4-1-88"><strong>4.1.88.</strong></span> Дараах тэгшитгэлүүдэд ямар геометр дүрс харгалзах вэ: <strong>а)</strong> <span class="math inline">\(2xy=0\)</span>; <strong>б)</strong> <span class="math inline">\(x^2+xy=0\)</span>; <strong>в)</strong> <span class="math inline">\(x^2+y^2=0\)</span>?</p>
+<p><a href="./ans-4.html#h4-1-87" class="ans-btn">Хариу</a></p>
+<p><span id="p4-1-88"><strong>4.1.88.</strong></span> Дараах тэгшитгэлүүдэд ямар геометр дүрс харгалзах вэ: <strong>а)</strong> <span class="math inline">\(2xy=0\)</span>; <strong>б)</strong> <span class="math inline">\(x^2+xy=0\)</span>; <strong>в)</strong> <span class="math inline">\(x^2+y^2=0\)</span>? <a href="./ans-4.html#h4-1-88" class="ans-btn">Хариу</a></p>
 <p><span id="p4-1-89"><strong>4.1.89.</strong></span> <span class="math inline">\(x^2+4xy+6y^2-2x+2y=0\)</span> тэгшитгэлээр өгөгдсөн шугам координатын эхийг дайрах уу?</p>
 <p><span id="p4-1-90"><strong>4.1.90.</strong></span> Дараах тэгшитгэлээр өгөгдсөн дүрсийг зур: <strong>1)</strong> <span class="math inline">\(x+y=1\)</span>; <strong>2)</strong> <span class="math inline">\(|x|+|y|=1\)</span>; <strong>3)</strong> <span class="math inline">\(x^2+y^2=0\)</span>; <strong>4)</strong> <span class="math inline">\(\dfrac{x}{|x|}=\dfrac{y}{|y|}\)</span>; <strong>5)</strong> <span class="math inline">\(x+|x|=y+|y|\)</span>.</p>
 <p><span id="p4-1-91"><strong>4.1.91.</strong></span> <span class="math inline">\((x^2+y^2+y)^2=x^2+y^2\)</span> тэгшитгэлээр өгөгдсөн дүрс <span class="math inline">\(Oy\)</span> тэнхлэгийн хувьд тэгш хэмтэй юү? <span class="math inline">\(Ox\)</span> тэнхлэгийн хувьд?</p>
@@ -1636,7 +1643,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1652,13 +1659,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1671,9 +1678,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1685,12 +1706,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1700,7 +1722,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1710,8 +1732,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1719,6 +1746,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

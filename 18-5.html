@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1403,24 +1408,24 @@ f(z)=z^4e^{\frac1z}=z^4\cdot\sum_{n=0}^\infty\frac1{n!\,z^n}=z^4+z^3+\frac1{2!}z
 \]</span></p>
 </div>
 <p><em>Өгсөн функцүүдийн бүх онцгой цэг дэх суутгалыг олж, онцгой цэгүүдийн төрлийг тогтоо; төгсгөлгүй алслагдсан цэг дэх суутгалыг ол.</em></p>
-<p><span id="p18-5-5"><strong>18.5.5.</strong></span> <span class="math inline">\(f(z)=\dfrac3{z-2}\)</span>.</p>
-<p><span id="p18-5-6"><strong>18.5.6.</strong></span> <span class="math inline">\(f(z)=\dfrac{e^z}{z-\pi i}\)</span>.</p>
-<p><span id="p18-5-7"><strong>18.5.7.</strong></span> <span class="math inline">\(f(z)=\dfrac{\operatorname{ch} z+3}{1-2z}\)</span>.</p>
-<p><span id="p18-5-8"><strong>18.5.8.</strong></span> <span class="math inline">\(f(z)=\dfrac{z^2+1}{(z+i)^2}\)</span>.</p>
-<p><span id="p18-5-9"><strong>18.5.9.</strong></span> <span class="math inline">\(f(z)=\dfrac{e^{2z}}{(2iz-1)^2}\)</span>.</p>
-<p><span id="p18-5-10"><strong>18.5.10.</strong></span> <span class="math inline">\(f(z)=\dfrac{\operatorname{ch} z}{(z-1)^3}\)</span>.</p>
-<p><span id="p18-5-11"><strong>18.5.11.</strong></span> <span class="math inline">\(f(z)=\dfrac{z-1}{(z+1)(z-2i)}\)</span>.</p>
-<p><span id="p18-5-12"><strong>18.5.12.</strong></span> <span class="math inline">\(f(z)=\dfrac z{(z+3i)(z+2)^2}\)</span>.</p>
-<p><span id="p18-5-13"><strong>18.5.13.</strong></span> <span class="math inline">\(f(z)=\dfrac{\cos z}{z^2(3z-\pi)}\)</span>.</p>
-<p><span id="p18-5-14"><strong>18.5.14.</strong></span> <span class="math inline">\(f(z)=\dfrac1{z^3-z^5}\)</span>.</p>
-<p><span id="p18-5-15"><strong>18.5.15.</strong></span> <span class="math inline">\(f(z)=\dfrac1{z^3(z^2-9)^2}\)</span>.</p>
-<p><span id="p18-5-16"><strong>18.5.16.</strong></span> <span class="math inline">\(f(z)=\dfrac{\cos z}{z-\frac\pi2}\)</span>.</p>
-<p><span id="p18-5-17"><strong>18.5.17.</strong></span> <span class="math inline">\(f(z)=\dfrac{\sin z}{z^2}\)</span>.</p>
-<p><span id="p18-5-18"><strong>18.5.18.</strong></span> <span class="math inline">\(f(z)=\dfrac{1-\cos z}{z^4}\)</span>.</p>
-<p><span id="p18-5-19"><strong>18.5.19.</strong></span> <span class="math inline">\(f(z)=\dfrac1{\cos z}\)</span>.</p>
-<p><span id="p18-5-20"><strong>18.5.20.</strong></span> <span class="math inline">\(f(z)=\dfrac z{\sin z}\)</span>.</p>
-<p><span id="p18-5-21"><strong>18.5.21.</strong></span> <span class="math inline">\(f(z)=e^{\frac1z}\)</span>.</p>
-<p><span id="p18-5-22"><strong>18.5.22.</strong></span> <span class="math inline">\(f(z)=z\cos\dfrac1z\)</span>.</p>
+<p><span id="p18-5-5"><strong>18.5.5.</strong></span> <span class="math inline">\(f(z)=\dfrac3{z-2}\)</span>. <a href="./ans-18.html#h18-5-5" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-6"><strong>18.5.6.</strong></span> <span class="math inline">\(f(z)=\dfrac{e^z}{z-\pi i}\)</span>. <a href="./ans-18.html#h18-5-6" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-7"><strong>18.5.7.</strong></span> <span class="math inline">\(f(z)=\dfrac{\operatorname{ch} z+3}{1-2z}\)</span>. <a href="./ans-18.html#h18-5-7" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-8"><strong>18.5.8.</strong></span> <span class="math inline">\(f(z)=\dfrac{z^2+1}{(z+i)^2}\)</span>. <a href="./ans-18.html#h18-5-8" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-9"><strong>18.5.9.</strong></span> <span class="math inline">\(f(z)=\dfrac{e^{2z}}{(2iz-1)^2}\)</span>. <a href="./ans-18.html#h18-5-9" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-10"><strong>18.5.10.</strong></span> <span class="math inline">\(f(z)=\dfrac{\operatorname{ch} z}{(z-1)^3}\)</span>. <a href="./ans-18.html#h18-5-10" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-11"><strong>18.5.11.</strong></span> <span class="math inline">\(f(z)=\dfrac{z-1}{(z+1)(z-2i)}\)</span>. <a href="./ans-18.html#h18-5-11" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-12"><strong>18.5.12.</strong></span> <span class="math inline">\(f(z)=\dfrac z{(z+3i)(z+2)^2}\)</span>. <a href="./ans-18.html#h18-5-12" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-13"><strong>18.5.13.</strong></span> <span class="math inline">\(f(z)=\dfrac{\cos z}{z^2(3z-\pi)}\)</span>. <a href="./ans-18.html#h18-5-13" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-14"><strong>18.5.14.</strong></span> <span class="math inline">\(f(z)=\dfrac1{z^3-z^5}\)</span>. <a href="./ans-18.html#h18-5-14" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-15"><strong>18.5.15.</strong></span> <span class="math inline">\(f(z)=\dfrac1{z^3(z^2-9)^2}\)</span>. <a href="./ans-18.html#h18-5-15" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-16"><strong>18.5.16.</strong></span> <span class="math inline">\(f(z)=\dfrac{\cos z}{z-\frac\pi2}\)</span>. <a href="./ans-18.html#h18-5-16" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-17"><strong>18.5.17.</strong></span> <span class="math inline">\(f(z)=\dfrac{\sin z}{z^2}\)</span>. <a href="./ans-18.html#h18-5-17" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-18"><strong>18.5.18.</strong></span> <span class="math inline">\(f(z)=\dfrac{1-\cos z}{z^4}\)</span>. <a href="./ans-18.html#h18-5-18" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-19"><strong>18.5.19.</strong></span> <span class="math inline">\(f(z)=\dfrac1{\cos z}\)</span>. <a href="./ans-18.html#h18-5-19" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-20"><strong>18.5.20.</strong></span> <span class="math inline">\(f(z)=\dfrac z{\sin z}\)</span>. <a href="./ans-18.html#h18-5-20" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-21"><strong>18.5.21.</strong></span> <span class="math inline">\(f(z)=e^{\frac1z}\)</span>. <a href="./ans-18.html#h18-5-21" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-22"><strong>18.5.22.</strong></span> <span class="math inline">\(f(z)=z\cos\dfrac1z\)</span>. <a href="./ans-18.html#h18-5-22" class="ans-btn">Хариу</a></p>
 <div id="p18-5-23" class="book-example">
 <p><strong>18.5.23.</strong> Суутгалын үндсэн теоремыг ашиглан <span class="math inline">\(\displaystyle \oint\limits_{l}\dfrac{dz}{z^5-z^3}\)</span> интегралыг бод, энд <span class="math inline">\(l\)</span> — <span class="math inline">\(|z|=\dfrac12\)</span> тойрог.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(f(z)=\dfrac1{z^5-z^3}=\dfrac1{z^3(z-1)(z+1)}\)</span> функцийн онцгой цэгүүд нь <span class="math inline">\(0\)</span>, <span class="math inline">\(-1\)</span>, <span class="math inline">\(1\)</span>. Эдгээрээс <span class="math inline">\(l\)</span> муруйн дотор (<span class="math inline">\(|z|=\dfrac12\)</span> тойргийн дотор) зөвхөн <span class="math inline">\(z_1=0\)</span> цэг орших нь илэрхий. Иймд <span class="math display">\[
@@ -1446,48 +1451,48 @@ f(z)=z^4e^{\frac1z}=z^4\cdot\sum_{n=0}^\infty\frac1{n!\,z^n}=z^4+z^3+\frac1{2!}z
 \]</span></p>
 </div>
 <p><em>Суутгалын үндсэн теоремыг ашиглан өгсөн <span class="math inline">\(l\)</span> контураарх интегралуудыг бод:</em></p>
-<p><span id="p18-5-25"><strong>18.5.25.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{l}\dfrac{dz}{(z-1)(z+2)}\)</span>, а) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z-1|=1\)</span>; б) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z+2|=1\)</span>; в) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z|=3\)</span>.</p>
-<p><span id="p18-5-26"><strong>18.5.26.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{l}\dfrac{\cos z}{(2z-\pi)^2}\,dz\)</span>, <span class="math inline">\(l\)</span>: <span class="math inline">\(|z|=\pi\)</span>.</p>
+<p><span id="p18-5-25"><strong>18.5.25.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{l}\dfrac{dz}{(z-1)(z+2)}\)</span>, а) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z-1|=1\)</span>; б) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z+2|=1\)</span>; в) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z|=3\)</span>. <a href="./ans-18.html#h18-5-25" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-26"><strong>18.5.26.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{l}\dfrac{\cos z}{(2z-\pi)^2}\,dz\)</span>, <span class="math inline">\(l\)</span>: <span class="math inline">\(|z|=\pi\)</span>. <a href="./ans-18.html#h18-5-26" class="ans-btn">Хариу</a></p>
 <section id="нэмэлт-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-18.html#ans-18-5">Хариу →</a></p>
 </div>
 <p><em>Өгсөн функцүүдийн бүх онцгой цэг дэх суутгалыг олж, төрлийг нь тогтоо; төгсгөлгүй алслагдсан цэг дэх суутгалыг ол.</em></p>
-<p><span id="p18-5-27"><strong>18.5.27.</strong></span> <span class="math inline">\(f(z)=\dfrac{\sin2z}{z-\frac\pi2i}\)</span>.</p>
-<p><span id="p18-5-28"><strong>18.5.28.</strong></span> <span class="math inline">\(f(z)=\dfrac{\cos3z}{(2z+\pi)^2}\)</span>.</p>
-<p><span id="p18-5-29"><strong>18.5.29.</strong></span> <span class="math inline">\(f(z)=\dfrac{z\sin2z}{(z+\pi i)^3}\)</span>.</p>
-<p><span id="p18-5-30"><strong>18.5.30.</strong></span> <span class="math inline">\(f(z)=\dfrac{\cos3z}{(z+2)^5}\)</span>.</p>
-<p><span id="p18-5-31"><strong>18.5.31.</strong></span> <span class="math inline">\(f(z)=\dfrac{e^{-2z}}{z^2(z-4i)}\)</span>.</p>
-<p><span id="p18-5-32"><strong>18.5.32.</strong></span> <span class="math inline">\(f(z)=\dfrac1{(1-z^2)^3}\)</span>.</p>
-<p><span id="p18-5-33"><strong>18.5.33.</strong></span> <span class="math inline">\(f(z)=\dfrac z{(z-1)^n}\)</span>, <span class="math inline">\(n\in\mathbb N\)</span>.</p>
-<p><span id="p18-5-34"><strong>18.5.34.</strong></span> <span class="math inline">\(f(z)=\dfrac{e^z-1}{z^3}\)</span>.</p>
-<p><span id="p18-5-35"><strong>18.5.35.</strong></span> <span class="math inline">\(f(z)=\operatorname{ctg}^2z\)</span>.</p>
-<p><span id="p18-5-36"><strong>18.5.36.</strong></span> <span class="math inline">\(f(z)=z^3\sin\dfrac1z\)</span>.</p>
+<p><span id="p18-5-27"><strong>18.5.27.</strong></span> <span class="math inline">\(f(z)=\dfrac{\sin2z}{z-\frac\pi2i}\)</span>. <a href="./ans-18.html#h18-5-27" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-28"><strong>18.5.28.</strong></span> <span class="math inline">\(f(z)=\dfrac{\cos3z}{(2z+\pi)^2}\)</span>. <a href="./ans-18.html#h18-5-28" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-29"><strong>18.5.29.</strong></span> <span class="math inline">\(f(z)=\dfrac{z\sin2z}{(z+\pi i)^3}\)</span>. <a href="./ans-18.html#h18-5-29" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-30"><strong>18.5.30.</strong></span> <span class="math inline">\(f(z)=\dfrac{\cos3z}{(z+2)^5}\)</span>. <a href="./ans-18.html#h18-5-30" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-31"><strong>18.5.31.</strong></span> <span class="math inline">\(f(z)=\dfrac{e^{-2z}}{z^2(z-4i)}\)</span>. <a href="./ans-18.html#h18-5-31" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-32"><strong>18.5.32.</strong></span> <span class="math inline">\(f(z)=\dfrac1{(1-z^2)^3}\)</span>. <a href="./ans-18.html#h18-5-32" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-33"><strong>18.5.33.</strong></span> <span class="math inline">\(f(z)=\dfrac z{(z-1)^n}\)</span>, <span class="math inline">\(n\in\mathbb N\)</span>. <a href="./ans-18.html#h18-5-33" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-34"><strong>18.5.34.</strong></span> <span class="math inline">\(f(z)=\dfrac{e^z-1}{z^3}\)</span>. <a href="./ans-18.html#h18-5-34" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-35"><strong>18.5.35.</strong></span> <span class="math inline">\(f(z)=\operatorname{ctg}^2z\)</span>. <a href="./ans-18.html#h18-5-35" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-36"><strong>18.5.36.</strong></span> <span class="math inline">\(f(z)=z^3\sin\dfrac1z\)</span>. <a href="./ans-18.html#h18-5-36" class="ans-btn">Хариу</a></p>
 <p><em>Суутгалын үндсэн теоремыг ашиглан өгсөн <span class="math inline">\(l\)</span> контураарх интегралуудыг бод:</em></p>
-<p><span id="p18-5-37"><strong>18.5.37.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{l}\dfrac{dz}{z(z+2)^3}\)</span>, а) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z|=1\)</span>; б) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z|=3\)</span>.</p>
-<p><span id="p18-5-38"><strong>18.5.38.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{l}\dfrac{dz}{(z+1)^3(z-1)^2}\)</span>, а) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z+1|=1\)</span>; б) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z-1|=1\)</span>; в) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z|=3\)</span>.</p>
-<p><span id="p18-5-39"><strong>18.5.39.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{l}\dfrac{\sin z}z\,dz\)</span>, а) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z-2|=1\)</span>; б) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z|=1\)</span>.</p>
-<p><span id="p18-5-40"><strong>18.5.40.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{l}z^4e^{\frac1z}\,dz\)</span>, <span class="math inline">\(l\)</span>: <span class="math inline">\(|z|=2\)</span>.</p>
+<p><span id="p18-5-37"><strong>18.5.37.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{l}\dfrac{dz}{z(z+2)^3}\)</span>, а) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z|=1\)</span>; б) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z|=3\)</span>. <a href="./ans-18.html#h18-5-37" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-38"><strong>18.5.38.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{l}\dfrac{dz}{(z+1)^3(z-1)^2}\)</span>, а) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z+1|=1\)</span>; б) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z-1|=1\)</span>; в) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z|=3\)</span>. <a href="./ans-18.html#h18-5-38" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-39"><strong>18.5.39.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{l}\dfrac{\sin z}z\,dz\)</span>, а) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z-2|=1\)</span>; б) <span class="math inline">\(l\)</span>: <span class="math inline">\(|z|=1\)</span>. <a href="./ans-18.html#h18-5-39" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-40"><strong>18.5.40.</strong></span> <span class="math inline">\(\displaystyle \oint\limits_{l}z^4e^{\frac1z}\,dz\)</span>, <span class="math inline">\(l\)</span>: <span class="math inline">\(|z|=2\)</span>. <a href="./ans-18.html#h18-5-40" class="ans-btn">Хариу</a></p>
 </section>
 <section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
 <div class="to-ans">
 <p><a href="./ans-18.html#ans-18-5">Хариу →</a></p>
 </div>
-<p><span id="p18-5-41"><strong>18.5.41.</strong></span> <span class="math inline">\(f(z)\)</span> функц тусгаарлагдсан онцгой цэгт а) (яг нэг) суутгалтай байж; б) нэг ч суутгалгүй байж; в) нэгээс олон суутгалтай байж болох уу?</p>
+<p><span id="p18-5-41"><strong>18.5.41.</strong></span> <span class="math inline">\(f(z)\)</span> функц тусгаарлагдсан онцгой цэгт а) (яг нэг) суутгалтай байж; б) нэг ч суутгалгүй байж; в) нэгээс олон суутгалтай байж болох уу? <a href="./ans-18.html#h18-5-41" class="ans-btn">Хариу</a></p>
 <p><span id="p18-5-42"><strong>18.5.42.</strong></span> <span class="math inline">\(\underset{z_0}{\operatorname{res}}\,f(z)=0\)</span> байг. Дурын <span class="math inline">\(R&gt;0\)</span>-ийн хувьд <span class="math display">\[
 \oint\limits_{|z-z_0|=R}f(z)\,dz=0
-\]</span> гэдэг үнэн үү?</p>
-<p><span id="p18-5-43"><strong>18.5.43.</strong></span> <span class="math inline">\(\underset{z_0}{\operatorname{res}}\,f(z)=0\)</span> байг. <span class="math inline">\(z_0\)</span> цэг <span class="math inline">\(f(z)\)</span> функцийн 1-р эрэмбийн туйл биш гэдэг үнэн үү?</p>
+\]</span> гэдэг үнэн үү? <a href="./ans-18.html#h18-5-42" class="ans-btn">Хариу</a></p>
+<p><span id="p18-5-43"><strong>18.5.43.</strong></span> <span class="math inline">\(\underset{z_0}{\operatorname{res}}\,f(z)=0\)</span> байг. <span class="math inline">\(z_0\)</span> цэг <span class="math inline">\(f(z)\)</span> функцийн 1-р эрэмбийн туйл биш гэдэг үнэн үү? <a href="./ans-18.html#h18-5-43" class="ans-btn">Хариу</a></p>
 <p><span id="p18-5-44"><strong>18.5.44.</strong></span> Гурван суутгал бүгд оршин байвал <span class="math inline">\(\underset{z_0}{\operatorname{res}}\,(f+g)(z)=\underset{z_0}{\operatorname{res}}\,f(z)+\underset{z_0}{\operatorname{res}}\,g(z)\)</span> гэж батал.</p>
 <p><span id="p18-5-45"><strong>18.5.45.</strong></span> <span class="math inline">\(f(z)\)</span> сондгой функц бөгөөд суутгалуудын ядаж нэг нь оршин байвал <span class="math inline">\(\underset{z_0}{\operatorname{res}}\,f(z)=\underset{-z_0}{\operatorname{res}}\,f(z)\)</span> гэж батал.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
 <p><span id="p18-5-46"><strong>18.5.46.</strong></span> <span class="math display">\[
 \underset{0}{\operatorname{res}}\,\frac z{\operatorname{ch} z-1-\frac{z^2}2}
-\]</span> суутгалыг бод.</p>
+\]</span> суутгалыг бод. <a href="./ans-18.html#h18-5-46" class="ans-btn">Хариу</a></p>
 <p><span id="p18-5-47"><strong>18.5.47.</strong></span> <span class="math display">\[
 f(z)=\cos z\cdot\operatorname{ch} z\cdot\frac{1+z^8}{z^4(z^4+1)}
-\]</span> функцийн бүх онцгой цэг дэх ба төгсгөлгүй алслагдсан <span class="math inline">\(\infty\)</span> цэг дэх суутгалыг бод.</p>
+\]</span> функцийн бүх онцгой цэг дэх ба төгсгөлгүй алслагдсан <span class="math inline">\(\infty\)</span> цэг дэх суутгалыг бод. <a href="./ans-18.html#h18-5-47" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1517,7 +1522,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1533,13 +1538,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1552,9 +1557,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1566,12 +1585,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1581,7 +1601,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1591,8 +1611,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1600,6 +1625,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });

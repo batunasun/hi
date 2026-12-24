@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f937210e03fe036a20aa5e3af38608b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0fc751e236a65392406ed0135e141129.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -81,6 +81,11 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -1321,8 +1326,8 @@ y=px-p^2 \tag{5.3}
 <p>хэлбэртэй болно. Түүнийг <span class="math inline">\(x\)</span>-ээр дифференциалчилбал <span class="math inline">\(y'=p'x+p-2pp'\)</span>, өөрөөр хэлбэл <span class="math inline">\(p'(x-2p)+p=p\)</span> буюу <span class="math inline">\(p'(x-2p)=0\)</span>. Хэрэв <span class="math inline">\(p'=0\)</span> бол <span class="math inline">\(p=C\)</span>, иймд өгсөн тэгшитгэлийн ерөнхий шийд нь <span class="math inline">\(y=Cx-C^2\)</span> (<a href="#e13-5-3">(5.3)</a> тэгшитгэлийг үз). Хэрэв <span class="math inline">\(x-2p=0\)</span>, өөрөөр хэлбэл <span class="math inline">\(x=2p\)</span> бол <span class="math inline">\(y=2pp-p^2\)</span>, өөрөөр хэлбэл <span class="math inline">\(y=p^2\)</span> гарна. Өгсөн тэгшитгэлийн онцгой шийд нь <span class="math inline">\(\begin{cases}x=2p,\\ y=p^2\end{cases}\)</span> юм. <span class="math inline">\(p\)</span> параметрийг зайлуулбал <span class="math inline">\(\left(p=\dfrac x2\right)\)</span> тэгшитгэлийн онцгой шийд ил хэлбэрээр <span class="math inline">\(y=\dfrac{x^2}4\)</span> гэж олдоно.</p>
 </div>
 <p><em>Тэгшитгэлийг бод:</em></p>
-<p><span id="p13-5-2"><strong>13.5.2.</strong></span> <span class="math inline">\(y=xy'+y'-(y')^2\)</span>.</p>
-<p><span id="p13-5-3"><strong>13.5.3.</strong></span> <span class="math inline">\(y=xy'-3(y')^3\)</span>.</p>
+<p><span id="p13-5-2"><strong>13.5.2.</strong></span> <span class="math inline">\(y=xy'+y'-(y')^2\)</span>. <a href="./ans-13.html#h13-5-2" class="ans-btn">Хариу</a></p>
+<p><span id="p13-5-3"><strong>13.5.3.</strong></span> <span class="math inline">\(y=xy'-3(y')^3\)</span>. <a href="./ans-13.html#h13-5-3" class="ans-btn">Хариу</a></p>
 <div id="p13-5-4" class="book-example">
 <p><strong>13.5.4.</strong> Лагранжийн <span class="math inline">\(y=x(1+y')+(y')^2\)</span> тэгшитгэлийг бод.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(y'=p\)</span> гэе. Тэгвэл <span class="math inline">\(y=x(1+p)+p^2\)</span>. <span class="math inline">\(x\)</span>-ээр дифференциалчилбал <span class="math inline">\(y'=(1+p)+xp'+2pp'\)</span> тэгшитгэлд хүрэх ба эндээс <span class="math inline">\((x+2p)p'+1=0\)</span>, өөрөөр хэлбэл <span class="math inline">\((x+2p)\dfrac{dp}{dx}=-1\)</span>. Иймд <span class="math inline">\(x+2p=-\dfrac{dx}{dp}\)</span>, өөрөөр хэлбэл <span class="math inline">\(x'+x=-2p\)</span> — <span class="math inline">\(x\)</span> ба <span class="math inline">\(x'\)</span>-ийн хувьд шугаман тэгшитгэл. Түүнийг Бернуллийн аргаар бодъё. <span class="math inline">\(x=uv\)</span> гэвэл <span class="math inline">\(u'v+uv'+uv=-2p\)</span>, өөрөөр хэлбэл <span class="math inline">\(u'v+u(v'+v)=-2p\)</span>. Хаалтыг тэгтэй тэнцүүлж, хувьсагчдыг ялган <span class="math inline">\(v\)</span>-г олъё: <span class="math inline">\(v'+v=0\)</span>, <span class="math inline">\(\dfrac{dv}{dp}=-v\)</span>, <span class="math inline">\(\dfrac{dv}v=-dp\)</span>, <span class="math inline">\(\ln|v|=-p+C\)</span>. Хамгийн энгийн шийдийг сонговол <span class="math inline">\(v=e^{-p}\)</span>. Тэгвэл <span class="math inline">\(u'e^{-p}=-2p\)</span>, өөрөөр хэлбэл <span class="math inline">\(u'=-2pe^p\)</span>. Эндээс <span class="math inline">\(\displaystyle u=-2\int pe^p\,dp=-2(pe^p-e^p)+C\)</span>, иймд <span class="math inline">\(u=-2pe^p+2e^p+C\)</span>. Тиймээс <span class="math inline">\(x=uv=e^{-p}(-2pe^p+2e^p+C)=2-2p+Ce^{-p}\)</span>. <span class="math inline">\(y=x(1+p)+p^2\)</span> гэдгийг тооцвол <span class="math inline">\(y=(2-2p+Ce^{-p})(1+p)+p^2\)</span> болно. Ийнхүү тэгшитгэлийн ерөнхий шийд (параметрт хэлбэрээр) <span class="math display">\[
@@ -1330,8 +1335,8 @@ y=px-p^2 \tag{5.3}
 \]</span> байна; онцгой шийдгүй.</p>
 </div>
 <p><em>Тэгшитгэлийг бод:</em></p>
-<p><span id="p13-5-5"><strong>13.5.5.</strong></span> <span class="math inline">\(y=x(y')^2+(y')^2\)</span>.</p>
-<p><span id="p13-5-6"><strong>13.5.6.</strong></span> <span class="math inline">\(y=\dfrac{xy'}2-\dfrac x{2y'}\)</span>.</p>
+<p><span id="p13-5-5"><strong>13.5.5.</strong></span> <span class="math inline">\(y=x(y')^2+(y')^2\)</span>. <a href="./ans-13.html#h13-5-5" class="ans-btn">Хариу</a></p>
+<p><span id="p13-5-6"><strong>13.5.6.</strong></span> <span class="math inline">\(y=\dfrac{xy'}2-\dfrac x{2y'}\)</span>. <a href="./ans-13.html#h13-5-6" class="ans-btn">Хариу</a></p>
 <div id="p13-5-7" class="book-example">
 <p><strong>13.5.7.</strong> <span class="math inline">\(y\sqrt{y'-1}=2-y'\)</span> тэгшитгэлийг бод.</p>
 <p><strong>Бодолт.</strong> Өгсөн тэгшитгэлийг <span class="math inline">\(y\)</span>-ийн хувьд бодоод, дараа нь <span class="math inline">\(y'=p\)</span> гэвэл</p>
@@ -1354,14 +1359,14 @@ y=\frac{2-1-\dfrac1{(x-C)^2}}{\sqrt{1+\dfrac1{(x-C)^2}-1}}=x-C-\frac1{x-C}
 <p><a href="./ans-13.html#ans-13-5">Хариу →</a></p>
 </div>
 <p><em>Тэгшитгэлийг бод:</em></p>
-<p><span id="p13-5-8"><strong>13.5.8.</strong></span> <span class="math inline">\(y=\sqrt{1-y'^2}+y'\)</span>.</p>
-<p><span id="p13-5-9"><strong>13.5.9.</strong></span> <span class="math inline">\(y'=\ln(xy'-y)\)</span>.</p>
-<p><span id="p13-5-10"><strong>13.5.10.</strong></span> <span class="math inline">\(2yy'-x(y'^2+4)=0\)</span>.</p>
-<p><span id="p13-5-11"><strong>13.5.11.</strong></span> <span class="math inline">\(y=y'^2e^{y'}\)</span>.</p>
-<p><span id="p13-5-12"><strong>13.5.12.</strong></span> <span class="math inline">\(y'+y-xy'^2=0\)</span>.</p>
-<p><span id="p13-5-13"><strong>13.5.13.</strong></span> <span class="math inline">\(y=xy'+y'+\sqrt{y'}\)</span>.</p>
-<p><span id="p13-5-14"><strong>13.5.14.</strong></span> <span class="math inline">\(xy'-y=\ln y'\)</span>.</p>
-<p><span id="p13-5-15"><strong>13.5.15.</strong></span> <span class="math inline">\(y=y'x+\dfrac1{y'}\)</span> тэгшитгэлийн интеграл муруйнуудыг байгуул.</p>
+<p><span id="p13-5-8"><strong>13.5.8.</strong></span> <span class="math inline">\(y=\sqrt{1-y'^2}+y'\)</span>. <a href="./ans-13.html#h13-5-8" class="ans-btn">Хариу</a></p>
+<p><span id="p13-5-9"><strong>13.5.9.</strong></span> <span class="math inline">\(y'=\ln(xy'-y)\)</span>. <a href="./ans-13.html#h13-5-9" class="ans-btn">Хариу</a></p>
+<p><span id="p13-5-10"><strong>13.5.10.</strong></span> <span class="math inline">\(2yy'-x(y'^2+4)=0\)</span>. <a href="./ans-13.html#h13-5-10" class="ans-btn">Хариу</a></p>
+<p><span id="p13-5-11"><strong>13.5.11.</strong></span> <span class="math inline">\(y=y'^2e^{y'}\)</span>. <a href="./ans-13.html#h13-5-11" class="ans-btn">Хариу</a></p>
+<p><span id="p13-5-12"><strong>13.5.12.</strong></span> <span class="math inline">\(y'+y-xy'^2=0\)</span>. <a href="./ans-13.html#h13-5-12" class="ans-btn">Хариу</a></p>
+<p><span id="p13-5-13"><strong>13.5.13.</strong></span> <span class="math inline">\(y=xy'+y'+\sqrt{y'}\)</span>. <a href="./ans-13.html#h13-5-13" class="ans-btn">Хариу</a></p>
+<p><span id="p13-5-14"><strong>13.5.14.</strong></span> <span class="math inline">\(xy'-y=\ln y'\)</span>. <a href="./ans-13.html#h13-5-14" class="ans-btn">Хариу</a></p>
+<p><span id="p13-5-15"><strong>13.5.15.</strong></span> <span class="math inline">\(y=y'x+\dfrac1{y'}\)</span> тэгшитгэлийн интеграл муруйнуудыг байгуул. <a href="./ans-13.html#h13-5-15" class="ans-btn">Хариу</a></p>
 
 
 </section>
@@ -1384,7 +1389,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
 document.addEventListener("DOMContentLoaded", function () {
   if (!window.tippy) return;
-  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p|h)[A\d]|int-\d)/;
   const pages = {};
   const here = location.href.split("#")[0];
 
@@ -1400,13 +1405,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return pages[url];
   }
 
-  // Энгийн бодлогын id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
+  // Энгийн бодлого (p…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул нөхцөлийг дараагийн бодлого, гарчиг хүртэл цуглуулна.
   function problem(el) {
     const parts = [el.closest("p")];
     for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
       const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
         n.textContent.trim() === n.firstElementChild.textContent.trim();
-      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || /^p\d/.test(n.id) || n.querySelector('[id^="p"]') ||
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
         n.matches(".to-ans, .book-def, .book-theorem")) break;
       parts.push(n);
     }
@@ -1419,9 +1424,23 @@ document.addEventListener("DOMContentLoaded", function () {
     if (id.startsWith("int-")) el = el.closest("p") || el;
     const box = document.createElement("div");
     box.className = "xref-preview";
-    (el.tagName === "SPAN" && id[0] === "p" ? problem(el) : [el]).forEach(function (n) {
+    (el.tagName === "SPAN" && /^[ph]/.test(id) ? problem(el) : [el]).forEach(function (n) {
       box.appendChild(document.importNode(n, true));
     });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
     box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
     box.querySelectorAll("[id]").forEach(function (n) {
       if (!n.closest("svg")) n.removeAttribute("id");
@@ -1433,12 +1452,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const id = decodeURIComponent(a.hash.slice(1));
     if (!isTarget.test(id) || a.origin !== location.origin) return;
     const url = a.href.split("#")[0];
-    let ready = false, loading = false;
-    window.tippy(a, {
-      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+    let ready = false, loading = false, tapped = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
       interactive: true, interactiveBorder: 10, placement: "bottom-start",
       appendTo: function () { return document.body; },
-      touch: false,
+      touch: answer,
       onShow: function (tip) {
         if (ready) return;
         if (!loading) {
@@ -1448,7 +1468,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (!box) return;
             tip.setContent(box);
             ready = true;
-            if (a.matches(":hover") || document.activeElement === a) tip.show();
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
           }).catch(function () {}).finally(function () { loading = false; });
         }
         return false;
@@ -1458,8 +1478,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
           return !m.querySelector("mjx-container");
         });
-        if (!raw || !window.MathJax || !MathJax.typeset) return;
-        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (!raw || !window.MathJax || !MathJax.typeset) { done(); return; }
         try {
           MathJax.typeset([tip.popper]);
           done();
@@ -1467,6 +1492,15 @@ document.addEventListener("DOMContentLoaded", function () {
           MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
         }
       }
+    });
+    if (!answer) return;
+    a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: «Хариу» дээр хүрэхэд хуудас солихгүй, цонхыг нээнэ
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; });
+    a.addEventListener("click", function (e) {
+      if (!tapped) return;
+      e.preventDefault();
+      tip.show();
     });
   });
 });
