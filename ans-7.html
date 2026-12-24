@@ -1,0 +1,2296 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>7-р бүлгийн хариу – Дээд математикийн бодлогын хураамж</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./ans-8.html" rel="next">
+<link href="./ans-6.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Олдсонгүй",
+    "search-matching-documents-text": "хуудас олдлоо",
+    "search-copy-link-title": "Хайлтын холбоосыг хуулах",
+    "search-hide-matches-text": "Нэмэлт илэрцийг нуух",
+    "search-more-match-text": "илэрц энэ хуудсанд нэмж бий",
+    "search-more-matches-text": "илэрц энэ хуудсанд нэмж бий",
+    "search-clear-button-title": "Арилгах",
+    "search-text-placeholder": "Хайх",
+    "search-detached-cancel-button-title": "Болих",
+    "search-submit-button-title": "Хайх",
+    "search-label": "Хайх"
+  }
+}</script>
+<meta name="robots" content="noindex, nofollow">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Үндсэн агуулга руу очих</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Хэрэгслийн мөр">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Гарчгийг нээх, хаах" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Байрлал"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ans-1.html">Бодлогын хариу</a></li><li class="breadcrumb-item"><a href="./ans-7.html"><span class="chapter-title">7-р бүлгийн хариу</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Хайх" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Номын гарчиг">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Дээд математикийн бодлогын хураамж</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Харанхуй горим" aria-label="Харанхуй горим"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Хайх"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">1. Матриц ба тодорхойлогч</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Матрицууд дээр хийх үйлдлүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Тодорхойлогчууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Матрицын ранг</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Урвуу матриц. Матрицан тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">2. Шугаман тэгшитгэлийн систем</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Шугаман тэгшитгэлийн системийн шинжилгээ. Кронеккер–Капеллийн теорем. Гауссын арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Шугаман тэгшитгэлийн системийг урвуу матрицаар бодох. Крамерын томьёо</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Нэгэн төрлийн ба нэгэн төрлийн бус шугаман тэгшитгэлийн систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">3. Вектор алгебр</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.1 Вектор. Вектор дээр хийх шугаман үйлдэл. Векторыг задлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.2 Векторуудын скаляр үржвэр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.3 Векторуудын вектор үржвэр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.4 Векторуудын холимог үржвэр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">4. Хавтгай дахь аналитик геометр</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Хавтгай дахь координатын арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Хавтгай дахь шулуун</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Хоёрдугаар эрэмбийн муруй</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">5. Огторгуй дахь аналитик геометр</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Огторгуй дахь координатын арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Огторгуй дахь хавтгай</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Огторгуй дахь шулуун</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Огторгуй дахь шулуун ба хавтгай</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Хоёрдугаар эрэмбийн гадаргуу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">6. Функц ба хязгаар</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Функц ба түүний график</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Дараалал ба түүний чанар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Дарааллын хязгаар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.4 Функцийн хязгаар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.5 Функцийн тасралтгүй чанар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">7. Уламжлал ба түүний хэрэглээ</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.1 Функцийн уламжлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.2 Дифференциал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.3 Дундаж утгын теоремууд. Лопиталийн дүрэм. Тейлорын томьёо</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.4 Функцийг судлах ба графикийг байгуулах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">8. Тодорхой бус интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.1 Интегралчлалын үндсэн чанарууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.2 Интегралчлах үндсэн аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.3 Рационал бутархайг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.4 Иррационал функцийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.5 Тригонометр функцийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">9. Тодорхой интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.1 Бодох аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.2 Өргөтгөсөн интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.3 Тодорхой интегралын хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">10. Комплекс тоо</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10.1 Комплекс тоо, үндсэн ойлголт. Комплекс тооны геометр дүрслэл. Комплекс тооны бичлэгийн хэлбэрүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10.2 Комплекс тоон дээр хийх үйлдэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" aria-controls="quarto-sidebar-section-11" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-11-label">11. Олон хувьсагчийн функц</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-11" aria-labelledby="quarto-sidebar-section-11-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.1 Олон хувьсагчийн функцийн тухай ойлголт. Хоёр хувьсагчийн функцийн график ба түвшний шугам</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.2 Функцийн цэг дээрх хязгаар. Функцийн цэг ба олонлог дээрх тасралтгүй чанар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.3 Тухайн уламжлал. Бүтэн дифференциал. Функцийг шугамчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.4 Давхар ба далд функцийг дифференциалчлах. Гадаргуугийн шүргэгч ба нормаль</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.5 Дээд эрэмбийн тухайн уламжлал ба дифференциал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.6 Чиглэлээр авсан уламжлал. Градиент</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.7 Хоёр хувьсагчийн функцийн экстремум</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" aria-controls="quarto-sidebar-section-12" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-12-label">12. Цуваа</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-12" aria-labelledby="quarto-sidebar-section-12-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.1 Цувааны тухай ойлголт. Эерэг гишүүдтэй цуваа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.2 Тэмдэг хувьсах цуваа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.3 Зэрэгт цуваа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.4 Фурьегийн цуваа</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-13" aria-controls="quarto-sidebar-section-13" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-13-label">13. Нэгдүгээр эрэмбийн дифференциал тэгшитгэл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-13" aria-labelledby="quarto-sidebar-section-13-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.1 Үндсэн ойлголтууд. Хувьсагч нь ялгагдах тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.2 Нэгэн төрлийн дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.3 Шугаман тэгшитгэл. Бернуллийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.4 Бүтэн дифференциалт тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.5 Лагранж ба Клерогийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§1–§5-ын хяналтын ажил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.6 Дээд эрэмбийн дифференциал тэгшитгэлийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.7 Дээд эрэмбийн шугаман дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.8 Дифференциал тэгшитгэлийн системийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-test2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§6–§8-ын хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-14" aria-controls="quarto-sidebar-section-14" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-14-label">14. Давхар интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-14" aria-labelledby="quarto-sidebar-section-14-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.1 Хоёрлосон интеграл. Чанарууд ба бодох аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.2 Хоёрлосон интегралд хувьсагч солих</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.3 Хоёрлосон интегралын хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.4 Гурвалсан интеграл. Чанарууд, бодох арга, хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-15" aria-controls="quarto-sidebar-section-15" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-15-label">15. Муруй шугаман ба гадаргуун интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-15" aria-labelledby="quarto-sidebar-section-15-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.1 Нэгдүгээр төрлийн муруй шугаман интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.2 Хоёрдугаар төрлийн муруй шугаман интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.3 Гадаргуун интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-16" aria-controls="quarto-sidebar-section-16" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-16-label">16. Орны онол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-16" aria-labelledby="quarto-sidebar-section-16-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.1 Скаляр ба вектор орон. Түвшний гадаргуу. Вектор шугам</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.2 Вектор орны дивергенц ба ротор. Гамильтоны оператор</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.3 Вектор орны урсгал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.4 Вектор орны циркуляц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.5 Потенциал ба соленоид орон</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-17" aria-controls="quarto-sidebar-section-17" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-17-label">17. Магадлалын онол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-17" aria-labelledby="quarto-sidebar-section-17-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.1 Комбинаторикийн элементүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.2 Санамсаргүй үзэгдэл. Үзэгдэл дээр хийх үйлдлүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.3 Санамсаргүй үзэгдлийн магадлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.4 Нөхцөлт магадлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.5 Бүтэн магадлалын томьёо. Бейесийн томьёо</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.6 Бернуллийн туршилтын схем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.7 Бернуллийн схем дэх ойролцоо томьёонууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.8 Дискрет санамсаргүй хэмжигдэхүүн</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.9 Тасралтгүй санамсаргүй хэмжигдэхүүн</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.10 Санамсаргүй хэмжигдэхүүний тоон үзүүлэлтүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.11 Санамсаргүй хэмжигдэхүүний хамгийн чухал тархалтууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.12 Санамсаргүй хэмжигдэхүүний систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.13 Санамсаргүй хэмжигдэхүүний функц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.14 Магадлалын онолын хязгаарын теоремууд</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-18" aria-controls="quarto-sidebar-section-18" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-18-label">18. Комплекс хувьсагчийн функцийн онол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-18" aria-labelledby="quarto-sidebar-section-18-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.1 Комплекс хувьсагчийн үндсэн элементар функцүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.2 Аналитик функц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.3 Комплекс хувьсагчийн функцийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.4 Лораны цуваа. Тусгаарлагдсан онцгой цэгүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.5 Суутгал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-19" aria-controls="quarto-sidebar-section-19" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-19-label">19. Операторын тоолол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-19" aria-labelledby="quarto-sidebar-section-19-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.1 Оригиналын дүр. Лапласын хувиргалт. Дүрийг олох</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.2 Функцүүдийн хуниас. Дүрээр оригиналыг олох</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.3 Операторын тооллын хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-20" aria-controls="quarto-sidebar-section-20" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-20-label">Бодлогын хариу</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-20" aria-labelledby="quarto-sidebar-section-20-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-3.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-4.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-5.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-6.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-7.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">7-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-8.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">8-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-9.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">9-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">10-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">13-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">14-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-15.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">15-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-16.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-17.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">17-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-18.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-19.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19-р бүлгийн хариу</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./app.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Хавсралт</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Байрлал"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ans-1.html">Бодлогын хариу</a></li><li class="breadcrumb-item"><a href="./ans-7.html"><span class="chapter-title">7-р бүлгийн хариу</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">7-р бүлгийн хариу</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="ans">
+<section id="ans-7-1" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="ans-7-1">7.1 Функцийн уламжлал</h2>
+<p><a href="./7-1.html#p7-1-4"><strong>7.1.4.</strong></a> <em>Заавар.</em> <span class="math inline">\(\dfrac{\Delta y}{\Delta x}=\dfrac{\sqrt{x+\Delta x}-\sqrt x}{\Delta x}=\dfrac{(\sqrt{x+\Delta x}-\sqrt x)(\sqrt{x+\Delta x}+\sqrt x)}{\Delta x\cdot(\sqrt{x+\Delta x}+\sqrt x)}=\dfrac{\Delta x}{\Delta x\cdot(\sqrt{x+\Delta x}+\sqrt x)}=\dfrac1{\sqrt{x+\Delta x}+\sqrt x}\)</span> гэдгийг харгалз.</p>
+<p><a href="./7-1.html#p7-1-7"><strong>7.1.7.</strong></a> <span class="math inline">\(3x^2-0{,}4x+2\)</span>.</p>
+<p><a href="./7-1.html#p7-1-8"><strong>7.1.8.</strong></a> <span class="math inline">\(2ax+b\)</span>.</p>
+<p><a href="./7-1.html#p7-1-9"><strong>7.1.9.</strong></a> <span class="math inline">\(42x^6+12x^2-\dfrac18\)</span>.</p>
+<p><a href="./7-1.html#p7-1-10"><strong>7.1.10.</strong></a> <span class="math inline">\(\dfrac1{5\sqrt[5]{x^4}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-11"><strong>7.1.11.</strong></a> <span class="math inline">\(\dfrac1{2\sqrt x}+\dfrac3{x^2}-\dfrac{18}{x^3}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-12"><strong>7.1.12.</strong></a> <span class="math inline">\(-\dfrac2{3x\sqrt[3]{x^2}}+\dfrac6{x^4}+\sqrt7\)</span>.</p>
+<p><a href="./7-1.html#p7-1-13"><strong>7.1.13.</strong></a> <span class="math inline">\(1{,}25\sqrt[4]x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-14"><strong>7.1.14.</strong></a> <span class="math inline">\(5\cdot2^x\cdot\ln2-\dfrac3{4\sin^2x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-15"><strong>7.1.15.</strong></a> <span class="math inline">\(\dfrac4{\sin^22x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-16"><strong>7.1.16.</strong></a> <span class="math inline">\(\dfrac{-10}{1+x^2}+7e^x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-17"><strong>7.1.17.</strong></a> <span class="math inline">\(x^2\left(3\log_2x+\dfrac1{\ln2}\right)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-18"><strong>7.1.18.</strong></a> <span class="math inline">\(4x^3+2x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-19"><strong>7.1.19.</strong></a> <span class="math inline">\(\dfrac{2e^t}{(1-e^t)^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-20"><strong>7.1.20.</strong></a> <span class="math inline">\(\dfrac{\arcsin y}{2\sqrt y}+\dfrac{\sqrt y+1}{\sqrt{1-y^2}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-21"><strong>7.1.21.</strong></a> <span class="math inline">\(\dfrac{21^v\ln21}{(21^v+1)^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-22"><strong>7.1.22.</strong></a> <span class="math inline">\(\dfrac{\arccos x}{5\sqrt[5]{x^4}}-\dfrac{\sqrt[5]x}{\sqrt{1-x^2}}+\dfrac{2\ln6\cdot\log_6x-1}{x^3\ln6}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-23"><strong>7.1.23.</strong></a> 0.</p>
+<p><a href="./7-1.html#p7-1-24"><strong>7.1.24.</strong></a> 7.</p>
+<p><a href="./7-1.html#p7-1-25"><strong>7.1.25.</strong></a> 0.</p>
+<p><a href="./7-1.html#p7-1-26"><strong>7.1.26.</strong></a> <span class="math inline">\(\dfrac1{96}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-28"><strong>7.1.28.</strong></a> <span class="math inline">\(-5\sin5x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-29"><strong>7.1.29.</strong></a> <span class="math inline">\(3\ln7\cdot7^{3x-1}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-30"><strong>7.1.30.</strong></a> <span class="math inline">\(-3\cos^2x\sin x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-31"><strong>7.1.31.</strong></a> <span class="math inline">\(100(x+1)^{99}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-32"><strong>7.1.32.</strong></a> <span class="math inline">\(\dfrac1{2\sqrt{\operatorname{tg} x}\cos^2x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-33"><strong>7.1.33.</strong></a> <span class="math inline">\(\dfrac1{2\sqrt{x-x^2}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-34"><strong>7.1.34.</strong></a> <span class="math inline">\(-\dfrac1{x\ln^2x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-35"><strong>7.1.35.</strong></a> <span class="math inline">\(\operatorname{ctg} x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-36"><strong>7.1.36.</strong></a> <span class="math inline">\(-\dfrac{e^{\operatorname{ctg} x}}{\sin^2x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-37"><strong>7.1.37.</strong></a> <span class="math inline">\(\dfrac{-e^x}{\sqrt{1-e^{2x}}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-38"><strong>7.1.38.</strong></a> <span class="math inline">\(-\dfrac{2\operatorname{arctg}\frac1x}{1+x^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-39"><strong>7.1.39.</strong></a> <span class="math inline">\(4{,}5\sin^8\dfrac x2\cos\dfrac x2\)</span>.</p>
+<p><a href="./7-1.html#p7-1-40"><strong>7.1.40.</strong></a> <span class="math inline">\(\dfrac2{\sqrt[3]{3x-1}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-41"><strong>7.1.41.</strong></a> <span class="math inline">\(-\dfrac1{\sqrt{2(x-x^2)}(1+x)}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-42"><strong>7.1.42.</strong></a> <span class="math inline">\(\sec2x\)</span>. <em>Заавар.</em> <span class="math inline">\(\ln\sqrt{\dfrac{1+\operatorname{tg} x}{1-\operatorname{tg} x}}=\dfrac12\ln\left(\dfrac{1+\operatorname{tg} x}{1-\operatorname{tg} x}\right)=\dfrac12[\ln(1+\operatorname{tg} x)-\ln(1-\operatorname{tg} x)]\)</span> гэдгийг харгалз.</p>
+<p><a href="./7-1.html#p7-1-43"><strong>7.1.43.</strong></a> <span class="math inline">\(\dfrac{e^{-\frac x2}(12\sin3x-\cos3x)}{2\cos^33x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-44"><strong>7.1.44.</strong></a> <span class="math inline">\(\dfrac1{\sqrt{x^2-1}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-45"><strong>7.1.45.</strong></a> <span class="math inline">\(\dfrac4{\cos^64x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-46"><strong>7.1.46.</strong></a> <span class="math inline">\(x^2(3\sin(\cos x)-x\sin x\cos(\cos x))\)</span>.</p>
+<p><a href="./7-1.html#p7-1-47"><strong>7.1.47.</strong></a> <span class="math inline">\(\dfrac{3^{x^2}}{2\sqrt{x^3-5x}}(4x^4\ln3+x^2(3-20\ln3)-5)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-48"><strong>7.1.48.</strong></a> <span class="math inline">\(\dfrac{4\operatorname{ctg}4x}{\ln6}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-49"><strong>7.1.49.</strong></a> <span class="math inline">\(\dfrac1{\sqrt x(1+\sqrt x)^2}\cdot\sin\dfrac{1-\sqrt x}{1+\sqrt x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-50"><strong>7.1.50.</strong></a> <span class="math inline">\(\dfrac6{(x+1)(x+2)(x+3)(x+4)}\)</span>. <em>Заавар.</em> Үржвэр, ноогдвор, зэргийн логарифмын томьёог ашигла.</p>
+<p><a href="./7-1.html#p7-1-51"><strong>7.1.51.</strong></a> <span class="math inline">\(\dfrac{2x-2}{(x^2-4x+5)^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-52"><strong>7.1.52.</strong></a> <span class="math inline">\(-\dfrac12\sin2x\)</span>. <em>Заавар.</em> <span class="math inline">\(\sin^4\dfrac x2+\cos^4\dfrac x2=1-\dfrac12\sin^2x\)</span> адилтгалыг хэрэглэ.</p>
+<p><a href="./7-1.html#p7-1-53"><strong>7.1.53.</strong></a> <span class="math inline">\(5e^{\operatorname{sh}^25x}\operatorname{sh}10x\)</span>. <em>Заавар.</em> <span class="math inline">\(\operatorname{sh}2x=2\operatorname{sh} x\operatorname{ch} x\)</span> гэдгийг харгалз.</p>
+<p><a href="./7-1.html#p7-1-54"><strong>7.1.54.</strong></a> <span class="math inline">\(\dfrac{2e^{3x}(3x-1)}{(x-e^{3x})^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-55"><strong>7.1.55.</strong></a> <span class="math inline">\(-\sqrt{\dfrac x{1-x}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-56"><strong>7.1.56.</strong></a> <span class="math inline">\(-\dfrac1{x^2+1}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-57"><strong>7.1.57.</strong></a> <span class="math inline">\(-\cos2x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-59"><strong>7.1.59.</strong></a> <span class="math inline">\(x^x(1+\ln x)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-60"><strong>7.1.60.</strong></a> <span class="math inline">\(2x^{\ln x-1}\ln x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-61"><strong>7.1.61.</strong></a> <span class="math inline">\(-\dfrac45\sqrt[5]{\dfrac{(x^2+1)(x+3)}{(x-3)^3}}\times\dfrac{3x^2+5x+3}{(x^2+1)(x^2-9)}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-62"><strong>7.1.62.</strong></a> <span class="math inline">\(\dfrac{(x^3-2)\sqrt[3]{x-1}}{(x+5)^4}\cdot\left(\dfrac{3x^2}{x^3-2}+\dfrac1{3(x-1)}-\dfrac4{x+5}\right)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-63"><strong>7.1.63.</strong></a> <span class="math inline">\((\operatorname{tg} x)^{\cos x}\cdot\left(\dfrac1{\sin x}-\sin x\cdot\ln\operatorname{tg} x\right)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-64"><strong>7.1.64.</strong></a> <span class="math inline">\(\dfrac{(x^2-1)\cos^6x}{\sqrt[7]{x^5}}\times\left(\dfrac{2x}{1-x^2}+6\operatorname{tg} x+\dfrac5{7x}\right)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-66"><strong>7.1.66.</strong></a> <span class="math inline">\(-\dfrac{2x\sin(x^2+y^2)+ye^{xy}}{2y\sin(x^2+y^2)+xe^{xy}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-67"><strong>7.1.67.</strong></a> <span class="math inline">\(-\dfrac{b^2x}{a^2y}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-68"><strong>7.1.68.</strong></a> <span class="math inline">\(\dfrac{(2x^2+1)y}{x(1-2y^2)}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-69"><strong>7.1.69.</strong></a> <span class="math inline">\(-\dfrac{y\cos x+\sin y}{x\cos y+\sin x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-70"><strong>7.1.70.</strong></a> <span class="math inline">\(y'=\dfrac{x(2x^2-y^2)}{y(2y^2+x^2)}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-71"><strong>7.1.71.</strong></a> <span class="math inline">\(y'=-\dfrac y{x+e^y}\)</span>, <span class="math inline">\(y'(0)=-\dfrac1e\)</span>.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p><a href="./7-1.html#p7-1-73"><strong>7.1.73.</strong></a> <span class="math inline">\(\dfrac{2t+1}{3t^2+1}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-74"><strong>7.1.74.</strong></a> <span class="math inline">\(\dfrac{\sin t}{1-\cos t}\)</span>, эсвэл <span class="math inline">\(\operatorname{ctg}\dfrac t2\)</span>.</p>
+<p><a href="./7-1.html#p7-1-75"><strong>7.1.75.</strong></a> <span class="math inline">\(\dfrac{\cos t-\sin t}{\cos t+\sin t}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-76"><strong>7.1.76.</strong></a> <span class="math inline">\(-1\)</span>.</p>
+<p><a href="./7-1.html#p7-1-77"><strong>7.1.77.</strong></a> <span class="math inline">\(0{,}8\operatorname{cth} t\)</span>.</p>
+<p><a href="./7-1.html#p7-1-79"><strong>7.1.79.</strong></a> <span class="math inline">\(y=x+1\)</span> ба <span class="math inline">\(y=-x+1\)</span>.</p>
+<p><a href="./7-1.html#p7-1-80"><strong>7.1.80.</strong></a> <span class="math inline">\(y=\dfrac12x+\dfrac{3\sqrt3-\pi}6\)</span> ба <span class="math inline">\(y=-2x+\dfrac{4\pi+3\sqrt3}6\)</span>.</p>
+<p><a href="./7-1.html#p7-1-81"><strong>7.1.81.</strong></a> <strong>а)</strong> <span class="math inline">\(x_0=0{,}5\)</span>; <strong>б)</strong> <span class="math inline">\(x_0=1\)</span>.</p>
+<p><a href="./7-1.html#p7-1-82"><strong>7.1.82.</strong></a> <span class="math inline">\(\operatorname{arctg}3\)</span>.</p>
+<p><a href="./7-1.html#p7-1-84"><strong>7.1.84.</strong></a> <span class="math inline">\(\dfrac{18\sin3x}{\cos^33x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-85"><strong>7.1.85.</strong></a> <span class="math inline">\(2\sin x+x\cos x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-86"><strong>7.1.86.</strong></a> <span class="math inline">\(\dfrac{2(1-\ln x)}{x^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-87"><strong>7.1.87.</strong></a> <span class="math inline">\(-\dfrac1{x^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-88"><strong>7.1.88.</strong></a> <span class="math inline">\(32e^{2x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-89"><strong>7.1.89.</strong></a> <span class="math inline">\(\dfrac{(-1)^{n-1}(n-1)!}{(1+x)^n}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-90"><strong>7.1.90.</strong></a> <span class="math inline">\(-\dfrac2{9t^4}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-91"><strong>7.1.91.</strong></a> <span class="math inline">\(-\dfrac1{\sin^3t}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-96"><strong>7.1.96.</strong></a> <span class="math inline">\(f'(1)=5\)</span>.</p>
+<p><a href="./7-1.html#p7-1-97"><strong>7.1.97.</strong></a> <span class="math inline">\(f'(0)=0\)</span>.</p>
+<p><a href="./7-1.html#p7-1-98"><strong>7.1.98.</strong></a> <span class="math inline">\(\dfrac5{2\sqrt x}-\dfrac{52}{x^5}+\dfrac2{3x\sqrt[3]x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-99"><strong>7.1.99.</strong></a> <span class="math inline">\(60x^5+\dfrac4{x^2}+\dfrac3{5\sqrt[5]{x^4}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-100"><strong>7.1.100.</strong></a> <span class="math inline">\(-\dfrac2{\sin^2x}-3\cos x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-101"><strong>7.1.101.</strong></a> <span class="math inline">\(\dfrac1{1+x^2}+7e^x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-102"><strong>7.1.102.</strong></a> <span class="math inline">\(19^x\cdot\ln19-\dfrac8{\sqrt{1-x^2}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-103"><strong>7.1.103.</strong></a> <span class="math inline">\(5x^4-1\)</span>.</p>
+<p><a href="./7-1.html#p7-1-104"><strong>7.1.104.</strong></a> <span class="math inline">\(\dfrac7{\sqrt{1-\alpha^2}}+\dfrac2{\sqrt[7]{\alpha^6}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-105"><strong>7.1.105.</strong></a> <span class="math inline">\(\dfrac{1+t^2}{(1-t^2)^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-106"><strong>7.1.106.</strong></a> <span class="math inline">\(-\dfrac1{x\ln10}\)</span>. <em>Заавар.</em> <span class="math inline">\(3\sin^2x+3\cos^2x=3\)</span> адилтгалыг ашигла.</p>
+<p><a href="./7-1.html#p7-1-107"><strong>7.1.107.</strong></a> <span class="math inline">\(-\dfrac{\ln2}{2^x}+\dfrac{\ln3}{3^x}+4^x\cdot\ln4\)</span>. <em>Заавар.</em> <span class="math inline">\(\left(\dfrac1{3^x}\right)'=\left(\left(\dfrac13\right)^x\right)'=\left(\dfrac13\right)^x\ln\dfrac13=-\dfrac1{3^x}\cdot\ln3\)</span> гэдгийг харгалз.</p>
+<p><a href="./7-1.html#p7-1-108"><strong>7.1.108.</strong></a> <span class="math inline">\(\dfrac{2e^x(1-x\ln x)}{x(e^x-\ln x)^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-109"><strong>7.1.109.</strong></a> <span class="math inline">\(3x^2+12x+11\)</span>.</p>
+<p><a href="./7-1.html#p7-1-110"><strong>7.1.110.</strong></a> <span class="math inline">\(2x(3x^4-18x^2+23)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-111"><strong>7.1.111.</strong></a> <span class="math inline">\(\dfrac{-x^4+2x^3-6x^2+8x-4}{(x^3+4)^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-112"><strong>7.1.112.</strong></a> <span class="math inline">\(-\dfrac{12x^3}{(x^4+2)^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-113"><strong>7.1.113.</strong></a> <span class="math inline">\(\dfrac{11x^5-2}{2\sqrt x}+1\)</span>.</p>
+<p><a href="./7-1.html#p7-1-114"><strong>7.1.114.</strong></a> <span class="math inline">\(\dfrac{3^{2x}\cdot\ln\frac32}{2^{2x-1}}-\dfrac{\ln x+5}{\sqrt[5]{x^4}}\)</span>. <em>Заавар.</em> <span class="math inline">\(\left(\dfrac{3^{2x}}{2^{2x}}\right)'=\left(\left(\dfrac94\right)^x\right)'=\left(\dfrac94\right)^x\cdot\ln\dfrac94=\dfrac{3^{2x}}{2^{2x}}\cdot\ln\left(\dfrac32\right)^2=\dfrac{3^{2x}\cdot2\ln\frac32}{2^{2x}}\)</span> гэдгийг харгалз.</p>
+<p><a href="./7-1.html#p7-1-115"><strong>7.1.115.</strong></a> <span class="math inline">\(0{,}25\)</span>.</p>
+<p><a href="./7-1.html#p7-1-116"><strong>7.1.116.</strong></a> <span class="math inline">\(4{,}5\)</span>.</p>
+<p><a href="./7-1.html#p7-1-117"><strong>7.1.117.</strong></a> 0.</p>
+<p><a href="./7-1.html#p7-1-118"><strong>7.1.118.</strong></a> <span class="math inline">\(2e(4\ln2-1)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-119"><strong>7.1.119.</strong></a> <span class="math inline">\(2x\cdot10^{x^2+1}\cdot\ln10\)</span>.</p>
+<p><a href="./7-1.html#p7-1-120"><strong>7.1.120.</strong></a> <span class="math inline">\(\dfrac4{\cos^24x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-121"><strong>7.1.121.</strong></a> <span class="math inline">\(2\operatorname{ch}^3\dfrac x2\operatorname{sh}\dfrac x2\)</span>.</p>
+<p><a href="./7-1.html#p7-1-122"><strong>7.1.122.</strong></a> <span class="math inline">\(\dfrac{15x^2-1}{5x^3-x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-123"><strong>7.1.123.</strong></a> <span class="math inline">\(-2\sin2x\)</span>. <em>Заавар.</em> <span class="math inline">\(\cos^4x-\sin^4x=\cos2x\)</span> адилтгалыг ашигла.</p>
+<p><a href="./7-1.html#p7-1-124"><strong>7.1.124.</strong></a> <span class="math inline">\(\dfrac{-7x}{\sqrt{4-7x^2}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-125"><strong>7.1.125.</strong></a> <span class="math inline">\(\dfrac{-2}{\sin^210x\cdot\sqrt[5]{(1+\operatorname{ctg}10x)^4}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-126"><strong>7.1.126.</strong></a> <span class="math inline">\(-6\cos6x\)</span>. <em>Заавар.</em> <span class="math inline">\((\sin3x-\cos3x)^2=1-\sin6x\)</span> адилтгалыг ашигла.</p>
+<p><a href="./7-1.html#p7-1-127"><strong>7.1.127.</strong></a> <span class="math inline">\(12\ln^3\sin3t\cdot\operatorname{ctg}3t\)</span>.</p>
+<p><a href="./7-1.html#p7-1-128"><strong>7.1.128.</strong></a> <span class="math inline">\(\dfrac1{2\sqrt h(1+h)}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-129"><strong>7.1.129.</strong></a> <span class="math inline">\(-\dfrac1{\sqrt{1-x^2}\arcsin^2x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-130"><strong>7.1.130.</strong></a> <span class="math inline">\(\dfrac{\cos^3x-\sin^3x}{(\cos x+\sin x)^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-131"><strong>7.1.131.</strong></a> <span class="math inline">\(\dfrac{x-\ln x-1}{(x-1)^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-132"><strong>7.1.132.</strong></a> <span class="math inline">\(\dfrac{4\operatorname{ch}(\ln\operatorname{tg}2x)}{\sin4x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-133"><strong>7.1.133.</strong></a> <span class="math inline">\(\arcsin x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-134"><strong>7.1.134.</strong></a> <span class="math inline">\(2\ln3\cdot3^{\sin^32x+4\sin2x}\cdot\cos2x\cdot(3\sin^22x+4)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-135"><strong>7.1.135.</strong></a> 0. <em>Заавар.</em> <span class="math inline">\(e^{-\ln\frac{x+2}{x-3}}=\dfrac{x-3}{x+2}\)</span> тэнцэтгэлийг ашигла.</p>
+<p><a href="./7-1.html#p7-1-136"><strong>7.1.136.</strong></a> <span class="math inline">\(\dfrac{-x}{\sqrt{x^2(1-x^2)}}\)</span>, өөрөөр хэлбэл <span class="math inline">\(\dfrac{-x}{|x|\sqrt{1-x^2}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-137"><strong>7.1.137.</strong></a> <span class="math inline">\(2^{\sqrt x}\left(1+\dfrac{\sqrt x}2\ln2\right)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-138"><strong>7.1.138.</strong></a> <span class="math inline">\(-\dfrac{5^{(1/\log_5x)}}{x\cdot\log_5^2x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-139"><strong>7.1.139.</strong></a> <span class="math inline">\(\dfrac1{x^2-9}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-140"><strong>7.1.140.</strong></a> <span class="math inline">\(\dfrac{2e^x(e^x-1)}{e^{2x}+1}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-141"><strong>7.1.141.</strong></a> <span class="math inline">\(\dfrac x{\sqrt{(1-x^4)^3}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-142"><strong>7.1.142.</strong></a> <span class="math inline">\((1-\operatorname{tg}3x)^2\)</span>.</p>
+<p><a href="./7-1.html#p7-1-143"><strong>7.1.143.</strong></a> <span class="math inline">\(\operatorname{cosec} x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-144"><strong>7.1.144.</strong></a> <span class="math inline">\(\left(\dfrac x{x^2+1}\right)^2\)</span>.</p>
+<p><a href="./7-1.html#p7-1-145"><strong>7.1.145.</strong></a> <span class="math inline">\(\dfrac1{x^2\sqrt{x^2-1}}-\dfrac1{x^2+1}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-146"><strong>7.1.146.</strong></a> <span class="math inline">\(\dfrac{3x^2-5x}{\sqrt{3-2x-x^2}}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-147"><strong>7.1.147.</strong></a> <span class="math inline">\(\dfrac{x^3+x-1}{(x^2+2)^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-148"><strong>7.1.148.</strong></a> <span class="math inline">\(x^{\operatorname{arctg} x}\cdot\left(\dfrac{\ln x}{1+x^2}+\dfrac{\operatorname{arctg} x}x\right)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-149"><strong>7.1.149.</strong></a> <span class="math inline">\((x^2+1)^{\sqrt x}\cdot\left(\dfrac{\ln(x^2+1)}{2\sqrt x}+\dfrac{2x\sqrt x}{x^2+1}\right)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-150"><strong>7.1.150.</strong></a> <span class="math inline">\(\dfrac{e^x(x+4)^4}{\sqrt{5x-1}}\left(1+\dfrac4{x+4}-\dfrac5{2(5x-1)}\right)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-151"><strong>7.1.151.</strong></a> <span class="math inline">\(\dfrac{x^3\cdot\sqrt{x-10}}{(x^2+4)^3\cdot\sqrt[7]{x-6}}\cdot\left(\dfrac3x+\dfrac1{2(x-10)}-\dfrac1{7(x-6)}-\dfrac{6x}{x^2+4}\right)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-152"><strong>7.1.152.</strong></a> <span class="math inline">\(3^x\cdot x^5\cdot\sqrt{x^4+x}\left(\ln3+\dfrac5x+\dfrac{4x^3+1}{2(x^4+x)}\right)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-153"><strong>7.1.153.</strong></a> 0.</p>
+<p><a href="./7-1.html#p7-1-154"><strong>7.1.154.</strong></a> <span class="math inline">\(-\sqrt{\dfrac yx}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-155"><strong>7.1.155.</strong></a> <span class="math inline">\(\dfrac{x-2y}{2x-3y}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-156"><strong>7.1.156.</strong></a> <span class="math inline">\(\dfrac{y(x-y\sqrt{y^2-x^2})}{x(y\ln x\cdot\sqrt{y^2-x^2}+x)}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-157"><strong>7.1.157.</strong></a> <span class="math inline">\(\dfrac{2xy(1+y^2)}{1-x^2-x^2y^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-158"><strong>7.1.158.</strong></a> <span class="math inline">\(-\dfrac{y(y+x\ln y)}{x(x+y\ln x)}\)</span>. <em>Заавар.</em> Тэнцэтгэлийн хоёр талыг урьдчилан логарифмчил.</p>
+<p><a href="./7-1.html#p7-1-159"><strong>7.1.159.</strong></a> <span class="math inline">\(y'=-\dfrac xy\)</span>, <span class="math inline">\(y'(-\sqrt2)=1\)</span>.</p>
+<p><a href="./7-1.html#p7-1-160"><strong>7.1.160.</strong></a> <span class="math inline">\(\dfrac1{t^2}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-161"><strong>7.1.161.</strong></a> <span class="math inline">\(-\operatorname{tg} t\)</span>.</p>
+<p><a href="./7-1.html#p7-1-162"><strong>7.1.162.</strong></a> <span class="math inline">\(-1\)</span>.</p>
+<p><a href="./7-1.html#p7-1-163"><strong>7.1.163.</strong></a> <span class="math inline">\(t^2+1\)</span>.</p>
+<p><a href="./7-1.html#p7-1-164"><strong>7.1.164.</strong></a> <span class="math inline">\(y=12x+16\)</span> ба <span class="math inline">\(y=-\dfrac1{12}x-8\dfrac16\)</span>.</p>
+<p><a href="./7-1.html#p7-1-165"><strong>7.1.165.</strong></a> <span class="math inline">\(y=-\dfrac1{\sqrt3}x+\dfrac4{\sqrt3}\)</span> ба <span class="math inline">\(y=\sqrt3x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-166"><strong>7.1.166.</strong></a> <span class="math inline">\(M_1(0;0)\)</span> цэгт <span class="math inline">\(y=2x\)</span> ба <span class="math inline">\(y=-\dfrac12x\)</span>; <span class="math inline">\(M_2(2;0)\)</span> цэгт <span class="math inline">\(y=-2x+4\)</span> ба <span class="math inline">\(y=\dfrac12x-1\)</span>.</p>
+<p><a href="./7-1.html#p7-1-167"><strong>7.1.167.</strong></a> <span class="math inline">\(y=3x-4\)</span> ба <span class="math inline">\(y=-\dfrac x3+9\dfrac13\)</span>.</p>
+<p><a href="./7-1.html#p7-1-168"><strong>7.1.168.</strong></a> <strong>а)</strong> <span class="math inline">\(x_0=2\)</span>; <strong>б)</strong> <span class="math inline">\(x_0=1{,}5\)</span>.</p>
+<p><a href="./7-1.html#p7-1-169"><strong>7.1.169.</strong></a> <span class="math inline">\(\operatorname{arctg}\dfrac23\)</span>.</p>
+<p><a href="./7-1.html#p7-1-170"><strong>7.1.170.</strong></a> <span class="math inline">\(\operatorname{arctg}2\sqrt2\)</span>.</p>
+<p><a href="./7-1.html#p7-1-171"><strong>7.1.171.</strong></a> <span class="math inline">\(-\dfrac1{\cos^2x}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-172"><strong>7.1.172.</strong></a> <span class="math inline">\(2\cos2x\)</span>.</p>
+<p><a href="./7-1.html#p7-1-173"><strong>7.1.173.</strong></a> <span class="math inline">\(5^x\cdot\ln^25\)</span>.</p>
+<p><a href="./7-1.html#p7-1-174"><strong>7.1.174.</strong></a> <span class="math inline">\(\dfrac{32}{(4x-1)^3}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-175"><strong>7.1.175.</strong></a> <span class="math inline">\(e^x(x+3)\)</span>.</p>
+<p><a href="./7-1.html#p7-1-176"><strong>7.1.176.</strong></a> <span class="math inline">\(\cos\varphi\)</span>.</p>
+<p><a href="./7-1.html#p7-1-177"><strong>7.1.177.</strong></a> <span class="math inline">\(\dfrac{(-1)^{n-1}\cdot(n-1)!}{x^n}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-178"><strong>7.1.178.</strong></a> <span class="math inline">\(\dfrac1{3\sin t\cos^4t}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-179"><strong>7.1.179.</strong></a> <span class="math inline">\(\dfrac{10}{9e^t}\)</span>.</p>
+<p><a href="./7-1.html#p7-1-182"><strong>7.1.182.</strong></a> <em>Заавар.</em> <span class="math inline">\(x_0=0\)</span> цэгт <span class="math inline">\(\lim\limits_{\Delta x\to0+0}\dfrac{\Delta y}{\Delta x}\ne\lim\limits_{\Delta x\to0-0}\dfrac{\Delta y}{\Delta x}\)</span> болохыг харуул.</p>
+<p><a href="./7-1.html#p7-1-183"><strong>7.1.183.</strong></a> Жишээлбэл, <span class="math inline">\(y=|x-1|+|x-2|\)</span> эсвэл <span class="math inline">\(y=|x^2-3x+2|\)</span>.</p>
+<p><a href="./7-1.html#p7-1-184"><strong>7.1.184.</strong></a> Графикаас харахад функц <span class="math inline">\(x_1,x_2,\ldots,x_5\)</span> цэгүүдэд тодорхойлогдсон боловч уламжлалгүй. Бусад цэгт функц уламжлалтай. <span class="math inline">\(x_4\)</span> ба <span class="math inline">\(x_5\)</span>-аас бусад бүх цэг дээр функц тасралтгүй.</p>
+<p><a href="./7-1.html#p7-1-188"><strong>7.1.188.</strong></a> Үгүй; жишээлбэл, <span class="math inline">\(f(x)=x\)</span>, <span class="math inline">\(g(x)=|x|\)</span>, <span class="math inline">\(x_0=0\)</span>.</p>
+</section>
+<section id="ans-7-2" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="ans-7-2">7.2 Дифференциал</h2>
+<p><a href="./7-2.html#p7-2-2"><strong>7.2.2.</strong></a> <span class="math inline">\(dy=\dfrac1{2\sqrt x(1+x)}\cdot dx\)</span>.</p>
+<p><a href="./7-2.html#p7-2-3"><strong>7.2.3.</strong></a> <span class="math inline">\(dy=\left[(3x^2-1)\cdot\operatorname{tg} x+\dfrac{x^3-x}{\cos^2x}\right]dx\)</span>.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p><a href="./7-2.html#p7-2-4"><strong>7.2.4.</strong></a> <span class="math inline">\(dy=x(2\ln x+1)\,dx\)</span>.</p>
+<p><a href="./7-2.html#p7-2-5"><strong>7.2.5.</strong></a> <span class="math inline">\(dy=\dfrac{-x^2+4x+1}{(x^2+1)^2}\,dx\)</span>.</p>
+<p><a href="./7-2.html#p7-2-7"><strong>7.2.7.</strong></a> <span class="math inline">\(\Delta y=(3x^2+2)\Delta x+(3x+\Delta x)(\Delta x)^2\)</span>; <span class="math inline">\(x_0=1\)</span> цэгт <span class="math inline">\(\Delta x=0{,}01\)</span> үед <span class="math inline">\(\Delta y=0{,}050301\)</span>; <span class="math inline">\(dy=(3x^2+2)\,dx\)</span>; <span class="math inline">\(x_0=1\)</span> цэгт <span class="math inline">\(\Delta x=0{,}01\)</span> үед <span class="math inline">\(dy=0{,}05\)</span>.</p>
+<p><a href="./7-2.html#p7-2-8"><strong>7.2.8.</strong></a> <span class="math inline">\(\Delta y=(2x+1)\Delta x+(\Delta x)^2\)</span>; <span class="math inline">\(x_0=0\)</span> цэгт <span class="math inline">\(\Delta x=0{,}5\)</span> үед <span class="math inline">\(\Delta y=0{,}75\)</span>; <span class="math inline">\(dy=(2x+1)\,dx\)</span>; <span class="math inline">\(x_0=0\)</span> цэгт <span class="math inline">\(\Delta x=0{,}5\)</span> үед <span class="math inline">\(dy=0{,}5\)</span>.</p>
+<p><a href="./7-2.html#p7-2-10"><strong>7.2.10.</strong></a> <span class="math inline">\(2{,}96\)</span>.</p>
+<p><a href="./7-2.html#p7-2-11"><strong>7.2.11.</strong></a> <span class="math inline">\(0{,}965\)</span>.</p>
+<p><a href="./7-2.html#p7-2-12"><strong>7.2.12.</strong></a> <span class="math inline">\(1{,}1\)</span>.</p>
+<p><a href="./7-2.html#p7-2-14"><strong>7.2.14.</strong></a> <span class="math inline">\(dy=6x(x^2+1)^2dx\)</span>, <span class="math inline">\(d^2y=6(5x^2+1)(x^2+1)\,dx^2\)</span>.</p>
+<p><a href="./7-2.html#p7-2-15"><strong>7.2.15.</strong></a> <span class="math inline">\(dy=\sin2x\,dx\)</span>, <span class="math inline">\(d^2y=2\cos2x\,dx^2\)</span>.</p>
+<p><a href="./7-2.html#p7-2-16"><strong>7.2.16.</strong></a> <span class="math inline">\(dy=-\sin x\cdot\ln2\cdot2^{\cos x}dx\)</span>.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
+<p><a href="./7-2.html#p7-2-17"><strong>7.2.17.</strong></a> <span class="math inline">\(dy=3\ln^2\sin x\cdot\operatorname{ctg} x\,dx\)</span>.</p>
+<p><a href="./7-2.html#p7-2-18"><strong>7.2.18.</strong></a> <span class="math inline">\(df(x)=\dfrac{5x^4dx}{3\sqrt[3]{(x^5-1)^2}}\)</span>.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
+<p><a href="./7-2.html#p7-2-19"><strong>7.2.19.</strong></a> <span class="math inline">\(-\dfrac{(t+1)\,dt}{2\sqrt t\cdot(t-1)^2}\)</span>.</p>
+<p><a href="./7-2.html#p7-2-20"><strong>7.2.20.</strong></a> <span class="math inline">\(\Delta y=8x\Delta x+4(\Delta x)^2\)</span>; <span class="math inline">\(x_0=1\)</span> цэгт <span class="math inline">\(\Delta x=0{,}02\)</span> үед <span class="math inline">\(\Delta y=0{,}1616\)</span>; <span class="math inline">\(dy=8x\,dx\)</span>; <span class="math inline">\(x_0=1\)</span> цэгт <span class="math inline">\(\Delta x=0{,}02\)</span> үед <span class="math inline">\(dy=0{,}16\)</span>.</p>
+<p><a href="./7-2.html#p7-2-21"><strong>7.2.21.</strong></a> <span class="math inline">\(\Delta y=\begin{cases}\Delta x,&amp;x\ge0\text{ үед},\\ -\Delta x,&amp;x&lt;0\text{ үед};\end{cases}\)</span> <span class="math inline">\(x_0=10\)</span> цэгт <span class="math inline">\(\Delta x=-0{,}1\)</span> үед <span class="math inline">\(\Delta y=-0{,}1\)</span>; <span class="math inline">\(dy=\begin{cases}dx,&amp;x&gt;0\text{ үед},\\ -dx,&amp;x&lt;0\text{ үед};\end{cases}\)</span> <span class="math inline">\(x_0=10\)</span> цэгт <span class="math inline">\(\Delta x=-0{,}1\)</span> үед <span class="math inline">\(dy=\Delta y=-0{,}1\)</span>.</p>
+<p><a href="./7-2.html#p7-2-22"><strong>7.2.22.</strong></a> <span class="math inline">\(0{,}485\)</span>.</p>
+<p><a href="./7-2.html#p7-2-23"><strong>7.2.23.</strong></a> <span class="math inline">\(0{,}810\)</span>.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
+<p><a href="./7-2.html#p7-2-24"><strong>7.2.24.</strong></a> <span class="math inline">\(0{,}96\)</span>.</p>
+<p><a href="./7-2.html#p7-2-25"><strong>7.2.25.</strong></a> <span class="math inline">\(dy=\dfrac{2\,dx}{(x+1)^2}\)</span>, <span class="math inline">\(d^2y=-\dfrac{4\,dx^2}{(x+1)^3}\)</span>.</p>
+<p><a href="./7-2.html#p7-2-26"><strong>7.2.26.</strong></a> <span class="math inline">\(dy=\ln x\,dx\)</span>, <span class="math inline">\(d^2y=\dfrac{dx^2}x\)</span>.</p>
+<p><a href="./7-2.html#p7-2-27"><strong>7.2.27.</strong></a> <span class="math inline">\(dy=nx^{n-1}dx\)</span>, <span class="math inline">\(d^2y=n(n-1)x^{n-2}dx^2\)</span>, <span class="math inline">\(d^3y=n(n-1)(n-2)x^{n-3}dx^3\)</span>.</p>
+<p><a href="./7-2.html#p7-2-30"><strong>7.2.30.</strong></a> <strong>1)</strong> <span class="math inline">\(1{,}97\)</span>. <em>Заавар.</em> <span class="math inline">\(f(x)=\sqrt{\dfrac{x+3}x}\)</span>, <span class="math inline">\(x_0=1\)</span>, <span class="math inline">\(\Delta x=0{,}04\)</span> гэж ав; <strong>2)</strong> <span class="math inline">\(0{,}996\)</span>. <em>Заавар.</em> <span class="math inline">\(f(x)=\sqrt[5]{\dfrac{2-x}{2+x}}\)</span>, <span class="math inline">\(x_0=0\)</span>, <span class="math inline">\(\Delta x=0{,}02\)</span> гэж ав.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
+<p><a href="./7-2.html#p7-2-31"><strong>7.2.31.</strong></a> <em>Заавар.</em> <span class="math inline">\(d^2y=y_u''du^2+y_u'd^2u\)</span> болохыг харуул.</p>
+</section>
+<section id="ans-7-3" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="ans-7-3">7.3 Дундаж утгын теоремууд. Лопиталийн дүрэм. Тейлорын томьёо</h2>
+<p><a href="./7-3.html#p7-3-2"><strong>7.3.2.</strong></a> Функц <span class="math inline">\((-2;2)\)</span> интервалд харьяалагдах <span class="math inline">\(x=0\)</span> цэгт дифференциалчлагдахгүй тул энэ тохиолдолд Роллийн теоремыг хэрэглэх боломжгүй.</p>
+<p><a href="./7-3.html#p7-3-3"><strong>7.3.3.</strong></a> Энэ тохиолдолд теорем хүчинтэй, <span class="math inline">\(c=2\)</span>.</p>
+<p><a href="./7-3.html#p7-3-4"><strong>7.3.4.</strong></a> Теоремын нөхцөл биелнэ, <span class="math inline">\(c=\pi\)</span>.</p>
+<p><a href="./7-3.html#p7-3-5"><strong>7.3.5.</strong></a> <span class="math inline">\(f'(x)=\dfrac2{5\sqrt[5]{x^3}}\)</span> нь <span class="math inline">\((-1;1)\)</span> интервалын <span class="math inline">\(x=0\)</span> цэгт тодорхойлогдоогүй тул теоремын нөхцөл биелэхгүй.</p>
+<p><a href="./7-3.html#p7-3-6"><strong>7.3.6.</strong></a> <span class="math inline">\(c=\ln(e-1)\)</span>.</p>
+<p><a href="./7-3.html#p7-3-7"><strong>7.3.7.</strong></a> <span class="math inline">\(c=\dfrac1{\sqrt6}\)</span>.</p>
+<p><a href="./7-3.html#p7-3-8"><strong>7.3.8.</strong></a> <span class="math inline">\(f(x)\)</span> функц өгөгдсөн хэрчмийн <span class="math inline">\(x=1\)</span> цэгт уламжлалгүй тул энд Лагранжийн теоремыг хэрэглэх боломжгүй.</p>
+<p><a href="./7-3.html#p7-3-9"><strong>7.3.9.</strong></a> <span class="math inline">\(M(3;-3)\)</span>, зураг 132-ыг үз.</p>
+<div class="book-figure">
+<p><img src="images/7-3-132.png" class="img-fluid"></p>
+<p>Зураг 132 (<em>касательная</em> — шүргэгч)</p>
+</div>
+<p><a href="./7-3.html#p7-3-10"><strong>7.3.10.</strong></a> <span class="math inline">\(M(e-1;\ln(e-1))\)</span>.</p>
+<p><a href="./7-3.html#p7-3-12"><strong>7.3.12.</strong></a> <span class="math inline">\(1\dfrac49\)</span>.</p>
+<p><a href="./7-3.html#p7-3-13"><strong>7.3.13.</strong></a> 1.</p>
+<p><a href="./7-3.html#p7-3-14"><strong>7.3.14.</strong></a> 1.</p>
+<p><a href="./7-3.html#p7-3-15"><strong>7.3.15.</strong></a> 0.</p>
+<p><a href="./7-3.html#p7-3-16"><strong>7.3.16.</strong></a> <span class="math inline">\(+\infty\)</span>.</p>
+<p><a href="./7-3.html#p7-3-17"><strong>7.3.17.</strong></a> 0.</p>
+<p><a href="./7-3.html#p7-3-19"><strong>7.3.19.</strong></a> 0.</p>
+<p><a href="./7-3.html#p7-3-20"><strong>7.3.20.</strong></a> 0.</p>
+<p><a href="./7-3.html#p7-3-21"><strong>7.3.21.</strong></a> 1.</p>
+<p><a href="./7-3.html#p7-3-22"><strong>7.3.22.</strong></a> <span class="math inline">\(\infty\)</span>.</p>
+<p><a href="./7-3.html#p7-3-24"><strong>7.3.24.</strong></a> 1.</p>
+<p><a href="./7-3.html#p7-3-25"><strong>7.3.25.</strong></a> <span class="math inline">\(e^{-2}\)</span>.</p>
+<p><a href="./7-3.html#p7-3-26"><strong>7.3.26.</strong></a> 1.</p>
+<p><a href="./7-3.html#p7-3-27"><strong>7.3.27.</strong></a> <span class="math inline">\(e\)</span>.</p>
+<p><a href="./7-3.html#p7-3-29"><strong>7.3.29.</strong></a> <span class="math inline">\((x+1)^3+(x+1)^2-11(x+1)+1\)</span>.</p>
+<p><a href="./7-3.html#p7-3-30"><strong>7.3.30.</strong></a> <span class="math inline">\((x-2)^5+7(x-2)^4+16(x-2)^3+8(x-2)^2-9(x-2)\)</span>.</p>
+<p><a href="./7-3.html#p7-3-32"><strong>7.3.32.</strong></a> <span class="math inline">\(3+3\ln2\cdot(x-\log_23)+\dfrac{3\ln^22(x-\log_23)^2}{2!}+\ldots+\dfrac{3\ln^n2(x-\log_23)^n}{n!}+o((x-\log_23)^n)\)</span>, <span class="math inline">\(x\to x_0\)</span>.</p>
+<p><a href="./7-3.html#p7-3-33"><strong>7.3.33.</strong></a> <span class="math inline">\(\dfrac12(x-1)+\dfrac{3(x-1)^2}{2\cdot2!}+\dfrac{(x-1)^3}{3!}-\dfrac{(x-1)^4}{2\cdot3\cdot4}+\dfrac{(x-1)^5}{3\cdot4\cdot5}+\ldots+\dfrac{(-1)^{n-1}\cdot(x-1)^n}{(n-2)(n-1)\cdot n}+o((x-1)^n)\)</span>, <span class="math inline">\(x\to1\)</span>.</p>
+<p><a href="./7-3.html#p7-3-34"><strong>7.3.34.</strong></a> <span class="math inline">\(e^2-e^2x+\dfrac{e^2x^2}{2!}-\dfrac{e^2x^3}{3!}+\dfrac{e^2x^4}{4!}+o(x^4)\)</span>.</p>
+<p><a href="./7-3.html#p7-3-35"><strong>7.3.35.</strong></a> <span class="math inline">\(x+\dfrac{x^3}6+o(x^3)\)</span>.</p>
+<p><a href="./7-3.html#p7-3-36"><strong>7.3.36.</strong></a> <span class="math inline">\(f(1)\ne f(3)\)</span> тул теоремын нөхцөл биелэхгүй.</p>
+<p><a href="./7-3.html#p7-3-37"><strong>7.3.37.</strong></a> Теоремын нөхцөл биелнэ, <span class="math inline">\(c=\pm\dfrac{4\sqrt3}3\)</span>.</p>
+<p><a href="./7-3.html#p7-3-38"><strong>7.3.38.</strong></a> Теоремын нөхцөл биелэхгүй.</p>
+<p><a href="./7-3.html#p7-3-39"><strong>7.3.39.</strong></a> <span class="math inline">\(x=-2\)</span> цэгт <span class="math inline">\(f'(x)\)</span> оршин байхгүй тул теоремын нөхцөл биелэхгүй.</p>
+<p><a href="./7-3.html#p7-3-40"><strong>7.3.40.</strong></a> <span class="math inline">\(c=-\sqrt3\)</span>.</p>
+<p><a href="./7-3.html#p7-3-41"><strong>7.3.41.</strong></a> <span class="math inline">\(f'(x)\)</span> нь <span class="math inline">\([-2;1]\)</span> хэрчимд харьяалагдах <span class="math inline">\(x=0\)</span> цэгт тодорхойлогдоогүй тул Лагранжийн теоремыг хэрэглэх боломжгүй.</p>
+<p><a href="./7-3.html#p7-3-42"><strong>7.3.42.</strong></a> <span class="math inline">\(c=e^2-e\)</span>.</p>
+<p><a href="./7-3.html#p7-3-43"><strong>7.3.43.</strong></a> <span class="math inline">\(M(2{,}25;1{,}5)\)</span>, зураг 133-ыг үз.</p>
+<div class="book-figure">
+<p><img src="images/7-3-133.png" class="img-fluid"></p>
+<p>Зураг 133 (<em>касательная</em> — шүргэгч)</p>
+</div>
+<p><a href="./7-3.html#p7-3-44"><strong>7.3.44.</strong></a> <span class="math inline">\(M(1;0)\)</span>.</p>
+<p><a href="./7-3.html#p7-3-45"><strong>7.3.45.</strong></a> <span class="math inline">\(0{,}5\)</span>.</p>
+<p><a href="./7-3.html#p7-3-46"><strong>7.3.46.</strong></a> 10.</p>
+<p><a href="./7-3.html#p7-3-47"><strong>7.3.47.</strong></a> 1.</p>
+<p><a href="./7-3.html#p7-3-48"><strong>7.3.48.</strong></a> <span class="math inline">\(-\dfrac13\)</span>.</p>
+<p><a href="./7-3.html#p7-3-49"><strong>7.3.49.</strong></a> 1.</p>
+<p><a href="./7-3.html#p7-3-50"><strong>7.3.50.</strong></a> <span class="math inline">\(\infty\)</span>.</p>
+<p><a href="./7-3.html#p7-3-51"><strong>7.3.51.</strong></a> 0.</p>
+<p><a href="./7-3.html#p7-3-52"><strong>7.3.52.</strong></a> <span class="math inline">\(0{,}2\)</span>.</p>
+<p><a href="./7-3.html#p7-3-53"><strong>7.3.53.</strong></a> 1.</p>
+<p><a href="./7-3.html#p7-3-54"><strong>7.3.54.</strong></a> <span class="math inline">\(-1\)</span>.</p>
+<p><a href="./7-3.html#p7-3-55"><strong>7.3.55.</strong></a> 0.</p>
+<p><a href="./7-3.html#p7-3-56"><strong>7.3.56.</strong></a> <span class="math inline">\(\infty\)</span>.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a></p>
+<p><a href="./7-3.html#p7-3-57"><strong>7.3.57.</strong></a> <span class="math inline">\(-\dfrac23\)</span>.</p>
+<p><a href="./7-3.html#p7-3-58"><strong>7.3.58.</strong></a> 0.</p>
+<p><a href="./7-3.html#p7-3-59"><strong>7.3.59.</strong></a> 1.</p>
+<p><a href="./7-3.html#p7-3-60"><strong>7.3.60.</strong></a> <span class="math inline">\(e^{-\frac2\pi}\)</span>.</p>
+<p><a href="./7-3.html#p7-3-61"><strong>7.3.61.</strong></a> <span class="math inline">\(x\to+\infty\)</span> үед 2, <span class="math inline">\(x\to-\infty\)</span> үед 1.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a></p>
+<p><a href="./7-3.html#p7-3-62"><strong>7.3.62.</strong></a> 1.</p>
+<p><a href="./7-3.html#p7-3-63"><strong>7.3.63.</strong></a> 1.</p>
+<p><a href="./7-3.html#p7-3-64"><strong>7.3.64.</strong></a> 1.</p>
+<p><a href="./7-3.html#p7-3-65"><strong>7.3.65.</strong></a> <span class="math inline">\((x+2)^4-8(x+2)^3+21(x+2)^2-19(x+2)+1\)</span>.</p>
+<p><a href="./7-3.html#p7-3-66"><strong>7.3.66.</strong></a> <span class="math inline">\(\left(x-\dfrac12\right)^3+\dfrac{11}2\left(x-\dfrac12\right)^2+\dfrac{51}4\left(x-\dfrac12\right)+6\)</span>.</p>
+<p><a href="./7-3.html#p7-3-67"><strong>7.3.67.</strong></a> <span class="math inline">\(-\dfrac1e+\dfrac{(x+1)^2}{2!e}+\dfrac{2(x+1)^3}{3!e}+\dfrac{3(x+1)^4}{4!e}+\cdots+\dfrac{(n-1)(x+1)^n}{n!e}+o((x+1)^n)\)</span>.</p>
+<p><a href="./7-3.html#p7-3-68"><strong>7.3.68.</strong></a> <span class="math inline">\(2(x-1)-\dfrac{2^2\cdot(x-1)^2}2+\dfrac{2^3(x-1)^3}3+\cdots+\dfrac{(-1)^{n-1}2^n\cdot(x-1)^n}n+o((x-1)^n)\)</span>.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a></p>
+<p><a href="./7-3.html#p7-3-69"><strong>7.3.69.</strong></a> <span class="math inline">\(x^2-\dfrac{x^4}3+o(x^4)\)</span>.</p>
+<p><a href="./7-3.html#p7-3-70"><strong>7.3.70.</strong></a> <span class="math inline">\(1+\dfrac{x^2}2+\dfrac{x^4}{24}+o(x^5)\)</span>.</p>
+<p><a href="./7-3.html#p7-3-72"><strong>7.3.72.</strong></a> Үгүй, мөрдөхгүй. <em>Заавар.</em> Жишээлбэл, <span class="math inline">\([-1;3]\)</span> хэрчим дээр <span class="math inline">\(f(x)=|x^2-2x|\)</span> функцийг авч үз.</p>
+<p><a href="./7-3.html#p7-3-73"><strong>7.3.73.</strong></a> <em>Заавар.</em> <span class="math inline">\(x_1\)</span> ба <span class="math inline">\(x_2\)</span>, <span class="math inline">\(x_1&lt;x_2\)</span> нь <span class="math inline">\([a;b]\)</span> хэрчмийн дурын цэгүүд байг. <span class="math inline">\([x_1;x_2]\)</span> хэрчимд Лагранжийн теоремыг хэрэглэж <span class="math inline">\(f(x_1)&lt;f(x_2)\)</span> болохыг харуул.</p>
+<p><a href="./7-3.html#p7-3-74"><strong>7.3.74.</strong></a> <em>Заавар.</em> <span class="math inline">\(f(x)=e^x-x-1\)</span> гэж тэмдэглэе. Тэгвэл <span class="math inline">\(f'(x)=e^x-1\)</span>, <span class="math inline">\(f(0)=0\)</span>. Иймд <span class="math inline">\([0;x]\)</span> хэрчимд хэрэглэсэн Лагранжийн теоремоор <span class="math inline">\(\forall x&gt;0\)</span>-ийн хувьд <span class="math inline">\(f(x)=f(x)-f(0)=f'(c)\cdot x\)</span> (энд <span class="math inline">\(0&lt;c&lt;x\)</span>). <span class="math inline">\(c&gt;0\)</span> үед <span class="math inline">\(f'(c)&gt;0\)</span> тул <span class="math inline">\(f(x)=f'(c)x&gt;0\)</span>, өөрөөр хэлбэл <span class="math inline">\(x&gt;0\)</span> үед <span class="math inline">\(e^x-x-1&gt;0\)</span>. Цаашид өмнөх бодлогыг ашиглан <span class="math inline">\(x&lt;0\)</span> тохиолдлыг авч үз.</p>
+<p><a href="./7-3.html#p7-3-76"><strong>7.3.76.</strong></a> <em>Заавар.</em> <span class="math inline">\([x_1;x_2]\)</span> хэрчим дээр <span class="math inline">\(P(x)\)</span> функцэд Роллийн теоремыг хэрэглэ.</p>
+<p><a href="./7-3.html#p7-3-77"><strong>7.3.77.</strong></a> <em>Заавар.</em> Лагранжийн теоремыг ашигла.</p>
+<p><a href="./7-3.html#p7-3-78"><strong>7.3.78.</strong></a> <span class="math inline">\(f(x)\)</span>-ийг <span class="math inline">\(f(x)=(x+2)(x+1)\cdot x\cdot(x-1)(x-2)\)</span> хэлбэрээр дүрсэлье. Эндээс <span class="math inline">\(f(-2)=f(-1)=f(0)=f(1)=f(2)=0\)</span> нь харагдана. <span class="math inline">\([-2;-1]\)</span> хэрчим дээр <span class="math inline">\(f(x)\)</span> функцэд Роллийн теоремыг хэрэглэвэл ямар нэгэн <span class="math inline">\(c_1\in(-2;-1)\)</span> цэгийн хувьд <span class="math inline">\(f'(c_1)=0\)</span> гэж гарна. <span class="math inline">\(f'(x)\)</span> нь <span class="math inline">\((-1;0)\)</span>, <span class="math inline">\((0;1)\)</span>, <span class="math inline">\((1;2)\)</span> интервал дээр харгалзан <span class="math inline">\(c_2\)</span>, <span class="math inline">\(c_3\)</span>, <span class="math inline">\(c_4\)</span> язгууртай болохыг үүнтэй адилаар харуулна. <span class="math inline">\(f'(x)\)</span> нь дөрөвдүгээр зэргийн олон гишүүнт тул өөр язгуургүй.</p>
+<p><a href="./7-3.html#p7-3-79"><strong>7.3.79.</strong></a> <span class="math inline">\([0;1]\)</span> дээрх бүх <span class="math inline">\(x\)</span>-ийн хувьд <span class="math inline">\((\arcsin x+\arccos x)'=\dfrac1{\sqrt{1-x^2}}-\dfrac1{\sqrt{1-x^2}}=0\)</span> тул <a href="./7-3.html#p7-3-77">7.3.77</a> бодлого ёсоор <span class="math inline">\(\arcsin x+\arccos x=c\)</span>. Жишээлбэл, <span class="math inline">\(\arcsin0+\arccos0=\dfrac\pi2\)</span> гэдгийг харгалзвал <span class="math inline">\(c=\dfrac\pi2\)</span> гэж гарах ба энэ нь батлах зүйл байв.</p>
+<p><a href="./7-3.html#p7-3-82"><strong>7.3.82.</strong></a> 1. <em>Заавар.</em> <span class="math inline">\(\lim\limits_{x\to\infty}\dfrac{(x-\cos x)'}{(x+\cos x)'}\)</span> оршин байхгүйг харуул. Анхны хязгаарыг бодохын тулд бутархайн хүртвэр ба хуваарийг <span class="math inline">\(x\)</span>-д хуваа.</p>
+<p><a href="./7-3.html#p7-3-85"><strong>7.3.85.</strong></a> <span class="math inline">\(0{,}0175\)</span>.</p>
+<p><a href="./7-3.html#p7-3-86"><strong>7.3.86.</strong></a> <span class="math inline">\(0{,}262\)</span>.</p>
+<p><a href="./7-3.html#p7-3-87"><strong>7.3.87.</strong></a> <span class="math inline">\(0{,}5\)</span>. <em>Бодолт.</em> <span class="math inline">\(\operatorname{tg} x\)</span> ба <span class="math inline">\(\sin x\)</span>-ийг Маклорены томьёогоор <span class="math inline">\(o(x^4)\)</span> хүртэл задалъя: <span class="math inline">\(\operatorname{tg} x=x+\dfrac{x^3}3+o(x^4)\)</span>, <span class="math inline">\(\sin x=x-\dfrac{x^3}6+o(x^4)\)</span>. Эндээс <span class="math inline">\(\operatorname{tg} x-\sin x=\left(x+\dfrac{x^3}3+o(x^4)\right)-\left(x-\dfrac{x^3}6+o(x^4)\right)=\dfrac{x^3}2+o(x^4)\)</span>, өөрөөр хэлбэл <span class="math inline">\(\lim\limits_{x\to0}\dfrac{\operatorname{tg} x-\sin x}{x^3}=\lim\limits_{x\to0}\dfrac{\frac{x^3}2+o(x^4)}{x^3}=\lim\limits_{x\to0}\left(\dfrac12+\dfrac{o(x^4)}{x^3}\right)=\dfrac12+\lim\limits_{x\to0}o(x)=\dfrac12\)</span>.</p>
+<p><a href="./7-3.html#p7-3-88"><strong>7.3.88.</strong></a> <span class="math inline">\(\dfrac1{12}\)</span>.</p>
+<p><a href="./7-3.html#p7-3-89"><strong>7.3.89.</strong></a> <span class="math inline">\(0{,}5\)</span>.</p>
+<p><a href="./7-3.html#p7-3-90"><strong>7.3.90.</strong></a> <span class="math inline">\(\dfrac13\)</span>.</p>
+</section>
+<section id="ans-7-4" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="ans-7-4">7.4 Функцийг судлах ба графикийг байгуулах</h2>
+<p><a href="./7-4.html#p7-4-2"><strong>7.4.2.</strong></a> <span class="math inline">\(\left(-\infty;-\dfrac23\right)\)</span> ба <span class="math inline">\((2;+\infty)\)</span> дээр эрс өснө, <span class="math inline">\(\left(-\dfrac23;2\right)\)</span> дээр эрс буурна.</p>
+<p><a href="./7-4.html#p7-4-3"><strong>7.4.3.</strong></a> <span class="math inline">\((1;+\infty)\)</span> дээр эрс өснө, <span class="math inline">\((-\infty;1)\)</span> дээр эрс буурна.</p>
+<p><a href="./7-4.html#p7-4-5"><strong>7.4.5.</strong></a> <span class="math inline">\(f_{\max}=f(e)=\dfrac1e\)</span>.</p>
+<p><a href="./7-4.html#p7-4-6"><strong>7.4.6.</strong></a> <span class="math inline">\(f_{\min}=f(-1)=-0{,}5\)</span>, <span class="math inline">\(f_{\max}=f(1)=0{,}5\)</span>.</p>
+<p><a href="./7-4.html#p7-4-8"><strong>7.4.8.</strong></a> <span class="math inline">\((-2;0)\)</span> ба <span class="math inline">\((2;+\infty)\)</span> дээр дээш гүдгэр, <span class="math inline">\((-\infty;-2)\)</span> ба <span class="math inline">\((0;2)\)</span> дээр доош гүдгэр; <span class="math inline">\(x=0\)</span> — нугаралтын цэг.</p>
+<p><a href="./7-4.html#p7-4-9"><strong>7.4.9.</strong></a> <span class="math inline">\((-2;4)\)</span> дээр дээш гүдгэр, <span class="math inline">\((-\infty;-2)\)</span> ба <span class="math inline">\((4;+\infty)\)</span> дээр доош гүдгэр; <span class="math inline">\(x_1=-2\)</span> ба <span class="math inline">\(x_2=4\)</span> — нугаралтын цэгүүд.</p>
+<p><a href="./7-4.html#p7-4-11"><strong>7.4.11.</strong></a> <span class="math inline">\(x=-3\)</span> ба <span class="math inline">\(x=3\)</span> шулуун — босоо асимптот, <span class="math inline">\(y=1\)</span> шулуун — хэвтээ асимптот.</p>
+<p><a href="./7-4.html#p7-4-12"><strong>7.4.12.</strong></a> <span class="math inline">\(y=0\)</span> шулуун — <span class="math inline">\(x\to-\infty\)</span> үеийн хэвтээ асимптот.</p>
+<p><a href="./7-4.html#p7-4-16"><strong>7.4.16.</strong></a> <span class="math inline">\(x&gt;0\)</span> үед эрс өснө, <span class="math inline">\(x&lt;0\)</span> үед эрс буурна.<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a></p>
+<p><a href="./7-4.html#p7-4-17"><strong>7.4.17.</strong></a> <span class="math inline">\(\left(\dfrac1e;+\infty\right)\)</span> дээр эрс өснө, <span class="math inline">\(\left(0;\dfrac1e\right)\)</span> дээр эрс буурна.</p>
+<p><a href="./7-4.html#p7-4-18"><strong>7.4.18.</strong></a> <span class="math inline">\((0;1)\)</span> ба <span class="math inline">\((1;+\infty)\)</span> дээр эрс өснө, <span class="math inline">\((-\infty;-1)\)</span> ба <span class="math inline">\((-1;0)\)</span> дээр эрс буурна.</p>
+<p><a href="./7-4.html#p7-4-19"><strong>7.4.19.</strong></a> <span class="math inline">\((-\infty;+\infty)\)</span> дээр өснө.</p>
+<p><a href="./7-4.html#p7-4-20"><strong>7.4.20.</strong></a> <span class="math inline">\(f_{\max}=f(-1)=3\)</span>, <span class="math inline">\(f_{\min}=f(1)=-1\)</span>.</p>
+<p><a href="./7-4.html#p7-4-21"><strong>7.4.21.</strong></a> <span class="math inline">\(y_{\min}=y(2)=e\)</span>.</p>
+<p><a href="./7-4.html#p7-4-22"><strong>7.4.22.</strong></a> Экстремумгүй.</p>
+<p><a href="./7-4.html#p7-4-23"><strong>7.4.23.</strong></a> <span class="math inline">\(r_{\max}=r(2)=3\)</span>.</p>
+<p><a href="./7-4.html#p7-4-24"><strong>7.4.24.</strong></a> <span class="math inline">\(\left(-\dfrac1{\sqrt2};\dfrac1{\sqrt2}\right)\)</span> дээр дээш гүдгэр, <span class="math inline">\(\left(-\infty;-\dfrac1{\sqrt2}\right)\)</span> ба <span class="math inline">\(\left(\dfrac1{\sqrt2};+\infty\right)\)</span> дээр доош гүдгэр; <span class="math inline">\(x_{1,2}=\pm\dfrac1{\sqrt2}\)</span> — нугаралтын цэгүүд.</p>
+<p><a href="./7-4.html#p7-4-25"><strong>7.4.25.</strong></a> <span class="math inline">\((-\infty;1)\)</span> дээр дээш гүдгэр, <span class="math inline">\((1;+\infty)\)</span> дээр доош гүдгэр; <span class="math inline">\(x=1\)</span> — нугаралтын цэг.</p>
+<p><a href="./7-4.html#p7-4-26"><strong>7.4.26.</strong></a> <span class="math inline">\(\left[-\dfrac\pi2+2\pi n;\dfrac\pi2+2\pi n\right]\)</span>, <span class="math inline">\(n\in\mathbb Z\)</span> дээр дээш гүдгэр, <span class="math inline">\(\left[\dfrac\pi2+2\pi n;\dfrac{3\pi}2+2\pi n\right]\)</span>, <span class="math inline">\(n\in\mathbb Z\)</span> дээр доош гүдгэр; <span class="math inline">\(x=\pm\dfrac\pi2,\pm\dfrac{3\pi}2,\ldots\)</span> — нугаралтын цэгүүд.</p>
+<p><a href="./7-4.html#p7-4-27"><strong>7.4.27.</strong></a> <span class="math inline">\((-\infty;+\infty)\)</span> дээр доош гүдгэр; нугаралтын цэггүй.</p>
+<p><a href="./7-4.html#p7-4-28"><strong>7.4.28.</strong></a> <span class="math inline">\(\alpha=12\)</span>.</p>
+<p><a href="./7-4.html#p7-4-29"><strong>7.4.29.</strong></a> <span class="math inline">\(x=-2\)</span> шулуун — босоо асимптот, <span class="math inline">\(y=3\)</span> шулуун — хэвтээ асимптот.</p>
+<p><a href="./7-4.html#p7-4-30"><strong>7.4.30.</strong></a> <span class="math inline">\(x=0\)</span> шулуун — босоо асимптот, <span class="math inline">\(y=1\)</span> шулуун — хэвтээ асимптот.</p>
+<p><a href="./7-4.html#p7-4-31"><strong>7.4.31.</strong></a> <span class="math inline">\(x=1\)</span> ба <span class="math inline">\(x=-6\)</span> шулуун — босоо асимптот, <span class="math inline">\(y=0\)</span> шулуун — хэвтээ асимптот.</p>
+<p><a href="./7-4.html#p7-4-32"><strong>7.4.32.</strong></a> <span class="math inline">\(y=x-\dfrac\pi2\)</span> шулуун — <span class="math inline">\(x\to+\infty\)</span> үеийн налуу асимптот, <span class="math inline">\(y=x+\dfrac\pi2\)</span> шулуун — <span class="math inline">\(x\to-\infty\)</span> үеийн налуу асимптот.</p>
+<p><a href="./7-4.html#p7-4-43"><strong>7.4.43.</strong></a> Жишээлбэл, <span class="math inline">\(f(x)=\cos\pi x\)</span>.</p>
+<p><a href="./7-4.html#p7-4-47"><strong>7.4.47.</strong></a> <em>Заавар.</em> <span class="math inline">\(y=x^4\)</span> функц ба <span class="math inline">\(x_0=0\)</span> цэгийг авч үз.<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a></p>
+</section>
+</div>
+
+
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 546-р хуудсанд <span class="math inline">\(y'(0)\)</span>-ийн оронд <span class="math inline">\(y(0)\)</span> гэж хэвлэжээ.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 548-р хуудсанд <span class="math inline">\(3x^2-1\)</span>-ийн оронд <span class="math inline">\(3x-1\)</span> гэж хэвлэжээ.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 548-р хуудсанд илүү 2 үржигдэхүүнтэй, <span class="math inline">\(-2\sin x\cdot\ln2\cdot2^{\cos x}dx\)</span> гэж хэвлэжээ.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 548-р хуудсанд язгуур доорх зэргийг 2-ын оронд 4 гэж хэвлэжээ.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 548-р хуудсанд 0,811 гэж хэвлэжээ; <span class="math inline">\(\dfrac\pi4+\dfrac12\cdot0{,}05\approx0{,}8104\)</span>.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 548-р хуудсанд 1)-ийн хариуг 1,99 гэж хэвлэжээ; <span class="math inline">\(f'(1)=-\dfrac34\)</span> тул <span class="math inline">\(2-0{,}75\cdot0{,}04=1{,}97\)</span>.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 550-р хуудсанд 1 гэж хэвлэжээ. <span class="math inline">\(t=\dfrac\pi2-x\)</span> гэвэл ялгавар нь <span class="math inline">\(\dfrac1{\sin t}-\dfrac1{2t}\)</span> бөгөөд <span class="math inline">\(t\to0\)</span> үед <span class="math inline">\(\dfrac1{2t}\)</span> шиг хязгааргүй өснө.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 550-р хуудсанд зөвхөн 2 гэсэн хариу өгсөн; тэр нь <span class="math inline">\(x\to+\infty\)</span> үед хүчинтэй.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 550-р хуудсанд ерөнхий гишүүний коэффициентийг <span class="math inline">\((-1)^{n-1}2^n\)</span>-ийн оронд <span class="math inline">\((-2)^{n+1}\)</span> гэж хэвлэжээ.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn10"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 551-р хуудсанд өсөх, буурах завсрыг сольж хэвлэжээ; <span class="math inline">\(f'(x)=1-e^{-x}\)</span> нь <span class="math inline">\(x&gt;0\)</span> үед эерэг.<a href="#fnref10" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn11"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 551-р хуудсанд <span class="math inline">\(y=x^3\)</span> функцийг заасан боловч <span class="math inline">\(x_0=0\)</span> нь түүний нугаралтын цэг юм; <span class="math inline">\(y=x^4\)</span>-ийн хувьд <span class="math inline">\(y''(0)=0\)</span> мөртлөө <span class="math inline">\(x_0=0\)</span> нугаралтын цэг биш.<a href="#fnref11" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
+// (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
+document.addEventListener("DOMContentLoaded", function () {
+  if (!window.tippy) return;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const pages = {};
+  const here = location.href.split("#")[0];
+
+  function page(url) {
+    if (url === here) return Promise.resolve(document);
+    if (!pages[url]) {
+      pages[url] = fetch(url).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.text();
+      }).then(function (t) { return new DOMParser().parseFromString(t, "text/html"); });
+      pages[url].catch(function () { delete pages[url]; });
+    }
+    return pages[url];
+  }
+
+  function preview(doc, id) {
+    let el = doc.getElementById(id);
+    if (!el) return null;
+    if (id.startsWith("int-")) el = el.closest("p") || el;
+    const box = document.createElement("div");
+    box.className = "xref-preview";
+    box.appendChild(document.importNode(el, true));
+    box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
+    box.querySelectorAll("[id]").forEach(function (n) {
+      if (!n.closest("svg")) n.removeAttribute("id");
+    });
+    return box;
+  }
+
+  document.querySelectorAll('main a[href*="#"]').forEach(function (a) {
+    const id = decodeURIComponent(a.hash.slice(1));
+    if (!isTarget.test(id) || a.origin !== location.origin) return;
+    const url = a.href.split("#")[0];
+    let ready = false, loading = false;
+    window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+      interactive: true, interactiveBorder: 10, placement: "bottom-start",
+      appendTo: function () { return document.body; },
+      touch: false,
+      onShow: function (tip) {
+        if (ready) return;
+        if (!loading) {
+          loading = true;
+          page(url).then(function (doc) {
+            const box = preview(doc, id);
+            if (!box) return;
+            tip.setContent(box);
+            ready = true;
+            if (a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () {}).finally(function () { loading = false; });
+        }
+        return false;
+      },
+      onMount: function (tip) {
+        // Бусад хуудаснаас авсан томьёог зурна
+        const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
+          return !m.querySelector("mjx-container");
+        });
+        if (!raw || !window.MathJax || !MathJax.typeset) return;
+        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        try {
+          MathJax.typeset([tip.popper]);
+          done();
+        } catch (e) {
+          MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
+        }
+      }
+    });
+  });
+});
+
+// Мөрөнд багтахгүй урт томьёог (утасны дэлгэцэд) дотор нь гүйлгэдэг болгоно.
+window.addEventListener("load", function () {
+  const main = document.querySelector("main");
+  if (!main || !window.MathJax || !MathJax.startup) return;
+  function mark() {
+    const all = Array.from(main.querySelectorAll("span.math.inline"));
+    all.forEach(function (m) { m.classList.remove("math-wide"); });
+    const wide = all.filter(function (m) {
+      const c = m.querySelector("mjx-container"), box = m.closest("p, li, td, th, div");
+      if (!c || !box || m.closest("table")) return false;
+      const edge = box.getBoundingClientRect().right + 2;
+      return Array.from(c.querySelectorAll("mjx-math, mjx-math > *")).concat(c).some(function (e) {
+        return e.getBoundingClientRect().right > edge;
+      });
+    });
+    wide.forEach(function (m) { m.classList.add("math-wide"); });
+  }
+  MathJax.startup.promise.then(mark);
+  let width = window.innerWidth, timer;
+  window.addEventListener("resize", function () {
+    if (window.innerWidth === width) return;
+    width = window.innerWidth;
+    clearTimeout(timer);
+    timer = setTimeout(mark, 300);
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Харанхуй горим");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Харанхуй горим");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Хууллаа!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Хууллаа!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(шинэ tab-д нээгдэнэ)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Гүйлгэж үзэх код","output":"Гүйлгэж үзэх үр дүн"};
+  </script>
+<nav class="page-navigation" aria-label="Өмнөх ба дараах хуудас">
+  <div class="nav-page nav-page-previous">
+      <a href="./ans-6.html" class="pagination-link" aria-label="6-р бүлгийн хариу">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">6-р бүлгийн хариу</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./ans-8.html" class="pagination-link" aria-label="8-р бүлгийн хариу">
+        <span class="nav-page-text"><span class="chapter-title">8-р бүлгийн хариу</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

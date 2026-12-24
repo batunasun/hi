@@ -1,0 +1,2188 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>17.4 Нөхцөлт магадлал – Дээд математикийн бодлогын хураамж</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./17-5.html" rel="next">
+<link href="./17-3.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Олдсонгүй",
+    "search-matching-documents-text": "хуудас олдлоо",
+    "search-copy-link-title": "Хайлтын холбоосыг хуулах",
+    "search-hide-matches-text": "Нэмэлт илэрцийг нуух",
+    "search-more-match-text": "илэрц энэ хуудсанд нэмж бий",
+    "search-more-matches-text": "илэрц энэ хуудсанд нэмж бий",
+    "search-clear-button-title": "Арилгах",
+    "search-text-placeholder": "Хайх",
+    "search-detached-cancel-button-title": "Болих",
+    "search-submit-button-title": "Хайх",
+    "search-label": "Хайх"
+  }
+}</script>
+<meta name="robots" content="noindex, nofollow">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Үндсэн агуулга руу очих</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Хэрэгслийн мөр">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Гарчгийг нээх, хаах" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Байрлал"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./17-1.html">17. Магадлалын онол</a></li><li class="breadcrumb-item"><a href="./17-4.html">17.4 Нөхцөлт магадлал</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Хайх" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Номын гарчиг">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Дээд математикийн бодлогын хураамж</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Харанхуй горим" aria-label="Харанхуй горим"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Хайх"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">1. Матриц ба тодорхойлогч</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Матрицууд дээр хийх үйлдлүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Тодорхойлогчууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Матрицын ранг</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Урвуу матриц. Матрицан тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">2. Шугаман тэгшитгэлийн систем</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Шугаман тэгшитгэлийн системийн шинжилгээ. Кронеккер–Капеллийн теорем. Гауссын арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Шугаман тэгшитгэлийн системийг урвуу матрицаар бодох. Крамерын томьёо</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Нэгэн төрлийн ба нэгэн төрлийн бус шугаман тэгшитгэлийн систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">3. Вектор алгебр</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.1 Вектор. Вектор дээр хийх шугаман үйлдэл. Векторыг задлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.2 Векторуудын скаляр үржвэр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.3 Векторуудын вектор үржвэр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.4 Векторуудын холимог үржвэр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">4. Хавтгай дахь аналитик геометр</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Хавтгай дахь координатын арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Хавтгай дахь шулуун</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Хоёрдугаар эрэмбийн муруй</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">5. Огторгуй дахь аналитик геометр</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Огторгуй дахь координатын арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Огторгуй дахь хавтгай</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Огторгуй дахь шулуун</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Огторгуй дахь шулуун ба хавтгай</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Хоёрдугаар эрэмбийн гадаргуу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">6. Функц ба хязгаар</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Функц ба түүний график</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Дараалал ба түүний чанар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Дарааллын хязгаар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.4 Функцийн хязгаар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.5 Функцийн тасралтгүй чанар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">7. Уламжлал ба түүний хэрэглээ</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.1 Функцийн уламжлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.2 Дифференциал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.3 Дундаж утгын теоремууд. Лопиталийн дүрэм. Тейлорын томьёо</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.4 Функцийг судлах ба графикийг байгуулах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">8. Тодорхой бус интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.1 Интегралчлалын үндсэн чанарууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.2 Интегралчлах үндсэн аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.3 Рационал бутархайг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.4 Иррационал функцийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.5 Тригонометр функцийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">9. Тодорхой интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.1 Бодох аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.2 Өргөтгөсөн интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.3 Тодорхой интегралын хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">10. Комплекс тоо</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10.1 Комплекс тоо, үндсэн ойлголт. Комплекс тооны геометр дүрслэл. Комплекс тооны бичлэгийн хэлбэрүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10.2 Комплекс тоон дээр хийх үйлдэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" aria-controls="quarto-sidebar-section-11" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-11-label">11. Олон хувьсагчийн функц</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-11" aria-labelledby="quarto-sidebar-section-11-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.1 Олон хувьсагчийн функцийн тухай ойлголт. Хоёр хувьсагчийн функцийн график ба түвшний шугам</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.2 Функцийн цэг дээрх хязгаар. Функцийн цэг ба олонлог дээрх тасралтгүй чанар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.3 Тухайн уламжлал. Бүтэн дифференциал. Функцийг шугамчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.4 Давхар ба далд функцийг дифференциалчлах. Гадаргуугийн шүргэгч ба нормаль</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.5 Дээд эрэмбийн тухайн уламжлал ба дифференциал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.6 Чиглэлээр авсан уламжлал. Градиент</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.7 Хоёр хувьсагчийн функцийн экстремум</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" aria-controls="quarto-sidebar-section-12" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-12-label">12. Цуваа</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-12" aria-labelledby="quarto-sidebar-section-12-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.1 Цувааны тухай ойлголт. Эерэг гишүүдтэй цуваа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.2 Тэмдэг хувьсах цуваа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.3 Зэрэгт цуваа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.4 Фурьегийн цуваа</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-13" aria-controls="quarto-sidebar-section-13" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-13-label">13. Нэгдүгээр эрэмбийн дифференциал тэгшитгэл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-13" aria-labelledby="quarto-sidebar-section-13-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.1 Үндсэн ойлголтууд. Хувьсагч нь ялгагдах тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.2 Нэгэн төрлийн дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.3 Шугаман тэгшитгэл. Бернуллийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.4 Бүтэн дифференциалт тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.5 Лагранж ба Клерогийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§1–§5-ын хяналтын ажил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.6 Дээд эрэмбийн дифференциал тэгшитгэлийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.7 Дээд эрэмбийн шугаман дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.8 Дифференциал тэгшитгэлийн системийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-test2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§6–§8-ын хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-14" aria-controls="quarto-sidebar-section-14" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-14-label">14. Давхар интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-14" aria-labelledby="quarto-sidebar-section-14-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.1 Хоёрлосон интеграл. Чанарууд ба бодох аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.2 Хоёрлосон интегралд хувьсагч солих</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.3 Хоёрлосон интегралын хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.4 Гурвалсан интеграл. Чанарууд, бодох арга, хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-15" aria-controls="quarto-sidebar-section-15" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-15-label">15. Муруй шугаман ба гадаргуун интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-15" aria-labelledby="quarto-sidebar-section-15-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.1 Нэгдүгээр төрлийн муруй шугаман интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.2 Хоёрдугаар төрлийн муруй шугаман интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.3 Гадаргуун интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-16" aria-controls="quarto-sidebar-section-16" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-16-label">16. Орны онол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-16" aria-labelledby="quarto-sidebar-section-16-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.1 Скаляр ба вектор орон. Түвшний гадаргуу. Вектор шугам</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.2 Вектор орны дивергенц ба ротор. Гамильтоны оператор</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.3 Вектор орны урсгал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.4 Вектор орны циркуляц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.5 Потенциал ба соленоид орон</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-17" aria-controls="quarto-sidebar-section-17" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-17-label">17. Магадлалын онол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-17" aria-labelledby="quarto-sidebar-section-17-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.1 Комбинаторикийн элементүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.2 Санамсаргүй үзэгдэл. Үзэгдэл дээр хийх үйлдлүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.3 Санамсаргүй үзэгдлийн магадлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-4.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">17.4 Нөхцөлт магадлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.5 Бүтэн магадлалын томьёо. Бейесийн томьёо</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.6 Бернуллийн туршилтын схем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.7 Бернуллийн схем дэх ойролцоо томьёонууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.8 Дискрет санамсаргүй хэмжигдэхүүн</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.9 Тасралтгүй санамсаргүй хэмжигдэхүүн</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.10 Санамсаргүй хэмжигдэхүүний тоон үзүүлэлтүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.11 Санамсаргүй хэмжигдэхүүний хамгийн чухал тархалтууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.12 Санамсаргүй хэмжигдэхүүний систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.13 Санамсаргүй хэмжигдэхүүний функц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.14 Магадлалын онолын хязгаарын теоремууд</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-18" aria-controls="quarto-sidebar-section-18" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-18-label">18. Комплекс хувьсагчийн функцийн онол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-18" aria-labelledby="quarto-sidebar-section-18-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.1 Комплекс хувьсагчийн үндсэн элементар функцүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.2 Аналитик функц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.3 Комплекс хувьсагчийн функцийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.4 Лораны цуваа. Тусгаарлагдсан онцгой цэгүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.5 Суутгал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-19" aria-controls="quarto-sidebar-section-19" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-19-label">19. Операторын тоолол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-19" aria-labelledby="quarto-sidebar-section-19-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.1 Оригиналын дүр. Лапласын хувиргалт. Дүрийг олох</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.2 Функцүүдийн хуниас. Дүрээр оригиналыг олох</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.3 Операторын тооллын хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-20" aria-controls="quarto-sidebar-section-20" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-20-label">Бодлогын хариу</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-20" aria-labelledby="quarto-sidebar-section-20-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-3.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-4.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-5.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-6.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-7.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">7-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-8.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">8-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-9.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">9-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">10-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">13-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">14-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-15.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">15-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-16.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-17.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">17-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-18.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-19.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19-р бүлгийн хариу</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./app.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Хавсралт</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#магадлал-үржүүлэх-дүрэм" id="toc-магадлал-үржүүлэх-дүрэм" class="nav-link active" data-scroll-target="#магадлал-үржүүлэх-дүрэм">Магадлал үржүүлэх дүрэм</a></li>
+  <li><a href="#хамааралгүй-үзэгдлүүд" id="toc-хамааралгүй-үзэгдлүүд" class="nav-link" data-scroll-target="#хамааралгүй-үзэгдлүүд">Хамааралгүй үзэгдлүүд</a></li>
+  <li><a href="#нийцтэй-үзэгдлүүдийн-нийлбэрийн-магадлал" id="toc-нийцтэй-үзэгдлүүдийн-нийлбэрийн-магадлал" class="nav-link" data-scroll-target="#нийцтэй-үзэгдлүүдийн-нийлбэрийн-магадлал">Нийцтэй үзэгдлүүдийн нийлбэрийн магадлал</a></li>
+  <li><a href="#нэмэлт-бодлого" id="toc-нэмэлт-бодлого" class="nav-link" data-scroll-target="#нэмэлт-бодлого">Нэмэлт бодлого</a></li>
+  <li><a href="#хяналтын-асуулт-ба-хүндэвтэр-бодлого" id="toc-хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="nav-link" data-scroll-target="#хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Байрлал"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./17-1.html">17. Магадлалын онол</a></li><li class="breadcrumb-item"><a href="./17-4.html">17.4 Нөхцөлт магадлал</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="s17-4" class="quarto-section-identifier">17.4 Нөхцөлт магадлал</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="магадлал-үржүүлэх-дүрэм" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="магадлал-үржүүлэх-дүрэм">Магадлал үржүүлэх дүрэм</h2>
+<div class="book-def">
+<p><span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> нь ямар нэг үзэгдэл, <span class="math inline">\(P(B)&gt;0\)</span> байг. <span class="math inline">\(B\)</span> үзэгдэл явагдсан гэсэн нөхцөлд олсон <span class="math inline">\(A\)</span> үзэгдлийн магадлалыг <em><span class="math inline">\(A\)</span> үзэгдлийн <span class="math inline">\(B\)</span> нөхцөл дэх нөхцөлт магадлал</em> гээд <span class="math inline">\(P(A\mid B)\)</span> гэж тэмдэглэнэ. Энэ магадлалыг</p>
+<p><span class="math display">\[
+P(A\mid B)=\frac{P(AB)}{P(B)}
+\]</span></p>
+<p>томьёогоор олно.</p>
+</div>
+<p><span class="math inline">\(B\)</span> үзэгдлийн <span class="math inline">\(A\)</span> нөхцөл дэх нөхцөлт магадлалыг үүнтэй адилаар тодорхойлно: <span class="math display">\[
+P(B\mid A)=\frac{P(AB)}{P(A)}\quad(P(A)\ne0).
+\]</span> Эдгээр томьёоноос дараах теорем мөрдөнө.</p>
+<div id="t17-3" class="book-theorem">
+<p><strong>Теорем 17.3.</strong> (магадлал үржүүлэх дүрэм). <em>Хоёр үзэгдлийн үржвэрийн магадлал</em> нь тэдгээрийн нэгнийх нь магадлалыг, эхний үзэгдэл явагдсан нөхцөл дэх нөгөөгийнх нь нөхцөлт магадлалаар үржүүлсэнтэй тэнцүү: <span class="math display">\[
+P(AB)=P(A)\cdot P(B\mid A)\quad\text{эсвэл}\quad P(AB)=P(B)\cdot P(A\mid B).
+\]</span></p>
+</div>
+<p>Нөхцөлт магадлалын ойлголт болон магадлал үржүүлэх дүрэм дурын тооны үзэгдлийн тохиолдолд аяндаа өргөтгөгдөнө. Тухайлбал <span class="math inline">\(n\)</span> үзэгдлийн хувьд <span class="math display">\[
+P(A_1\cdot A_2\cdot\ldots\cdot A_n)=P(A_1)\cdot P(A_2\mid A_1)\cdot P(A_3\mid A_1A_2)\cdot\ldots\cdot P(A_n\mid A_1A_2\cdot\ldots\cdot A_{n-1}).
+\]</span></p>
+</section>
+<section id="хамааралгүй-үзэгдлүүд" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="хамааралгүй-үзэгдлүүд">Хамааралгүй үзэгдлүүд</h2>
+<div class="book-def">
+<p><span class="math inline">\(A\)</span> үзэгдлийн магадлал <span class="math inline">\(B\)</span> үзэгдэл явагдсан эсэхээс хамаардаггүй бол <em><span class="math inline">\(A\)</span> үзэгдлийг <span class="math inline">\(B\)</span> үзэгдлээс хамааралгүй</em> гэнэ.</p>
+</div>
+<p>Энэ тохиолдолд <span class="math inline">\(A\)</span> үзэгдлийн <span class="math inline">\(B\)</span> нөхцөл дэх нөхцөлт магадлал <span class="math inline">\(A\)</span> үзэгдлийн нөхцөлт биш магадлалтай тэнцүү, өөрөөр хэлбэл <span class="math display">\[
+P(A\mid B)=P(A)
+\]</span> тэнцэтгэл биелнэ. <span class="math inline">\(A\)</span> үзэгдэл <span class="math inline">\(B\)</span>-ээс хамаардаггүй бол <span class="math inline">\(B\)</span> үзэгдэл ч <span class="math inline">\(A\)</span>-аас хамаардаггүй. Энэ үед хоёр үзэгдлийг хамааралгүй гэнэ.</p>
+<p>Иймд нэгнийх нь илрэх нь нөгөөгийнх нь илрэх магадлалыг өөрчилдөггүй бол хоёр үзэгдлийг <em>хамааралгүй</em> гэнэ.</p>
+<p>Хамааралгүй үзэгдлүүдийн хувьд магадлал үржүүлэх дүрэм <span class="math display">\[
+P(AB)=P(A)\cdot P(B)
+\]</span> хэлбэртэй болно. Энэ томьёог хамааралгүй үзэгдлийн тодорхойлолт болгон олонтаа ашигладаг.</p>
+<div class="book-def">
+<p><span class="math inline">\(A_1,A_2,\ldots,A_n\)</span> үзэгдэл бүрийн магадлал бусдынх нь дурын тооны үзэгдэл явагдсан эсэхээс хамаардаггүй бол тэдгээрийг <em>хамааралгүй (эсвэл бүлээрээ хамааралгүй)</em> үзэгдлүүд гэнэ.</p>
+</div>
+<p><span class="math inline">\(n\)</span> хамааралгүй үзэгдлийн хувьд <span class="math display">\[
+P(A_1\cdot A_2\cdot A_3\cdot\ldots\cdot A_n)=P(A_1)\cdot P(A_2)\cdot\ldots\cdot P(A_n).
+\]</span> Энэ цуглуулгын дурын хоёр <span class="math inline">\(A_i\)</span> ба <span class="math inline">\(A_j\)</span> (<span class="math inline">\(i\ne j\)</span>) үзэгдэл хамааралгүй бол <span class="math inline">\(A_1,A_2,\ldots,A_n\)</span> үзэгдлүүдийг <em>хос хосоороо хамааралгүй</em> гэнэ.</p>
+<p>Хамааралгүй <span class="math inline">\(A_1,A_2,\ldots,A_n\)</span> үзэгдлүүд хос хосоороо хамааралгүй байна. Урвуу нь ерөнхийдөө үнэн биш.</p>
+</section>
+<section id="нийцтэй-үзэгдлүүдийн-нийлбэрийн-магадлал" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="нийцтэй-үзэгдлүүдийн-нийлбэрийн-магадлал">Нийцтэй үзэгдлүүдийн нийлбэрийн магадлал</h2>
+<div id="t17-4" class="book-theorem">
+<p><strong>Теорем 17.4.</strong> <em>Нийцтэй хоёр үзэгдлийн нийлбэрийн магадлал</em> нь тэдгээрийн магадлалын нийлбэрээс үржвэрийнх нь магадлалыг хассантай тэнцүү, өөрөөр хэлбэл <span class="math display">\[
+P(A+B)=P(A)+P(B)-P(AB).
+\]</span></p>
+</div>
+<p><span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> гурван үзэгдлийн хувьд <span class="math display">\[
+P(A+B+C)=P(A)+P(B)+P(C)-P(AB)-P(AC)-P(BC)+P(ABC).
+\]</span> Гурав ба түүнээс олон үзэгдлийн тохиолдолд эдгээр үзэгдлийн <span class="math inline">\(S\)</span> нийлбэрийн магадлалыг олохдоо эсрэг <span class="math inline">\(\overline S\)</span> үзэгдлийн магадлалыг олоод, дараа нь <span class="math inline">\(P(S)=1-P(\overline S)\)</span> тэнцэтгэлийг ашиглах нь хялбар.</p>
+<div id="p17-4-1" class="book-example">
+<p><strong>17.4.1.</strong> Хоёр шоо хаяв. Хоёр шооны онооны нийлбэр <span class="math inline">\(6\)</span>-аас бага гэсэн нөхцөлд эхний шоо <span class="math inline">\(2\)</span> оноогоор буусан байх магадлалыг ол.</p>
+<p><strong>Бодолт.</strong> Бодлогыг хоёр аргаар бодъё.</p>
+<p>1. <span class="math inline">\(A\)</span> = {эхний шоо <span class="math inline">\(2\)</span> оноогоор буусан}, <span class="math inline">\(B\)</span> = {хоёр шооны онооны нийлбэр <span class="math inline">\(6\)</span>-аас бага} үзэгдэл байг. <span class="math inline">\(B\)</span> үзэгдэл <span class="math inline">\(10\)</span> элементар үзэгдлээс тогтоно: <span class="math display">\[
+B=\{(1,1),(1,2),(2,1),(1,3),(3,1),(1,4),(4,1),(2,2),(2,3),(3,2)\}.
+\]</span> <span class="math inline">\(B\)</span> нөхцөлөөр тодорхойлогдох <span class="math inline">\(A\)</span> үзэгдэл (<span class="math inline">\(A\)</span>-г ивээх үр дүнг <span class="math inline">\(B\)</span> үзэгдлийг бүрдүүлэх үр дүнгүүдээс шүүж авна гэсэн үг) туршилтын гурван элементар үр дүнгээс тогтоно: <span class="math inline">\((2,1),(2,2),(2,3)\)</span>. Иймд олох магадлал <span class="math inline">\(P(A\mid B)=\dfrac3{10}\)</span>.</p>
+<p>2. Элементар үзэгдлийн огторгуй <span class="math inline">\(36\)</span> элементтэй: <span class="math inline">\(\Omega=\{(1,1),(1,2),\ldots,(6,6)\}\)</span>. <span class="math inline">\(P(A\mid B)\)</span> магадлалыг <span class="math inline">\(P(A\mid B)=\dfrac{P(AB)}{P(B)}\)</span> томьёогоор бодъё. <span class="math display">\[
+\begin{gathered}
+A=\{(2,1),(2,2),(2,3),(2,4),(2,5),(2,6)\},\\
+B=\{(1,1),(1,2),(2,1),(1,3),(3,1),(1,4),(4,1),(2,2),(2,3),(3,2)\}
+\end{gathered}
+\]</span> тул <span class="math inline">\(AB=\{(2,1),(2,2),(2,3)\}\)</span>.</p>
+<p>Магадлалын сонгодог тодорхойлолтоор <span class="math inline">\(P(A)=\dfrac6{36}\)</span>, <span class="math inline">\(P(B)=\dfrac{10}{36}\)</span>, <span class="math inline">\(P(AB)=\dfrac3{36}\)</span>. Иймд <span class="math display">\[
+P(A\mid B)=\frac{P(AB)}{P(B)}=\frac{\frac3{36}}{\frac{10}{36}}=\frac3{10}.
+\]</span></p>
+</div>
+<p><span id="p17-4-2"><strong>17.4.2.</strong></span> Даалууны стандарт багцаас (<span class="math inline">\(28\)</span> ширхэг) санамсаргүйгээр нэг яс авна. Онооны нийлбэр нь тэгш тоо гэдэг нь мэдэгдэж байвал энэ яс хошуу (өөрөөр хэлбэл 1–1, 4–4 гэх мэт хэлбэртэй) байх магадлал ямар байх вэ?</p>
+<p><span id="p17-4-3"><strong>17.4.3.</strong></span> Гурван шоо хаяхад бүх шоо сондгой оноогоор буусан гэсэн нөхцөлд ядаж нэг нь <span class="math inline">\(5\)</span> оноогоор буусан байх магадлалыг ол. Бүгд тэгш оноогоор буусан бол?</p>
+<p><span id="p17-4-4"><strong>17.4.4.</strong></span> Байг онох магадлал <span class="math inline">\(0{,}3\)</span>, түүнийг устгах магадлал <span class="math inline">\(0{,}05\)</span>. Байг оносон үед тэр устах магадлалыг ол.</p>
+<p><span id="p17-4-5"><strong>17.4.5.</strong></span> <span class="math inline">\(2\)</span> И, <span class="math inline">\(2\)</span> С үсгийг дурын дарааллаар бичнэ. Сүүлчийн үсэг нь И гэсэн нөхцөлд хоёр С үсэг зэрэгцэн байх магадлалыг ол.</p>
+<div id="p17-4-6" class="book-example">
+<p><strong>17.4.6.</strong> <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> үзэгдэл хамааралгүй нь мэдэгдэж байна. <span class="math inline">\(\overline A\)</span> ба <span class="math inline">\(B\)</span> үзэгдэл мөн хамааралгүй болохыг батал.</p>
+<p><strong>Бодолт.</strong> Нөхцөлөөр <span class="math inline">\(P(A\mid B)=P(A)\)</span>. <span class="math inline">\(P(A\mid B)+P(\overline A\mid B)=1\)</span> тул <span class="math inline">\(P(\overline A\mid B)=1-P(A\mid B)=1-P(A)=P(\overline A)\)</span>. Иймд <span class="math inline">\(P(\overline A\mid B)=P(\overline A)\)</span>, өөрөөр хэлбэл <span class="math inline">\(\overline A\)</span> ба <span class="math inline">\(B\)</span> үзэгдэл хамааралгүй.</p>
+</div>
+<div id="p17-4-7" class="book-example">
+<p><strong>17.4.7.</strong> Саванд <span class="math inline">\(4\)</span> бөмбөг бий: улаан, хөх, хар, гурван өнгийн (улаан-хөх-хар) бөмбөг. Савнаас нэг бөмбөг авна. У = {авсан бөмбөг улаан өнгөтэй}, К = {авсан бөмбөг хөх өнгөтэй}, Х = {авсан бөмбөг хар өнгөтэй} үзэгдлүүдийн хамаарлыг шинжил.</p>
+<p><strong>Бодолт.</strong> Туршилтын боломжит үр дүнгийн олонлог <span class="math inline">\(\Omega=\{\text У;\text К;\text Х;\text{УКХ}\}\)</span>; энд У үсэг улаан бөмбөг авсныг гэх мэтээр илэрхийлнэ.</p>
+<p><span class="math inline">\(P(\text У)=\dfrac24=P(\text К)=P(\text Х)=\dfrac12\)</span> нь илэрхий.</p>
+<p><span class="math inline">\(\text У\cdot\text К\)</span>, <span class="math inline">\(\text У\cdot\text Х\)</span>, <span class="math inline">\(\text К\cdot\text Х\)</span> үзэгдлүүдийг зөвхөн нэг үр дүн — УКХ бөмбөг (<span class="math inline">\(3\)</span> өнгө бүгдийг агуулсан) ивээнэ. Иймд <span class="math inline">\(P(\text У\cdot\text К)=\dfrac14=P(\text У)\cdot P(\text К)\)</span>, <span class="math inline">\(P(\text У\cdot\text Х)=\dfrac14=\dfrac12\cdot\dfrac12=P(\text У)\cdot P(\text Х)\)</span> ба <span class="math inline">\(P(\text К\cdot\text Х)=\dfrac14=P(\text К)\cdot P(\text Х)\)</span>. Ингэхлээр У ба К, У ба Х, К ба Х үзэгдэл хамааралгүй. Гэсэн ч У, К, Х үзэгдлүүд бүлээрээ хамааралгүй биш. Үнэхээр <span class="math inline">\(P(\text У\cdot\text К\cdot\text Х)=\dfrac14\)</span>, харин <span class="math inline">\(P(\text У)\cdot P(\text К)\cdot P(\text Х)=\dfrac12\cdot\dfrac12\cdot\dfrac12=\dfrac18\)</span>, өөрөөр хэлбэл <span class="math inline">\(P(\text У\cdot\text К\cdot\text Х)\ne P(\text У)\cdot P(\text К)\cdot P(\text Х)\)</span>.</p>
+</div>
+<p><span id="p17-4-8"><strong>17.4.8.</strong></span> Гурван шоо хаяв. <span class="math inline">\(A\)</span> = {<span class="math inline">\(1\)</span> ба <span class="math inline">\(2\)</span>-р шоо ижил оноогоор буусан}, <span class="math inline">\(B\)</span> = {<span class="math inline">\(2\)</span> ба <span class="math inline">\(3\)</span>-р шоо ижил оноогоор буусан}, <span class="math inline">\(C\)</span> = {<span class="math inline">\(1\)</span> ба <span class="math inline">\(3\)</span>-р шоо ижил оноогоор буусан}. <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> үзэгдлүүд а) хос хосоороо хамааралгүй юу; б) бүлээрээ хамааралгүй юу?</p>
+<p><span id="p17-4-9"><strong>17.4.9.</strong></span> <span class="math inline">\(36\)</span> хөзрийн багцаас санамсаргүйгээр нэгийг сугална. <span class="math inline">\(A\)</span> = {боол сугалсан} ба <span class="math inline">\(B\)</span> = {хар өнгийн хөзөр сугалсан} үзэгдэл хамааралтай юу?</p>
+<p><span id="p17-4-10"><strong>17.4.10.</strong></span> <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> үзэгдэл хамааралгүй бол <span class="math inline">\(\overline B\)</span> ба <span class="math inline">\(A\)</span>, мөн <span class="math inline">\(\overline A\)</span> ба <span class="math inline">\(\overline B\)</span> үзэгдэл хамааралгүй болохыг батал.</p>
+<p><span id="p17-4-11"><strong>17.4.11.</strong></span> Саванд <span class="math inline">\(a\)</span> цагаан, <span class="math inline">\(b\)</span> хар бөмбөг бий, <span class="math inline">\(a&gt;2\)</span>, <span class="math inline">\(b&gt;2\)</span>. Түүнээс буцаалттай сонгох схемээр хоёр бөмбөг авна. <span class="math inline">\(A_1\)</span> = {эхний бөмбөг цагаан}, <span class="math inline">\(A_2\)</span> = {хоёр дахь бөмбөг цагаан} үзэгдэл байг. <span class="math inline">\(P(A_1)\)</span>, <span class="math inline">\(P(A_2)\)</span>, <span class="math inline">\(P(A_1\cdot A_2)\)</span>, <span class="math inline">\(P(A_1\mid A_2)\)</span>, <span class="math inline">\(P(A_2\mid A_1)\)</span>-ийг ол. <span class="math inline">\(A_1\)</span> ба <span class="math inline">\(A_2\)</span> үзэгдэл хамааралгүй юу, нийцтэй юу гэдгийг тогтоо.</p>
+<div id="p17-4-12" class="book-example">
+<p><strong>17.4.12.</strong> Саванд <span class="math inline">\(4\)</span> цагаан, <span class="math inline">\(3\)</span> хар бөмбөг бий. Түүнээс <span class="math inline">\(2\)</span> бөмбөг авна. Хоёр бөмбөг хоёулаа цагаан байх магадлалыг ол. Түүврийн дараах тохиолдлыг авч үз: а) буцаалтгүй; б) буцаалттай.</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(A_1\)</span> = {эхний бөмбөг цагаан}, <span class="math inline">\(A_2\)</span> = {хоёр дахь бөмбөг цагаан} үзэгдэл байг. Тэгвэл <span class="math inline">\(A_1\)</span> ба <span class="math inline">\(A_2\)</span> үзэгдэл хоёулаа явагдвал <span class="math inline">\(A\)</span> = {хоёр бөмбөг хоёулаа цагаан} үзэгдэл явагдана, өөрөөр хэлбэл <span class="math inline">\(A=A_1\cdot A_2\)</span>.</p>
+<p>а) <span class="math inline">\(A_1\)</span> үзэгдэл явагдах нь <span class="math inline">\(A_2\)</span> үзэгдлийн магадлалд нөлөөлөх тул (саванд <span class="math inline">\(6\)</span> бөмбөг үлдэх бөгөөд <span class="math inline">\(3\)</span> нь л цагаан) <span class="math inline">\(A_1\)</span> ба <span class="math inline">\(A_2\)</span> үзэгдэл хамааралтай. Иймд <span class="math display">\[
+P(A)=P(A_1\cdot A_2)=P(A_1)\cdot P(A_2\mid A_1)=\frac47\cdot\frac36=\frac27.
+\]</span></p>
+<p>б) Эхний удаа авсны дараа бөмбөгийг саванд буцааж хийдэг бол <span class="math inline">\(A_1\)</span> ба <span class="math inline">\(A_2\)</span> үзэгдэл хамааралгүй, эндээс <span class="math display">\[
+P(A)=P(A_1\cdot A_2)=P(A_1)\cdot P(A_2)=\frac47\cdot\frac47=\frac{16}{49}.
+\]</span></p>
+</div>
+<div id="p17-4-13" class="book-example">
+<p><strong>17.4.13.</strong> <a href="./17-3.html#p17-3-6">17.3.6</a> бодлогыг <span class="math inline">\(n\)</span> үзэгдлийн магадлал үржүүлэх дүрмийг ашиглан өөр аргаар бод.</p>
+<p><strong>Бодолт.</strong> Дараах үзэгдлүүдийг авч үзье: <span class="math inline">\(A\)</span> = {АНАНАС гэсэн үг гарах}, <span class="math inline">\(A_1\)</span> = {санамсаргүй сонгосон эхний үсэг А}, <span class="math inline">\(A_2\)</span> = {хоёр дахь нь Н}, <span class="math inline">\(A_3\)</span> = {гурав дахь нь А}, <span class="math inline">\(A_4\)</span> = {дөрөв дэх нь Н}, <span class="math inline">\(A_5\)</span> = {тав дахь нь А}, <span class="math inline">\(A_6\)</span> = {зургаа дахь нь С}. Тэгвэл <span class="math inline">\(A=A_1\cdot A_2\cdot A_3\cdot A_4\cdot A_5\cdot A_6\)</span>. Магадлал үржүүлэх дүрмийг хэрэглэвэл <span class="math display">\[
+\begin{aligned}
+P(A)&amp;=P(A_1\cdot A_2\cdot A_3\cdot A_4\cdot A_5\cdot A_6)=P(A_1)\cdot P(A_2\mid A_1)\cdot P(A_3\mid A_1A_2)\times\\
+&amp;\times P(A_4\mid A_1A_2A_3)\cdot P(A_5\mid A_1A_2A_3A_4)\cdot P(A_6\mid A_1A_2A_3A_4A_5)=\\
+&amp;=\frac36\cdot\frac25\cdot\frac24\cdot\frac13\cdot\frac12\cdot\frac11=\frac1{60}.
+\end{aligned}
+\]</span></p>
+</div>
+<p><span id="p17-4-14"><strong>17.4.14.</strong></span> <span class="math inline">\(36\)</span> хөзрийн багцаас санамсаргүйгээр гурван хөзөр (буцаалтгүй) сугална. Тэдгээрийн дунд нэг ч зургаат байхгүй магадлал ямар байх вэ?</p>
+<p><span id="p17-4-15"><strong>17.4.15.</strong></span> <span class="math inline">\(100\)</span> сугалааны тасалбарын <span class="math inline">\(10\)</span> нь хонжвортой. Санамсаргүй сонгосон <span class="math inline">\(2\)</span> тасалбар хонжвортой байх магадлал ямар байх вэ?</p>
+<p><span id="p17-4-16"><strong>17.4.16.</strong></span> <span class="math inline">\(9\)</span> түлхүүрийн зөвхөн нэг нь өгсөн цоожинд таарна. Цоож онгойлгохын тулд яг <span class="math inline">\(5\)</span> түлхүүр турших магадлал ямар байх вэ?</p>
+<p><span id="p17-4-17"><strong>17.4.17.</strong></span> Радиочин сурвалжлагчийг гурван удаа дууддаг. Эхний дуудлагыг хүлээн авах магадлал <span class="math inline">\(0{,}3\)</span>, хоёр дахийг <span class="math inline">\(0{,}4\)</span>, гурав дахийг <span class="math inline">\(0{,}5\)</span>. Хүлээн авах нөхцөлөөр тухайн дуудлагыг сонсох үзэгдлүүд хамааралгүй. Сурвалжлагч дуудлагыг ерөөс сонсох магадлалыг ол.</p>
+<div id="p17-4-18" class="book-example">
+<p><strong>17.4.18.</strong> Хайрцагт <span class="math inline">\(9\)</span> цагаан, <span class="math inline">\(6\)</span> хар, <span class="math inline">\(5\)</span> ногоон бөмбөг бий. Санамсаргүйгээр нэг бөмбөг авна. Тэр нь хар эсвэл ногоон байх магадлалыг ол.</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(A\)</span> = {авсан бөмбөг хар}, <span class="math inline">\(B\)</span> = {авсан бөмбөг ногоон} үзэгдэл байг. Тэгвэл <span class="math inline">\(C\)</span> = {авсан бөмбөг хар эсвэл ногоон} үзэгдэл нь нийцгүй <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> үзэгдлийн нийлбэр болно, өөрөөр хэлбэл <span class="math inline">\(C=A+B\)</span>. Иймд <span class="math display">\[
+P(C)=P(A+B)=P(A)+P(B)=\frac6{20}+\frac5{20}=\frac{11}{20}=0{,}55.
+\]</span> (Хар эсвэл ногоон бөмбөг авах магадлалыг магадлал нэмэх теорем ашиглахгүйгээр ч олж болох байсан: <span class="math inline">\(C\)</span> үзэгдлийг ивээх ижил боломжтой <span class="math inline">\(11\)</span> үр дүн байгаа тул <span class="math inline">\(P(C)=\dfrac{11}{20}\)</span>.)</p>
+</div>
+<div id="p17-4-19" class="book-example">
+<p><strong>17.4.19.</strong> Хоёр буудагч бай руу нэг нэг удаа буудна. Эхний буудагчийн онох магадлал <span class="math inline">\(0{,}7\)</span>, хоёр дахийнх <span class="math inline">\(0{,}8\)</span>. Бай оногдох магадлалыг ол. Буудагчид хоёр хоёр удаа буудвал?</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(A_i\)</span> = {эхний буудагч <span class="math inline">\(i\)</span>-р буудалтаар байг онох}, <span class="math inline">\(B_i\)</span> = {хоёр дахь буудагч <span class="math inline">\(i\)</span>-р буудалтаар байг онох} үзэгдэл, <span class="math inline">\(i=1,2\)</span>; <span class="math inline">\(C\)</span> = {бай оногдсон} үзэгдэл байг.</p>
+<p>Эхлээд буудагчид нэг нэг удаа буудах тохиолдолд бодъё.</p>
+<p><em>Нэгдүгээр бодолт.</em> Нөхцөлөөр <span class="math inline">\(P(A_1)=P(A_2)=0{,}7\)</span>, <span class="math inline">\(P(B_1)=P(B_2)=0{,}8\)</span>.</p>
+<p><span class="math inline">\(C=A_1+B_1\)</span> үзэгдэл нь нэг удаагийн буудалтад байг ядаж нэг буудагч онохыг илэрхийлнэ.</p>
+<p><span class="math inline">\(A_1\)</span> ба <span class="math inline">\(B_1\)</span> үзэгдэл нийцтэй тул <span class="math display">\[
+P(C)=P(A_1+B_1)=P(A_1)+P(B_1)-P(A_1\cdot B_1).
+\]</span> <span class="math inline">\(A_1\)</span> ба <span class="math inline">\(B_1\)</span> үзэгдэл хамааралгүй тул <span class="math inline">\(P(A_1\cdot B_1)=P(A_1)\cdot P(B_1)\)</span>, эндээс <span class="math display">\[
+P(C)=P(A_1)+P(B_1)-P(A_1)\cdot P(B_1)=0{,}7+0{,}8-0{,}7\cdot0{,}8=0{,}94.
+\]</span></p>
+<p><em>Хоёрдугаар бодолт.</em> Бай оногдох (<span class="math inline">\(C\)</span>) гэдэг нь эхний буудагч оносон, хоёр дахь нь алдсан (<span class="math inline">\(A_1\cdot\overline B_1\)</span>); эсвэл хоёр дахь нь оносон, эхнийх нь алдсан (<span class="math inline">\(\overline A_1\cdot B_1\)</span>); эсвэл хоёулаа оносон (<span class="math inline">\(A_1\cdot B_1\)</span>) гэсэн үг. Тэгвэл <span class="math display">\[
+C=A_1+B_1=A_1\overline B_1+\overline A_1B_1+A_1B_1.
+\]</span> Нийцгүй үзэгдлүүдийн магадлал нэмэх дүрмээр <span class="math display">\[
+P(C)=P(A_1\overline B_1)+P(\overline A_1B_1)+P(A_1B_1)=0{,}7\cdot0{,}2+0{,}3\cdot0{,}8+0{,}7\cdot0{,}8=0{,}94.
+\]</span></p>
+<p><em>Гуравдугаар бодолт.</em> <span class="math inline">\(C\)</span>-ийн эсрэг <span class="math inline">\(\overline C\)</span> үзэгдлийн магадлалыг олъё. <span class="math inline">\(\overline C=\overline{A_1+B_1}=\overline A_1\cdot\overline B_1\)</span> = {хоёр буудагч хоёулаа алдсан} нь илэрхий. <span class="math inline">\(\overline A_1\)</span> ба <span class="math inline">\(\overline B_1\)</span> үзэгдэл хамааралгүй тул <span class="math inline">\(P(\overline C)=P(\overline A_1\cdot\overline B_1)=P(\overline A_1)\cdot P(\overline B_1)=0{,}3\cdot0{,}2=0{,}06\)</span>. Иймд <span class="math inline">\(P(C)=1-P(\overline C)=1-0{,}06=0{,}94\)</span>.</p>
+<p>Буудагчид бай руу хоёр хоёр удаа буудвал <span class="math inline">\(C\)</span> үзэгдлийг энэ туршилтын (бай буудах) боломжит <span class="math inline">\(16\)</span> үр дүнгийн <span class="math inline">\(15\)</span> нь ивээнэ. Тухайлбал <span class="math inline">\(A_1\overline A_2\overline B_1\overline B_2\)</span>, <span class="math inline">\(\overline A_1A_2\overline B_1\overline B_2\)</span>, <span class="math inline">\(A_1\overline A_2\overline B_1B_2\)</span>, <span class="math inline">\(\overline A_1A_2B_1B_2\)</span> гэх мэт. Иймд эсрэг <span class="math inline">\(\overline C\)</span> = {дөрвөн буудалт бүгд алдсан} үзэгдлийн магадлалыг олох нь хялбар. <span class="math inline">\(P(\overline C)=P(\overline A_1\overline A_2\overline B_1\overline B_2)=P(\overline A_1)\cdot P(\overline A_2)\cdot P(\overline B_1)\cdot P(\overline B_2)=0{,}3\cdot0{,}3\cdot0{,}2\cdot0{,}2=0{,}0036\)</span>. Ингэхлээр <span class="math inline">\(P(C)=1-P(\overline C)=1-0{,}0036=0{,}9964\)</span>.</p>
+</div>
+<div id="p17-4-20" class="book-example">
+<p><strong>17.4.20.</strong> <span class="math inline">\(100\)</span> бүтээгдэхүүний багцад <span class="math inline">\(10\)</span> нь гологдол. Хяналтын зорилгоор энэ багцаас санамсаргүйгээр <span class="math inline">\(7\)</span> бүтээгдэхүүн авна. Тэдгээрийн дунд хоёроос олон гологдол байвал бүх багцыг гологдуулна. Багц гологдох магадлал ямар байх вэ?</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(7\)</span> бүтээгдэхүүний дунд гурваас цөөнгүй гологдол байвал багц гологдоно; гологдол нь тэг, нэг эсвэл хоёр байвал гологдохгүй.</p>
+<p><span class="math inline">\(A_0\)</span> = {<span class="math inline">\(7\)</span> бүтээгдэхүүний дунд гологдолгүй}, <span class="math inline">\(A_1\)</span> = {<span class="math inline">\(7\)</span>-гийн нэг нь гологдол}, <span class="math inline">\(A_2\)</span> = {<span class="math inline">\(7\)</span>-гийн хоёр нь гологдол} үзэгдэл байг. Тэгвэл <span class="math inline">\(A\)</span> = {багцыг хүлээж авах} үзэгдлийг <span class="math inline">\(A=A_0+A_1+A_2\)</span> гэж бичиж болно. <span class="math inline">\(A_0\)</span>, <span class="math inline">\(A_1\)</span>, <span class="math inline">\(A_2\)</span> үзэгдлүүд нийцгүй тул <span class="math display">\[
+P(A)=P(A_0+A_1+A_2)=P(A_0)+P(A_1)+P(A_2).
+\]</span> <span class="math inline">\(P(A_0)\)</span> магадлалыг магадлалын сонгодог тодорхойлолтоор олъё. <span class="math inline">\(100\)</span>-аас <span class="math inline">\(7\)</span> эд ангийг <span class="math inline">\(n=C_{100}^7\)</span> аргаар сонгож болно. <span class="math inline">\(A_0\)</span> үзэгдлийг <span class="math inline">\(m=C_{90}^7\cdot C_{10}^0=C_{90}^7\)</span> тохиолдол ивээнэ. Иймд <span class="math inline">\(P(A_0)=\dfrac mn=\dfrac{C_{90}^7}{C_{100}^7}\)</span>. Үүнтэй адилаар <span class="math display">\[
+P(A_1)=\frac{C_{10}^1\cdot C_{90}^6}{C_{100}^7},\quad P(A_2)=\frac{C_{10}^2\cdot C_{90}^5}{C_{100}^7}.
+\]</span> Ингэхлээр <span class="math inline">\(P(A)=\dfrac{C_{10}^0\cdot C_{90}^7}{C_{100}^7}+\dfrac{C_{10}^1\cdot C_{90}^6}{C_{100}^7}+\dfrac{C_{10}^2\cdot C_{90}^5}{C_{100}^7}\approx0{,}98\)</span>.</p>
+<p>Иймд багц гологдох магадлал <span class="math inline">\(P(\overline A)=1-P(A)=1-0{,}98=0{,}02\)</span>.</p>
+</div>
+<p><span id="p17-4-21"><strong>17.4.21.</strong></span> Нэг оюутан хөтөлбөрийн <span class="math inline">\(25\)</span> асуултаас <span class="math inline">\(20\)</span>-ыг, хоёр дахь нь зөвхөн <span class="math inline">\(15\)</span>-ыг сурчээ. Тэд тус бүрд нэг асуулт тавина. Дараах магадлалыг ол: а) хоёр оюутан хоёулаа зөв хариулах; б) зөвхөн эхний оюутан зөв хариулах; в) тэдний зөвхөн нэг нь зөв хариулах; г) ядаж нэг оюутан зөв хариулах.</p>
+<p><span id="p17-4-22"><strong>17.4.22.</strong></span> Нэг өрөөнд <span class="math inline">\(4\)</span> охин, <span class="math inline">\(7\)</span> хөвгүүн, нөгөөд <span class="math inline">\(10\)</span> охин, <span class="math inline">\(5\)</span> хөвгүүн байв. Өрөө бүрээс санамсаргүйгээр нэг нэг хүн сонгоно. Хоёулаа хөвгүүн эсвэл хоёулаа охин байх магадлалыг ол.</p>
+<p><span id="p17-4-23"><strong>17.4.23.</strong></span> Зоосыг анх сүлд буух хүртэл хаяна. Тэгш тооны удаа хаях шаардлага гарах магадлал ямар байх вэ?</p>
+<p><span id="p17-4-24"><strong>17.4.24.</strong></span> Асаалтыг залгахад хөдөлгүүр <span class="math inline">\(0{,}9\)</span> магадлалтай ажиллаж эхэлнэ. Хөдөлгүүр асаахын тулд асаалтыг гурваас олонгүй удаа залгах магадлал ямар байх вэ?</p>
+<p><span id="p17-4-25"><strong>17.4.25.</strong></span> Цахилгаан хэлхээг 202-р зурагт үзүүлсэн схемээр угсарчээ. <span class="math inline">\(1\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(3\)</span> дугаартай элементүүд бие биеэсээ үл хамааран харгалзан <span class="math inline">\(0{,}10\)</span>; <span class="math inline">\(0{,}15\)</span>; <span class="math inline">\(0{,}20\)</span> магадлалтай эвдэрч болно. Хэлхээ тасрах магадлал ямар байх вэ?</p>
+<div class="book-figure">
+<p><img src="images/17-4-202.png" class="img-fluid"></p>
+<p>Зураг 202</p>
+</div>
+<p><span id="p17-4-26"><strong>17.4.26.</strong></span> Төхөөрөмж а) цуваа холбосон таван элементээс; б) зэрэгцээ холбосон таван элементээс тогтоно. Элемент бүрийн сааталгүй ажиллах магадлал <span class="math inline">\(0{,}80\)</span>. Тус тусын элементийн саатал хамааралгүй гэж үзээд төхөөрөмж бүхэлдээ сааталгүй ажиллах магадлалыг тодорхойл.</p>
+<p><span id="p17-4-27"><strong>17.4.27.</strong></span> Санамсаргүй бичсэн <span class="math inline">\(\dfrac mn\)</span> бутархайг, <span class="math inline">\(m,n\in\{1,2,3,\ldots,100\}\)</span>, а) <span class="math inline">\(2\)</span>-оор хураах боломжтой; б) <span class="math inline">\(6\)</span>-аар хураах боломжгүй байх магадлал ямар байх вэ?</p>
+<p><span id="p17-4-28"><strong>17.4.28.</strong></span> Буудагч гурван буудалтаар байг ядаж нэг удаа онох магадлал <span class="math inline">\(0{,}875\)</span>. Нэг буудалтаар онох магадлал ямар байх вэ?</p>
+</section>
+<section id="нэмэлт-бодлого" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
+<div class="to-ans">
+<p><a href="./ans-17.html#ans-17-4">Хариу →</a></p>
+</div>
+<p><span id="p17-4-29"><strong>17.4.29.</strong></span> Саванд <span class="math inline">\(3\)</span> цагаан, <span class="math inline">\(4\)</span> хар бөмбөг бий. Түүнээс дараалан хоёр бөмбөг авна. <span class="math inline">\(A_1\)</span> = {эхний бөмбөг цагаан}, <span class="math inline">\(A_2\)</span> = {хоёр дахь бөмбөг цагаан}, <span class="math inline">\(B\)</span> = {авсан бөмбөгүүдийн ядаж нэг нь цагаан} гэж тэмдэглээд <span class="math inline">\(P(A_1\mid A_2)\)</span>, <span class="math inline">\(P(A_1\mid B)\)</span> нөхцөлт магадлалыг бод.</p>
+<p><span id="p17-4-30"><strong>17.4.30.</strong></span> Хоёр шоо хаяна. Онооны нийлбэр <span class="math inline">\(7\)</span>-той тэнцүү буусан нь мэдэгдэж байв. <span class="math inline">\(1\)</span> ба <span class="math inline">\(6\)</span> буусан байх магадлал ямар байх вэ?</p>
+<p><span id="p17-4-31"><strong>17.4.31.</strong></span> <span class="math inline">\(P(A\mid B)&gt;P(B\mid A)\)</span>, <span class="math inline">\(P(A)\ne0\)</span>, <span class="math inline">\(P(B)\ne0\)</span> байг. <span class="math inline">\(P(A)&gt;P(B)\)</span> гэдэг үнэн үү?</p>
+<p><span id="p17-4-32"><strong>17.4.32.</strong></span> Шоог нэг удаа хаяна. <span class="math inline">\(A\)</span> = {сондгой оноо буух}, <span class="math inline">\(B\)</span> = {тэгш оноо буух}, <span class="math inline">\(C\)</span> = {<span class="math inline">\(4\)</span>-өөс бага оноо буух} үзэгдэл. <span class="math inline">\(P(A\mid B)\)</span>, <span class="math inline">\(P(A\mid C)\)</span> магадлалыг бод.</p>
+<p><span id="p17-4-33"><strong>17.4.33.</strong></span> <span class="math inline">\(2\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(5\)</span>, <span class="math inline">\(5\)</span> цифрийн байрыг сольж таван оронтой тоо үүсгэв. Бүх байрлал ижил боломжтой. Гарсан тоо тэгш гэсэн нөхцөлд хоёр <span class="math inline">\(5\)</span> зэрэгцэн байх магадлалыг ол.</p>
+<p><span id="p17-4-34"><strong>17.4.34.</strong></span> Шалгалтын хорин таван билет тус бүр давтагддаггүй хоёр асуулттай. Шалгуулагч зөвхөн <span class="math inline">\(45\)</span> асуултад хариулж чадна. Шалгалтад тэнцэхийн тулд нэг билетийн хоёр асуултад, эсвэл эхний билетийн нэг асуулт ба өөр билетийн заасан нэмэлт асуултад хариулахад хангалттай бол тэнцэх магадлалыг ол.</p>
+<p><span id="p17-4-35"><strong>17.4.35.</strong></span> Бүлэгт зөвхөн германаар ярьдаг <span class="math inline">\(8\)</span> хүн, зөвхөн финляндаар ярьдаг <span class="math inline">\(6\)</span> хүн бий. Санамсаргүй сонгосон хоёр хүн хоёулаа нэг хэлээр ярих магадлал ямар байх вэ?</p>
+<p><span id="p17-4-36"><strong>17.4.36.</strong></span> Саванд <span class="math inline">\(3\)</span> цагаан, <span class="math inline">\(4\)</span> шар, <span class="math inline">\(2\)</span> хар бөмбөг бий. Түүнээс санамсаргүйгээр (буцаалтгүй) нэг нэгээр нь бөмбөг авна. Цагаан бөмбөг шараас түрүүлж гарах магадлал ямар байх вэ?</p>
+<p><span id="p17-4-37"><strong>17.4.37.</strong></span> Ажилчин бие биеэсээ үл хамааран ажилладаг <span class="math inline">\(3\)</span> суурь машиныг хариуцдаг. Ээлжийн турш эхний машин ажилчны анхаарал шаардахгүй магадлал <span class="math inline">\(0{,}9\)</span>, хоёр дахийнх <span class="math inline">\(0{,}8\)</span>, гурав дахийнх <span class="math inline">\(0{,}75\)</span>. Ээлжийн турш а) зөвхөн нэг машин анхаарал шаардах; б) ядаж нэг машин анхаарал шаардах; в) зөвхөн гурав дахь машин ажилчны анхаарал шаардах магадлалыг ол.</p>
+<p><span id="p17-4-38"><strong>17.4.38.</strong></span> Бэлэн бүтээгдэхүүний багцыг хүлээж авахдаа түүвэр хяналт хэрэглэнэ. Үүний тулд санамсаргүйгээр <span class="math inline">\(3\)</span> бүтээгдэхүүн авна. Тэдгээрийн дунд а) ядаж нэг гологдол; б) нэгээс олон гологдол байвал бүх багц гологдоно. <span class="math inline">\(46\)</span> стандарт, <span class="math inline">\(4\)</span> гологдол бүтээгдэхүүнтэй багц ийм хяналтаар хүлээн авагдах магадлалыг хоёр тохиолдолд бод.</p>
+<p><span id="p17-4-39"><strong>17.4.39.</strong></span> Оюутан хөтөлбөрийн <span class="math inline">\(40\)</span> асуултаас <span class="math inline">\(30\)</span>-ыг мэднэ. Шалгагч оюутны мэдлэгийн цоорхойг илрүүлэх хүртлээ асуулт тавина. а) хоёр асуулт; б) хоёроос олон асуулт; в) таваас цөөн асуулт тавих магадлалыг ол.</p>
+<p><span id="p17-4-40"><strong>17.4.40.</strong></span> Цахилгаан хэлхээ (196-р зургийн <span class="math inline">\(a\)</span>) <span class="math inline">\(4\)</span> элементээс тогтох ба өгсөн хугацаанд элементүүд эвдрэх нь <span class="math inline">\(q_1=0{,}1\)</span>; <span class="math inline">\(q_2=0{,}2\)</span>; <span class="math inline">\(q_3=0{,}3\)</span>; <span class="math inline">\(q_4=0{,}4\)</span> магадлалтай хамааралгүй үзэгдлүүд. Хэлхээ тасрах магадлалыг ол.</p>
+<p><span id="p17-4-41"><strong>17.4.41.</strong></span> Цахилгаан хэлхээ <span class="math inline">\(5\)</span> элементээс тогтоно: а) Зураг 197; б) Зураг 198. Тус тусын элементийн саатал хамааралгүй гэж үзэн хэлхээ тасрах магадлалыг ол. Элементүүдийн саатах магадлал харгалзан <span class="math inline">\(q_1=0{,}1\)</span>; <span class="math inline">\(q_2=0{,}15\)</span>; <span class="math inline">\(q_3=0{,}15\)</span>; <span class="math inline">\(q_4=0{,}15\)</span>; <span class="math inline">\(q_5=0{,}2\)</span>.</p>
+<p><span id="p17-4-42"><strong>17.4.42.</strong></span> Хоёр тоглогч ээлжлэн а) зоос; б) шоо хаяна. Түрүүлж сүлд (а тохиолдолд), зургаа (б тохиолдолд) буулгасан нь хожно. Эхний тоглогч хожих магадлалыг ол.</p>
+<p><span id="p17-4-43"><strong>17.4.43.</strong></span> <span class="math inline">\(10\)</span> ижил картонд нэг нэгээр нь бичсэн <span class="math inline">\(0\)</span>-ээс <span class="math inline">\(9\)</span> хүртэлх цифрүүдээс нэг нэгээр нь <span class="math inline">\(4\)</span> цифр авч эгнүүлэн тавина. Гарсан тоо а) <span class="math inline">\(1957\)</span>; б) <span class="math inline">\(2003\)</span> байх магадлал ямар байх вэ? Буцаалтгүй ба буцаалттай сонгох хоёр тохиолдлыг авч үз.</p>
+<p><span id="p17-4-44"><strong>17.4.44.</strong></span> Хоёр буугаар зэрэг буудахад байг яг нэг нь онох магадлал <span class="math inline">\(0{,}35\)</span>. Хоёр дахь бууны нэг буудалтаар онох магадлал <span class="math inline">\(0{,}75\)</span> бол эхний бууны нэг буудалтаар онох магадлалыг ол.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p><span id="p17-4-45"><strong>17.4.45.</strong></span> Нэг төхөөрөмжийн ажиллагаа дөрвөн блокийн нэг нь эвдэрснээс зогсов. Төхөөрөмж ажиллаж эхлэх хүртэл санамсаргүй авсан блокийг дараалан шинээр солино (шинэ блокийг солихгүй). а) нэг блок; б) хоёр блок; в) дөрвөн блок солих шаардлага гарах магадлал ямар байх вэ?</p>
+<p><span id="p17-4-46"><strong>17.4.46.</strong></span> Боолтыг автоматаар үйлдвэрлэхэд дунджаар <span class="math inline">\(3\%\)</span> гологдол гарна. Хяналтад авсан <span class="math inline">\(5\)</span> боолтын дунд а) нэг ч гологдол байхгүй; б) яг нэг гологдол байх магадлал ямар байх вэ?</p>
+<p><span id="p17-4-47"><strong>17.4.47.</strong></span> Сугалааны тасалбарын дөрөвний нэг нь хонжвортой. <span class="math inline">\(0{,}9\)</span>-өөс багагүй магадлалтайгаар ядаж нэг тасалбар хожно гэдэгт итгэлтэй байхын тулд хэдэн тасалбар авах хэрэгтэй вэ?</p>
+<p><span id="p17-4-48"><strong>17.4.48.</strong></span> Буудагч анх онох хүртлээ бай руу буудна. Нэг буудалтаар онох магадлал <span class="math inline">\(0{,}5\)</span>. а) <span class="math inline">\(7\)</span> удаа; б) <span class="math inline">\(7\)</span>-оос олонгүй удаа буудах магадлал ямар байх вэ?</p>
+<p><span id="p17-4-49"><strong>17.4.49.</strong></span> А, А, И, Л, М, Н үсэгтэй картуудаас санамсаргүйгээр нэг нэгээр нь авч эгнүүлэн тавина. а) МИНА; б) НАЛИМ; в) МАЛИНА гэсэн үг гарах магадлалыг ол.</p>
+<p><span id="p17-4-50"><strong>17.4.50.</strong></span> Худалдан авагч гурван дэлгүүр хэсэж хэрэгтэй зүйлээ хайна. Дэлгүүр бүрд тэр зүйл байх магадлал <span class="math inline">\(0{,}2\)</span>. Хайсан зүйлээ олох, олохгүйн аль нь илүү магадлалтай вэ?</p>
+<p><span id="p17-4-51"><strong>17.4.51.</strong></span> Захиалсан хот хоорондын яриа (өгсөн хугацаанд) болохгүй байх магадлалыг ол; энэ хугацаанд холбооны бүх суваг завгүй байх магадлал <span class="math inline">\(0{,}7\)</span>, дуудаж буй хүн байхгүй байх магадлал <span class="math inline">\(0{,}4\)</span>.</p>
+<p><span id="p17-4-52"><strong>17.4.52.</strong></span> Оюутан хүрээлэндээ <span class="math inline">\(20\)</span> минут тутам явдаг автобусаар эсвэл <span class="math inline">\(10\)</span> минут тутам явдаг троллейбусаар хүрч болно. Буудал дээр ирсэн оюутан ойрын <span class="math inline">\(5\)</span> минутад явах магадлалыг ол.</p>
+</section>
+<section id="хяналтын-асуулт-ба-хүндэвтэр-бодлого" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="хяналтын-асуулт-ба-хүндэвтэр-бодлого">Хяналтын асуулт ба хүндэвтэр бодлого</h2>
+<div class="to-ans">
+<p><a href="./ans-17.html#ans-17-4">Хариу →</a></p>
+</div>
+<p><span id="p17-4-53"><strong>17.4.53.</strong></span> Нөхцөлт магадлалын чанаруудыг батал: а) <span class="math inline">\(P(\Omega\mid B)=1\)</span>; б) <span class="math inline">\(P(A\mid B)=1-P(\overline A\mid B)\)</span>; в) <span class="math inline">\(P(A+C\mid B)=P(A\mid B)+P(C\mid B)-P(AC\mid B)\)</span>.</p>
+<p><span id="p17-4-54"><strong>17.4.54.</strong></span> <span class="math inline">\(P(A\mid B)+P(A\mid\overline B)=1\)</span> тэнцэтгэл үнэн үү?</p>
+<p><span id="p17-4-55"><strong>17.4.55.</strong></span> Айл хоёр хүүхэдтэй. Хүү, охин төрөх нь хамааралгүй, ижил магадлалтай үзэгдэл гэж үзээд а) хоёр хүүхэд хоёулаа хүү байх; б) айлд хүү байгаа нь мэдэгдэж байвал хоёр хүүхэд хоёулаа хүү байх магадлалыг бод.</p>
+<p><span id="p17-4-56"><strong>17.4.56.</strong></span> Дараах үзэгдлүүд хамааралтай юу: а) нийцгүй үзэгдлүүд; б) бүтэн систем үүсгэх үзэгдлүүд?</p>
+<p><span id="p17-4-57"><strong>17.4.57.</strong></span> <span class="math inline">\(AB=\varnothing\)</span>, <span class="math inline">\(P(A)&gt;0\)</span>, <span class="math inline">\(P(B)&gt;0\)</span> нь мэдэгдэж байна. <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> үзэгдэл хамааралтай болохыг батал.</p>
+<p><span id="p17-4-58"><strong>17.4.58.</strong></span> <span class="math inline">\(5\)</span> саваа бүрийг дурын байдлаар богино, урт гэсэн хоёр хэсэг болгон хугална. Гарсан хэсгүүдээс санамсаргүйгээр <span class="math inline">\(5\)</span> «шинэ» саваа үүсгэнэ. а) хэсгүүд анх байснаараа нийлэх; б) урт саваа бүр богинотой нийлэх магадлал ямар байх вэ?</p>
+<p><span id="p17-4-59"><strong>17.4.59.</strong></span> Цагаан ба хар шоо хаяв. Цагаан шоо хараасаа олон оноогоор буух магадлал ямар байх вэ?</p>
+<p><span id="p17-4-60"><strong>17.4.60.</strong></span> Захиалагч утасны дугаарын сүүлчийн цифрийг мартаад санамсаргүйгээр залгана. Түүнд таваас олонгүй удаа залгах шаардлага гарах магадлал ямар байх вэ?</p>
+<p><span id="p17-4-61"><strong>17.4.61.</strong></span> <span class="math display">\[
+P(A\mid B)=P(A\mid\overline B)
+\]</span> гэдэг нь мэдэгдэж байна. <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> үзэгдэл хамааралгүй болохыг батал.</p>
+<p><span id="p17-4-62"><strong>17.4.62.</strong></span> <span class="math inline">\(3\)</span> зоос хаяв. <span class="math inline">\(A\)</span> = {эхний зоос тоогоороо буусан}, <span class="math inline">\(B\)</span> = {ядаж нэг зоос тоогоороо буусан} үзэгдэл хамааралтай юу, хамааралгүй юу гэдгийг тодорхойл.</p>
+<p><span id="p17-4-63"><strong>17.4.63.</strong></span> Өгсөн багажийн <span class="math inline">\(p\)</span> найдваршлыг нэмэгдүүлэхийн тулд түүнийг хэд хэдэн ижил багажаар давхардуулж, ажилладаг систем бий болгоно (ядаж нэг багаж нь ажиллаж байвал систем ажиллана). Найдваршлыг нь өгсөн <span class="math inline">\(p_1\)</span> магадлал хүртэл нэмэгдүүлэхийн тулд хэдэн багаж авах хэрэгтэй вэ?</p>
+<p><span id="p17-4-64"><strong>17.4.64.</strong></span> Саванд хоёр цагаан, гурван хар бөмбөг бий. Хоёр тоглогч ээлжлэн (буцаалтгүй) нэг нэг бөмбөг авна. Цагаан бөмбөгийг түрүүлж авсан нь хожно. Эхний тоглогч хожих магадлалыг ол.</p>
+<p><span id="p17-4-65"><strong>17.4.65.</strong></span> Цахилгаан хэлхээ <span class="math inline">\(5\)</span> элементээс тогтох ба (Зураг 203) өгсөн хугацаанд элементүүд эвдрэх нь харгалзан <span class="math inline">\(q_i\)</span> (<span class="math inline">\(i=1,2,3,4,5\)</span>) магадлалтай, бүлээрээ хамааралгүй үзэгдлүүд. Хэлхээ тасрах магадлалыг ол.</p>
+<div class="book-figure">
+<p><img src="images/17-4-203.png" class="img-fluid"></p>
+<p>Зураг 203</p>
+</div>
+
+
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын (2-р курс) 311-р хуудсанд «нэг удаа онох» гэснийг яг нэг буу онох гэж ойлгоно: <span class="math inline">\(0{,}25p+0{,}75(1-p)=0{,}35\)</span>.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
+// (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
+document.addEventListener("DOMContentLoaded", function () {
+  if (!window.tippy) return;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const pages = {};
+  const here = location.href.split("#")[0];
+
+  function page(url) {
+    if (url === here) return Promise.resolve(document);
+    if (!pages[url]) {
+      pages[url] = fetch(url).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.text();
+      }).then(function (t) { return new DOMParser().parseFromString(t, "text/html"); });
+      pages[url].catch(function () { delete pages[url]; });
+    }
+    return pages[url];
+  }
+
+  function preview(doc, id) {
+    let el = doc.getElementById(id);
+    if (!el) return null;
+    if (id.startsWith("int-")) el = el.closest("p") || el;
+    const box = document.createElement("div");
+    box.className = "xref-preview";
+    box.appendChild(document.importNode(el, true));
+    box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
+    box.querySelectorAll("[id]").forEach(function (n) {
+      if (!n.closest("svg")) n.removeAttribute("id");
+    });
+    return box;
+  }
+
+  document.querySelectorAll('main a[href*="#"]').forEach(function (a) {
+    const id = decodeURIComponent(a.hash.slice(1));
+    if (!isTarget.test(id) || a.origin !== location.origin) return;
+    const url = a.href.split("#")[0];
+    let ready = false, loading = false;
+    window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+      interactive: true, interactiveBorder: 10, placement: "bottom-start",
+      appendTo: function () { return document.body; },
+      touch: false,
+      onShow: function (tip) {
+        if (ready) return;
+        if (!loading) {
+          loading = true;
+          page(url).then(function (doc) {
+            const box = preview(doc, id);
+            if (!box) return;
+            tip.setContent(box);
+            ready = true;
+            if (a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () {}).finally(function () { loading = false; });
+        }
+        return false;
+      },
+      onMount: function (tip) {
+        // Бусад хуудаснаас авсан томьёог зурна
+        const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
+          return !m.querySelector("mjx-container");
+        });
+        if (!raw || !window.MathJax || !MathJax.typeset) return;
+        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        try {
+          MathJax.typeset([tip.popper]);
+          done();
+        } catch (e) {
+          MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
+        }
+      }
+    });
+  });
+});
+
+// Мөрөнд багтахгүй урт томьёог (утасны дэлгэцэд) дотор нь гүйлгэдэг болгоно.
+window.addEventListener("load", function () {
+  const main = document.querySelector("main");
+  if (!main || !window.MathJax || !MathJax.startup) return;
+  function mark() {
+    const all = Array.from(main.querySelectorAll("span.math.inline"));
+    all.forEach(function (m) { m.classList.remove("math-wide"); });
+    const wide = all.filter(function (m) {
+      const c = m.querySelector("mjx-container"), box = m.closest("p, li, td, th, div");
+      if (!c || !box || m.closest("table")) return false;
+      const edge = box.getBoundingClientRect().right + 2;
+      return Array.from(c.querySelectorAll("mjx-math, mjx-math > *")).concat(c).some(function (e) {
+        return e.getBoundingClientRect().right > edge;
+      });
+    });
+    wide.forEach(function (m) { m.classList.add("math-wide"); });
+  }
+  MathJax.startup.promise.then(mark);
+  let width = window.innerWidth, timer;
+  window.addEventListener("resize", function () {
+    if (window.innerWidth === width) return;
+    width = window.innerWidth;
+    clearTimeout(timer);
+    timer = setTimeout(mark, 300);
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Харанхуй горим");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Харанхуй горим");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Хууллаа!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Хууллаа!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(шинэ tab-д нээгдэнэ)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Гүйлгэж үзэх код","output":"Гүйлгэж үзэх үр дүн"};
+  </script>
+<nav class="page-navigation" aria-label="Өмнөх ба дараах хуудас">
+  <div class="nav-page nav-page-previous">
+      <a href="./17-3.html" class="pagination-link" aria-label="17.3 Санамсаргүй үзэгдлийн магадлал">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">17.3 Санамсаргүй үзэгдлийн магадлал</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./17-5.html" class="pagination-link" aria-label="17.5 Бүтэн магадлалын томьёо. Бейесийн томьёо">
+        <span class="nav-page-text">17.5 Бүтэн магадлалын томьёо. Бейесийн томьёо</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

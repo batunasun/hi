@@ -1,0 +1,2283 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>5.5 Хоёрдугаар эрэмбийн гадаргуу – Дээд математикийн бодлогын хураамж</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./5-test.html" rel="next">
+<link href="./5-4.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Олдсонгүй",
+    "search-matching-documents-text": "хуудас олдлоо",
+    "search-copy-link-title": "Хайлтын холбоосыг хуулах",
+    "search-hide-matches-text": "Нэмэлт илэрцийг нуух",
+    "search-more-match-text": "илэрц энэ хуудсанд нэмж бий",
+    "search-more-matches-text": "илэрц энэ хуудсанд нэмж бий",
+    "search-clear-button-title": "Арилгах",
+    "search-text-placeholder": "Хайх",
+    "search-detached-cancel-button-title": "Болих",
+    "search-submit-button-title": "Хайх",
+    "search-label": "Хайх"
+  }
+}</script>
+<meta name="robots" content="noindex, nofollow">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Үндсэн агуулга руу очих</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Хэрэгслийн мөр">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Гарчгийг нээх, хаах" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Байрлал"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./5-1.html">5. Огторгуй дахь аналитик геометр</a></li><li class="breadcrumb-item"><a href="./5-5.html">5.5 Хоёрдугаар эрэмбийн гадаргуу</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Хайх" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Номын гарчиг">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Дээд математикийн бодлогын хураамж</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Харанхуй горим" aria-label="Харанхуй горим"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Хайх"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">1. Матриц ба тодорхойлогч</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Матрицууд дээр хийх үйлдлүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Тодорхойлогчууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Матрицын ранг</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Урвуу матриц. Матрицан тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">2. Шугаман тэгшитгэлийн систем</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Шугаман тэгшитгэлийн системийн шинжилгээ. Кронеккер–Капеллийн теорем. Гауссын арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Шугаман тэгшитгэлийн системийг урвуу матрицаар бодох. Крамерын томьёо</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Нэгэн төрлийн ба нэгэн төрлийн бус шугаман тэгшитгэлийн систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">3. Вектор алгебр</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.1 Вектор. Вектор дээр хийх шугаман үйлдэл. Векторыг задлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.2 Векторуудын скаляр үржвэр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.3 Векторуудын вектор үржвэр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.4 Векторуудын холимог үржвэр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">4. Хавтгай дахь аналитик геометр</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Хавтгай дахь координатын арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Хавтгай дахь шулуун</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Хоёрдугаар эрэмбийн муруй</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">5. Огторгуй дахь аналитик геометр</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Огторгуй дахь координатын арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Огторгуй дахь хавтгай</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Огторгуй дахь шулуун</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Огторгуй дахь шулуун ба хавтгай</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-5.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">5.5 Хоёрдугаар эрэмбийн гадаргуу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">6. Функц ба хязгаар</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Функц ба түүний график</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Дараалал ба түүний чанар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Дарааллын хязгаар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.4 Функцийн хязгаар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.5 Функцийн тасралтгүй чанар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">7. Уламжлал ба түүний хэрэглээ</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.1 Функцийн уламжлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.2 Дифференциал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.3 Дундаж утгын теоремууд. Лопиталийн дүрэм. Тейлорын томьёо</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.4 Функцийг судлах ба графикийг байгуулах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">8. Тодорхой бус интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.1 Интегралчлалын үндсэн чанарууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.2 Интегралчлах үндсэн аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.3 Рационал бутархайг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.4 Иррационал функцийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.5 Тригонометр функцийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">9. Тодорхой интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.1 Бодох аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.2 Өргөтгөсөн интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.3 Тодорхой интегралын хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">10. Комплекс тоо</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10.1 Комплекс тоо, үндсэн ойлголт. Комплекс тооны геометр дүрслэл. Комплекс тооны бичлэгийн хэлбэрүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10.2 Комплекс тоон дээр хийх үйлдэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" aria-controls="quarto-sidebar-section-11" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-11-label">11. Олон хувьсагчийн функц</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-11" aria-labelledby="quarto-sidebar-section-11-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.1 Олон хувьсагчийн функцийн тухай ойлголт. Хоёр хувьсагчийн функцийн график ба түвшний шугам</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.2 Функцийн цэг дээрх хязгаар. Функцийн цэг ба олонлог дээрх тасралтгүй чанар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.3 Тухайн уламжлал. Бүтэн дифференциал. Функцийг шугамчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.4 Давхар ба далд функцийг дифференциалчлах. Гадаргуугийн шүргэгч ба нормаль</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.5 Дээд эрэмбийн тухайн уламжлал ба дифференциал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.6 Чиглэлээр авсан уламжлал. Градиент</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.7 Хоёр хувьсагчийн функцийн экстремум</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" aria-controls="quarto-sidebar-section-12" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-12-label">12. Цуваа</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-12" aria-labelledby="quarto-sidebar-section-12-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.1 Цувааны тухай ойлголт. Эерэг гишүүдтэй цуваа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.2 Тэмдэг хувьсах цуваа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.3 Зэрэгт цуваа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.4 Фурьегийн цуваа</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-13" aria-controls="quarto-sidebar-section-13" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-13-label">13. Нэгдүгээр эрэмбийн дифференциал тэгшитгэл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-13" aria-labelledby="quarto-sidebar-section-13-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.1 Үндсэн ойлголтууд. Хувьсагч нь ялгагдах тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.2 Нэгэн төрлийн дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.3 Шугаман тэгшитгэл. Бернуллийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.4 Бүтэн дифференциалт тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.5 Лагранж ба Клерогийн тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§1–§5-ын хяналтын ажил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.6 Дээд эрэмбийн дифференциал тэгшитгэлийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.7 Дээд эрэмбийн шугаман дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.8 Дифференциал тэгшитгэлийн системийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-test2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">§6–§8-ын хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-14" aria-controls="quarto-sidebar-section-14" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-14-label">14. Давхар интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-14" aria-labelledby="quarto-sidebar-section-14-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.1 Хоёрлосон интеграл. Чанарууд ба бодох аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.2 Хоёрлосон интегралд хувьсагч солих</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.3 Хоёрлосон интегралын хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.4 Гурвалсан интеграл. Чанарууд, бодох арга, хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-15" aria-controls="quarto-sidebar-section-15" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-15-label">15. Муруй шугаман ба гадаргуун интеграл</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-15" aria-labelledby="quarto-sidebar-section-15-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.1 Нэгдүгээр төрлийн муруй шугаман интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.2 Хоёрдугаар төрлийн муруй шугаман интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.3 Гадаргуун интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-16" aria-controls="quarto-sidebar-section-16" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-16-label">16. Орны онол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-16" aria-labelledby="quarto-sidebar-section-16-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.1 Скаляр ба вектор орон. Түвшний гадаргуу. Вектор шугам</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.2 Вектор орны дивергенц ба ротор. Гамильтоны оператор</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.3 Вектор орны урсгал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.4 Вектор орны циркуляц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.5 Потенциал ба соленоид орон</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-17" aria-controls="quarto-sidebar-section-17" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-17-label">17. Магадлалын онол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-17" aria-labelledby="quarto-sidebar-section-17-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.1 Комбинаторикийн элементүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.2 Санамсаргүй үзэгдэл. Үзэгдэл дээр хийх үйлдлүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.3 Санамсаргүй үзэгдлийн магадлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.4 Нөхцөлт магадлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.5 Бүтэн магадлалын томьёо. Бейесийн томьёо</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.6 Бернуллийн туршилтын схем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.7 Бернуллийн схем дэх ойролцоо томьёонууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.8 Дискрет санамсаргүй хэмжигдэхүүн</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.9 Тасралтгүй санамсаргүй хэмжигдэхүүн</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.10 Санамсаргүй хэмжигдэхүүний тоон үзүүлэлтүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.11 Санамсаргүй хэмжигдэхүүний хамгийн чухал тархалтууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.12 Санамсаргүй хэмжигдэхүүний систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.13 Санамсаргүй хэмжигдэхүүний функц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.14 Магадлалын онолын хязгаарын теоремууд</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-18" aria-controls="quarto-sidebar-section-18" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-18-label">18. Комплекс хувьсагчийн функцийн онол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-18" aria-labelledby="quarto-sidebar-section-18-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.1 Комплекс хувьсагчийн үндсэн элементар функцүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.2 Аналитик функц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.3 Комплекс хувьсагчийн функцийг интегралчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.4 Лораны цуваа. Тусгаарлагдсан онцгой цэгүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.5 Суутгал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-19" aria-controls="quarto-sidebar-section-19" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-19-label">19. Операторын тоолол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-19" aria-labelledby="quarto-sidebar-section-19-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.1 Оригиналын дүр. Лапласын хувиргалт. Дүрийг олох</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.2 Функцүүдийн хуниас. Дүрээр оригиналыг олох</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.3 Операторын тооллын хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-test.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19-р бүлгийн хяналтын ажил</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-20" aria-controls="quarto-sidebar-section-20" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-20-label">Бодлогын хариу</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-20" aria-labelledby="quarto-sidebar-section-20-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-3.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-4.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-5.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-6.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-7.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">7-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-8.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">8-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-9.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">9-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">10-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">13-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">14-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-15.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">15-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-16.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-17.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">17-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-18.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18-р бүлгийн хариу</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ans-19.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19-р бүлгийн хариу</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./app.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Хавсралт</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#хоёрдугаар-эрэмбийн-гадаргуугийн-тэгшитгэлийн-каноник-хэлбэр.-геометр-дүрслэл" id="toc-хоёрдугаар-эрэмбийн-гадаргуугийн-тэгшитгэлийн-каноник-хэлбэр.-геометр-дүрслэл" class="nav-link active" data-scroll-target="#хоёрдугаар-эрэмбийн-гадаргуугийн-тэгшитгэлийн-каноник-хэлбэр.-геометр-дүрслэл">Хоёрдугаар эрэмбийн гадаргуугийн тэгшитгэлийн каноник хэлбэр. Геометр дүрслэл</a></li>
+  <li><a href="#параллель-огтлолын-арга" id="toc-параллель-огтлолын-арга" class="nav-link" data-scroll-target="#параллель-огтлолын-арга">Параллель огтлолын арга</a></li>
+  <li><a href="#гадаргуу-ба-хавтгайн-огтлолцол" id="toc-гадаргуу-ба-хавтгайн-огтлолцол" class="nav-link" data-scroll-target="#гадаргуу-ба-хавтгайн-огтлолцол">Гадаргуу ба хавтгайн огтлолцол</a></li>
+  <li><a href="#бодлого" id="toc-бодлого" class="nav-link" data-scroll-target="#бодлого">Бодлого</a></li>
+  <li><a href="#нэмэлт-бодлого" id="toc-нэмэлт-бодлого" class="nav-link" data-scroll-target="#нэмэлт-бодлого">Нэмэлт бодлого</a></li>
+  <li><a href="#хүндэвтэр-бодлого" id="toc-хүндэвтэр-бодлого" class="nav-link" data-scroll-target="#хүндэвтэр-бодлого">Хүндэвтэр бодлого</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Байрлал"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./5-1.html">5. Огторгуй дахь аналитик геометр</a></li><li class="breadcrumb-item"><a href="./5-5.html">5.5 Хоёрдугаар эрэмбийн гадаргуу</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="s5-5" class="quarto-section-identifier">5.5 Хоёрдугаар эрэмбийн гадаргуу</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><span class="math inline">\(\mathbb R^3\)</span> огторгуйд <span class="math inline">\(Oxyz\)</span> тэгш өнцөгт координатын систем оруулбал <em>гадаргуу</em> бүр ямар нэг <span class="math inline">\(F(x,y,z)=0\)</span> <em>тэгшитгэлээр</em> тодорхойлогдоно; <span class="math inline">\((x,y,z)\)</span> нь гадаргуугийн дурын цэгийн координат. <span class="math inline">\(F(x,y,z)\)</span> нь <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span>, <span class="math inline">\(z\)</span> хувьсагчдын хувьд <em>хоёроос ихгүй</em> зэргийн <em>олон гишүүнт</em> бол <span class="math inline">\(F(x,y,z)=0\)</span> тэгшитгэлийг <em>хоёрдугаар эрэмбийн тэгшитгэл</em>, энэ тэгшитгэлээр дүрслэгдэх гадаргууг <em>хоёрдугаар эрэмбийн гадаргуу</em> гэнэ.</p>
+<p>Гадаргуу координатын системийн хувьд онцгой байрлалтай (жишээлбэл, зарим координатын хавтгайн хувьд тэгш хэмтэй, эсвэл орой нь координатын эхэд байх гэх мэт) бол тэгшитгэл нь <em>каноник</em> гэж нэрлэгдэх нэлээд энгийн хэлбэртэй байна.</p>
+<section id="хоёрдугаар-эрэмбийн-гадаргуугийн-тэгшитгэлийн-каноник-хэлбэр.-геометр-дүрслэл" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="хоёрдугаар-эрэмбийн-гадаргуугийн-тэгшитгэлийн-каноник-хэлбэр.-геометр-дүрслэл">Хоёрдугаар эрэмбийн гадаргуугийн тэгшитгэлийн каноник хэлбэр. Геометр дүрслэл</h2>
+<p><strong>1)</strong> Координатын эхэд төвтэй, <span class="math inline">\(R\)</span> радиустай <em>бөмбөрцөг</em> (зураг 56): <span class="math display">\[
+x^2+y^2+z^2=R^2.
+\]</span></p>
+<div class="book-figure">
+<p><img src="images/5-5-56.png" class="img-fluid"></p>
+<p>Зураг 56</p>
+</div>
+<p><span class="math inline">\((x-x_0)^2+(y-y_0)^2+(z-z_0)^2=R^2\)</span> тэгшитгэл <span class="math inline">\(M_0(x_0,y_0,z_0)\)</span> цэгт төвтэй, <span class="math inline">\(R\)</span> радиустай бөмбөрцгийг дүрсэлнэ.</p>
+<p><strong>2)</strong> <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> хагас тэнхлэгтэй, координатын эхэд төвтэй <em>эллипсоид</em> (зураг 57): <span class="math display">\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}+\frac{z^2}{c^2}=1.
+\]</span></p>
+<p><span class="math inline">\(a=b=c=R\)</span> үед <em>эллипсоид</em> нь <span class="math inline">\(R\)</span> радиустай бөмбөрцөг болно.</p>
+<div class="book-figure">
+<p><img src="images/5-5-57.png" class="img-fluid"></p>
+<p>Зураг 57</p>
+</div>
+<p><strong>3)</strong> <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> хагас тэнхлэгтэй, <span class="math inline">\(Oz\)</span> тэнхлэгтэй <em>нэг хөндийт гиперболоид</em> (зураг 58): <span class="math display">\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}-\frac{z^2}{c^2}=1.
+\]</span></p>
+<div class="book-figure">
+<p><img src="images/5-5-58.png" class="img-fluid"></p>
+<p>Зураг 58</p>
+</div>
+<p>Гиперболоидын <span class="math inline">\(z=h\)</span> хэвтээ хавтгайгаарх огтлолууд нь эллипс: <span class="math display">\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}=1+\frac{h^2}{c^2}.
+\]</span></p>
+<p>Гиперболоидын <span class="math inline">\(x=h\)</span> эсвэл <span class="math inline">\(y=h\)</span> босоо хавтгайгаарх огтлолууд нь гипербол: <span class="math display">\[
+\frac{y^2}{b^2}-\frac{z^2}{c^2}=1-\frac{h^2}{a^2}\quad\text{эсвэл}\quad\frac{x^2}{a^2}-\frac{z^2}{c^2}=1-\frac{h^2}{b^2}.
+\]</span></p>
+<p><strong>4)</strong> <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> хагас тэнхлэгтэй, <span class="math inline">\(Oz\)</span> тэнхлэгтэй <em>хоёр хөндийт гиперболоид</em> (зураг 59): <span class="math display">\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}-\frac{z^2}{c^2}=-1.
+\]</span></p>
+<p>Гиперболоидын <span class="math inline">\(z=h\)</span>, <span class="math inline">\(|h|&gt;c\)</span> хэвтээ хавтгайгаарх огтлолууд нь эллипс: <span class="math display">\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}=\frac{h^2}{c^2}-1.
+\]</span></p>
+<p>Гиперболоидын <span class="math inline">\(x=h\)</span> эсвэл <span class="math inline">\(y=h\)</span> босоо хавтгайгаарх огтлолууд нь гипербол: <span class="math display">\[
+\frac{y^2}{b^2}-\frac{z^2}{c^2}=-\frac{h^2}{a^2}-1\quad\text{эсвэл}\quad\frac{x^2}{a^2}-\frac{z^2}{c^2}=-\frac{h^2}{b^2}-1.
+\]</span></p>
+<div class="book-figure">
+<p><img src="images/5-5-59.png" class="img-fluid"></p>
+<p>Зураг 59</p>
+</div>
+<p><strong>5)</strong> <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(p\)</span> параметртэй, координатын эхэд оройтой <em>эллиптик параболоид</em> (зураг 60): <span class="math display">\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}=2pz.
+\]</span></p>
+<div class="book-figure">
+<p><img src="images/5-5-60.png" class="img-fluid"></p>
+<p>Зураг 60</p>
+</div>
+<p>Параболоидын <span class="math inline">\(z=h\)</span> (<span class="math inline">\(p&gt;0\)</span> үед <span class="math inline">\(h&gt;0\)</span>, <span class="math inline">\(p&lt;0\)</span> үед <span class="math inline">\(h&lt;0\)</span>) хэвтээ хавтгайгаарх огтлолууд нь эллипс: <span class="math display">\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}=2ph.
+\]</span></p>
+<p>Параболоидын <span class="math inline">\(x=h\)</span> эсвэл <span class="math inline">\(y=h\)</span> босоо хавтгайгаарх огтлолууд нь парабол: <span class="math display">\[
+\frac{y^2}{b^2}=2pz-\frac{h^2}{a^2}\quad\text{эсвэл}\quad\frac{x^2}{a^2}=2pz-\frac{h^2}{b^2}.
+\]</span></p>
+<p><strong>6)</strong> <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(p\)</span> параметртэй, координатын эхэд оройтой <em>гиперболлог параболоид</em> (зураг 61): <span class="math display">\[
+\frac{x^2}{a^2}-\frac{y^2}{b^2}=2pz.
+\]</span></p>
+<div class="book-figure">
+<p><img src="images/5-5-61.png" class="img-fluid"></p>
+<p>Зураг 61</p>
+</div>
+<p>Параболоидын <span class="math inline">\(z=h\)</span> хэвтээ хавтгайгаарх огтлолууд нь гипербол: <span class="math display">\[
+\frac{x^2}{2a^2ph}-\frac{y^2}{2b^2ph}=1.
+\]</span></p>
+<p><span class="math inline">\(x=h\)</span> ба <span class="math inline">\(y=h\)</span> босоо хавтгайгаарх огтлолууд нь парабол:<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> <span class="math display">\[
+\frac{y^2}{b^2}=-2pz+\frac{h^2}{a^2}\quad\text{ба}\quad\frac{x^2}{a^2}=2pz+\frac{h^2}{b^2}.
+\]</span></p>
+<p><strong>7)</strong> Координатын эхэд оройтой, <span class="math inline">\(Oz\)</span> тэнхлэгтэй <em>эллиптик конус</em> (зураг 62): <span class="math display">\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}-\frac{z^2}{c^2}=0.
+\]</span></p>
+<div class="book-figure">
+<p><img src="images/5-5-62.png" class="img-fluid"></p>
+<p>Зураг 62</p>
+</div>
+<p><span class="math inline">\(a=b\)</span> бол конус дугуй конус болно. Конусын хэвтээ хавтгайгаарх огтлолууд нь эллипс: <span class="math display">\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}=\frac{h^2}{c^2}
+\]</span></p>
+<p>(<span class="math inline">\(h=0\)</span> үед эллипс цэг болж хувирна).</p>
+<p>Конусын <span class="math inline">\(x=h\)</span> ба <span class="math inline">\(y=h\)</span> босоо хавтгайгаарх огтлолууд нь <span class="math display">\[
+\frac{y^2}{b^2}-\frac{z^2}{c^2}=-\frac{h^2}{a^2},\quad\frac{x^2}{a^2}-\frac{z^2}{c^2}=-\frac{h^2}{b^2}\quad(h\neq0)
+\]</span></p>
+<p>гиперболууд, эсвэл <span class="math display">\[
+\frac{y^2}{b^2}-\frac{z^2}{c^2}=0\quad\text{ба}\quad\frac{x^2}{a^2}-\frac{z^2}{c^2}=0\quad(h=0)
+\]</span></p>
+<p>огтлолцсон хос шулуун.</p>
+<p>Хоёрдугаар эрэмбийн гадаргууд хоёрдугаар эрэмбийн шугам чиглүүлэгчтэй цилиндрүүд хамаарна. Бид чиглүүлэгч нь <span class="math inline">\(Oxy\)</span> хавтгайд байрлах, байгуулагч нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй параллель шулуун байх цилиндрүүдийг жагсаахаар хязгаарлая.</p>
+<p><strong>8)</strong> Цилиндрүүд:</p>
+<ol type="1">
+<li><em>Эллиптик</em> (зураг 63): <span class="math display">\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}=1.
+\]</span></li>
+</ol>
+<div class="book-figure">
+<p><img src="images/5-5-63.png" class="img-fluid"></p>
+<p>Зураг 63</p>
+</div>
+<p><span class="math inline">\(a=b=R\)</span> бол цилиндр дугуй: <span class="math inline">\(x^2+y^2=R^2\)</span>.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<ol start="2" type="1">
+<li><em>Гиперболлог</em> (зураг 64): <span class="math display">\[
+\frac{x^2}{a^2}-\frac{y^2}{b^2}=1.
+\]</span></li>
+</ol>
+<div class="book-figure">
+<p><img src="images/5-5-64.png" class="img-fluid"></p>
+<p>Зураг 64</p>
+</div>
+<ol start="3" type="1">
+<li><em>Параболлог</em> (зураг 65): <span class="math display">\[
+y^2=2px.
+\]</span></li>
+</ol>
+<div class="book-figure">
+<p><img src="images/5-5-65.png" class="img-fluid"></p>
+<p>Зураг 65</p>
+</div>
+<p><em>Тэмдэглэл.</em> Дээрх каноник тэгшитгэл бүрд <span class="math inline">\(x=x_1-x_0\)</span>, <span class="math inline">\(y=y_1-y_0\)</span>, <span class="math inline">\(z=z_1-z_0\)</span> орлуулга хийвэл (энд <span class="math inline">\((x_0,y_0,z_0)\)</span> нь тогтсон тоонууд) шинэ тэгшитгэлүүд мөн л тэдгээр гадаргууг дүрслэх бөгөөд гадаргуунууд <span class="math inline">\(O_1x_1y_1z_1\)</span> координатын системд <span class="math inline">\(x_1=x_0\)</span>, <span class="math inline">\(y_1=y_0\)</span>, <span class="math inline">\(z_1=z_0\)</span> хавтгайн хувьд каноник тэгшитгэлтэй гадаргуунуудын <span class="math inline">\(x=0\)</span>, <span class="math inline">\(y=0\)</span>, <span class="math inline">\(z=0\)</span> координатын хавтгайн хувьд эзэлдэгтэй адил байрлал эзэлнэ. Өөрөөр хэлбэл дээрх томьёонууд гадаргууг <span class="math inline">\(\overline{OM}=(x_0,y_0,z_0)\)</span> вектороор параллель зөөхийг илэрхийлнэ.</p>
+</section>
+<section id="параллель-огтлолын-арга" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="параллель-огтлолын-арга">Параллель огтлолын арга</h2>
+<p>Ямар нэг гадаргуугийн тэгшитгэл өгөгдвөл түүний хэлбэр ба координатын тэнхлэгүүдийн хувьд байрлалыг судлах бодлого гарна. Үүнийг бодоход ихэвчлэн <em>параллель огтлолын аргыг</em> хэрэглэнэ: гадаргууг координатын хавтгайнуудтай параллель хэд хэдэн хавтгайгаар огтолно. Гарсан огтлолуудын хэлбэр, хэмжээгээр гадаргуугийн геометр хэлбэрийг тодорхойлж болно.</p>
+</section>
+<section id="гадаргуу-ба-хавтгайн-огтлолцол" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="гадаргуу-ба-хавтгайн-огтлолцол">Гадаргуу ба хавтгайн огтлолцол</h2>
+<p><span class="math inline">\(\mathbb R^3\)</span> огторгуй дахь шугамыг хоёр гадаргуугийн огтлолцол гэж тодорхойлж болно. Иймд шугамын тэгшитгэлийг дараах системээр бичиж болно: <span class="math display">\[
+\begin{cases}F_1(x,y,z)=0,\\ F_2(x,y,z)=0.\end{cases}
+\]</span></p>
+<p>Энэ шугамыг судлахын тулд түүнийг аль нэг координатын хавтгайд проекцлогч цилиндрийг ашиглах нь тохиромжтой. Жишээлбэл, шугамыг <span class="math inline">\(Oxy\)</span> хавтгайд проекцлох бол системээс <span class="math inline">\(z\)</span>-ийг зайлуулж <span class="math inline">\(\varphi(x,y)=0\)</span> тэгшитгэл гаргана. Энэ нь проекцлогч цилиндрийн <span class="math inline">\(Oxy\)</span> хавтгай дээрх чиглүүлэгчийг дүрсэлнэ. <span class="math inline">\(\varphi(x,y)=0\)</span> нь эллипс, гипербол, парабол, хос шулуун байхаас хамаарч судалж буй шугам харгалзах нэрээ хадгална.</p>
+</section>
+<section id="бодлого" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="бодлого">Бодлого</h2>
+<div class="to-ans">
+<p><a href="./ans-5.html#ans-5-5">Хариу →</a></p>
+</div>
+<div id="p5-5-1" class="book-example">
+<p><strong>5.5.1.</strong> <span class="math inline">\(M_0(-5;3;2)\)</span> цэгт төвтэй, <span class="math inline">\(2x-2y+z-4=0\)</span> хавтгайг шүргэх бөмбөрцгийн тэгшитгэлийг зохио.</p>
+<p><strong>Бодолт.</strong> Бөмбөрцгийн тэгшитгэл зохиоход радиус нь хэрэгтэй. Энэ тохиолдолд <span class="math inline">\(R\)</span> нь <span class="math inline">\(M_0\)</span>-оос хавтгай хүртэлх зай: <span class="math display">\[
+R=\frac{|(-5)\cdot2-2\cdot3+2-4|}{\sqrt{2^2+2^2+1}}=6.
+\]</span></p>
+<p>Хайж буй тэгшитгэл: <span class="math inline">\((x+5)^2+(y-3)^2+(z-2)^2=36\)</span>.</p>
+</div>
+<p><span id="p5-5-2"><strong>5.5.2.</strong></span> <span class="math inline">\(M_0(0;4;0)\)</span> цэгт төвтэй бөмбөрцөг <span class="math inline">\(2x+6y-3z-3=0\)</span> хавтгайг шүргэдэг бол тэгшитгэлийг нь зохио.</p>
+<div id="p5-5-3" class="book-example">
+<p><strong>5.5.3.</strong> <span class="math inline">\(6x-3y-2z-35=0\)</span> ба <span class="math inline">\(6x-3y-2z+63=0\)</span> хоёр параллель хавтгайг шүргэх бөмбөрцгийн төв <span class="math inline">\(\dfrac{x-11}{6}=\dfrac{y+4}{-3}=\dfrac{z+3}{-2}\)</span> шулуун дээр байрладаг бол тэгшитгэлийг нь зохио.</p>
+<p><strong>Бодолт.</strong> 1) Шулууны хавтгайнуудтай огтлолцох <span class="math inline">\(M_1\)</span> ба <span class="math inline">\(M_2\)</span> цэгийг тодорхойлъё (шулуун хавтгайнуудад перпендикуляр болохыг тэмдэглэе). Үүний тулд шулууны <span class="math inline">\(x=11+6t\)</span>, <span class="math inline">\(y=-4-3t\)</span>, <span class="math inline">\(z=-3-2t\)</span> параметрт тэгшитгэлийг хавтгайнуудын тэгшитгэлд орлуулж <span class="math inline">\(t\)</span>-г олоод эдгээр тэгшитгэлд буцна. <span class="math display">\[
+\begin{gathered}6(11+6t)-3(-4-3t)-2(-3-2t)-35=0,\\ t=-1,\quad M_1(5,-1,-1).\end{gathered}
+\]</span></p>
+<p>Үүнтэй адилаар <span class="math inline">\(M_2(-7,5,3)\)</span>-ыг олно.</p>
+<ol start="2" type="1">
+<li><p>Бөмбөрцгийн <span class="math inline">\(M_0\)</span> төв нь <span class="math inline">\(M_1M_2\)</span> хэрчмийн дундаж цэг: <span class="math inline">\(M_0(-1,2,1)\)</span>. Бөмбөрцгийн радиус <span class="math inline">\(R=M_0M_1=\sqrt{36+9+4}=7\)</span>.</p></li>
+<li><p>Бөмбөрцгийн тэгшитгэл <span class="math inline">\((x+1)^2+(y-2)^2+(z-1)^2=49\)</span>.</p></li>
+</ol>
+</div>
+<div id="p5-5-4" class="book-example">
+<p><strong>5.5.4.</strong> <span class="math inline">\(O(0;0;0)\)</span>, <span class="math inline">\(A(2;0;0)\)</span>, <span class="math inline">\(B(1;1;0)\)</span>, <span class="math inline">\(C(1;0;-1)\)</span> дөрвөн цэгийг дайрсан бөмбөрцгийн тэгшитгэлийг зохиоё.</p>
+<p><strong>Бодолт.</strong> Бөмбөрцгийн тэгшитгэлийг <span class="math display">\[
+(x-a)^2+(y-b)^2+(z-c)^2=R^2
+\]</span></p>
+<p>хэлбэрээр хайя; төвийн <span class="math inline">\((a,b,c)\)</span> координат ба <span class="math inline">\(R\)</span> радиус нь үл мэдэгдэгч. Өгөгдсөн цэгүүдийн координат бөмбөрцгийн тэгшитгэлийг зөв тэнцэл болгоно, өөрөөр хэлбэл <span class="math display">\[
+\begin{cases}a^2+b^2+c^2=R^2,\\ (2-a)^2+b^2+c^2=R^2,\\ (1-a)^2+(1-b)^2+c^2=R^2,\\ (1-a)^2+b^2+(1+c)^2=R^2.\end{cases}
+\]</span></p>
+<p>Квадрат зэрэгт дэвшүүлж, төсөөтэй гишүүдийг эмхэтгэвэл гарах системээс <span class="math inline">\(a=1\)</span>, <span class="math inline">\(b=0\)</span>, <span class="math inline">\(c=0\)</span>, <span class="math inline">\(R^2=1\)</span>.</p>
+<p><em>Хариу.</em> <span class="math inline">\((x-1)^2+y^2+z^2=1\)</span>.</p>
+</div>
+<p><span id="p5-5-5"><strong>5.5.5.</strong></span> Бөмбөрцгийн тэгшитгэлийг зохио, хэрэв: <strong>1)</strong> <span class="math inline">\(A(3;-2;6)\)</span> ба <span class="math inline">\(B(5;2;-2)\)</span> цэг нэг диаметрийнх нь төгсгөлүүд; <strong>2)</strong> <span class="math inline">\(M_0(5;0;3)\)</span> цэгт төвтэй, <span class="math inline">\(A(4;1;-1)\)</span> цэгийг дайрна; <strong>3)</strong> <span class="math inline">\(M_0(2;1;3)\)</span> цэгт төвтэй, <span class="math inline">\(z=6\)</span> хавтгайг шүргэнэ; <strong>4)</strong> <span class="math inline">\(M_0(5;2;-1)\)</span> цэгт төвтэй, <span class="math inline">\(2x-y+3z+23=0\)</span> хавтгайг шүргэнэ; <strong>5)</strong> <span class="math inline">\((x-1)^2+(y-3)^2+(z+4)^2=46\)</span> бөмбөрцөгтэй <span class="math inline">\(3x+y-2z=0\)</span> хавтгайн хувьд тэгш хэмтэй; <strong>6)</strong> <span class="math inline">\(A(1;-6;-2)\)</span>, <span class="math inline">\(B(4;-3;2)\)</span>, <span class="math inline">\(C(-3;-3;9)\)</span>, <span class="math inline">\(D(4;1;6)\)</span> цэгийг дайрна.</p>
+<div id="p5-5-6" class="book-example">
+<p><strong>5.5.6.</strong> <span class="math inline">\(\dfrac{x^2}{16}+\dfrac{y^2}{9}-\dfrac{z^2}{4}=1\)</span> гадаргуу ба <span class="math inline">\(\dfrac x4=\dfrac{y}{-3}=\dfrac{z+2}{4}\)</span> шулууны огтлолцлын цэгүүдийг ол.</p>
+<p><strong>Бодолт.</strong> Шулууны <span class="math inline">\(x=4t\)</span>, <span class="math inline">\(y=-3t\)</span>, <span class="math inline">\(z=-2+4t\)</span> параметрт тэгшитгэлийг нэг хөндийт гиперболоидын тэгшитгэлд орлуулж <span class="math inline">\(t\)</span>-ийн утгыг тодорхойлъё: <span class="math inline">\(\dfrac{16t^2}{16}+\dfrac{9t^2}{9}-\dfrac{(4t-2)^2}{4}=1\)</span>, <span class="math inline">\((t-1)^2=0\)</span>, <span class="math inline">\(t_{1,2}=1\)</span>. Иймд <span class="math inline">\(x=4\)</span>, <span class="math inline">\(y=-3\)</span>, <span class="math inline">\(z=2\)</span>. Шулуун гиперболоидтой давхцсан хоёр огтлолцлын цэгтэй, өөрөөр хэлбэл шулуун гиперболоидын гадаргууг <span class="math inline">\(M_1(4;-3;2)\)</span> цэгт шүргэнэ.</p>
+</div>
+<div id="p5-5-7" class="book-example">
+<p><strong>5.5.7.</strong> <span class="math inline">\(p\)</span> параметрийн ямар утганд <span class="math inline">\(2x-2y-z=p\)</span> хавтгай <span class="math inline">\(x^2+y^2+z^2=81\)</span> бөмбөрцгийг шүргэх вэ?</p>
+<p><strong>Бодолт.</strong> Хавтгай бөмбөрцгийг шүргэвэл төвөөс нь хавтгай хүртэлх зай бөмбөрцгийн радиустай тэнцүү, өөрөөр хэлбэл <span class="math inline">\(\dfrac{|2\cdot0-2\cdot0-0-p|}{\sqrt{4+4+1}}=9\)</span>. Эндээс <span class="math inline">\(|p|=27\)</span>, өөрөөр хэлбэл <span class="math inline">\(p=\pm27\)</span>.</p>
+</div>
+<p><span id="p5-5-8"><strong>5.5.8.</strong></span> <span class="math inline">\(m\)</span>-ийн ямар утганд <span class="math inline">\(y+mz=1\)</span> хавтгай <span class="math inline">\(x^2+y^2-z^2=-1\)</span> хоёр хөндийт гиперболоидыг <strong>а)</strong> эллипсээр; <strong>б)</strong> гиперболоор огтлохыг тогтоо.</p>
+<p><span id="p5-5-9"><strong>5.5.9.</strong></span> <span class="math inline">\(m\)</span>-ийн ямар утганд <span class="math inline">\(my+z=2\)</span> хавтгай <span class="math inline">\(y=\dfrac{x^2}{3}+\dfrac{z^2}{2}\)</span> эллиптик параболоидыг <strong>а)</strong> эллипсээр; <strong>б)</strong> параболоор огтлохыг тогтоо.</p>
+<div id="p5-5-10" class="book-example">
+<p><strong>5.5.10.</strong> <span class="math inline">\(\dfrac{x^2}{16}+\dfrac{y^2}{9}-\dfrac{z^2}{4}=-1\)</span> тэгшитгэлээр тодорхойлогдох гадаргууг параллель огтлолын аргаар судал.</p>
+<p><strong>Бодолт.</strong> 1) Тэгшитгэлийг <span class="math inline">\(\dfrac{x^2}{16}+\dfrac{y^2}{9}=\dfrac{z^2}{4}-1\)</span> хэлбэрт бичиж, гадаргууг <span class="math inline">\(Oxy\)</span> координатын хавтгайтай параллель <span class="math inline">\(z=h\)</span> хавтгайнуудаар огтолъё. Огтлолуудад <span class="math inline">\(\dfrac{x^2}{16}+\dfrac{y^2}{9}=\dfrac{h^2}{4}-1\)</span> тэгшитгэлтэй шугам гарна.</p>
+<p><span class="math inline">\(|h|&lt;2\)</span> үед эдгээр тэгшитгэл дүрслэлгүй (хуурмаг эллипс), <span class="math inline">\(h=\pm2\)</span> үед <span class="math inline">\((0;0;2)\)</span> ба <span class="math inline">\((0;0;-2)\)</span> цэгийг дүрсэлнэ, харин <span class="math inline">\(|h|&gt;2\)</span> үед<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> <span class="math inline">\(\dfrac{x^2}{(4c)^2}+\dfrac{y^2}{(3c)^2}=1\)</span> эллипсүүд гарна; энд <span class="math inline">\(c=\sqrt{\dfrac{h^2}{4}-1}\)</span>.</p>
+<p><span class="math inline">\(|h|\)</span> ихсэхэд эллипсийн <span class="math inline">\(4c\)</span> ба <span class="math inline">\(3c\)</span> хагас тэнхлэгүүд ихэснэ, өөрөөр хэлбэл эллипсүүд тэлнэ (зураг 66). Гадаргуу <span class="math inline">\(Oxy\)</span> хавтгайн хувьд тэгш хэмтэй.</p>
+<div class="book-figure">
+<p><img src="images/5-5-66.png" class="img-fluid"></p>
+<p>Зураг 66</p>
+</div>
+<ol start="2" type="1">
+<li><p>Гадаргуугийн тэгшитгэлийг <span class="math inline">\(\dfrac{x^2}{16}-\dfrac{z^2}{4}=-\dfrac{y^2}{9}-1\)</span> хэлбэрт бичиж, түүнийг <span class="math inline">\(y=l\)</span> босоо хавтгайнуудаар огтолъё. <span class="math inline">\(l\in(-\infty;+\infty)\)</span> бүрд харгалзах тэгшитгэл гипербол дүрсэлнэ. Тухайн тохиолдолд <span class="math inline">\(l=0\)</span> үед <span class="math inline">\(Oxz\)</span> хавтгайд байрлах <span class="math inline">\(\dfrac{x^2}{16}-\dfrac{z^2}{4}=-1\)</span> гипербол гарна.</p></li>
+<li><p>Гадаргуугийн <span class="math inline">\(x=r\)</span> хавтгайгаарх огтлолууд мөн гипербол: <span class="math display">\[
+\frac{y^2}{9}-\frac{z^2}{4}=-1-\frac{r^2}{16}.
+\]</span></p></li>
+</ol>
+<p>Гэхдээ 1) ба 2)-оос гадаргуугийн бүтцийн тухай дүгнэлт хийчихэж болно: энэ нь <span class="math inline">\(\dfrac{x^2}{16}-\dfrac{z^2}{4}=-1\)</span> (<span class="math inline">\(l=0\)</span>) гиперболд «хэлхэгдсэн» эллипсүүдээс тогтоно. <span class="math inline">\(Oxz\)</span> ба <span class="math inline">\(Oyz\)</span>-тэй параллель хоёр огтлол нь гипербол, <span class="math inline">\(Oxy\)</span>-тэй параллель нэг нь эллипс тул гадаргууг эллиптик гиперболоид гэнэ; тодруулбал тусдаа хоёр хэсгээс (<span class="math inline">\(Oxy\)</span> хавтгайн дээр ба доор) тогтдог учир хоёр хөндийт.</p>
+</div>
+<p><span id="p5-5-11"><strong>5.5.11.</strong></span> Өгөгдсөн гадаргуунуудын төрлийг тогтоож, байгуул: <strong>1)</strong> <span class="math inline">\(\dfrac{x^2}{4}+\dfrac{y^2}{16}+\dfrac{z^2}{81}=1\)</span>; <strong>2)</strong> <span class="math inline">\(x^2+y^2-4z^2=-1\)</span>; <strong>3)</strong> <span class="math inline">\(3x^2+y^2=2a(z-2)\)</span>; <strong>4)</strong> <span class="math inline">\(2y=x^2-\dfrac{z^2}{4}\)</span>; <strong>5)</strong> <span class="math inline">\(y^2=15z\)</span>; <strong>6)</strong> <span class="math inline">\(z=5-x^2-y^2\)</span>; <strong>7)</strong> <span class="math inline">\(x^2-9y^2=4z^2\)</span>; <strong>8)</strong> <span class="math inline">\(x^2=5y-1\)</span>; <strong>9)</strong> <span class="math inline">\(2x^2-4x+y^2-6y-z^2=0\)</span>; <strong>10)</strong> <span class="math inline">\(2x^2-7y^2+11z^2=0\)</span>; <strong>11)</strong> <span class="math inline">\(x+2=y^2-3y+3z^2+6z\)</span>; <strong>12)</strong> <span class="math inline">\(x^2=yz\)</span>.</p>
+<div id="p5-5-12" class="book-example">
+<p><strong>5.5.12.</strong> <span class="math inline">\((x-4)^2+(y-7)^2+(z+1)^2=36\)</span> ба <span class="math inline">\(3x+y-z-9=0\)</span> гадаргуунуудын огтлолцлын шугамыг тодорхойл.</p>
+<p><strong>Бодолт.</strong> Нэгдүгээр гадаргуу нь бөмбөрцөг, хоёрдугаар нь хавтгай. Тэдгээр нь тойргоор, эсвэл нэг цэгт огтлолцоно, эсвэл огт огтлолцохгүй.</p>
+<p>Бөмбөрцгийн <span class="math inline">\(M_0(4;7;-1)\)</span> төвөөс <span class="math inline">\(3x+y-z-9=0\)</span> хавтгай хүртэлх <span class="math inline">\(d\)</span> зайг олъё: <span class="math display">\[
+d=\frac{|3\cdot4+7+1-9|}{\sqrt{3^2+1+1}}=\frac{11}{\sqrt{11}}=\sqrt{11}.
+\]</span></p>
+<p><span class="math inline">\(d&lt;R\)</span> (<span class="math inline">\(R=6\)</span> нь бөмбөрцгийн радиус) тул хавтгай бөмбөрцгийг тойргоор огтолно.</p>
+<p>Энэ тойргийн <span class="math inline">\(O(x_1;y_1;z_1)\)</span> төв нь бөмбөрцгийн <span class="math inline">\(M_0\)</span> төвөөс өгөгдсөн хавтгайд буулгасан <span class="math inline">\(M_0O\)</span> перпендикуляр дээр байрлана (зураг 67).</p>
+<p><span class="math inline">\(M_0O\)</span> перпендикулярын параметрт тэгшитгэл:<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> <span class="math display">\[
+x=4+3t,\quad y=7+t,\quad z=-1-t.
+\]</span></p>
+<p>Эдгээр тэнцлийг хавтгайн тэгшитгэлд орлуулж <span class="math inline">\(t\)</span>-г олъё: <span class="math inline">\(3(4+3t)+(7+t)-(-1-t)-9=0\)</span>, <span class="math inline">\(t=-1\)</span>.</p>
+<p><span class="math inline">\(t=-1\)</span>-ийг <span class="math inline">\(M_0O\)</span> перпендикулярын параметрт тэгшитгэлд орлуулбал <span class="math inline">\(x=1\)</span>, <span class="math inline">\(y=6\)</span>, <span class="math inline">\(z=0\)</span>, өөрөөр хэлбэл <span class="math inline">\(O(1;6;0)\)</span> нь бөмбөрцөг ба хавтгайн огтлолцлын тойргийн төв.</p>
+<p><span class="math inline">\(\triangle OM_0A\)</span>-аас (зураг 67) <span class="math inline">\(r^2=R^2-d^2\)</span>, <span class="math inline">\(r^2=36-11=25\)</span>, <span class="math inline">\(r=5\)</span>.</p>
+<div class="book-figure">
+<p><img src="images/5-5-67.png" class="img-fluid"></p>
+<p>Зураг 67</p>
+</div>
+<p>Ийнхүү <span class="math display">\[
+\begin{cases}(x-4)^2+(y-7)^2+(z+1)^2=36,\\ 3x+y-z-9=0\end{cases}
+\]</span></p>
+<p>муруй нь <span class="math inline">\(O(1;6;0)\)</span> цэгт төвтэй, 5 радиустай тойрог болох нь гарлаа.</p>
+</div>
+<div id="p5-5-13" class="book-example">
+<p><strong>5.5.13.</strong> <span class="math inline">\((x-2)^2+(y+1)^2+(z-3)^2=6\)</span> бөмбөрцгийн <span class="math inline">\(\dfrac{x-1}{1}=\dfrac{y}{-1}=\dfrac{z-1}{2}\)</span> шулуунтай огтлолцох цэгүүд дэх шүргэгч хавтгайнуудын тэгшитгэлийг зохио.</p>
+<p><strong>Бодолт.</strong> Шулуун бөмбөрцөгтэй огтлолцох цэгүүдийг <span class="math inline">\(x=1+t\)</span>, <span class="math inline">\(y=-t\)</span>, <span class="math inline">\(z=1+2t\)</span> тэнцлийг бөмбөрцгийн тэгшитгэлд орлуулж, <span class="math inline">\(t\)</span>-г тодорхойлоод шулууны тэгшитгэлд буцаан орлуулж олно. <span class="math inline">\((1+t-2)^2+(-t+1)^2+(1+2t-3)^2=6\)</span>, <span class="math inline">\(6(t-1)^2=6\)</span>, <span class="math inline">\(t_1=0\)</span>, <span class="math inline">\(t_2=2\)</span>. Цаашилбал <span class="math inline">\(x_1=1\)</span>, <span class="math inline">\(y_1=0\)</span>, <span class="math inline">\(z_1=1\)</span>; <span class="math inline">\(x_2=3\)</span>, <span class="math inline">\(y_2=-2\)</span>, <span class="math inline">\(z_2=5\)</span>. Ингээд <span class="math inline">\(M_1(1;0;1)\)</span>, <span class="math inline">\(M_2(3;-2;5)\)</span> нь шулуун ба бөмбөрцгийн огтлолцлын цэгүүд.</p>
+<p><span class="math inline">\(M_1(1;0;1)\)</span>-ийг дайрсан эхний шүргэгч хавтгайн тэгшитгэлийг зохиоё. Нормал вектор нь <span class="math inline">\(\overline{M_0M_1}\)</span>, энд <span class="math inline">\(M_0(2;-1;3)\)</span> нь бөмбөрцгийн төв: <span class="math inline">\(\overline{M_0M_1}=(-1;+1;-2)\)</span>; хавтгайн тэгшитгэл: <span class="math inline">\(-(x-1)+y-2(z-1)=0\)</span> буюу <span class="math inline">\(x-y+2z-3=0\)</span>.</p>
+<p>Хоёрдугаар хавтгайн тэгшитгэл үүнтэй адилаар: <span class="math inline">\(x-y+2z-15=0\)</span>.</p>
+<p>Өгөгдсөн шулуун бөмбөрцгийн <span class="math inline">\(M_0(2;-1;3)\)</span> төвийг дайрдаг (<span class="math inline">\(t=1\)</span> үед гарна) учир гарсан хавтгайнууд параллель.</p>
+</div>
+<div id="p5-5-14" class="book-example">
+<p><strong>5.5.14.</strong> <span class="math inline">\(y-2=0\)</span> хавтгай <span class="math inline">\(\dfrac{x^2}{16}+\dfrac{y^2}{8}+\dfrac{z^2}{9}=1\)</span> эллипсоидыг эллипсээр огтлохыг тогтоо. Хагас тэнхлэгүүд ба оройнуудыг нь ол.</p>
+<p><strong>Бодолт.</strong> Огторгуй дахь хоёр гадаргуугийн огтлолцол нь аль алинд нь харьяалагдах ямар нэг шугам. Манай тохиолдолд энэ шугамын тэгшитгэл дараах хэлбэртэй: <span class="math display">\[
+\begin{cases}\dfrac{x^2}{16}+\dfrac{y^2}{8}+\dfrac{z^2}{9}=1,\\ y-2=0.\end{cases}
+\]</span></p>
+<p>Нэгдүгээр тэгшитгэлд <span class="math inline">\(y=2\)</span>-ыг орлуулбал <span class="math inline">\(\dfrac{x^2}{16}+\dfrac{z^2}{9}=\dfrac12\)</span> гарна. Энэ нь <span class="math inline">\(y-2=0\)</span> хавтгайд байрлах эллипсийн тэгшитгэл. Гарсан эллипсийн каноник тэгшитгэл <span class="math inline">\(\dfrac{x^2}{8}+\dfrac{z^2}{4{,}5}=1\)</span> хэлбэртэй тул хагас тэнхлэгүүд нь <span class="math inline">\(a=\sqrt8\)</span> ба <span class="math inline">\(b=\sqrt{4{,}5}\)</span> (<span class="math inline">\(c^2=a^2-b^2\)</span>, <span class="math inline">\(c=\sqrt{3{,}5}\)</span>), эллипсийн оройнууд их диаметр дээр <span class="math inline">\(A_1(-\sqrt8;2;0)\)</span> ба <span class="math inline">\(A_2(\sqrt8;2;0)\)</span>,<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> бага диаметр дээр <span class="math inline">\(B_1(0;2;-\sqrt{4{,}5})\)</span> ба <span class="math inline">\(B_2(0;2;\sqrt{4{,}5})\)</span> цэгт байрлана.</p>
+</div>
+<div id="p5-5-15" class="book-example">
+<p><strong>5.5.15.</strong> <span class="math inline">\(\dfrac{x^2}{9}+\dfrac{y^2}{4}-z^2=1\)</span> гиперболоидын <span class="math inline">\(4x-3y-12z-6=0\)</span> хавтгайтай огтлолцох шугамыг координатын хавтгайнууд дээрх проекцуудыг нь ашиглан судал.</p>
+<p><strong>Бодолт.</strong> Гиперболоид ба хавтгайн огтлолцлын шугам дараах системээр тодорхойлогдоно: <span class="math display">\[
+\begin{cases}\dfrac{x^2}{9}+\dfrac{y^2}{4}-z^2=1,\\ 4x-3y-12z-6=0.\end{cases}
+\]</span></p>
+<p>Хоёрдугаар тэгшитгэлээс <span class="math display">\[
+z=\frac{4x-3y-6}{12}\quad\text{ба}\quad z^2=\frac{16x^2+9y^2+36-24xy-48x+36y}{144}
+\]</span></p>
+<p>гэж илэрхийлээд нэгдүгээр тэгшитгэлд орлуулбал <span class="math display">\[
+9y^2+8xy+16x-12y-60=0.
+\]</span></p>
+<p>Энэ нь гиперболоид ба хавтгайн огтлолцлын шугамын <span class="math inline">\(Oxy\)</span> хавтгай дээрх проекцын тэгшитгэл. Үүний зэрэгцээ энэ нь <span class="math inline">\(Oz\)</span> тэнхлэгтэй параллель байгуулагчтай, судалж буй шугам чиглүүлэгчтэй цилиндр гадаргуугийн тэгшитгэл. Ийм шугамын тэгшитгэлийг координат хувиргах мэдэгдэж буй томьёогоор (тэнхлэгийг эргүүлэх, зөөх) каноник хэлбэрт шилжүүлэх ёстой. Энэ тохиолдолд үржигдэхүүнд задлах аргаар <span class="math inline">\((y+2)(9y+8x-30)=0\)</span> гаргаж болно, өөрөөр хэлбэл манай шугам <span class="math inline">\(y+2=0\)</span> ба <span class="math inline">\(8x+9y-30=0\)</span> хос шулуун; тэдгээр нь <span class="math display">\[
+\begin{cases}y+2=0,\\ 8x+9y-30=0\end{cases}
+\]</span></p>
+<p>цэгт, өөрөөр хэлбэл <span class="math inline">\(M_1(6;-2)\)</span> цэгт огтлолцоно.</p>
+<p>Үүнтэй адилаар хайж буй шугамыг <span class="math inline">\(Oxz\)</span> хавтгайд проекцлоё. <span class="math inline">\(x-3z=0\)</span> ба <span class="math inline">\(5x-9z-12=0\)</span> хос шулуун гарах бөгөөд <span class="math inline">\(M_2(6;2)\)</span> цэгт огтлолцоно.</p>
+<p>Эцэст нь <span class="math inline">\(Oyz\)</span> хавтгайд хайж буй шугам <span class="math inline">\(y+2=0\)</span> ба <span class="math inline">\(5y+8z-6=0\)</span> шулуунд проекцлогдох бөгөөд тэдгээр нь <span class="math inline">\(M_3(-2;2)\)</span> цэгт огтлолцоно.</p>
+<p>Өгөгдсөн шугамын координатын хавтгайнууд дээрх проекцууд нь огтлолцсон шулуунууд бол энэ шугам өөрөө <span class="math inline">\(M(6;-2;2)\)</span> цэгт огтлолцсон хос шулуун байна. <span class="math inline">\(M\)</span>-ийн координат нь түүний <span class="math inline">\(M_1\)</span>, <span class="math inline">\(M_2\)</span>, <span class="math inline">\(M_3\)</span> проекцын координатаас гарна.</p>
+</div>
+<p><span id="p5-5-16"><strong>5.5.16.</strong></span> Дараах тэгшитгэлийн системүүдээр ямар шугам тодорхойлогдохыг тогтоо: <strong>1)</strong> <span class="math inline">\(\begin{cases}2z=\dfrac{(x-1)^2}{3}+\dfrac{(y+1)^2}{6},\\ 3x-y+6z-18=0;\end{cases}\)</span> <strong>2)</strong> <span class="math inline">\(\begin{cases}2z=\dfrac{(x-1)^2}{4}-\dfrac{(y+1)^2}{3},\\ x-2y-1=0;\end{cases}\)</span> <strong>3)</strong> <span class="math inline">\(\begin{cases}\dfrac{(x-1)^2}{4}+\dfrac{(y+1)^2}{9}-\dfrac{z^2}{36}=1,\\ 9x-6y+2z-43=0.\end{cases}\)</span></p>
+<div id="p5-5-17" class="book-example">
+<p><strong>5.5.17.</strong> <span class="math inline">\(x^2-\dfrac{y^2}{4}=z\)</span> гиперболлог параболоид ба түүний нэг шүргэгч хавтгай <span class="math inline">\(10x-2y-z-21=0\)</span> өгөгдөв. Хавтгай параболоидтой огтлолцох хоёр шулуун тус бүрийн тэгшитгэлийг ол.</p>
+<p><strong>Бодолт.</strong> Хайж буй шулуунуудын тэгшитгэл дараах тэгшитгэлийн системээр өгөгдөх бөгөөд түүнийг дараалан хувиргая. <span class="math display">\[
+\begin{aligned}\begin{cases}10x-2y-z-21=0,\\ x^2-\frac{y^2}{4}=z\end{cases}&amp;\Leftrightarrow\begin{cases}z=10x-2y-21,\\ x^2-\frac{y^2}{4}=10x-2y-21\end{cases}\Leftrightarrow\\ &amp;\Leftrightarrow\begin{cases}z=10x-2y-21,\\ (2x-y-6)(2x+y-14)=0;\end{cases}\end{aligned}
+\]</span></p>
+<p>өөрөөр хэлбэл</p>
+<p><span id="e5-5-1"><span class="math display">\[
+\begin{cases}10x-2y-z-21=0,\\ 2x-y-6=0\end{cases} \tag{5.1}
+\]</span></span></p>
+<p>эсвэл</p>
+<p><span id="e5-5-2"><span class="math display">\[
+\begin{cases}10x-2y-z-21=0,\\ 2x+y-14=0.\end{cases} \tag{5.2}
+\]</span></span></p>
+<p><a href="#e5-5-1">(5.1)</a> ба <a href="#e5-5-2">(5.2)</a> шулууны тэгшитгэл ерөнхий хэлбэрээр гарлаа. <a href="#e5-5-1">(5.1)</a>-ийг каноник хэлбэрт шилжүүлье. Үүний тулд <a href="#e5-5-1">(5.1)</a> шулуун дээр хоёр цэг олъё: <span class="math display">\[
+\begin{aligned}z=0:&amp;\ \begin{cases}10x-2y=21,\\ 2x-y=6\end{cases}\Rightarrow M_1\left(\frac32;-3;0\right);\\ y=0:&amp;\ \begin{cases}10x-z=21,\\ 2x-6=0\end{cases}\Rightarrow M_2(3;0;9).\end{aligned}
+\]</span></p>
+<p><span class="math inline">\(M_1\)</span> ба <span class="math inline">\(M_2\)</span> цэгийг дайрсан шулууны тэгшитгэлийг зохиоё. <span class="math inline">\(\overline{M_1M_2}=\left(\frac32;3;9\right)=\frac32(1;2;6)\)</span>. <a href="#e5-5-1">(5.1)</a> шулуун <span class="math inline">\(\dfrac{x-3}{1}=\dfrac y2=\dfrac{z-9}{6}\)</span> хэлбэртэй, эсвэл параметрт хэлбэрээр: <span class="math inline">\(x=3+t\)</span>, <span class="math inline">\(y=2t\)</span>, <span class="math inline">\(z=9+6t\)</span>. (Шулууны тэгшитгэл нэг утгатай тодорхойлогддоггүй: жишээлбэл, <span class="math inline">\(t=2\)</span> үед энэ шулуун дээр <span class="math inline">\(x_0=5\)</span>, <span class="math inline">\(y_0=4\)</span>, <span class="math inline">\(z_0=21\)</span> цэг олдох тул тэгшитгэлийг нь <span class="math inline">\(\dfrac{x-5}{1}=\dfrac{y-4}{2}=\dfrac{z-21}{6}\)</span> гэж ч бичиж болно.) Үүнтэй адилаар <a href="#e5-5-2">(5.2)</a> шулууныг <span class="math inline">\(\dfrac{x-5}{1}=\dfrac{y-4}{-2}=\dfrac{z-21}{14}\)</span> хэлбэрт шилжүүлж болно.</p>
+</div>
+</section>
+<section id="нэмэлт-бодлого" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="нэмэлт-бодлого">Нэмэлт бодлого</h2>
+<div class="to-ans">
+<p><a href="./ans-5.html#ans-5-5">Хариу →</a></p>
+</div>
+<p><span id="p5-5-18"><strong>5.5.18.</strong></span> <span class="math inline">\(A(-5;10;-1)\)</span>, <span class="math inline">\(B(1;-2;-1)\)</span>, <span class="math inline">\(C(-8;-2;2)\)</span> цэгийг дайрсан, <span class="math inline">\(R=9\)</span> радиустай бөмбөрцгийн тэгшитгэлийг зохио.</p>
+<p><span id="p5-5-19"><strong>5.5.19.</strong></span> Бөмбөрцөг <span class="math inline">\(A(-2;4;1)\)</span>, <span class="math inline">\(B(-5;0;0)\)</span>, <span class="math inline">\(C(3;1;-3)\)</span> гурван цэгийг дайрах ба төв нь <span class="math inline">\(2x+y-z+3=0\)</span> хавтгай дээр оршино. Тэгшитгэлийг нь зохио.</p>
+<p><span id="p5-5-20"><strong>5.5.20.</strong></span> <span class="math inline">\(A(1;-2;-1)\)</span>, <span class="math inline">\(B(4;1;11)\)</span>, <span class="math inline">\(C(-8;-2;2)\)</span>, <span class="math inline">\(D(-5;10;-1)\)</span> дөрвөн цэгийг дайрсан бөмбөрцгийн тэгшитгэлийг зохио.</p>
+<p><span id="p5-5-21"><strong>5.5.21.</strong></span> <span class="math inline">\(A(2;-1;3)\)</span> цэг дараах бөмбөрцөг бүрийн хувьд хэрхэн байрлахыг (бөмбөрцөг дээр, дотор эсвэл гадна) тогтоо: <strong>1)</strong> <span class="math inline">\((x-3)^2+(y+1)^2+(z-1)^2=4\)</span>; <strong>2)</strong> <span class="math inline">\((x+14)^2+(y-11)^2+(z+12)^2=625\)</span>; <strong>3)</strong> <span class="math inline">\((x-6)^2+(y-1)^2+(z-2)^2=25\)</span>.</p>
+<p><span id="p5-5-22"><strong>5.5.22.</strong></span> <span class="math inline">\(\begin{cases}(x-3)^2+(y+2)^2+(z-1)^2=100,\\ 2x-2y-z+9=0\end{cases}\)</span> тойргийн <span class="math inline">\(M_0(x_0;y_0;z_0)\)</span> төв ба радиусыг тодорхойл.</p>
+<p><span id="p5-5-23"><strong>5.5.23.</strong></span> <span class="math inline">\(2x^2+2y^2+2z^2+3x-2y+z-5=0\)</span> ба <span class="math inline">\(x^2+y^2+z^2-x+3y-2z+1=0\)</span> хоёр бөмбөрцгийн огтлолцлын шугамыг дайрсан хавтгайн тэгшитгэлийг зохио.</p>
+<p><span id="p5-5-24"><strong>5.5.24.</strong></span> Координатын эх ба <span class="math inline">\(\begin{cases}x^2+y^2+z^2=25,\\ 2x-3y+5z-5=0\end{cases}\)</span> тойргийг дайрсан бөмбөрцгийн тэгшитгэлийг зохио.</p>
+<p><span id="p5-5-25"><strong>5.5.25.</strong></span> Дараах тэгшитгэлээр өгөгдсөн гадаргуунуудын геометр хэлбэрийг параллель огтлолын аргаар судал: <strong>1)</strong> <span class="math inline">\(\dfrac{x^2}{9}+\dfrac{y^2}{16}-\dfrac{z^2}{25}=1\)</span>; <strong>2)</strong> <span class="math inline">\(\dfrac{x^2}{9}+\dfrac{y^2}{4}+\dfrac{z^2}{16}=1\)</span>; <strong>3)</strong> <span class="math inline">\(\dfrac{x^2}{9}+\dfrac{y^2}{25}-\dfrac{z^2}{4}=1\)</span>; <strong>4)</strong> <span class="math inline">\(z=\dfrac{x^2}{4}+\dfrac{y^2}{9}\)</span>; <strong>5)</strong> <span class="math inline">\(z=\dfrac{x^2}{4}-\dfrac{y^2}{9}\)</span>; <strong>6)</strong> <span class="math inline">\(\dfrac{x^2}{4}+\dfrac{y^2}{9}=1\)</span>; <strong>7)</strong> <span class="math inline">\(\dfrac{x^2}{4}-\dfrac{y^2}{9}=1\)</span>; <strong>8)</strong> <span class="math inline">\(x^2=2y\)</span>.</p>
+</section>
+<section id="хүндэвтэр-бодлого" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="хүндэвтэр-бодлого">Хүндэвтэр бодлого</h2>
+<div class="to-ans">
+<p><a href="./ans-5.html#ans-5-5">Хариу →</a></p>
+</div>
+<p><span id="p5-5-26"><strong>5.5.26.</strong></span> Шулуун бөмбөрцгийн хувьд хэрхэн байрлахыг (огтлох, шүргэх, эсвэл гадуур нь өнгөрөх) тодорхойл. Шулуун ба бөмбөрцөг дараах тэгшитгэлээр өгөгдөв: <strong>1)</strong> <span class="math inline">\(\dfrac{x-2}{-2}=\dfrac{y+\frac72}{3}=\dfrac{z+2}{1}\)</span>, <span class="math inline">\(x^2+y^2+z^2-4y-3z+\frac12=0\)</span>; <strong>2)</strong> <span class="math inline">\(x=5+3t\)</span>, <span class="math inline">\(y=2t\)</span>, <span class="math inline">\(z=-25-2t\)</span>, <span class="math inline">\(x^2+y^2+z^2-4x-6y+2z-67=0\)</span>; <strong>3)</strong> <span class="math inline">\(\begin{cases}2x-y+2z-12=0,\\ 2x-4y-z+6=0,\end{cases}\)</span> <span class="math inline">\(x^2+y^2+z^2-2x+2y+4z-43=0\)</span>.</p>
+<p><span id="p5-5-27"><strong>5.5.27.</strong></span> <span class="math inline">\(A\)</span> цэгээс өгөгдсөн тэгшитгэлтэй бөмбөрцөг хүртэлх хамгийн богино зайг ол: <strong>1)</strong> <span class="math inline">\(A(-2;6;3)\)</span>, <span class="math inline">\(x^2+y^2+z^2=4\)</span>; <strong>2)</strong> <span class="math inline">\(A(1;-1;3)\)</span>, <span class="math inline">\(x^2+y^2+z^2-6x+4y-10z-62=0\)</span>.</p>
+<p><span id="p5-5-28"><strong>5.5.28.</strong></span> <span class="math inline">\(x^2+y^2+z^2=49\)</span> бөмбөрцгийн <span class="math inline">\(M_1(6;-3;-2)\)</span> цэг дэх шүргэгч хавтгайн тэгшитгэлийг зохио.</p>
+<p><span id="p5-5-29"><strong>5.5.29.</strong></span> <span class="math inline">\(2x-6y+3z-49=0\)</span> хавтгай <span class="math inline">\(x^2+y^2+z^2=49\)</span> бөмбөрцгийг шүргэхийг баталж, шүргэлтийн цэгийн координатыг бод.</p>
+<p><span id="p5-5-30"><strong>5.5.30.</strong></span> <span class="math inline">\(x^2+y^2+z^2=9\)</span> бөмбөрцгийг шүргэх, <span class="math inline">\(x+2y-2z+15=0\)</span> хавтгайтай параллель хавтгайнуудын тэгшитгэлийг зохио.</p>
+<p><span id="p5-5-31"><strong>5.5.31.</strong></span> Дор заасан тохиолдол бүрд өгөгдсөн гадаргуу ба хавтгай нэг ерөнхий цэгтэйг баталж, координатыг нь ол: <strong>1)</strong> <span class="math inline">\(\dfrac{x^2}{9}+\dfrac{z^2}{4}=2y\)</span>, <span class="math inline">\(2x-2y-z-10=0\)</span>; <strong>2)</strong> <span class="math inline">\(\dfrac{x^2}{3}+\dfrac{y^2}{4}-\dfrac{z^2}{25}=-1\)</span>, <span class="math inline">\(5x+2z+5=0\)</span>; <strong>3)</strong> <span class="math inline">\(\dfrac{x^2}{36}+\dfrac{y^2}{9}+\dfrac{z^2}{81}=1\)</span>,<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> <span class="math inline">\(3x-12y-4z+54=0\)</span>.</p>
+<p><span id="p5-5-32"><strong>5.5.32.</strong></span> <span class="math inline">\(4x-5y-10z-20=0\)</span> хавтгай <span class="math inline">\(\dfrac{x^2}{25}+\dfrac{y^2}{16}-\dfrac{z^2}{4}=1\)</span> нэг хөндийт гиперболоидыг шулуун байгуулагчуудаар огтлохыг батал. Эдгээр байгуулагчийн тэгшитгэлийг зохио.</p>
+<p><span id="p5-5-33"><strong>5.5.33.</strong></span> <span class="math inline">\(2x-12y-z+16=0\)</span> хавтгай <span class="math inline">\(2z=x^2-4y^2\)</span> гиперболлог параболоидыг шулуун байгуулагчуудаар огтлохыг батал. Эдгээр шулууны тэгшитгэлийг зохио.</p>
+
+
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 211-р хуудсанд эхний тэгшитгэлийн <span class="math inline">\(\dfrac{h^2}{a^2}\)</span>-ын оронд <span class="math inline">\(\dfrac{x^2}{a^2}\)</span> гэж хэвлэснийг зассан (<span class="math inline">\(x=h\)</span>).<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 212-р хуудсанд <span class="math inline">\(x^2+y^2=R\)</span> гэж хэвлэснийг зассан.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 216-р хуудсанд энд <span class="math inline">\(|h|^2&gt;2\)</span>, доорх 2)-т <span class="math inline">\(\dfrac{x^2}{16}-\dfrac{z^2}{9}=\dots\)</span> гэж хэвлэснийг өгөгдсөн тэгшитгэлээр зассан.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 217-р хуудсанд <span class="math inline">\(z=-1-y\)</span> гэж хэвлэснийг зассан.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 219-р хуудсанд <span class="math inline">\(A_2(8;2;0)\)</span> гэж хэвлэснийг зассан.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 223-р хуудсанд <span class="math inline">\(\dfrac{x^2}{36}-\dfrac{y^2}{9}+\dfrac{z^2}{81}=1\)</span> гэж хэвлэжээ. Номын <span class="math inline">\((-2;2;6)\)</span> хариу тэр гадаргуу дээр оршдоггүй; «нэмэх» тэмдэгтэй (эллипсоид) үед яг шүргэлтийн цэг болно.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
+// (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
+document.addEventListener("DOMContentLoaded", function () {
+  if (!window.tippy) return;
+  const isTarget = /^(?:(?:ex|e|a|f|t|d|r|p)[A\d]|int-\d)/;
+  const pages = {};
+  const here = location.href.split("#")[0];
+
+  function page(url) {
+    if (url === here) return Promise.resolve(document);
+    if (!pages[url]) {
+      pages[url] = fetch(url).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.text();
+      }).then(function (t) { return new DOMParser().parseFromString(t, "text/html"); });
+      pages[url].catch(function () { delete pages[url]; });
+    }
+    return pages[url];
+  }
+
+  function preview(doc, id) {
+    let el = doc.getElementById(id);
+    if (!el) return null;
+    if (id.startsWith("int-")) el = el.closest("p") || el;
+    const box = document.createElement("div");
+    box.className = "xref-preview";
+    box.appendChild(document.importNode(el, true));
+    box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
+    box.querySelectorAll("[id]").forEach(function (n) {
+      if (!n.closest("svg")) n.removeAttribute("id");
+    });
+    return box;
+  }
+
+  document.querySelectorAll('main a[href*="#"]').forEach(function (a) {
+    const id = decodeURIComponent(a.hash.slice(1));
+    if (!isTarget.test(id) || a.origin !== location.origin) return;
+    const url = a.href.split("#")[0];
+    let ready = false, loading = false;
+    window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [150, 100], maxWidth: "min(640px, 94vw)",
+      interactive: true, interactiveBorder: 10, placement: "bottom-start",
+      appendTo: function () { return document.body; },
+      touch: false,
+      onShow: function (tip) {
+        if (ready) return;
+        if (!loading) {
+          loading = true;
+          page(url).then(function (doc) {
+            const box = preview(doc, id);
+            if (!box) return;
+            tip.setContent(box);
+            ready = true;
+            if (a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () {}).finally(function () { loading = false; });
+        }
+        return false;
+      },
+      onMount: function (tip) {
+        // Бусад хуудаснаас авсан томьёог зурна
+        const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
+          return !m.querySelector("mjx-container");
+        });
+        if (!raw || !window.MathJax || !MathJax.typeset) return;
+        const done = function () { if (tip.popperInstance) tip.popperInstance.update(); };
+        try {
+          MathJax.typeset([tip.popper]);
+          done();
+        } catch (e) {
+          MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
+        }
+      }
+    });
+  });
+});
+
+// Мөрөнд багтахгүй урт томьёог (утасны дэлгэцэд) дотор нь гүйлгэдэг болгоно.
+window.addEventListener("load", function () {
+  const main = document.querySelector("main");
+  if (!main || !window.MathJax || !MathJax.startup) return;
+  function mark() {
+    const all = Array.from(main.querySelectorAll("span.math.inline"));
+    all.forEach(function (m) { m.classList.remove("math-wide"); });
+    const wide = all.filter(function (m) {
+      const c = m.querySelector("mjx-container"), box = m.closest("p, li, td, th, div");
+      if (!c || !box || m.closest("table")) return false;
+      const edge = box.getBoundingClientRect().right + 2;
+      return Array.from(c.querySelectorAll("mjx-math, mjx-math > *")).concat(c).some(function (e) {
+        return e.getBoundingClientRect().right > edge;
+      });
+    });
+    wide.forEach(function (m) { m.classList.add("math-wide"); });
+  }
+  MathJax.startup.promise.then(mark);
+  let width = window.innerWidth, timer;
+  window.addEventListener("resize", function () {
+    if (window.innerWidth === width) return;
+    width = window.innerWidth;
+    clearTimeout(timer);
+    timer = setTimeout(mark, 300);
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Харанхуй горим");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Харанхуй горим");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Хууллаа!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Хууллаа!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(шинэ tab-д нээгдэнэ)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Гүйлгэж үзэх код","output":"Гүйлгэж үзэх үр дүн"};
+  </script>
+<nav class="page-navigation" aria-label="Өмнөх ба дараах хуудас">
+  <div class="nav-page nav-page-previous">
+      <a href="./5-4.html" class="pagination-link" aria-label="5.4 Огторгуй дахь шулуун ба хавтгай">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">5.4 Огторгуй дахь шулуун ба хавтгай</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./5-test.html" class="pagination-link" aria-label="5-р бүлгийн хяналтын ажил">
+        <span class="nav-page-text">5-р бүлгийн хяналтын ажил</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
