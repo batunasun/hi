@@ -1,0 +1,323 @@
+# 18.1 Комплекс хувьсагчийн үндсэн элементар функцүүд {#s18-1 .unnumbered}
+
+::: {.book-def}
+$D$ нь $\mathbb C$ комплекс хавтгайн ямар нэгэн дэд олонлог байг. $D$ тодорхойлогдох мужтай *комплекс функц* $f(z)$ гэж $z\in D$ цэг бүрд $w=f(z)$ комплекс тоог харгалзуулах буулгалтыг хэлнэ.
+:::
+
+Хэрэв $z=x+iy$, $w=u+iv$ бол $f(z)$-ийг
+$$
+f(z)=u(x,y)+iv(x,y)
+$$
+хэлбэрээр бичиж болно, энд $u(x,y)=\operatorname{Re}f(z)$ нь $f(z)$-ийн бодит хэсэг, $v(x,y)=\operatorname{Im}f(z)$ нь $f(z)$-ийн хуурмаг хэсэг.
+
+Комплекс хувьсагчийн зарим элементар функцийг заая:
+[$$
+\begin{gathered}
+e^{iz}=\cos z+i\sin z,\quad z\in\mathbb R\quad(\text{Эйлерийн томьёо}),\\
+\sin z=\frac{e^{iz}-e^{-iz}}{2i},\quad\cos z=\frac{e^{iz}+e^{-iz}}2,\\
+\operatorname{sh} z=\frac{e^z-e^{-z}}2,\quad\operatorname{ch} z=\frac{e^z+e^{-z}}2,\\
+\ln z=\ln|z|+i\arg z\quad(\arg z\in(-\pi,\pi]),\\
+\operatorname{Ln}z=\ln|z|+i\operatorname{Arg}z=\ln|z|+i\arg z+i\cdot2\pi k=\ln z+i\cdot2\pi k\quad(k\in\mathbb Z).
+\end{gathered} \tag{1.1}
+$$]{#e18-1-1}
+$\operatorname{Ln}z$ нь $z\ne0$ тоо бүрд төгсгөлгүй олон утгын $\{\operatorname{Ln}z\}$ олонлогийг харгалзуулах олон утгат функц гэдгийг тэмдэглэе.
+
+::: {#p18-1-1 .book-example}
+**18.1.1.** Өгсөн $f(z)=u(x,y)+iv(x,y)$, $z=x+iy$ функцийн $u(x,y)$ бодит хэсэг ба $v(x,y)$ хуурмаг хэсгийг ол:
+а) $f(z)=z^2$;
+б) $f(z)=\dfrac1{\bar z}$;
+в) $f(z)=e^z$;
+г) $f(z)=\sin z$.
+
+**Бодолт.** а) $z^2=(x+iy)^2=x^2+2x\cdot iy+(iy)^2=x^2+i\cdot2xy-y^2=(x^2-y^2)+i\cdot2xy$, өөрөөр хэлбэл $u(x,y)=x^2-y^2$; $v(x,y)=2xy$.
+
+б)
+$$
+\frac1{\bar z}=\frac1{\overline{x+iy}}=\frac1{x-iy}=\frac{x+iy}{(x-iy)(x+iy)}=\frac{x+iy}{x^2+y^2}=\frac x{x^2+y^2}+i\cdot\frac y{x^2+y^2},
+$$
+өөрөөр хэлбэл $u(x,y)=\dfrac x{x^2+y^2}$, $v(x,y)=\dfrac y{x^2+y^2}$.
+
+в) $e^z=e^{x+iy}=e^x\cdot e^{iy}=e^x\cdot(\cos y+i\sin y)=e^x\cos y+i\cdot e^x\sin y$, өөрөөр хэлбэл $u(x,y)=e^x\cos y$; $v(x,y)=e^x\sin y$.
+
+г)
+$$
+\begin{aligned}
+\sin z&=\frac{e^{iz}-e^{-iz}}{2i}=\frac1{2i}\left(e^{i(x+iy)}-e^{-i(x+iy)}\right)=\frac1{2i}\left(e^{ix-y}-e^{-ix+y}\right)=\\
+&=\frac1{2i}\left(e^{-y}(\cos x+i\sin x)-e^y(\cos(-x)+i\sin(-x))\right)=\\
+&=-\frac i2\left(\cos x(e^{-y}-e^y)+i\sin x(e^{-y}+e^y)\right)=\\
+&=i\cos x\cdot\frac{e^y-e^{-y}}2+\sin x\cdot\frac{e^y+e^{-y}}2=\sin x\operatorname{ch} y+i\cos x\operatorname{sh} y,
+\end{aligned}
+$$
+өөрөөр хэлбэл $u(x,y)=\sin x\operatorname{ch} y$; $v(x,y)=\cos x\operatorname{sh} y$.[^s18a]
+
+:::
+
+*Өгсөн функцүүдийн $u(x,y)$ бодит хэсэг ба $v(x,y)$ хуурмаг хэсгийг ол:*
+
+[**18.1.2.**]{#p18-1-2} $z$.
+
+[**18.1.3.**]{#p18-1-3} $iz$.
+
+[**18.1.4.**]{#p18-1-4} $(\bar z)^2$.
+
+[**18.1.5.**]{#p18-1-5} $z^2-2z+i$.
+
+[**18.1.6.**]{#p18-1-6} $z^3$.
+
+[**18.1.7.**]{#p18-1-7} $\operatorname{Re}\bar z+i\operatorname{Im}z$.
+
+[**18.1.8.**]{#p18-1-8} $z+\bar z$.
+
+[**18.1.9.**]{#p18-1-9} $\dfrac{1+i}{z-i}$.
+
+[**18.1.10.**]{#p18-1-10} $\dfrac1{z^2}$.
+
+[**18.1.11.**]{#p18-1-11} $z-\dfrac1z$.
+
+[**18.1.12.**]{#p18-1-12} $e^{\bar z}$.
+
+[**18.1.13.**]{#p18-1-13} $e^{-iz}$.
+
+[**18.1.14.**]{#p18-1-14} $\operatorname{sh} z$.
+
+[**18.1.15.**]{#p18-1-15} $\sin(2\bar z)$.
+
+[**18.1.16.**]{#p18-1-16} $\cos z$.
+
+[**18.1.17.**]{#p18-1-17} $i\ln z$.
+
+[**18.1.18.**]{#p18-1-18} $\ln(z^2)$.
+
+[**18.1.19.**]{#p18-1-19} $\operatorname{sh}(z+i)$.
+
+::: {#p18-1-20 .book-example}
+**18.1.20.** Өгсөн $f(z)$, $z=re^{i\varphi}$ функцийн $|f(z)|$ ба $\operatorname{Arg}f(z)$-ийг ол:
+а) $f(z)=z^2$;
+б) $f(z)=\dfrac1{\bar z}$;
+в) $f(z)=e^z$.
+
+**Бодолт.** а) $z^2=(re^{i\varphi})^2=r^2\cdot e^{i\cdot2\varphi}$. Дурын бодит $\varphi$-ийн хувьд $|e^{i\varphi}|=1$, харин $\operatorname{Arg}(e^{i\varphi})=\varphi+2\pi k$, $k\in\mathbb Z$ тул
+$$
+|z^2|=r^2,\quad\operatorname{Arg}(z^2)=2\varphi+2\pi k,\quad k\in\mathbb Z.
+$$
+
+б) $\dfrac1{\bar z}=\dfrac1{\overline{re^{i\varphi}}}=\dfrac1{re^{-i\varphi}}=\dfrac1r\cdot e^{i\varphi}$ тул
+$$
+\left|\frac1{\bar z}\right|=\frac1r,\quad\operatorname{Arg}\left(\frac1{\bar z}\right)=\varphi+2\pi k,\quad k\in\mathbb Z.
+$$
+
+в) $e^z=e^{x+iy}=e^x\cdot e^{iy}=e^{r\cos\varphi}\cdot e^{ir\sin\varphi}$ тул
+$$
+|e^z|=e^{r\cos\varphi},\quad\operatorname{Arg}(e^z)=r\sin\varphi+2\pi k,\quad k\in\mathbb Z.
+$$
+
+:::
+
+*Өгсөн $f(z)$ функцүүдийн $|f(z)|$ ба $\operatorname{Arg}f(z)$-ийг ол:*
+
+[**18.1.21.**]{#p18-1-21} $z$.
+
+[**18.1.22.**]{#p18-1-22} $\dfrac z{|z|}$.
+
+[**18.1.23.**]{#p18-1-23} $z^3$.
+
+[**18.1.24.**]{#p18-1-24} $z^n$.
+
+[**18.1.25.**]{#p18-1-25} $z^{-5}$.
+
+::: {#p18-1-26 .book-example}
+**18.1.26.** $\operatorname{Re}f(z)=x$ ба $\operatorname{Im}f(z)=-y$ бол $f(z)$, $z=x+iy$ функцийг тодорхойл.
+
+**Бодолт.** $z=x+iy$, харин $\bar z=x-iy$ тул $z+\bar z=2x$, $z-\bar z=2iy$, эндээс
+[$$
+x=\frac{z+\bar z}2,\quad y=\frac{z-\bar z}{2i}=-i\frac{z-\bar z}2. \tag{1.2}
+$$]{#e18-1-2}
+Иймд
+$$
+f(z)=x-iy=\frac{z+\bar z}2-i\cdot\frac{z-\bar z}{2i}=\frac{z+\bar z}2-\frac{z-\bar z}2=\bar z.
+$$
+Ингээд $f(z)=\bar z$.
+
+:::
+
+::: {#p18-1-27 .book-example}
+**18.1.27.** $\operatorname{Re}f(z)=e^x\cos y$ ба $\operatorname{Im}f(z)=e^x\sin y$ бол $f(z)$, $z=x+iy$ функцийг тодорхойл.
+
+**Бодолт.** 
+$$
+f(z)=e^x\cos y+ie^x\sin y=e^x(\cos y+i\sin y)=e^x\cdot e^{iy}=e^{x+iy}=e^z.
+$$
+Өөр арга: [(1.2)](#e18-1-2) ба [(1.1)](#e18-1-1) тэнцэтгэлүүдийг ашиглая. Тэгвэл
+$$
+\begin{aligned}
+f(z)&=e^x\cos y+i\cdot e^x\sin y=e^{\frac{z+\bar z}2}\cos\frac{z-\bar z}{2i}+i\cdot e^{\frac{z+\bar z}2}\sin\frac{z-\bar z}{2i}=\\
+&=e^{\frac{z+\bar z}2}\left(\frac12\left(e^{i\frac{z-\bar z}{2i}}+e^{-i\frac{z-\bar z}{2i}}\right)+i\cdot\frac1{2i}\left(e^{i\frac{z-\bar z}{2i}}-e^{-i\frac{z-\bar z}{2i}}\right)\right)=\\
+&=\frac12e^{\frac{z+\bar z}2}\left(e^{\frac{z-\bar z}2}+e^{-\frac{z-\bar z}2}+e^{\frac{z-\bar z}2}-e^{-\frac{z-\bar z}2}\right)=\frac12e^{\frac{z+\bar z}2}\cdot2e^{\frac{z-\bar z}2}=e^z.
+\end{aligned}
+$$
+
+:::
+
+*Өгсөн $\operatorname{Re}f(z)=u(x,y)$ ба $\operatorname{Im}f(z)=v(x,y)$-ээр $f(z)$, $z=x+iy$ функцийг тодорхойл:*
+
+[**18.1.28.**]{#p18-1-28} $u=-y$, $v=x$.
+
+[**18.1.29.**]{#p18-1-29} $u=x^2-y^2$, $v=2xy$.
+
+[**18.1.30.**]{#p18-1-30} $u=\dfrac x{x^2+y^2}$, $v=\dfrac y{x^2+y^2}$.
+
+[**18.1.31.**]{#p18-1-31} $u=\operatorname{ch} y\cos x$, $v=-\operatorname{sh} y\sin x$.
+
+::: {#p18-1-32 .book-example}
+**18.1.32.** $\bar z-\dfrac1z$ функцийн $3+2i$ цэг дэх утгыг ол.
+
+**Бодолт.** 
+$$
+\begin{aligned}
+\overline{3+2i}-\frac1{3+2i}&=3-2i-\frac{3-2i}{(3+2i)(3-2i)}=3-2i-\frac{3-2i}{9+4}=\\
+&=\left(3-\frac3{13}\right)+i\left(-2+\frac2{13}\right)=\frac{36}{13}-i\cdot\frac{24}{13}.
+\end{aligned}
+$$
+
+:::
+
+::: {#p18-1-33 .book-example}
+**18.1.33.** $z^5$-ийн
+$$
+z_0=\frac{\sqrt2}2+i\frac{\sqrt2}2
+$$
+цэг дэх утгыг бод. Хариуг алгебр, тригонометр ба илтгэгч хэлбэрээр бич.
+
+**Бодолт.** 
+$$
+\left(\frac{\sqrt2}2+i\frac{\sqrt2}2\right)^5
+$$
+утгыг алгебр хэлбэрээр шууд бодох нь нэлээд төвөгтэй тул $z_0$ тоог илтгэгч хэлбэрээр бичье: $z_0=1\cdot e^{i\frac\pi4}$ (Зураг 236-г үз); эндээс
+$$
+z_0^5=\left(1\cdot e^{i\frac\pi4}\right)^5=e^{i\frac{5\pi}4}=\cos\frac{5\pi}4+i\sin\frac{5\pi}4=-\frac{\sqrt2}2-i\frac{\sqrt2}2=-z_0.
+$$
+
+::: {.book-figure}
+![](images/18-1-236.png)
+
+Зураг 236
+:::
+
+:::
+
+::: {#p18-1-34 .book-example}
+**18.1.34.** $\sin(\pi+i)$-г бод.
+
+**Бодолт.** [(1.1)](#e18-1-1) томьёог ашиглавал
+$$
+\begin{aligned}
+\sin(\pi+i)&=\frac1{2i}\left(e^{i(\pi+i)}-e^{-i(\pi+i)}\right)=\frac1{2i}\left(e^{-1+i\pi}-e^{1-i\pi}\right)=\frac1{2i}\left(e^{-1}e^{i\pi}-e^1e^{-i\pi}\right)=\\
+&=\frac1{2i}\left(e^{-1}(\cos\pi+i\sin\pi)-e^1(\cos(-\pi)+i\sin(-\pi))\right)=\\
+&=\frac1{2i}\left(e^{-1}\cdot(-1+0)-e^1\cdot(-1+0)\right)=\frac1i\cdot\frac{e^1-e^{-1}}2=-i\cdot\operatorname{sh}1.
+\end{aligned}
+$$
+
+:::
+
+*$f(z)$ функцийн $z_1$, $z_2$ цэг дэх утгыг бод. [18.1.37](#p18-1-37), [18.1.38](#p18-1-38) бодлогын хариуг илтгэгч, тригонометр ба алгебр хэлбэрээр бич.*
+
+[**18.1.35.**]{#p18-1-35} $f(z)=z^2-2z+i$, $z_1=-2+3i$, $z_2=4-3i$.
+
+[**18.1.36.**]{#p18-1-36} $f(z)=\dfrac1{\bar z}-2i$, $z_1=1-i$, $z_2=\dfrac i2$.
+
+[**18.1.37.**]{#p18-1-37} $f(z)=\dfrac z{|z|}$, $z_1=2+2i$, $z_2=2e^{i\frac\pi2}$.
+
+[**18.1.38.**]{#p18-1-38} $f(z)=z^7$, $z_1=\dfrac12-i\dfrac{\sqrt3}2$, $z_2=\sqrt[7]2\left(\cos\dfrac\pi4+i\sin\dfrac\pi4\right)$.
+
+[**18.1.39.**]{#p18-1-39} $f(z)=e^{\bar z}$, $z_1=1+i$, $z_2=\ln2-10\pi i$.
+
+[**18.1.40.**]{#p18-1-40} $f(z)=\operatorname{ch} z$, $z_1=\dfrac\pi2i$, $z_2=\ln3+i\dfrac\pi2$.
+
+[**18.1.41.**]{#p18-1-41} $f(z)=\ln(iz)$, $z_1=-1$, $z_2=1$.
+
+[**18.1.42.**]{#p18-1-42} $f(z)=\cos\bar z$, $z_1=2\pi-i$, $z_2=2\pi i$.
+
+## Нэмэлт бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-18.qmd#ans-18-1)
+:::
+
+*Өгсөн $f(z)$, $z=x+iy$ функцүүдийн $u(x,y)$ бодит хэсэг ба $v(x,y)$ хуурмаг хэсгийг ол:*
+
+[**18.1.43.**]{#p18-1-43} $iz^2$.
+
+[**18.1.44.**]{#p18-1-44} $(\bar z)^3+2i-1$.
+
+[**18.1.45.**]{#p18-1-45} $\operatorname{Re}(z^2)+i\operatorname{Im}\left((\bar z)^2\right)$.
+
+[**18.1.46.**]{#p18-1-46} $\dfrac{z+1}{z-i}$.
+
+[**18.1.47.**]{#p18-1-47} $z\cdot|z-1|$.
+
+[**18.1.48.**]{#p18-1-48} $i\cos(\bar z-i)$.
+
+[**18.1.49.**]{#p18-1-49} $\operatorname{sh}(iz^2)$.
+
+[**18.1.50.**]{#p18-1-50} $e^{1/z}$.
+
+[**18.1.51.**]{#p18-1-51} $\operatorname{tg} z$.
+
+*Өгсөн $f(z)$, $z=re^{i\varphi}$ функцүүдийн $|f(z)|$ ба $\operatorname{Arg}f(z)$-ийг ол:*
+
+[**18.1.52.**]{#p18-1-52} $\alpha z$, энд $\alpha\in\mathbb R$.
+
+[**18.1.53.**]{#p18-1-53} $z\cdot\rho e^{i\theta}$, энд $\rho,\theta\in\mathbb R$.
+
+[**18.1.54.**]{#p18-1-54} $\dfrac1{z^n}$, энд $n\in\mathbb N$.
+
+*Өгсөн $\operatorname{Re}f(z)=u(x,y)$ ба $\operatorname{Im}f(z)=v(x,y)$-ээр $f(z)$, $z=x+iy$ функцийг тодорхойл:*
+
+[**18.1.55.**]{#p18-1-55} $u=\dfrac{x^2-y^2}{(x^2+y^2)^2}$, $v=-\dfrac{2xy}{(x^2+y^2)^2}$.[^s18b]
+
+[**18.1.56.**]{#p18-1-56} $u=x^3-3xy^2$, $v=y^3-3x^2y$.
+
+[**18.1.57.**]{#p18-1-57} $u=x\dfrac{x^2+y^2+1}{x^2+y^2}$, $v=y\dfrac{x^2+y^2-1}{x^2+y^2}$.
+
+*$f(z)$ функцийн $z_0$ цэг дэх утгыг бод:*
+
+[**18.1.58.**]{#p18-1-58} $f(z)=\dfrac{z+1}{z-1}$, $z_0=-2+i$.
+
+[**18.1.59.**]{#p18-1-59} $f(z)=(\bar z)^2\cdot\operatorname{Im}z$, $z_0=1-2i$.
+
+[**18.1.60.**]{#p18-1-60} $f(z)=\dfrac1{z^6}$, $z_0=1-i\sqrt3$.
+
+[**18.1.61.**]{#p18-1-61} $f(z)=2i\sin2iz$, $z_0=-1$.
+
+[**18.1.62.**]{#p18-1-62} $f(z)=\operatorname{sh}(\bar z+i)$, $z_0=2-i$.
+
+## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-18.qmd#ans-18-1)
+:::
+
+[**18.1.63.**]{#p18-1-63} Комплекс хувьсагчийн ялгаатай хоёр функц
+а) ялгаатай бодит хэсэг ба ижил хуурмаг хэсэгтэй;
+б) ижил бодит хэсэг ба ялгаатай хуурмаг хэсэгтэй;
+в) ижил бодит хэсэг ба ижил хуурмаг хэсэгтэй;
+г) ялгаатай бодит хэсэг ба ялгаатай хуурмаг хэсэгтэй
+байж болох уу?
+
+[**18.1.64.**]{#p18-1-64} Дурын $z\in\mathbb C$-ийн хувьд $e^z\ne0$ гэдэг үнэн үү?
+
+[**18.1.65.**]{#p18-1-65} $\sin z=0$ тэгшитгэлийг бод.
+
+[**18.1.66.**]{#p18-1-66} $|\cos z|>1$ байх $z\in\mathbb C$ цэг оршин байх уу?
+
+[**18.1.67.**]{#p18-1-67} $\sin z$ функц $\mathbb C$ дээр зааглагдаагүй гэдэг үнэн үү?
+
+[**18.1.68.**]{#p18-1-68} $e^z$ функцийн утга цэвэр хуурмаг байх бүх $z\in\mathbb C$ цэгийг ол.
+
+[**18.1.69.**]{#p18-1-69} Дараах нь мэдэгдэж байвал $f(z)$ функцийг нэг утгатай тодорхойлж болох уу?
+а) $|f(z)|=|z|$, $\operatorname{Re}f(z)=\operatorname{Re}z$ ($\operatorname{Re}z>0$ үед);
+б) $\operatorname{Arg}f(z)=\operatorname{Arg}z$, $\operatorname{Re}f(z)=\operatorname{Re}z$ ($\operatorname{Re}z>0$ үед).
+
+[^s18a]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 440-р хуудсанд дүгнэлтэд $v(x,y)=\cos y\operatorname{sh} y$ гэж хэвлэсэн.
+
+[^s18b]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 443-р хуудсанд $v=-\frac1{2xy}$ гэж хэвлэсэн; 575-р хуудсан дахь $f(z)=\frac1{z^2}$ хариунд $v=-\frac{2xy}{(x^2+y^2)^2}$ тохирно.

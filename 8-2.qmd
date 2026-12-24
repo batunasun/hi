@@ -1,0 +1,491 @@
+# 8.2 Интегралчлах үндсэн аргууд {#s8-2 .unnumbered}
+
+## Орлуулах арга (хувьсагч солих) {.unnumbered}
+
+::: {.book-def}
+$\displaystyle\int f(\varphi(x))\cdot\varphi'(x)\,dx$ интегралыг бодох шаардлагатай бөгөөд $\varphi'(x)$ ба $f(x)$ функц өгөгдсөн интервал дээр тасралтгүй байг. Тэгвэл энэ интегралыг $t=\varphi(x)$ орлуулгаар дараах тэнцэтгэлийг ашиглан хялбарчилж болно:
+:::
+
+[$$
+\int f(\varphi(x))\cdot\varphi'(x)\,dx=\int f(t)\,dt. \tag{2.1}
+$$]{#e8-2-1}
+
+Энэ томьёог тодорхой бус интеграл дахь *хувьсагч солих* томьёо гэнэ.
+
+Заримдаа $t=\varphi(x)$ биш, харин $x=\psi(t)$ орлуулга хийх нь илүү тохиромжтой, энд $\psi(t)$ нь тасралтгүй уламжлалтай (өөрөөр хэлбэл тасралтгүй дифференциалчлагддаг) функц. Ийм орлуулгыг $\displaystyle\int f(x)\,dx$ интегралд хэрэглэвэл хувьсагч солих өөр нэг томьёо гарна:
+
+[$$
+\int f(x)\,dx=\int f(\psi(t))\psi'(t)\,dt. \tag{2.2}
+$$]{#e8-2-2}
+
+Аль нэг орлуулга хэрэглэсний дараа гарах интеграл нь анхны интегралаасаа интегралчлахад илүү хялбар байх ёстой.
+
+Өгөгдсөн интегралд ямар орлуулга хэрэглэхийг үргэлж заагаад өгөх ерөнхий «жор» байхгүй. Гэсэн ч дараах ашигтай зөвлөмжүүдийг санаж байх хэрэгтэй:
+
+1) интегралын тэмдгийн доор $f(\varphi(x))$ давхар функц байвал дүрэм ёсоор $t=\varphi(x)$ орлуулгыг хэрэглэнэ (жишээлбэл, интегралын доорх илэрхийлэлд $\sin\dfrac1x$ функц тааралдвал $t=\dfrac1x$, харин $e^{x^2}$ тааралдвал $t=x^2$ орлуулгыг туршиж үзэх хэрэгтэй гэх мэт);
+
+2) интегралын доорх илэрхийлэлд $\varphi(x)$ функцийн бэлэн дифференциал, өөрөөр хэлбэл $\varphi'(x)\,dx$ илэрхийлэл байвал $t=\varphi(x)$ орлуулгыг туршиж үзэх нь зүйтэй. Иймд хамгийн түгээмэл тааралддаг дифференциалуудын дараах томьёог цээжлэх нь ашигтай:
+
+$$
+\begin{array}{ll}\cos x\,dx=d(\sin x),&\sin x\,dx=-d(\cos x),\\[4pt] e^x\,dx=d(e^x),&x\,dx=\dfrac12d(x^2),\\[6pt] \dfrac1x\,dx=d(\ln x),&\dfrac1{\sqrt x}\,dx=2d(\sqrt x),\\[8pt] \dfrac1{x^2}\,dx=-d\left(\dfrac1x\right),&dx=\dfrac1ad(ax+b),\\[8pt] \dfrac1{\cos^2x}\,dx=d(\operatorname{tg} x),&\dfrac1{\sin^2x}\,dx=-d(\operatorname{ctg} x)\text{ гэх мэт.}\end{array}
+$$
+
+Хялбар тохиолдолд (тодорхой дадлага суусны дараа) харгалзах функцийг $t$ эсвэл өөр ямар нэгэн үсгээр ($u,y,z,\ldots$) цээжээр тэмдэглэж, шинэ хувьсагчийг оюун ухаандаа оруулж болно.
+
+## Хэсэгчлэн интегралчлах (чиглэлт хэрчмийн арга) {.unnumbered}
+
+::: {.book-def}
+$u(x)$ ба $v(x)$ функцийн уламжлал өгөгдсөн интервал дээр оршин байж, тасралтгүй байг. Тэгвэл дараах тэнцэтгэл биелнэ:
+:::
+
+[$$
+\int uv'\,dx=uv-\int vu'\,dx. \tag{2.3}
+$$]{#e8-2-3}
+
+Энэ томьёог *хэсэгчлэн интегралчлах* томьёо гэнэ.
+
+$v'(x)\,dx=dv(x)$, $u'(x)\,dx=du(x)$ тул [(2.3)](#e8-2-3) томьёог илүү товчоор бичих нь элбэг:
+
+[$$
+\int u\,dv=uv-\int v\,du. \tag{2.4}
+$$]{#e8-2-4}
+
+[(2.3)](#e8-2-3) (эсвэл [(2.4)](#e8-2-4)) томьёоны баруун талд гарах интеграл нь анхны интегралаас хялбар эсвэл түүнтэй төстэй байх тохиолдолд хэсэгчлэн интегралчлах аргыг хэрэглэх нь зүйтэй. Жишээлбэл, интегралын тэмдгийн доор олон гишүүнтийг $\sin x$, $\cos x$, $a^x$, $\ln x$, $\arcsin x$, $\operatorname{arctg} x$ гэх мэт функцийн аль нэгээр үржүүлсэн үржвэр байхад энэ аргыг ашигладаг. Тухайлбал $\displaystyle\int x^n\cdot e^x\,dx$, $\displaystyle\int x^n\sin x\,dx$, $\displaystyle\int x^n\cos x\,dx$, $\displaystyle\int x^n\ln x\,dx$, $\displaystyle\int x^n\arcsin x\,dx$ ($n=1,2,3,\ldots$) болон тэдгээртэй төстэй интегралд хэсэгчлэн интегралчлахыг хэрэглэнэ.
+
+Мөн $\displaystyle\int\arcsin x\,dx$, $\displaystyle\int\arccos x\,dx$, $\displaystyle\int\operatorname{arctg} x\,dx$, $\displaystyle\int\operatorname{arcctg} x\,dx$, $\displaystyle\int e^x\cos x\,dx$, $\displaystyle\int e^x\sin x\,dx$ болон тэдгээртэй төстэй интегралыг хэсэгчлэн интегралчилж олно.
+
+Хэсэгчлэн интегралчлахыг түүнтэй эквивалент *чиглэлт хэрчмийн (сумны) аргаар*[^fedin] илүү ойлгомжтой, хялбар бичнэ:
+
+[^fedin]: Зохиогч нь С. Н. Федин.
+
+[$$
+\int\begin{array}[t]{c@{\,}c@{\,}c}\displaystyle f(x)&\cdot&\displaystyle g(x)\\ {\scriptstyle\int}\!\big\downarrow&\diagup&\big\downarrow{}'\\ \displaystyle F(x)&&\displaystyle g'(x)\end{array}\,dx=F(x)\cdot g(x)-\int F(x)\cdot g'(x)\,dx, \tag{2.5}
+$$]{#e8-2-5}
+
+өөрөөр хэлбэл хоёр функцийн үржвэрийг интегралчлахдаа тэдгээр тус бүрийн доор чиглэлт хэрчим (сум) зурах ба нэг сумны ($\displaystyle \int\!\downarrow$ интегралын сумны) төгсгөлд харгалзах функцийн эх функцийг, нөгөө сумны ($\downarrow{}'$ дифференциалын сумны) төгсгөлд хоёр дахь функцийн уламжлалыг бичнэ; тэгвэл тэнцэтгэлийн баруун талд интегралын сумны төгсгөлд байгаа функцийг нөгөө сумны эхэнд байгаа функцээр үржүүлсэн үржвэрээс (эдгээр функцийг [(2.5)](#e8-2-5) томьёонд налуу зураасаар холбосон) сумнуудын төгсгөлд байгаа функцүүдийн үржвэрийн интегралыг хассан ялгавар гарна. Товчоор хэлбэл, баруун талд: *интегралын сумны төгсгөлийг нөгөө сумны эхээр үржүүлж, сумнуудын төгсгөл дэх функцүүдийн үржвэрийн интегралыг хасна*.
+
+## Бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-8.qmd#ans-8-2)
+:::
+
+::: {#p8-2-1 .book-example}
+**8.2.1.** Тохирох орлуулга ашиглан интегралыг ол: **1)** $\displaystyle\int(7x-1)^{23}dx$; **2)** $\displaystyle\int x^2\cdot\sin(x^3+1)\,dx$; **3)** $\displaystyle\int\frac{x\,dx}{x^2+1}$.
+
+**Бодолт.** 1) Өгөгдсөн интеграл бараг хүснэгтийнх тул өмнөх сэдвийн интегралын 5-р чанараар амархан бодогдоно. Гэхдээ ийм интегралыг хувьсагч солих аргаар ч олж болно.
+
+Манай тохиолдолд $t=7x-1$ орлуулгыг хэрэглэе. Тэгвэл $dt=7dx$, эндээс $dx=\dfrac17dt$. Иймд
+$$
+\int(7x-1)^{23}dx=\int t^{23}\cdot\frac17dt=\frac17\int t^{23}dt=\frac17\cdot\frac{t^{24}}{24}+C.
+$$
+
+$x$ хувьсагч руу буцвал эцэст нь
+$$
+\int(7x-1)^{23}dx=\frac{(7x-1)^{24}}{168}+C.
+$$
+
+2) Интегралын доорх илэрхийлэл $\sin(x^3+1)$ давхар функцийг агуулж байгаа тул $t=x^3+1$ орлуулгыг туршиж үзэх нь зүйтэй. Тэгвэл $dt=d(x^3+1)=3x^2dx$, эндээс $x^2dx=\dfrac13dt$. Иймд
+$$
+\begin{aligned}\int x^2\sin(x^3+1)\,dx&=\int\sin(x^3+1)\cdot x^2dx=\int\sin t\cdot\frac13dt=\\ &=\frac13\int\sin t\,dt=-\frac13\cos t+C=-\frac13\cos(x^3+1)+C.\end{aligned}
+$$
+
+3) $x\,dx=\dfrac12d(x^2)=\dfrac12d(x^2+1)$ бөгөөд $x^2+1$ илэрхийлэл интегралын доорх бутархайн хуваарьт байгаа тул $t=x^2+1$ орлуулга хийх нь зүйтэй. Тэгвэл
+$$
+\begin{aligned}\int\frac{x\,dx}{x^2+1}&=\int\frac{\frac12dt}t=\frac12\int\frac{dt}t=\frac12\ln|t|+C=\\ &=\frac12\ln|x^2+1|+C=\frac12\ln(x^2+1)+C.\end{aligned}
+$$
+
+$x^2+1>0$, $\forall x$ тул сүүлийн илэрхийлэлд модулийн тэмдгийг орхив.
+
+:::
+
+Сүүлд бодсон интеграл нь $\displaystyle\int\frac{f'(x)\,dx}{f(x)}$ хэлбэрийн (интегралын доорх бутархайн хүртвэрт хуваарийн уламжлал байгаа), $t=f(x)$ орлуулгаар бодогддог интегралын тухайн тохиолдол юм. Иймд
+$$
+\boxed{\int\frac{f'(x)\,dx}{f(x)}=\ln|f(x)|+C.}
+$$
+
+*Тохирох орлуулга ашиглан интегралыг ол:*
+
+[**8.2.2.**]{#p8-2-2} $\displaystyle \int\sqrt{4x-5}\,dx$.
+
+[**8.2.3.**]{#p8-2-3} $\displaystyle \int\dfrac{dx}{(3x+2)^4}$.
+
+[**8.2.4.**]{#p8-2-4} $\displaystyle \int\sin^3x\cdot\cos x\,dx$.
+
+[**8.2.5.**]{#p8-2-5} $\displaystyle \int e^{x^3}\cdot x^2dx$.
+
+[**8.2.6.**]{#p8-2-6} $\displaystyle \int\dfrac{\ln^5x\,dx}x$.
+
+[**8.2.7.**]{#p8-2-7} $\displaystyle \int\dfrac{\sin x\,dx}{\cos x+1}$.
+
+[**8.2.8.**]{#p8-2-8} $\displaystyle \int\dfrac{x^2dx}{x^3+1}$.
+
+[**8.2.9.**]{#p8-2-9} $\displaystyle \int\dfrac{\operatorname{arctg} x\,dx}{x^2+1}$.
+
+::: {#p8-2-10 .book-example}
+**8.2.10.** Интегралын доорх илэрхийллийг урьдчилан хувиргаад, орлуулгаар интегралыг ол: **1)** $\displaystyle\int\frac{x-\sin\frac1x}{x^2}\,dx$; **2)** $\displaystyle\int\frac{5x-1}{\sqrt{4-x^2}}\,dx$.
+
+**Бодолт.** 1) Анхны интегралыг хоёр интегралын ялгавар болгон бичье:
+$$
+\int\frac{x-\sin\frac1x}{x^2}\,dx=\int\left(\frac x{x^2}-\frac{\sin\frac1x}{x^2}\right)dx=\int\frac{dx}x-\int\frac{\sin\frac1x}{x^2}\,dx.
+$$
+
+Сүүлийн хоёр интегралын эхнийх нь хүснэгтийнх, хоёр дахьд нь $t=\dfrac1x$ орлуулга хийх хэрэгтэй. Тэгвэл $dt=-\dfrac{dx}{x^2}$, эндээс $\dfrac{dx}{x^2}=-dt$. Иймд
+$$
+\begin{aligned}\int\frac{x-\sin\frac1x}{x^2}\,dx&=\ln|x|-\int\sin t\cdot(-dt)=\ln|x|+\int\sin t\,dt=\\ &=\ln|x|-\cos t+C=\ln|x|-\cos\frac1x+C.\end{aligned}
+$$
+
+2) Өгөгдсөн интегралыг хоёр интегралын ялгавар болгон бичье:
+$$
+\begin{aligned}\int\frac{5x-1}{\sqrt{4-x^2}}\,dx&=\int\left(\frac{5x}{\sqrt{4-x^2}}-\frac1{\sqrt{4-x^2}}\right)dx=\\ &=5\int\frac{x\,dx}{\sqrt{4-x^2}}-\int\frac{dx}{\sqrt{4-x^2}}.\end{aligned}
+$$
+
+Гарсан хоёр интегралын хоёр дахь нь хүснэгтийнх, эхнийхэд нь $t=4-x^2$ орлуулга хийе. Энд өгөгдсөн орлуулгад хамаарах бүх туслах тооцоо, тэмдэглэгээг харгалзах интегралынх нь дэргэд дөрвөлжин хаалтад бичиж байхаар тохиръё. Тухайлбал
+$$
+\begin{aligned}\int\frac{x\,dx}{\sqrt{4-x^2}}&=\left[\begin{array}{l}t=4-x^2\Rightarrow dt=-2x\,dx\\ \Rightarrow x\,dx=-\frac12dt\end{array}\right]=\int\frac{-\frac12dt}{\sqrt t}=\\ &=-\frac12\int\frac{dt}{\sqrt t}=-\frac12\cdot2\sqrt t+C=-\sqrt t+C=-\sqrt{4-x^2}+C.\end{aligned}
+$$
+
+Иймд
+$$
+\int\frac{5x-1}{\sqrt{4-x^2}}\,dx=-5\sqrt{4-x^2}-\arcsin\frac x2+C.
+$$
+
+:::
+
+*Интегралын доорх илэрхийллийг урьдчилан хувиргаад, орлуулгаар интегралыг ол:*
+
+[**8.2.11.**]{#p8-2-11} $\displaystyle \int\dfrac{4x+3}{\sqrt{x^2-5}}\,dx$.
+
+[**8.2.12.**]{#p8-2-12} $\displaystyle \int e^{\sin^2x}\cdot\sin2x\,dx$.
+
+[**8.2.13.**]{#p8-2-13} $\displaystyle \int\dfrac{1-2\sin x}{\cos^2x}\,dx$.
+
+[**8.2.14.**]{#p8-2-14} $\displaystyle \int\dfrac{3x-4}{x^2-4}\,dx$.
+
+::: {#p8-2-15 .book-example}
+**8.2.15.** Тохирох $x=\psi(t)$ орлуулга ашиглан интегралыг ол: **1)** $\displaystyle\int\frac{\sqrt{1-x^2}}{x^2}\,dx$; **2)** $\displaystyle\int\frac{dx}{\sqrt x(1+\sqrt x)}$.
+
+**Бодолт.** 1) Язгуур доорх $1-x^2$ илэрхийлэл бүтэн квадрат болохоор $x=\psi(t)$ орлуулга хийе. Жишээлбэл, $x=\sin t$ (эсвэл $x=\cos t$) орлуулга тохирно. Тэгвэл
+$$
+\begin{aligned}\int\frac{\sqrt{1-x^2}\,dx}{x^2}&=[x=\sin t\Longrightarrow dx=\cos t\,dt]=\\ &=\int\frac{\sqrt{1-\sin^2t}\cdot\cos t\,dt}{\sin^2t}=\int\frac{\sqrt{\cos^2t}\cdot\cos t\,dt}{\sin^2t}=\int\frac{\cos^2t\,dt}{\sin^2t}=\\ &=\int\frac{1-\sin^2t}{\sin^2t}\,dt=\int\left(\frac1{\sin^2t}-1\right)dt=\int\frac{dt}{\sin^2t}-\int dt=\\ &=-\operatorname{ctg} t-t+C.\end{aligned}
+$$
+
+$t=\arcsin x$ гэдгийг харгалзвал эцэст нь
+$$
+\int\frac{\sqrt{1-x^2}}{x^2}\,dx=-\operatorname{ctg}(\arcsin x)-\arcsin x+C=-\frac{\sqrt{1-x^2}}x-\arcsin x+C.
+$$
+
+2) Язгуурууд бүхлээр гарахаар $x=t^2$ орлуулга хийе:
+$$
+\begin{aligned}\int\frac{dx}{\sqrt x(1+\sqrt x)}&=[x=t^2\Rightarrow dx=2t\,dt,\quad t=\sqrt x]=\int\frac{2t\,dt}{t(1+t)}=\\ &=2\int\frac{dt}{t+1}=2\ln|t+1|+C=2\ln(\sqrt x+1)+C.\end{aligned}
+$$
+
+:::
+
+*Тохирох $x=\psi(t)$ орлуулга ашиглан интегралыг ол:*
+
+[**8.2.16.**]{#p8-2-16} $\displaystyle \int\sqrt{9-x^2}\,dx$.
+
+[**8.2.17.**]{#p8-2-17} $\displaystyle \int\dfrac{dx}{x\sqrt{x+1}}$.
+
+[**8.2.18.**]{#p8-2-18} $\displaystyle \int x\sqrt{2-x}\,dx$.
+
+[**8.2.19.**]{#p8-2-19} $\displaystyle \int\dfrac{\sqrt x\,dx}{x+16}$.
+
+::: {#p8-2-20 .book-example}
+**8.2.20.** Хэсэгчлэн интегралчлахыг ашиглан интегралыг ол: **1)** $\displaystyle\int x\cdot e^x\,dx$; **2)** $\displaystyle\int\ln x\,dx$; **3)** $\displaystyle\int x^2\cos x\,dx$.
+
+**Бодолт.** 1) Чиглэлт хэрчмийн аргыг ашиглан хэсэгчлэн интегралчилъя:
+$$
+\int\begin{array}[t]{c@{\,}c@{\,}c}\displaystyle x&\cdot&\displaystyle e^x\\ \big\downarrow{}'&\diagdown&{\scriptstyle\int}\!\big\downarrow\\ \displaystyle 1&&\displaystyle e^x\end{array}\,dx=x\cdot e^x-\int e^x\,dx=xe^x-e^x+C.
+$$
+
+Хэрэв сумнуудын дарааллыг сольсон бол эцэст нь илүү төвөгтэй интеграл гарах байсныг тэмдэглэе:
+$$
+\int\begin{array}[t]{c@{\,}c@{\,}c}\displaystyle x&\cdot&\displaystyle e^x\\ {\scriptstyle\int}\!\big\downarrow&\diagup&\big\downarrow{}'\\ \displaystyle \frac{x^2}2&&\displaystyle e^x\end{array}\,dx=\frac{x^2}2\cdot e^x-\int\frac{x^2}2\,e^x\,dx.
+$$
+
+Сумнуудын хэрэгтэй дарааллыг сонгох чадвар (азаар энд зөвхөн хоёр хувилбар байна) дадлагаар бий болдог.
+
+2) Энэ интегралд чиглэлт хэрчмийн аргыг хэрэглэхийн тулд интегралын тэмдгийн доор хоёр функцийн үржвэр байх шаардлагатай. Үүний тулд интегралын доорх функцийг нэгээр үржүүлье. Тэгвэл
+$$
+\begin{aligned}\int\ln x\,dx&=\int\begin{array}[t]{c@{\,}c@{\,}c}\displaystyle 1&\cdot&\displaystyle \ln x\\ {\scriptstyle\int}\!\big\downarrow&\diagup&\big\downarrow{}'\\ \displaystyle x&&\displaystyle \frac1x\end{array}\,dx=x\cdot\ln x-\int x\cdot\frac1x\,dx=\\ &=x\ln x-\int dx=x\ln x-x+C.\end{aligned}
+$$
+
+3) Чиглэлт хэрчмийн аргыг ашиглая:
+$$
+\int\begin{array}[t]{c@{\,}c@{\,}c}\displaystyle x^2&\cdot&\displaystyle \cos x\\ \big\downarrow{}'&\diagdown&{\scriptstyle\int}\!\big\downarrow\\ \displaystyle 2x&&\displaystyle \sin x\end{array}\,dx=x^2\cdot\sin x-\int2x\sin x\,dx.
+$$
+
+Чиглэлт хэрчмийн аргыг нэг удаа хэрэглэсний дараа илүү хялбар интеграл гарав. Гэсэн ч түүнийг бодоход энэ аргыг дахин нэг удаа хэрэглэх шаардлагатай:
+$$
+\begin{aligned}\int\begin{array}[t]{c@{\,}c@{\,}c}\displaystyle 2x&\cdot&\displaystyle \sin x\\ \big\downarrow{}'&\diagdown&{\scriptstyle\int}\!\big\downarrow\\ \displaystyle 2&&\displaystyle (-\cos x)\end{array}\,dx&=-2x\cdot\cos x-\int2\cdot(-\cos x)\,dx=\\ &=-2x\cdot\cos x+2\int\cos x\,dx=\\ &=-2x\cdot\cos x+2\sin x+C.\end{aligned}
+$$
+
+Эндээс эцэст нь
+$$
+\int x^2\cdot\cos x\,dx=x^2\cdot\sin x+2x\cos x-2\sin x+C.
+$$
+
+:::
+
+*Хэсэгчлэн интегралчлахыг ашиглан интегралыг ол:*
+
+[**8.2.21.**]{#p8-2-21} $\displaystyle \int x\sin x\,dx$.
+
+[**8.2.22.**]{#p8-2-22} $\displaystyle \int(2x-1)\cdot e^{3x}\,dx$.
+
+[**8.2.23.**]{#p8-2-23} $\displaystyle \int\dfrac{\ln x\,dx}{x^2}$.
+
+[**8.2.24.**]{#p8-2-24} $\displaystyle \int x\cdot2^x\,dx$.
+
+[**8.2.25.**]{#p8-2-25} $\displaystyle \int\ln^2x\,dx$.
+
+[**8.2.26.**]{#p8-2-26} $\displaystyle \int x\operatorname{arctg} x\,dx$.
+
+::: {#p8-2-27 .book-example}
+**8.2.27.** $\displaystyle\int e^x\cdot\cos x\,dx$ интегралыг ол.
+
+**Бодолт.** Чиглэлт хэрчмийн аргыг ашиглая:
+$$
+\int\begin{array}[t]{c@{\,}c@{\,}c}\displaystyle e^x&\cdot&\displaystyle \cos x\\ \big\downarrow{}'&\diagdown&{\scriptstyle\int}\!\big\downarrow\\ \displaystyle e^x&&\displaystyle \sin x\end{array}\,dx=e^x\cdot\sin x-\int e^x\cdot\sin x\,dx.
+$$
+
+Тэнцэтгэлийн баруун талд гарсан интегралд (энэ нь анхныхаасаа үнэндээ хялбаргүйг тэмдэглэе) чиглэлт хэрчмийн аргыг дахин хэрэглэе:
+$$
+\begin{aligned}\int\begin{array}[t]{c@{\,}c@{\,}c}\displaystyle e^x&\cdot&\displaystyle \sin x\\ \big\downarrow{}'&\diagdown&{\scriptstyle\int}\!\big\downarrow\\ \displaystyle e^x&&\displaystyle (-\cos x)\end{array}\,dx&=-e^x\cos x-\int e^x(-\cos x)\,dx=\\ &=-e^x\cos x+\int e^x\cos x\,dx.\end{aligned}
+$$
+
+Эндээс
+$$
+\begin{aligned}\int e^x\cdot\cos x\,dx&=e^x\sin x-\left(-e^x\cos x+\int e^x\cdot\cos x\,dx\right)=\\ &=e^x(\sin x+\cos x)-\int e^x\cdot\cos x\,dx.\end{aligned}
+$$
+
+Эцэст нь анхны интеграл дахин гарсан тул бодолт мухардалд орсон мэт санагдаж болно. Гэвч энэ интегралыг тэнцэтгэлийн зүүн талд шилжүүлбэл[^C]
+$$
+2\int e^x\cdot\cos x\,dx=e^x(\sin x+\cos x)+C.
+$$
+
+Одоо эцэст нь
+$$
+\int e^x\cos x\,dx=\frac{e^x(\sin x+\cos x)}2+C.
+$$
+
+:::
+
+[^C]: $C$ тогтмол гарч ирснийг дараах байдлаар тайлбарлана: интегралын бүх томьёо, түүний дотор хэсэгчлэн интегралчлах томьёо үнэндээ тогтмолын нарийвчлалтай хүчинтэй бөгөөд тэр тогтмолыг эдгээр томьёонд ихэвчлэн бичдэггүй. Энэ тохиолдолд дурын $C$ тогтмол тэнцэтгэлийн зүүн талын интегралд далд орсон байгаа тул баруун талд мөн гарч ирэх ёстой.
+
+*Интегралыг ол:*
+
+[**8.2.28.**]{#p8-2-28} $\displaystyle \int e^x\cdot\sin x\,dx$.
+
+[**8.2.29.**]{#p8-2-29} $\displaystyle \int\sin\ln x\,dx$.
+
+Зарим интегралыг бодоход орлуулгыг хэсэгчлэн интегралчлах аргатай хослуулах шаардлага гардаг.
+
+::: {#p8-2-30 .book-example}
+**8.2.30.** Интегралыг ол: **1)** $\displaystyle\int\operatorname{arctg} x\,dx$; **2)** $\displaystyle\int\sin\sqrt x\,dx$.
+
+**Бодолт.** 1) Эхлээд чиглэлт хэрчмийн аргыг ашиглая:
+$$
+\int\begin{array}[t]{c@{\,}c@{\,}c}\displaystyle 1&\cdot&\displaystyle \operatorname{arctg} x\\ {\scriptstyle\int}\!\big\downarrow&\diagup&\big\downarrow{}'\\ \displaystyle x&&\displaystyle \frac1{1+x^2}\end{array}\,dx=x\operatorname{arctg} x-\int\frac{x\,dx}{1+x^2}.
+$$
+
+Гарсан интегралд $t=1+x^2$ орлуулгыг хэрэглэе:
+$$
+\begin{aligned}\int\frac{x\,dx}{1+x^2}&=\left[t=1+x^2\Rightarrow dt=2x\,dx\Rightarrow x\,dx=\frac12dt\right]=\\ &=\int\frac{\frac12dt}t=\frac12\int\frac{dt}t=\frac12\ln|t|+C=\frac12\ln(1+x^2)+C.\end{aligned}
+$$
+
+Эндээс
+$$
+\int\operatorname{arctg} x\,dx=x\operatorname{arctg} x-\frac12\ln(1+x^2)+C.
+$$
+
+2) Энэ интегралд эсрэгээр, эхлээд орлуулга хийгээд, дараа нь чиглэлт хэрчмийн аргыг хэрэглэе:
+$$
+\begin{aligned}\int\sin\sqrt x\,dx&=\left[\begin{array}{l}x=t^2\Rightarrow\\ dx=2t\,dt\end{array}\right]=\int\begin{array}[t]{c@{\,}c@{\,}c}\displaystyle \sin t&\cdot&\displaystyle 2t\\ {\scriptstyle\int}\!\big\downarrow&\diagup&\big\downarrow{}'\\ \displaystyle (-\cos t)&&\displaystyle 2\end{array}\,dt=\\ &=-2t\cdot\cos t-\int(-\cos t)\cdot2\,dt=-2t\cos t+2\int\cos t\,dt=\\ &=-2t\cos t+2\sin t+C=-2\sqrt x\cos\sqrt x+2\sin\sqrt x+C.\end{aligned}
+$$
+
+:::
+
+*Интегралыг ол:*
+
+[**8.2.31.**]{#p8-2-31} $\displaystyle \int\arcsin x\,dx$.
+
+[**8.2.32.**]{#p8-2-32} $\displaystyle \int\dfrac{\ln\ln x}x\,dx$.
+
+## Нэмэлт бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-8.qmd#ans-8-2)
+:::
+
+*Тохирох орлуулга ашиглан интегралыг ол:*
+
+[**8.2.33.**]{#p8-2-33} $\displaystyle \int\cos(6x+1)\,dx$.
+
+[**8.2.34.**]{#p8-2-34} $\displaystyle \int\dfrac{dx}{\sqrt[3]{(5x-2)^4}}$.
+
+[**8.2.35.**]{#p8-2-35} $\displaystyle \int\dfrac{\sqrt{\operatorname{tg} x}\,dx}{\cos^2x}$.
+
+[**8.2.36.**]{#p8-2-36} $\displaystyle \int\dfrac{e^x\,dx}{e^{2x}+9}$.
+
+[**8.2.37.**]{#p8-2-37} $\displaystyle \int\dfrac{x^5dx}{\sqrt{x^6+7}}$.
+
+[**8.2.38.**]{#p8-2-38} $\displaystyle \int\dfrac{dx}{\arccos x\cdot\sqrt{1-x^2}}$.
+
+[**8.2.39.**]{#p8-2-39} $\displaystyle \int\dfrac{(2x+3)\,dx}{(x^2+3x-1)^4}$.
+
+[**8.2.40.**]{#p8-2-40} $\displaystyle \int\cos^{11}2x\cdot\sin2x\,dx$.
+
+[**8.2.41.**]{#p8-2-41} $\displaystyle \int\dfrac{7^{\sqrt x}\,dx}{\sqrt x}$.
+
+[**8.2.42.**]{#p8-2-42} $\displaystyle \int\dfrac{e^{\frac1x}}{x^2}\,dx$.
+
+[**8.2.43.**]{#p8-2-43} $\displaystyle \int\dfrac{\ln5x\,dx}x$.
+
+[**8.2.44.**]{#p8-2-44} $\displaystyle \int\operatorname{ctg} x\,dx$.
+
+[**8.2.45.**]{#p8-2-45} $\displaystyle \int4x\cdot\sqrt[3]{x^2+8}\,dx$.
+
+[**8.2.46.**]{#p8-2-46} $\displaystyle \int\dfrac{\cos x\,dx}{\sin^2x}$.
+
+[**8.2.47.**]{#p8-2-47} $\displaystyle \int\operatorname{tg}2x\,dx$.
+
+[**8.2.48.**]{#p8-2-48} $\displaystyle \int\dfrac{x\,dx}{x^4+1}$.
+
+[**8.2.49.**]{#p8-2-49} $\displaystyle \int e^{-x^3}\cdot x^2dx$.
+
+[**8.2.50.**]{#p8-2-50} $\displaystyle \int\dfrac{x^2\,dx}{\sqrt{x^6-4}}$.
+
+[**8.2.51.**]{#p8-2-51} $\displaystyle \int\left(8\cos\dfrac x3-5\right)^2\sin\dfrac x3\,dx$.
+
+[**8.2.52.**]{#p8-2-52} $\displaystyle \int\dfrac{(3x^2-2x+7)\,dx}{\sqrt{x^3-x^2+7x-2}}$.
+
+[**8.2.53.**]{#p8-2-53} $\displaystyle \int x(2x+1)^{35}dx$.
+
+[**8.2.54.**]{#p8-2-54} $\displaystyle \int(x-2)\sqrt{x+4}\,dx$.
+
+*Интегралын доорх илэрхийллийг урьдчилан хувиргаад интегралыг ол:*
+
+[**8.2.55.**]{#p8-2-55} $\displaystyle \int\dfrac{3\sqrt x-2\cos\frac1{x^2}}{x^3}\,dx$.
+
+[**8.2.56.**]{#p8-2-56} $\displaystyle \int\dfrac{7x+2}{\sqrt{x^2+10}}\,dx$.
+
+[**8.2.57.**]{#p8-2-57} $\displaystyle \int\dfrac{dx}{e^x+e^{-x}}$.
+
+[**8.2.58.**]{#p8-2-58} $\displaystyle \int\dfrac{x+8}{x^2+3}\,dx$.
+
+[**8.2.59.**]{#p8-2-59} $\displaystyle \int\dfrac{x+4\sqrt{\arcsin x}}{\sqrt{1-x^2}}\,dx$.
+
+[**8.2.60.**]{#p8-2-60} $\displaystyle \int\dfrac{1-6x}{(x+1)(x-1)}\,dx$.
+
+[**8.2.61.**]{#p8-2-61} $\displaystyle \int(\cos^2x-\sin^2x)\sqrt[3]{1+\sin2x}\,dx$.
+
+[**8.2.62.**]{#p8-2-62} $\displaystyle \int\dfrac{e^{\operatorname{tg} x}-7\sin x+5\sin2x}{\cos^2x}\,dx$.
+
+*Тохирох $x=\psi(t)$ орлуулга ашиглан интегралыг ол:*
+
+[**8.2.63.**]{#p8-2-63} $\displaystyle \int\sqrt{16-x^2}\,dx$.
+
+[**8.2.64.**]{#p8-2-64} $\displaystyle \int\dfrac{dx}{1+\sqrt x}$.
+
+[**8.2.65.**]{#p8-2-65} $\displaystyle \int x\sqrt{x+3}\,dx$.
+
+[**8.2.66.**]{#p8-2-66} $\displaystyle \int\dfrac{dx}{(x+1)\sqrt x}$.
+
+[**8.2.67.**]{#p8-2-67} $\displaystyle \int\dfrac{x\,dx}{\sqrt{1-x}}$.
+
+[**8.2.68.**]{#p8-2-68} $\displaystyle \int\dfrac{x^2dx}{\sqrt{1-x^2}}$.
+
+*Хэсэгчлэн интегралчлахыг ашиглан интегралыг ол:*
+
+[**8.2.69.**]{#p8-2-69} $\displaystyle \int x\ln x\,dx$.
+
+[**8.2.70.**]{#p8-2-70} $\displaystyle \int(2x+3)\cdot\cos x\,dx$.
+
+[**8.2.71.**]{#p8-2-71} $\displaystyle \int x\cdot\operatorname{sh}5x\,dx$.
+
+[**8.2.72.**]{#p8-2-72} $\displaystyle \int\dfrac{x\cdot\cos x\,dx}{\sin^3x}$.
+
+[**8.2.73.**]{#p8-2-73} $\displaystyle \int x^2\ln x\,dx$.
+
+[**8.2.74.**]{#p8-2-74} $\displaystyle \int(x^2-4x+1)e^{-x}\,dx$.
+
+[**8.2.75.**]{#p8-2-75} $\displaystyle \int x^3e^x\,dx$.
+
+[**8.2.76.**]{#p8-2-76} $\displaystyle \int\dfrac{\arccos x\,dx}{\sqrt{1+x}}$.
+
+[**8.2.77.**]{#p8-2-77} $\displaystyle \int\dfrac{\arcsin\sqrt x}{\sqrt{1-x}}\,dx$.
+
+[**8.2.78.**]{#p8-2-78} $\displaystyle \int\dfrac{x^2dx}{(x^2-1)^2}$.
+
+[**8.2.79.**]{#p8-2-79} $\displaystyle \int\cos\ln x\,dx$.
+
+[**8.2.80.**]{#p8-2-80} $\displaystyle \int e^{3x}\cdot\cos^2x\,dx$.
+
+*Хэсэгчлэн интегралчлах ба орлуулах аргыг хослуулан интегралыг ол:*
+
+[**8.2.81.**]{#p8-2-81} $\displaystyle \int e^{\sqrt x}\,dx$.
+
+[**8.2.82.**]{#p8-2-82} $\displaystyle \int\dfrac{x\,dx}{\cos^2x}$.
+
+[**8.2.83.**]{#p8-2-83} $\displaystyle \int x^3\cdot e^{x^2}dx$.
+
+[**8.2.84.**]{#p8-2-84} $\displaystyle \int\ln(x+\sqrt{x^2+1})\,dx$.
+
+[**8.2.85.**]{#p8-2-85} $\displaystyle \int\sin2x\cdot\ln\sin x\,dx$.
+
+[**8.2.86.**]{#p8-2-86} $\displaystyle \int x^2\arccos3x\,dx$.
+
+[**8.2.87.**]{#p8-2-87} $\displaystyle \int x\cdot\sin\sqrt x\,dx$.
+
+[**8.2.88.**]{#p8-2-88} $\displaystyle \int\arcsin^2x\,dx$.
+
+*Интегралыг ол:*
+
+[**8.2.89.**]{#p8-2-89} $\displaystyle \int\dfrac{\cos\sqrt x}{\sqrt x}\,dx$.
+
+[**8.2.90.**]{#p8-2-90} $\displaystyle \int\operatorname{arctg}\sqrt x\,dx$.
+
+[**8.2.91.**]{#p8-2-91} $\displaystyle \int\dfrac{dx}{\sin x}$.
+
+[**8.2.92.**]{#p8-2-92} $\displaystyle \int\dfrac{\ln^2x\,dx}{x\cdot\sqrt{3-\ln x}}$.
+
+[**8.2.93.**]{#p8-2-93} $\displaystyle \int\dfrac{e^{\operatorname{arctg} x}+8x}{1+x^2}\,dx$.
+
+[**8.2.94.**]{#p8-2-94} $\displaystyle \int\dfrac{3x+5\sin\left(\frac1{e^x}\right)}{e^x}\,dx$.
+
+## Хүндэвтэр бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-8.qmd#ans-8-2)
+:::
+
+*Хэсэгчлэн интегралчлах дүрмийг ашиглан интегралыг ол:*
+
+[**8.2.95.**]{#p8-2-95} $\displaystyle \int\sqrt{1-x^2}\,dx$.
+
+[**8.2.96.**]{#p8-2-96} $\displaystyle \int\sqrt{1+x^2}\,dx$.
+
+*Интегралыг ол:*
+
+[**8.2.97.**]{#p8-2-97} $\displaystyle \int\dfrac{dx}{\sin x\cdot\cos x}$.
+
+[**8.2.98.**]{#p8-2-98} $\displaystyle \int\dfrac{x^2dx}{\sqrt{1-x^2}}$.
+
+[**8.2.99.**]{#p8-2-99} $\displaystyle \int\dfrac{1+x^2}{1+x^4}\,dx$.
+
+[**8.2.100.**]{#p8-2-100} $\displaystyle \int\dfrac{(4x-1)\,dx}{x^2-2x+10}$.
+
+[**8.2.101.**]{#p8-2-101} $\displaystyle \int x^2\ln\dfrac{x-1}{x+1}\,dx$.
+
+[**8.2.102.**]{#p8-2-102} $\displaystyle \int\dfrac{dx}{\sin^3x}$.
+
+*Хэсэгчлэн интегралчлах аргыг ашиглан батал:*
+
+[**8.2.103.**]{#p8-2-103} $\displaystyle\int e^{ax}\cdot\cos bx\,dx=\frac{a\cos bx+b\sin bx}{a^2+b^2}\cdot e^{ax}+C$.
+
+[**8.2.104.**]{#p8-2-104} $\displaystyle\int e^{ax}\cdot\sin bx\,dx=\frac{a\sin bx-b\cos bx}{a^2+b^2}\cdot e^{ax}+C$.
+
+[**8.2.105.**]{#p8-2-105} $\displaystyle\int\sqrt{x^2+a}\,dx=\frac x2\sqrt{x^2+a}+\frac a2\ln(x+\sqrt{x^2+a})+C$.

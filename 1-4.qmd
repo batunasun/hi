@@ -1,0 +1,440 @@
+# 1.4 Урвуу матриц. Матрицан тэгшитгэл {#s1-4 .unnumbered}
+
+::: {.book-def}
+Квадрат матриц $A$-ийн *урвуу матриц* гэж $A^{-1}\cdot A=A\cdot A^{-1}=E$ байх матрицыг хэлж, $A^{-1}$ гэж тэмдэглэнэ.
+:::
+
+*Тэмдэглэл.* Хэрэв $A^{-1}$ матриц оршин байвал тэр нь цор ганц байна.
+
+::: {.book-def}
+Квадрат матриц $A=(a_{ij})$-ийн *уялдсан матриц* гэж $a_{ij}$ элементүүдийн алгебрын гүйцээлт $A_{ij}$-үүдээс тогтсон матрицыг хөрвүүлэхэд гарах $\widetilde{A}=(A_{ij})^T$ матрицыг хэлнэ.
+:::
+
+::: {#t1-3 .book-theorem}
+**Теорем 1.3.** Квадрат матриц $A$ нь үл бөхөх (өөрөөр хэлбэл $\det A\neq0$) бол
+
+[$$
+A^{-1}=\frac{1}{\det A}\widetilde{A}. \tag{4.1}
+$$]{#e1-4-1}
+
+:::
+
+Үл бөхөх $A$ матрицын урвуу матрицыг олох *уялдсан матрицын арга* нь [(4.1)](#e1-4-1) томьёог хэрэглэхэд оршино.
+
+Үл бөхөх $A$ матрицын урвуу матрицыг олох *элементар хувиргалтын арга* (Гауссын арга) нь дараах байдалтай. $n\times n$ хэмжээст $A$ матрицын баруун талд $n\times n$ хэмжээст нэгж матрицыг залгаж бичвэл $n\times2n$ хэмжээст тэгш өнцөгт $\Gamma=(A|E)$ матриц гарна. $\Gamma$ матрицыг мөр дээрх элементар хувиргалтаар эхлээд шаталсан $\Gamma_1=(A_1|B)$ хэлбэрт (энд $A_1$ нь гурвалжин матриц), дараа нь $\Gamma_2=(E|A^{-1})$ хэлбэрт шилжүүлнэ.
+
+Үл мэдэгдэх $X$ матрицтай хамгийн энгийн хэлбэрийн *матрицан тэгшитгэлүүд* дараах байдлаар бичигдэнэ:
+
+[$$
+AX=B, \tag{4.2}
+$$]{#e1-4-2}
+
+[$$
+XA=B, \tag{4.3}
+$$]{#e1-4-3}
+
+[$$
+AXC=B. \tag{4.4}
+$$]{#e1-4-4}
+
+Эдгээр тэгшитгэлийн $A$, $B$, $C$, $X$ нь бичигдсэн бүх үржүүлэх үйлдэл хийгдэх, тэнцлийн хоёр талд ижил хэмжээст матрицууд гарах хэмжээтэй матрицууд юм.
+
+[(4.2)](#e1-4-2), [(4.3)](#e1-4-3) тэгшитгэлийн $A$ матриц үл бөхөх бол тэдгээрийн шийд харгалзан дараах байдлаар бичигдэнэ:
+$$
+X=A^{-1}B,\qquad X=BA^{-1}.
+$$
+
+[(4.4)](#e1-4-4) тэгшитгэлийн $A$ ба $C$ матрицууд үл бөхөх бол түүний шийд:
+$$
+X=A^{-1}BC^{-1}.
+$$
+
+## Бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-1.qmd#ans-1-4)
+:::
+
+::: {#p1-4-1 .book-example}
+**1.4.1.** Өгөгдсөн матрицын урвуу матрицыг (уялдсан матрицын аргаар) ол:
+$$
+A=\begin{pmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 0\end{pmatrix}.
+$$
+
+**Бодолт.** 1) $\det A$-г олъё:
+$$
+\det A=1\cdot\begin{vmatrix}5 & 6 \\ 8 & 0\end{vmatrix}-2\cdot\begin{vmatrix}4 & 6 \\ 7 & 0\end{vmatrix}+3\cdot\begin{vmatrix}4 & 5 \\ 7 & 8\end{vmatrix}=-48-2\cdot(-42)+3\cdot(32-35)=-48+84-9=27\neq0.
+$$
+$\det A\neq0$ тул $A^{-1}$ матриц оршин байна.
+
+2) $A$ матрицын бүх элементийн алгебрын гүйцээлтийг олъё:
+$$
+\begin{aligned}
+A_{11}&=(-1)^{1+1}\cdot\begin{vmatrix}5 & 6 \\ 8 & 0\end{vmatrix}=5\cdot0-6\cdot8=-48;\\
+A_{12}&=(-1)^{1+2}\cdot\begin{vmatrix}4 & 6 \\ 7 & 0\end{vmatrix}=-(4\cdot0-6\cdot7)=42;\\
+A_{13}&=(-1)^{1+3}\cdot\begin{vmatrix}4 & 5 \\ 7 & 8\end{vmatrix}=4\cdot8-5\cdot7=-3;\\
+A_{21}&=-\begin{vmatrix}2 & 3 \\ 8 & 0\end{vmatrix}=24;\quad A_{22}=\begin{vmatrix}1 & 3 \\ 7 & 0\end{vmatrix}=-21;\\
+A_{23}&=-\begin{vmatrix}1 & 2 \\ 7 & 8\end{vmatrix}=6;\quad A_{31}=\begin{vmatrix}2 & 3 \\ 5 & 6\end{vmatrix}=-3;\\
+A_{32}&=-\begin{vmatrix}1 & 3 \\ 4 & 6\end{vmatrix}=6;\quad A_{33}=\begin{vmatrix}1 & 2 \\ 4 & 5\end{vmatrix}=-3.
+\end{aligned}
+$$
+
+3) $\widetilde{A}$ матрицыг бичвэл
+$$
+\widetilde{A}=(A_{ij})^T=\begin{pmatrix}-48 & 24 & -3 \\ 42 & -21 & 6 \\ -3 & 6 & -3\end{pmatrix}.
+$$
+
+4) $A^{-1}$ матрицыг олбол:
+$$
+A^{-1}=\frac{1}{\det A}\cdot\widetilde{A}=\frac{1}{27}\cdot\begin{pmatrix}-48 & 24 & -3 \\ 42 & -21 & 6 \\ -3 & 6 & -3\end{pmatrix}=\begin{pmatrix}-\frac{16}{9} & \frac{8}{9} & -\frac{1}{9} \\ \frac{14}{9} & -\frac{7}{9} & \frac{2}{9} \\ -\frac{1}{9} & \frac{2}{9} & -\frac{1}{9}\end{pmatrix}.
+$$
+
+Шалгая:
+$$
+\begin{aligned}
+A^{-1}\cdot A&=\begin{pmatrix}-\frac{16}{9} & \frac{8}{9} & -\frac{1}{9} \\ \frac{14}{9} & -\frac{7}{9} & \frac{2}{9} \\ -\frac{1}{9} & \frac{2}{9} & -\frac{1}{9}\end{pmatrix}\cdot\begin{pmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 0\end{pmatrix}=\begin{pmatrix}1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1\end{pmatrix};\\
+A\cdot A^{-1}&=\begin{pmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 0\end{pmatrix}\cdot\begin{pmatrix}-\frac{16}{9} & \frac{8}{9} & -\frac{1}{9} \\ \frac{14}{9} & -\frac{7}{9} & \frac{2}{9} \\ -\frac{1}{9} & \frac{2}{9} & -\frac{1}{9}\end{pmatrix}=\begin{pmatrix}1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1\end{pmatrix}.
+\end{aligned}
+$$
+
+:::
+
+*Урвуу матрицыг уялдсан матрицын аргаар ол:*
+
+[**1.4.2.**]{#p1-4-2} $\begin{pmatrix}1 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 1 & 0\end{pmatrix}$.[^p2]
+
+[**1.4.3.**]{#p1-4-3} $\begin{pmatrix}1/3 & 2/3 & 2/3 \\ 2/3 & 1/3 & -2/3 \\ 2/3 & -2/3 & 1/3\end{pmatrix}$.
+
+[**1.4.4.**]{#p1-4-4} $\begin{pmatrix}1 & 2 & -3 \\ 3 & 2 & -4 \\ 2 & -1 & 0\end{pmatrix}$.
+
+[**1.4.5.**]{#p1-4-5} $\begin{pmatrix}2 & -3 & 1 \\ 4 & -5 & 2 \\ 5 & -7 & 3\end{pmatrix}$.
+
+[**1.4.6.**]{#p1-4-6} $\begin{pmatrix}3 & 2 & 1 \\ 2 & 3 & 1 \\ 2 & 1 & 3\end{pmatrix}$.
+
+[**1.4.7.**]{#p1-4-7} $\begin{pmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9\end{pmatrix}$.
+
+[**1.4.8.**]{#p1-4-8} $\begin{pmatrix}5 & 3 & 1 \\ 1 & -3 & -2 \\ -5 & 2 & 1\end{pmatrix}$.
+
+[^p2]: **Орчуулагчийн тайлбар.** Эх номын 43-р хуудсанд энэ бодлогод нэгж матрицыг хэвлэсэн боловч хариунд нь $\begin{pmatrix}1 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 1 & 0\end{pmatrix}$ гэж өгчээ. Энэ матрицын урвуу нь өөрөө тул бодлогын нөхцөлийг хариутай нь нийцүүлэн зассан.
+
+::: {#p1-4-9 .book-example}
+**1.4.9.** $A=\begin{pmatrix}a_{11} & a_{12} \\ a_{21} & a_{22}\end{pmatrix}$ матрицын урвуу матрицыг ол.
+
+**Бодолт.** 1) $\det A=\begin{vmatrix}a_{11} & a_{12} \\ a_{21} & a_{22}\end{vmatrix}=a_{11}a_{22}-a_{12}a_{21}$. Зөвхөн $\det A\neq0$ үед $A^{-1}$ матриц оршин байна.
+
+2) $A$ матрицын элементүүдийн алгебрын гүйцээлтийг олбол:
+$$
+A_{11}=a_{22},\quad A_{12}=-a_{21},\quad A_{21}=-a_{12},\quad A_{22}=a_{11}.
+$$
+
+3) Уялдсан матрицыг бичвэл:
+$$
+\widetilde{A}=(A_{ij})^T=\begin{pmatrix}a_{22} & -a_{12} \\ -a_{21} & a_{11}\end{pmatrix}.
+$$
+
+Ингээд 2-р эрэмбийн матрицын уялдсан матрицыг маш хялбар олдог: гол диагоналийн элементүүдийн байрыг сольж, хажуугийн диагоналийн элементүүдийг $(-1)$-ээр үржүүлнэ:
+$$
+A=\begin{pmatrix}a_{11} & a_{12} \\ a_{21} & a_{22}\end{pmatrix}\Longrightarrow\widetilde{A}=\begin{pmatrix}a_{22} & -a_{12} \\ -a_{21} & a_{11}\end{pmatrix}.
+$$
+
+4) Урвуу матрицыг олбол
+$$
+A^{-1}=\frac{1}{\det A}\cdot\widetilde{A}=\frac{1}{a_{11}a_{22}-a_{12}a_{21}}\begin{pmatrix}a_{22} & -a_{12} \\ -a_{21} & a_{11}\end{pmatrix}.
+$$
+
+:::
+
+*Бодлого [1.4.9](#p1-4-9)-ийн үр дүнг ашиглан урвуу матрицыг ол:*
+
+[**1.4.10.**]{#p1-4-10} $\begin{pmatrix}1 & 2 \\ 1 & 3\end{pmatrix}$.
+
+[**1.4.11.**]{#p1-4-11} $\begin{pmatrix}1 & 2 \\ 3 & 4\end{pmatrix}$.
+
+[**1.4.12.**]{#p1-4-12} $\begin{pmatrix}x & z \\ y & -x\end{pmatrix}$.
+
+[**1.4.13.**]{#p1-4-13} $\begin{pmatrix}a & -b \\ -a & b\end{pmatrix}$.
+
+::: {#p1-4-14 .book-example}
+**1.4.14.** Өгөгдсөн матрицын урвуу матрицыг (элементар хувиргалтын аргаар) ол:
+$$
+A=\begin{pmatrix}1 & 1 & 1 \\ 1 & 2 & -1 \\ 2 & 2 & 4\end{pmatrix}.
+$$
+
+**Бодолт.** $3\times6$ хэмжээст $\Gamma=(A|E)$ матрицыг бичээд, мөр дээрх элементар хувиргалтаар эхлээд шаталсан $\Gamma_1=(A_1|B)$ хэлбэрт, дараа нь $\Gamma_2=(E|A^{-1})$ хэлбэрт шилжүүлье:
+$$
+\begin{aligned}
+\Gamma&=\left(\begin{array}{rrr|rrr}1 & 1 & 1 & 1 & 0 & 0 \\ 1 & 2 & -1 & 0 & 1 & 0 \\ 2 & 2 & 4 & 0 & 0 & 1\end{array}\right)\begin{matrix}{}\\\mathrm{II}-\mathrm{I}\\\mathrm{III}-2\cdot\mathrm{I}\end{matrix}\sim\Gamma_1=\left(\begin{array}{rrr|rrr}1 & 1 & 1 & 1 & 0 & 0 \\ 0 & 1 & -2 & -1 & 1 & 0 \\ 0 & 0 & 2 & -2 & 0 & 1\end{array}\right)\begin{matrix}{}\\\mathrm{II}+\mathrm{III}\\{}\end{matrix}\sim\\
+&\sim\left(\begin{array}{rrr|rrr}1 & 1 & 1 & 1 & 0 & 0 \\ 0 & 1 & 0 & -3 & 1 & 1 \\ 0 & 0 & 2 & -2 & 0 & 1\end{array}\right)\begin{matrix}{}\\{}\\\mathrm{III}:2\end{matrix}\sim\left(\begin{array}{rrr|rrr}1 & 1 & 1 & 1 & 0 & 0 \\ 0 & 1 & 0 & -3 & 1 & 1 \\ 0 & 0 & 1 & -1 & 0 & 1/2\end{array}\right)\begin{matrix}\mathrm{I}-\mathrm{II}-\mathrm{III}\\{}\\{}\end{matrix}\sim\\
+&\sim\left(\begin{array}{rrr|rrr}1 & 0 & 0 & 5 & -1 & -3/2 \\ 0 & 1 & 0 & -3 & 1 & 1 \\ 0 & 0 & 1 & -1 & 0 & 1/2\end{array}\right)=\Gamma_2.
+\end{aligned}
+$$
+
+Ингээд $A^{-1}=\begin{pmatrix}5 & -1 & -3/2 \\ -3 & 1 & 1 \\ -1 & 0 & 1/2\end{pmatrix}$.
+
+Шалгая:[^p14]
+$$
+\begin{aligned}
+A\cdot A^{-1}&=\begin{pmatrix}1 & 1 & 1 \\ 1 & 2 & -1 \\ 2 & 2 & 4\end{pmatrix}\cdot\begin{pmatrix}5 & -1 & -3/2 \\ -3 & 1 & 1 \\ -1 & 0 & 1/2\end{pmatrix}=\begin{pmatrix}1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1\end{pmatrix};\\
+A^{-1}\cdot A&=\begin{pmatrix}5 & -1 & -3/2 \\ -3 & 1 & 1 \\ -1 & 0 & 1/2\end{pmatrix}\cdot\begin{pmatrix}1 & 1 & 1 \\ 1 & 2 & -1 \\ 2 & 2 & 4\end{pmatrix}=\begin{pmatrix}1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1\end{pmatrix}.
+\end{aligned}
+$$
+
+:::
+
+[^p14]: **Орчуулагчийн тайлбар.** Эх номын 44–45-р хуудсанд энэ хоёр тэнцлийн зүүн талын $A^{-1}\cdot A$ ба $A\cdot A^{-1}$ тэмдэглэгээг хооронд нь сольж хэвлэжээ.
+
+*Урвуу матрицыг элементар хувиргалтын аргаар ол:*
+
+[**1.4.15.**]{#p1-4-15} $\begin{pmatrix}1 & 1 & 1 \\ 1 & 2 & 1 \\ 1 & 1 & 2\end{pmatrix}$.
+
+[**1.4.16.**]{#p1-4-16} $\begin{pmatrix}1 & 1 & 1 \\ -2 & -1 & -2 \\ 2 & 3 & 3\end{pmatrix}$.
+
+[**1.4.17.**]{#p1-4-17} $\begin{pmatrix}1 & 2 & 3 \\ 2 & 6 & 4 \\ 3 & 10 & 8\end{pmatrix}$.
+
+[**1.4.18.**]{#p1-4-18} $\begin{pmatrix}1 & 2 & 3 \\ 2 & 6 & 4 \\ -4 & -14 & -6\end{pmatrix}$.
+
+[**1.4.19.**]{#p1-4-19} $\begin{pmatrix}1 & 2 & -3 & 4 \\ 5 & 6 & 7 & -2 \\ -1 & 0 & 1 & 2 \\ 3 & 4 & 5 & 6\end{pmatrix}$.
+
+[**1.4.20.**]{#p1-4-20} $\begin{pmatrix}1 & 2 & 3 & -2 & 4 \\ 2 & 6 & 2 & 1 & 0 \\ 3 & 0 & -1 & 1 & 2 \\ -1 & 4 & 0 & 5 & -4 \\ 5 & -4 & -1 & -1 & 8\end{pmatrix}$.
+
+::: {#p1-4-21 .book-example}
+**1.4.21.** $n\times n$ хэмжээст өгөгдсөн матрицын урвуу матрицыг элементар хувиргалтын аргаар ол:
+$$
+A=\begin{pmatrix}1 & 1 & 1 & \dots & 1 \\ 1 & 0 & 1 & \dots & 1 \\ 1 & 1 & 0 & \dots & 1 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 1 & 1 & 1 & \dots & 0\end{pmatrix}.
+$$
+
+**Бодолт.** 
+$$
+\begin{aligned}
+\Gamma&=(A|E)=\left(\begin{array}{rrrrr|rrrrr}1 & 1 & 1 & \dots & 1 & 1 & 0 & 0 & \dots & 0 \\ 1 & 0 & 1 & \dots & 1 & 0 & 1 & 0 & \dots & 0 \\ 1 & 1 & 0 & \dots & 1 & 0 & 0 & 1 & \dots & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots & \vdots & \vdots & \ddots & \vdots \\ 1 & 1 & 1 & \dots & 0 & 0 & 0 & 0 & \dots & 1\end{array}\right)\begin{matrix}{}\\\mathrm{II}-\mathrm{I}\\\mathrm{III}-\mathrm{I}\\\vdots\\(n)-\mathrm{I}\end{matrix}\sim\\
+&\sim\Gamma_1=\left(\begin{array}{rrrrr|rrrrr}1 & 1 & 1 & \dots & 1 & 1 & 0 & 0 & \dots & 0 \\ 0 & -1 & 0 & \dots & 0 & -1 & 1 & 0 & \dots & 0 \\ 0 & 0 & -1 & \dots & 0 & -1 & 0 & 1 & \dots & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots & \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & 0 & \dots & -1 & -1 & 0 & 0 & \dots & 1\end{array}\right)\begin{matrix}\mathrm{I}+\mathrm{II}+\dots+(n)\\{}\\{}\\{}\\{}\end{matrix}\sim\\
+&\sim\left(\begin{array}{rrrrr|rrrrr}1 & 0 & 0 & \dots & 0 & 2-n & 1 & 1 & \dots & 1 \\ 0 & -1 & 0 & \dots & 0 & -1 & 1 & 0 & \dots & 0 \\ 0 & 0 & -1 & \dots & 0 & -1 & 0 & 1 & \dots & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots & \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & 0 & \dots & -1 & -1 & 0 & 0 & \dots & 1\end{array}\right)\begin{matrix}{}\\\mathrm{II}\cdot(-1)\\\mathrm{III}\cdot(-1)\\\vdots\\(n)\cdot(-1)\end{matrix}\sim\\
+&\sim\left(\begin{array}{rrrrr|rrrrr}1 & 0 & 0 & \dots & 0 & 2-n & 1 & 1 & \dots & 1 \\ 0 & 1 & 0 & \dots & 0 & 1 & -1 & 0 & \dots & 0 \\ 0 & 0 & 1 & \dots & 0 & 1 & 0 & -1 & \dots & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots & \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & 0 & \dots & 1 & 1 & 0 & 0 & \dots & -1\end{array}\right)=\Gamma_2=(E|A^{-1}).
+\end{aligned}
+$$
+
+Ингээд
+$$
+A^{-1}=\begin{pmatrix}2-n & 1 & 1 & \dots & 1 \\ 1 & -1 & 0 & \dots & 0 \\ 1 & 0 & -1 & \dots & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 1 & 0 & 0 & \dots & -1\end{pmatrix}.
+$$
+
+:::
+
+*$n\times n$ хэмжээст өгөгдсөн матрицын урвуу матрицыг элементар хувиргалтын аргаар ол:*
+
+[**1.4.22.**]{#p1-4-22} $\begin{pmatrix}1 & 0 & 0 & \dots & 0 & 0 \\ 1 & 1 & 0 & \dots & 0 & 0 \\ 0 & 1 & 1 & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 0 & 0 & 0 & \dots & 1 & 1\end{pmatrix}$.
+
+[**1.4.23.**]{#p1-4-23} $\begin{pmatrix}1 & 1 & 0 & \dots & 0 \\ 0 & 1 & 1 & \dots & 0 \\ 0 & 0 & 1 & \dots & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & 0 & \dots & 1\end{pmatrix}$.
+
+[**1.4.24.**]{#p1-4-24} $\begin{pmatrix}1 & 0 & 0 & \dots & 0 \\ 1 & 1 & 0 & \dots & 0 \\ 1 & 1 & 1 & \dots & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 1 & 1 & 1 & \dots & 1\end{pmatrix}$.
+
+[**1.4.25.**]{#p1-4-25} $\begin{pmatrix}1 & 1 & 1 & \dots & 1 \\ 0 & 1 & 1 & \dots & 1 \\ 0 & 0 & 1 & \dots & 1 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & 0 & \dots & 1\end{pmatrix}$.
+
+[**1.4.26.**]{#p1-4-26} $\begin{pmatrix}1 & -1 & 0 & \dots & 0 & 0 \\ -1 & 2 & -1 & \dots & 0 & 0 \\ 0 & -1 & 2 & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 0 & 0 & 0 & \dots & 2 & -1 \\ 0 & 0 & 0 & \dots & -1 & 2\end{pmatrix}$.
+
+::: {#p1-4-27 .book-example}
+**1.4.27.** Матрицан тэгшитгэлийг бод:
+$$
+\begin{pmatrix}-1 & 2 \\ 2 & -3\end{pmatrix}\cdot X=\begin{pmatrix}-2 & 3 \\ 1 & -4\end{pmatrix}.
+$$
+
+**Бодолт.** Өгөгдсөн матрицан тэгшитгэлийг $AX=B$ хэлбэртэй бичье. Түүний шийд нь ($A^{-1}$ матриц оршин байвал) $X=A^{-1}B$ матриц байна.
+
+1) $A$ матрицын тодорхойлогчийг олбол:
+$$
+\det A=\begin{vmatrix}-1 & 2 \\ 2 & -3\end{vmatrix}=-1\neq0.
+$$
+Иймд урвуу матриц $A^{-1}$ оршин байх ба анхны тэгшитгэл (цор ганц) шийдтэй.
+
+2) Урвуу матрицыг олбол
+$$
+A^{-1}=\frac{1}{\det A}\cdot\widetilde{A}=(-1)\cdot\begin{pmatrix}-3 & -2 \\ -2 & -1\end{pmatrix}=\begin{pmatrix}3 & 2 \\ 2 & 1\end{pmatrix}.
+$$
+
+3) $X$ матрицыг олбол
+$$
+X=A^{-1}B=\begin{pmatrix}3 & 2 \\ 2 & 1\end{pmatrix}\cdot\begin{pmatrix}-2 & 3 \\ 1 & -4\end{pmatrix}=\begin{pmatrix}-4 & 1 \\ -3 & 2\end{pmatrix}.
+$$
+
+:::
+
+::: {#p1-4-28 .book-example}
+**1.4.28.** Дараах тэгшитгэлийг хангах $X$ матрицыг ол:
+$$
+\begin{pmatrix}1 & 0 \\ 1 & 2\end{pmatrix}\cdot X\cdot\begin{pmatrix}-1 & -2 \\ 2 & 3\end{pmatrix}=\begin{pmatrix}3 & -2 \\ 5 & -4\end{pmatrix}.
+$$
+
+**Бодолт.** Өгөгдсөн матрицан тэгшитгэлийг $AXC=B$ хэлбэртэй бичье. Түүний шийд нь ($A^{-1}$ ба $C^{-1}$ матрицууд оршин байвал) $X=A^{-1}BC^{-1}$ матриц байна.
+
+1) $A$ ба $C$ матрицын тодорхойлогчийг олбол:
+$$
+\det A=\begin{vmatrix}1 & 0 \\ 1 & 2\end{vmatrix}=2\neq0,\quad \det C=\begin{vmatrix}-1 & -2 \\ 2 & 3\end{vmatrix}=1\neq0.
+$$
+$A$ ба $C$ матрицууд үл бөхөх тул урвуу матриц $A^{-1}$ ба $C^{-1}$ оршин байх ба анхны тэгшитгэл (цор ганц) шийдтэй.
+
+2) Урвуу матриц $A^{-1}$ ба $C^{-1}$-ийг олбол:
+$$
+\begin{aligned}
+A^{-1}&=\frac{1}{\det A}\cdot\widetilde{A}=\frac12\cdot\begin{pmatrix}2 & 0 \\ -1 & 1\end{pmatrix}=\begin{pmatrix}1 & 0 \\ -1/2 & 1/2\end{pmatrix};\\
+C^{-1}&=\frac{1}{\det C}\cdot\widetilde{C}=1\cdot\begin{pmatrix}3 & 2 \\ -2 & -1\end{pmatrix}=\begin{pmatrix}3 & 2 \\ -2 & -1\end{pmatrix}.
+\end{aligned}
+$$
+
+3) $X$ матрицыг олбол
+$$
+X=A^{-1}BC^{-1}=\begin{pmatrix}1 & 0 \\ -1/2 & 1/2\end{pmatrix}\begin{pmatrix}3 & -2 \\ 5 & -4\end{pmatrix}\begin{pmatrix}3 & 2 \\ -2 & -1\end{pmatrix}=\begin{pmatrix}3 & -2 \\ 1 & -1\end{pmatrix}\begin{pmatrix}3 & 2 \\ -2 & -1\end{pmatrix}=\begin{pmatrix}13 & 8 \\ 5 & 3\end{pmatrix}.
+$$
+
+:::
+
+*Матрицан тэгшитгэлүүдийг бод:*
+
+[**1.4.29.**]{#p1-4-29} $\begin{pmatrix}-1 & 1 \\ 0 & 1\end{pmatrix}\cdot X=\begin{pmatrix}2 & 0 \\ -1 & 3\end{pmatrix}$.
+
+[**1.4.30.**]{#p1-4-30} $X\cdot\begin{pmatrix}-1 & 1 \\ 0 & 1\end{pmatrix}=\begin{pmatrix}2 & 0 \\ -1 & 3\end{pmatrix}$.
+
+[**1.4.31.**]{#p1-4-31} $\begin{pmatrix}1 & -1 \\ -2 & 2\end{pmatrix}\cdot X=\begin{pmatrix}2 & -1 \\ 0 & 3\end{pmatrix}$.
+
+[**1.4.32.**]{#p1-4-32} $\begin{pmatrix}-1 & 1 \\ 0 & 2\end{pmatrix}\cdot X\cdot\begin{pmatrix}-1 & 1/2 \\ 0 & 1/2\end{pmatrix}=\begin{pmatrix}1 & 2 \\ -2 & 4\end{pmatrix}$.
+
+[**1.4.33.**]{#p1-4-33} $X\cdot\begin{pmatrix}1 & 2 & -3 \\ 3 & 2 & -4 \\ 2 & -1 & 0\end{pmatrix}=\begin{pmatrix}1 & -3 & 0 \\ 2 & 2 & -1 \\ -1 & -2 & 4\end{pmatrix}$.
+
+[**1.4.34.**]{#p1-4-34} $\begin{pmatrix}1 & -2 & 3 \\ 2 & 3 & -1 \\ 0 & -2 & 1\end{pmatrix}\cdot X=\begin{pmatrix}7 \\ 0 \\ 7\end{pmatrix}$.
+
+[**1.4.35.**]{#p1-4-35} $\begin{pmatrix}1 & 2 & 3 \\ 2 & 4 & 6 \\ 3 & 6 & 9\end{pmatrix}\cdot X=\begin{pmatrix}1 \\ 2 \\ 10\end{pmatrix}$.
+
+[**1.4.36.**]{#p1-4-36} $\begin{pmatrix}1 & -2 & -1 \\ -3 & 2 & 2 \\ 3 & -1 & -2\end{pmatrix}\cdot X=\begin{pmatrix}1 & 0 \\ 2 & -2 \\ -3 & 1\end{pmatrix}$.
+
+## Нэмэлт бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-1.qmd#ans-1-4)
+:::
+
+*Өгөгдсөн матрицын урвуу матрицыг (уялдсан матрицын аргаар) ол:*
+
+[**1.4.37.**]{#p1-4-37} $\begin{pmatrix}-1 & 0 & 0 \\ 0 & 0 & 2 \\ 0 & 0{,}5 & 0\end{pmatrix}$.
+
+[**1.4.38.**]{#p1-4-38} $\begin{pmatrix}1 & 1 & -1 \\ 8 & 3 & -6 \\ -4 & -1 & 3\end{pmatrix}$.
+
+[**1.4.39.**]{#p1-4-39} $\begin{pmatrix}1 & 1 & 2 \\ 2 & -1 & 2 \\ 4 & 1 & 4\end{pmatrix}$.
+
+[**1.4.40.**]{#p1-4-40} $\begin{pmatrix}3 & 4 & 2 \\ 2 & -4 & -3 \\ 1 & 5 & 1\end{pmatrix}$.
+
+[**1.4.41.**]{#p1-4-41} $\begin{pmatrix}3 & -1 & 2 \\ 4 & -3 & 3 \\ 1 & 3 & 0\end{pmatrix}$.
+
+[**1.4.42.**]{#p1-4-42} $\begin{pmatrix}5 & 8 & -1 \\ 2 & -3 & 2 \\ 1 & 2 & 3\end{pmatrix}$.
+
+*Өгөгдсөн матрицын урвуу матрицыг (элементар хувиргалтын аргаар) ол:*
+
+[**1.4.43.**]{#p1-4-43} $\begin{pmatrix}1 & -1 & -1 \\ -1 & 2 & 1 \\ -1 & 1 & 2\end{pmatrix}$.
+
+[**1.4.44.**]{#p1-4-44} $\begin{pmatrix}2 & 7 & 3 \\ 3 & 9 & 4 \\ 1 & 5 & 3\end{pmatrix}$.
+
+[**1.4.45.**]{#p1-4-45} $\begin{pmatrix}1 & 2 & -2 & 4 \\ 2 & 6 & 1 & 0 \\ 3 & 0 & 1 & 2 \\ -1 & 4 & 5 & -4\end{pmatrix}$.
+
+[**1.4.46.**]{#p1-4-46} $\begin{pmatrix}1 & 0 & 0 & 0 & \dots & 0 & 0 \\ a & 1 & 0 & 0 & \dots & 0 & 0 \\ 0 & a & 1 & 0 & \dots & 0 & 0 \\ 0 & 0 & a & 1 & \dots & 0 & 0 \\ \vdots & \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 0 & 0 & 0 & 0 & \dots & a & 1\end{pmatrix}$ ($n\times n$ хэмжээст).
+
+[**1.4.47.**]{#p1-4-47} $\begin{pmatrix}1 & a & a^2 & a^3 & \dots & a^n \\ 0 & 1 & a & a^2 & \dots & a^{n-1} \\ 0 & 0 & 1 & a & \dots & a^{n-2} \\ \vdots & \vdots & \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & 0 & 0 & \dots & 1\end{pmatrix}$ ($(n+1)\times(n+1)$ хэмжээст).
+
+[**1.4.48.**]{#p1-4-48} $\begin{pmatrix}1 & 2 & 3 & 4 & \dots & n-1 & n \\ 0 & 1 & 2 & 3 & \dots & n-2 & n-1 \\ 0 & 0 & 1 & 2 & \dots & n-3 & n-2 \\ \vdots & \vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\ 0 & 0 & 0 & 0 & \dots & 1 & 2 \\ 0 & 0 & 0 & 0 & \dots & 0 & 1\end{pmatrix}$.
+
+[**1.4.49.**]{#p1-4-49} $\begin{pmatrix}0 & 1 & 1 & \dots & 1 \\ 1 & 0 & 1 & \dots & 1 \\ 1 & 1 & 0 & \dots & 1 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 1 & 1 & 1 & \dots & 0\end{pmatrix}$ ($n\times n$ хэмжээст).
+
+*Матрицан тэгшитгэлийг бод:*
+
+[**1.4.50.**]{#p1-4-50} $X\cdot\begin{pmatrix}1 & 2 \\ 3 & 4\end{pmatrix}=\begin{pmatrix}0 & 0 \\ 0 & 0\end{pmatrix}$.
+
+[**1.4.51.**]{#p1-4-51} $X\cdot\begin{pmatrix}4 & 3 \\ -5 & -4\end{pmatrix}=\begin{pmatrix}1 & 0 \\ 0 & 1\end{pmatrix}$.
+
+[**1.4.52.**]{#p1-4-52} $\begin{pmatrix}1 & 1 \\ 1 & 1\end{pmatrix}\cdot X=\begin{pmatrix}2 \\ 3\end{pmatrix}$.
+
+[**1.4.53.**]{#p1-4-53} $\begin{pmatrix}1 & 1 \\ 1 & 1\end{pmatrix}\cdot X=\begin{pmatrix}2 \\ 2\end{pmatrix}$.
+
+[**1.4.54.**]{#p1-4-54} $\begin{pmatrix}1 & -1 \\ 2 & 3\end{pmatrix}\cdot X\cdot\begin{pmatrix}-5 & 6 \\ -4 & 5\end{pmatrix}=\begin{pmatrix}1 & -1 \\ 2 & 3\end{pmatrix}$.
+
+[**1.4.55.**]{#p1-4-55} $\begin{pmatrix}1 & -1 \\ 2 & 3\end{pmatrix}\cdot X\cdot\begin{pmatrix}2 & -2 \\ -4 & 5\end{pmatrix}=\begin{pmatrix}1 & -1 \\ 2 & 3\end{pmatrix}$.
+
+[**1.4.56.**]{#p1-4-56} $X\cdot\begin{pmatrix}1 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3\end{pmatrix}=\begin{pmatrix}0 & 0 & 1 \\ 0 & 2 & 0 \\ 3 & 0 & 0\end{pmatrix}$.
+
+[**1.4.57.**]{#p1-4-57} $\begin{pmatrix}1 & -2 & 3 \\ 2 & 3 & -1 \\ 0 & -2 & 1\end{pmatrix}\cdot X=\begin{pmatrix}2 \\ -1 \\ 3\end{pmatrix}$.
+
+[**1.4.58.**]{#p1-4-58} $\begin{pmatrix}1 & -2 & 3 \\ 2 & 3 & -1 \\ 0 & -2 & 1\end{pmatrix}\cdot X\cdot\begin{pmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 0\end{pmatrix}=\begin{pmatrix}1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 0\end{pmatrix}$.
+
+## Шалгах асуулт ба хүндэвтэр бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-1.qmd#ans-1-4)
+:::
+
+[**1.4.59.**]{#p1-4-59} $A$ матриц квадрат биш бол дараах нөхцөлийг хангах $B$ матриц оршин байж болох уу: **а)** $BA=E$; **б)** $AB=E$?
+
+[**1.4.60.**]{#p1-4-60} Квадрат матриц $A$-ийн хувьд $BA=AC=E$ байх $B$, $C$ матрицууд олддог бол $B=C$ болохыг батал.
+
+[**1.4.61.**]{#p1-4-61} Дараах нь үнэн үү:
+
+* **а)** $(2A)^{-1}=0{,}5\cdot A^{-1}$ $\left(\text{тоон тэнцлийн аналог: }\dfrac{1}{2a}=\dfrac12\cdot\dfrac1a\right)$;
+* **б)** $(A+B)^{-1}=A^{-1}+B^{-1}$;
+* **в)** $(-E)^{-1}=-E$ $\left(\text{аналог: }\dfrac{1}{-1}=-1\right)$;
+* **г)** $(AB)^{-1}=A^{-1}B^{-1}$ $\left(\text{аналог: }\dfrac{1}{ab}=\dfrac1a\cdot\dfrac1b\right)$;
+* **д)** $(A^T)^{-1}=(A^{-1})^T$;
+* **е)** $(A^2)^{-1}=(A^{-1})^2$ $\left(\text{аналог: }\dfrac{1}{a^2}=\dfrac1a\cdot\dfrac1a\right)$?
+
+[**1.4.62.**]{#p1-4-62} Дараах нь үнэн үү:
+
+* **а)** $|A|=0$ бол $|A^{-1}|=0$;
+* **б)** $|A|=2$ бол $|A^{-1}|=-2$;
+* **в)** $|A|=2$ бол $|A^{-1}|=0{,}5$;
+* **г)** $|A|\cdot|A^{-1}|=1$?
+
+[**1.4.63.**]{#p1-4-63} $A^{-1}$ матриц $A$ матрицтай ижил хэмжээтэй байдаг нь үнэн үү?
+
+[**1.4.64.**]{#p1-4-64} Эхний өгүүлбэрээс хоёр дахь нь мөрдөн гарах уу ($A$ ба $B$ нь дурын матриц):
+
+* **а)** $AB=E$; $BA=E$;
+* **б)** $AB=2E$; $BA=2E$;
+* **в)** $A\cdot A=E$; $A=E$ эсвэл $A=-E$?
+
+[**1.4.65.**]{#p1-4-65} Эхний өгүүлбэрээс хоёр дахь нь мөрдөн гарах уу ($A$ ба $B$ нь квадрат матриц):
+
+* **а)** $AB=E$; $BA=E$;
+* **б)** $AB=2E$; $BA=2E$?
+
+[**1.4.66.**]{#p1-4-66} $AX=B$ матрицан тэгшитгэл: **а)** нэг шийдтэй; **б)** хоёр шийдтэй; **в)** 17 шийдтэй; **г)** шийдгүй байж болох уу?
+
+[**1.4.67.**]{#p1-4-67} Дараах тэгшитгэлүүд эквивалент уу: **а)** $AX=B$ ба $X=A^{-1}B$; **б)** $AX=B$ ба $X=BA^{-1}$; **в)** $AX=B$ ба $X=AB^{-1}$; **г)** $AX=B$ ба $X=B^{-1}A$?
+
+[**1.4.68.**]{#p1-4-68} $A$ матрицад дараах үйлдлийг хийвэл $A^{-1}$ матриц хэрхэн өөрчлөгдөх вэ:
+
+* **а)** $i$-р ба $j$-р мөрийн ($i$-р ба $j$-р баганын) байрыг солих;
+* **б)** $i$-р мөрийг (баганыг) $\lambda\neq0$ тоогоор үржүүлэх;
+* **в)** $i$-р мөр (багана) дээр $\lambda$ тоогоор үржүүлсэн $j$-р мөрийг (баганыг) нэмэх?
+
+[**1.4.69.**]{#p1-4-69} $A\cdot X=0$ матрицан тэгшитгэл ($A$ нь квадрат матриц) $|A|=0$ үед, зөвхөн тэр үед л тэг биш шийдтэй болохыг батал.
+
+[**1.4.70.**]{#p1-4-70} $a_{ij}=a_{ji}$ ($\forall\, i,j$) бол квадрат матриц $A=(a_{ij})$-г *тэгш хэмтэй* гэнэ. Тэгш хэмтэй матрицын урвуу матриц тэгш хэмтэй байхыг батал.
+
+[**1.4.71.**]{#p1-4-71} Матрицан тэгшитгэлийг бод:
+$$
+\begin{pmatrix}1 & 1 & 1 & \dots & 1 \\ 0 & 1 & 1 & \dots & 1 \\ 0 & 0 & 1 & \dots & 1 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & 0 & \dots & 1\end{pmatrix}\cdot X=\begin{pmatrix}1 & 2 & 3 & \dots & n \\ 0 & 1 & 2 & \dots & n-1 \\ 0 & 0 & 1 & \dots & n-2 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & 0 & \dots & 1\end{pmatrix}.
+$$
+
+[**1.4.72.**]{#p1-4-72} Квадрат матриц $A$-ийн хувьд ямар нэг натурал $k$-д $A^k=0$ тэнцэл биелдэг бол
+$$
+(E-A)^{-1}=E+A+\dots+A^{k-1}
+$$
+болохыг батал.
+
+[**1.4.73.**]{#p1-4-73} $(k+l)\times(k+l)$ хэмжээст $\begin{pmatrix}E_k & A \\ 0 & E_l\end{pmatrix}$ матрицын урвуу матрицыг ол. Энд $E_k$ ба $E_l$ нь харгалзан $k\times k$ ба $l\times l$ хэмжээст нэгж матриц, $A$ нь $k\times l$ хэмжээст дурын матриц.
+
+[**1.4.74.**]{#p1-4-74} $A$, $B$, $C$ матрицууд нь $\begin{pmatrix}A & B \\ 0 & C\end{pmatrix}$ матрицыг зохиож болох хэмжээтэй бөгөөд $A^{-1}$ ба $C^{-1}$ матрицууд оршин байдаг бол
+$$
+\begin{pmatrix}A & B \\ 0 & C\end{pmatrix}^{-1}=\begin{pmatrix}A^{-1} & -A^{-1}BC^{-1} \\ 0 & C^{-1}\end{pmatrix}
+$$
+болохыг батал.
+
+[**1.4.75.**]{#p1-4-75} $A$ матрицыг $90^\circ$ эргүүлэхэд $A_1$ матриц гардаг бол $A^{-1}$ матрицыг эсрэг чиглэлд $90^\circ$ эргүүлэхэд урвуу матриц $A_1^{-1}$ гарахыг батал.
+
+[**1.4.76\*.**]{#p1-4-76} $r$ рангтай дурын $(m\times n)$ матриц $A$-г $A=A_1\cdot E_r\cdot A_2$ үржвэр хэлбэрт бичиж болохыг батал. Энд $A_1$ ба $A_2$ (харгалзан $m\times m$ ба $n\times n$ хэмжээст) нь үл бөхөх матриц, $E_r$ матрицын $a_{11}=a_{22}=\dots=a_{rr}=1$, бусад бүх элемент нь 0-тэй тэнцүү.
+
+[**1.4.77\*.**]{#p1-4-77} Дурын (квадрат биш ч байж болох) $A$ матрицын хувьд $AXA=A$ тэгшитгэл шийдтэй болохыг батал.

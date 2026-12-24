@@ -1,0 +1,389 @@
+# 9.2 Өргөтгөсөн интеграл {#s9-2 .unnumbered}
+
+## Төгсгөлгүй хилтэй интеграл (I төрлийн) {.unnumbered}
+
+$y=f(x)$ функц дурын $[a,b]$ хэрчим дээр интегралчлагддаг байг. Тэгвэл төгсгөлгүй хилтэй (I төрлийн) өргөтгөсөн интегралыг дараах байдлаар тодорхойлно:
+
+[$$
+\begin{gathered}\int_a^{+\infty}f(x)\,dx=\lim_{b\to+\infty}\int_a^bf(x)\,dx,\qquad\int_{-\infty}^bf(x)\,dx=\lim_{a\to-\infty}\int_a^bf(x)\,dx,\\ \int_{-\infty}^{+\infty}f(x)\,dx=\lim_{a\to-\infty}\int_a^cf(x)\,dx+\lim_{b\to+\infty}\int_c^bf(x)\,dx,\end{gathered} \tag{2.1}
+$$]{#e9-2-1}
+
+энд $c$ — дурын тоо (ихэвчлэн $c=0$).
+
+::: {.book-def}
+[(2.1)](#e9-2-1) тэнцэтгэлүүдийн баруун талд байгаа төгсгөлөг хязгаарууд оршин байвал I төрлийн өргөтгөсөн интегралыг *нийлдэг* гэнэ. Харин эдгээр хязгаар оршин байхгүй эсвэл төгсгөлгүй бол өргөтгөсөн интегралыг *сарнидаг* гэнэ.
+:::
+
+I төрлийн өргөтгөсөн интеграл *нийлэх, сарних* зарим *шинжүүрийг* дурдъя:
+
+1\. $[a;+\infty)$ завсар дээр тасралтгүй $f(x)$ ба $\varphi(x)$ функц $0\le f(x)\le\varphi(x)$ нөхцөлийг хангадаг бол $\displaystyle \int_a^{+\infty}\varphi(x)\,dx$ интеграл нийлэхээс $\displaystyle \int_a^{+\infty}f(x)\,dx$ интеграл нийлэх нь, харин $\displaystyle \int_a^{+\infty}f(x)\,dx$ интеграл сарнихаас $\displaystyle \int_a^{+\infty}\varphi(x)\,dx$ интеграл сарних нь мөрдөнө («жиших шинжүүр»).
+
+2\. $x\in[a;+\infty)$ үед $f(x)>0$, $\varphi(x)>0$ бөгөөд төгсгөлөг $\lim\limits_{x\to+\infty}\dfrac{f(x)}{\varphi(x)}=k\ne0$ хязгаар оршин байвал $\displaystyle \int_a^{+\infty}f(x)\,dx$ ба $\displaystyle \int_a^{+\infty}\varphi(x)\,dx$ интеграл зэрэг нийлнэ эсвэл зэрэг сарнина («хязгаарын жиших шинжүүр»).
+
+3\. $\displaystyle \int_a^{+\infty}|f(x)|\,dx$ интеграл нийлдэг бол $\displaystyle \int_a^{+\infty}f(x)\,dx$ интеграл мөн нийлэх бөгөөд энэ тохиолдолд түүнийг *абсолют нийлдэг* гэнэ.
+
+## Бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-9.qmd#ans-9-2)
+:::
+
+::: {#p9-2-1 .book-example}
+**9.2.1.** $\displaystyle \int_1^{+\infty}\dfrac{dx}{x^2}$ өргөтгөсөн интегралыг бод эсвэл сарнихыг тогтоо.
+
+**Бодолт.** I төрлийн өргөтгөсөн интегралын [(2.1)](#e9-2-1) тодорхойлолтоор
+$$
+\begin{aligned}\int_1^{+\infty}\frac{dx}{x^2}&=\lim_{b\to\infty}\int_1^b\frac{dx}{x^2}=\lim_{b\to\infty}\left(-\frac1x\right)\Big|_1^b=\\ &=\lim_{b\to\infty}\left(-\frac1b\right)+\lim_{b\to\infty}\left(\frac11\right)=1,\end{aligned}
+$$
+интеграл нийлэх бөгөөд утга нь 1-тэй тэнцүү.
+
+*Тэмдэглэл.* $\displaystyle \int_1^{+\infty}\dfrac{dx}{x^\alpha}$ интеграл $\alpha>1$ үед нийлж, $\alpha\le1$ үед сарнихыг харуулж болно.
+
+:::
+
+*Өргөтгөсөн интегралын утгыг ол эсвэл сарнихыг тогтоо:*
+
+[**9.2.2.**]{#p9-2-2} $\displaystyle \int_0^{+\infty}e^{-4x}\,dx$.
+
+[**9.2.3.**]{#p9-2-3} $\displaystyle \int_0^{+\infty}xe^{-x^2}\,dx$.
+
+[**9.2.4.**]{#p9-2-4} $\displaystyle \int_{13}^{+\infty}\dfrac{dx}{x\ln x}$.
+
+[**9.2.5.**]{#p9-2-5} $\displaystyle \int_{e^2}^{+\infty}\dfrac{dx}{x\sqrt{\ln x}}$.
+
+::: {#p9-2-6 .book-example}
+**9.2.6.** $\displaystyle \int_{-\infty}^0x\cos x\,dx$ өргөтгөсөн интегралын нийлэлтийг судал.
+
+**Бодолт.** I төрлийн өргөтгөсөн интегралын тодорхойлолтоор
+$$
+\begin{aligned}\int_{-\infty}^0x\cos x\,dx&=\lim_{a\to-\infty}\int_a^0x\cos x\,dx=\left[\begin{array}{c|c}u=x&du=dx\\ dv=\cos x\,dx&v=\sin x\end{array}\right]=\\ &=\lim_{a\to-\infty}\left(x\sin x\Big|_a^0+\cos x\Big|_a^0\right)=\\ &=0-\lim_{a\to-\infty}a\sin a+1-\lim_{a\to-\infty}\cos a,\end{aligned}
+$$
+$\lim\limits_{a\to-\infty}a\sin a$, $\lim\limits_{a\to-\infty}\cos a$ оршин байхгүй ([6.4.125](6-4.qmd#p6-4-125) бодлого) тул интеграл сарнина.
+
+:::
+
+[**9.2.7.**]{#p9-2-7} $\displaystyle \int_{-\infty}^0\cos3x\,dx$ өргөтгөсөн интегралын нийлэлтийг судал.
+
+::: {#p9-2-8 .book-example}
+**9.2.8.** $\displaystyle \int_{-\infty}^{+\infty}\dfrac{dx}{1+x^2}$ өргөтгөсөн интегралыг бод.
+
+**Бодолт.** Интегралын доорх $f(x)=\dfrac1{1+x^2}$ функц бүх тоон тэнхлэг дээр тодорхойлогдсон, тасралтгүй. Түүнээс гадна тэр тэгш функц. Иймд
+$$
+\int_{-\infty}^\infty f(x)\,dx=2\int_0^\infty f(x)\,dx.
+$$
+
+Өргөтгөсөн интегралын [(2.1)](#e9-2-1) тодорхойлолтоор
+$$
+\int_0^{+\infty}\frac{dx}{1+x^2}=\lim_{a\to+\infty}\int_0^a\frac{dx}{1+x^2}=\lim_{a\to+\infty}\operatorname{arctg} x\Big|_0^a=\frac\pi2-0=\frac\pi2,
+$$
+интеграл нийлнэ. Иймд анхны интеграл мөн нийлэх ба $\pi$-тэй тэнцүү.
+
+:::
+
+[**9.2.9.**]{#p9-2-9} $\displaystyle \int_1^{+\infty}\dfrac{dx}{x^2+x}$ өргөтгөсөн интегралын утгыг ол эсвэл сарнихыг тогтоо.
+
+::: {#p9-2-10 .book-example}
+**9.2.10.** $\displaystyle \int_1^{+\infty}\dfrac{x+2}{\sqrt[3]{x^2}}\,dx$ интегралын нийлэлтийг судал.
+
+**Бодолт.** Энд $x\in[1;+\infty)$ үед $f(x)=\dfrac{x+2}{x^{\frac23}}>0$ бөгөөд $\dfrac{x+2}{x^{\frac23}}>\dfrac1{x^{\frac23}}=\varphi(x)$. Гэтэл
+$$
+\int_1^\infty\frac{dx}{\sqrt[3]{x^2}}=\lim_{b\to\infty}3x^{\frac13}\Big|_1^b=3\lim_{b\to\infty}b^{\frac13}-3=\infty
+$$
+тул $\displaystyle \int_1^{+\infty}\dfrac{dx}{\sqrt[3]{x^2}}$ интеграл сарнина. Иймд жиших шинжүүр ёсоор $\displaystyle \int_1^{+\infty}\dfrac{x+2}{\sqrt[3]{x^2}}\,dx$ интеграл сарнина.
+
+:::
+
+[**9.2.11.**]{#p9-2-11} Өргөтгөсөн интегралыг бод эсвэл сарнихыг тогтоо: $\displaystyle \int_0^{+\infty}\dfrac{dx}{x^3+1}$.
+
+::: {#p9-2-12 .book-example}
+**9.2.12.** $\displaystyle \int_1^{+\infty}\dfrac{dx}{2+x+3x^5}$ интегралын нийлэлтийг судал.
+
+**Бодолт.** Энд $f(x)=\dfrac1{2+x+3x^5}>0$. Интеграл нь $\displaystyle \int_1^{+\infty}\dfrac{dx}{x^5}$ нийлдэг ([9.2.1](#p9-2-1) жишээг үз) $\varphi(x)=\dfrac1{x^5}$ функцийг авч үзье. $\lim\limits_{x\to+\infty}\dfrac{f(x)}{\varphi(x)}=\lim\limits_{x\to+\infty}\dfrac{x^5}{2+x+3x^5}=\dfrac13\ne0$ хязгаар оршин байгаа тул анхны $\displaystyle \int_1^{+\infty}\dfrac{dx}{2+x+3x^5}$ интеграл мөн нийлнэ («хязгаарын жиших шинжүүр»).
+
+:::
+
+[**9.2.13.**]{#p9-2-13} $\displaystyle \int_0^{+\infty}\dfrac{x+2}{x^2+2x+2}\,dx$ интегралын нийлэлтийг судал.
+
+## Нэмэлт бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-9.qmd#ans-9-2)
+:::
+
+*Дараах өргөтгөсөн интегралуудыг бод эсвэл сарнихыг тогтоо:*
+
+[**9.2.14.**]{#p9-2-14} $\displaystyle \int_{\frac12}^{+\infty}\dfrac{dx}{x\sqrt{1+x^2}}$.
+
+[**9.2.15.**]{#p9-2-15} $\displaystyle \int_1^{+\infty}\dfrac{dx}{(1+x)\sqrt x}$.
+
+[**9.2.16.**]{#p9-2-16} $\displaystyle \int_0^{+\infty}2x\sin x\,dx$.
+
+[**9.2.17.**]{#p9-2-17} $\displaystyle \int_{-\infty}^0xe^x\,dx$.
+
+[**9.2.18.**]{#p9-2-18} $\displaystyle \int_{-\infty}^{+\infty}\dfrac{dx}{x^2+6x+12}$.
+
+[**9.2.19.**]{#p9-2-19} $\displaystyle \int_0^{+\infty}2e^{-\sqrt x}\,dx$.
+
+## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-9.qmd#ans-9-2)
+:::
+
+*Интегралын нийлэлтийг судал:*
+
+[**9.2.20.**]{#p9-2-20} $\displaystyle \int_1^{+\infty}\dfrac{x\,dx}{\sqrt{x^6+2}}$.
+
+[**9.2.21.**]{#p9-2-21} $\displaystyle \int_1^{+\infty}\dfrac{\operatorname{arctg} x}x\,dx$.
+
+[**9.2.22.**]{#p9-2-22} $\displaystyle \int_0^{+\infty}e^{-4x}\cos2x\,dx$.
+
+[**9.2.23.**]{#p9-2-23} $\displaystyle \int_1^{+\infty}\ln\dfrac{x^2+5}{x^2+2}\,dx$.
+
+[**9.2.24.**]{#p9-2-24} $\displaystyle \int_0^{+\infty}\dfrac{dx}{\sqrt[3]{x^2+8}}$.
+
+[**9.2.25.**]{#p9-2-25} $\displaystyle \int_1^{+\infty}\dfrac{2+3\cos x}{x^4}\,dx$.
+
+[**9.2.26.**]{#p9-2-26} $\displaystyle \int_0^{+\infty}\dfrac{x\operatorname{arctg} x}{\sqrt{2+x^3}}\,dx$.
+
+[**9.2.27.**]{#p9-2-27} $\displaystyle \int_1^{+\infty}\dfrac{dx}{x+\cos^2x}$.
+
+[**9.2.28.**]{#p9-2-28} $\displaystyle \int_1^{+\infty}\dfrac{3x+\sqrt{9+x^2}}{\sqrt[3]{x^2+2x}+x^3}\,dx$.
+
+[**9.2.29.**]{#p9-2-29} $\displaystyle \int_1^{+\infty}\dfrac{\ln(1+x)}x\,dx$.
+
+[**9.2.30.**]{#p9-2-30} $\displaystyle \int_{-2}^{+\infty}\dfrac{dx}{x^2+\sqrt[3]{x^4+2}}$.
+
+[**9.2.31.**]{#p9-2-31} $\displaystyle \int_{\frac\pi4}^{+\infty}\dfrac{\sin x}{x^2}\,dx$.
+
+[**9.2.32.**]{#p9-2-32} $\displaystyle \int_1^{+\infty}\dfrac{x+2\sqrt{x+1}}{x^2+\sqrt[3]{x^2+1}}\,dx$.
+
+[**9.2.33.**]{#p9-2-33} $\displaystyle \int_5^{+\infty}\dfrac{dx}{\sqrt{(x-2)(x-3)(x-4)}}$.
+
+[**9.2.34.**]{#p9-2-34} $\displaystyle \int_1^{+\infty}\dfrac{\ln x}{x^3}\,dx$.
+
+[**9.2.35.**]{#p9-2-35} $\displaystyle \int_0^{+\infty}e^{-x}\sin x\,dx$.
+
+[**9.2.36.**]{#p9-2-36} $\displaystyle \int_{\sqrt3}^{+\infty}\dfrac{dx}{(1+x^2)^2}$.
+
+[**9.2.37.**]{#p9-2-37} $\displaystyle \int_1^{+\infty}\dfrac1{x^2}\operatorname{arctg} x\,dx$.
+
+[**9.2.38.**]{#p9-2-38} $\displaystyle \int_0^{+\infty}\dfrac{1+x^2}{1+x^4}\,dx$.
+
+[**9.2.39.**]{#p9-2-39} $\displaystyle \int_0^{+\infty}\dfrac{\ln x}{1+x^2}\,dx$.
+
+[**9.2.40.**]{#p9-2-40} $\displaystyle \int_0^{+\infty}\sin(x^2)\,dx$ интеграл нийлэхийг батал.
+
+[**9.2.41.**]{#p9-2-41} «Магадлалын» $\displaystyle \int_0^{+\infty}e^{-x^2}\,dx$ интеграл нийлэхийг батал.
+
+*Дараах интегралуудын нийлэлтийг судал:*
+
+[**9.2.42.**]{#p9-2-42} $\displaystyle \int_0^{+\infty}\sin\dfrac1x\,dx$.
+
+[**9.2.43.**]{#p9-2-43} $\displaystyle \int_1^{+\infty}x^xe^{-x^2}\,dx$.
+
+[**9.2.44.**]{#p9-2-44} $\displaystyle \int_{e^2}^{+\infty}\dfrac{dx}{x\ln x\ln\ln x}$.
+
+[**9.2.45.**]{#p9-2-45} $\alpha$-гийн ямар утганд $\displaystyle \int_0^{+\infty}x^\alpha\,dx$ интеграл нийлэх вэ?
+
+## Зааглагдаагүй функцийн интеграл (II төрлийн) {.unnumbered}
+
+$y=f(x)$ функц $[a;b)$ завсар дээр тасралтгүй бөгөөд $x=b$ үед *2-р төрлийн тасралттай* (6-р бүлгийн 5-р сэдвийг үз) бол зааглагдаагүй функцийн (II төрлийн) өргөтгөсөн интегралыг дараах байдлаар тодорхойлно:
+
+[$$
+\int_a^bf(x)\,dx=\lim_{\varepsilon\to0}\int_a^{b-\varepsilon}f(x)\,dx. \tag{2.2}
+$$]{#e9-2-2}
+
+::: {.book-def}
+[(2.2)](#e9-2-2) тэнцэтгэлийн баруун талын хязгаар оршин байвал II төрлийн өргөтгөсөн интегралыг *нийлдэг*, эсрэг тохиолдолд *сарнидаг* гэнэ.
+:::
+
+Үүнтэй адилаар $y=f(x)$ функц *$x=a$ цэгт төгсгөлгүй тасралттай* бол
+
+[$$
+\int_a^bf(x)\,dx=\lim_{\varepsilon\to0}\int_{a+\varepsilon}^bf(x)\,dx \tag{2.3}
+$$]{#e9-2-3}
+
+гэж үзнэ.
+
+$y=f(x)$ функц *хэрчмийн дотоод $c\in[a;b]$ цэгт 2-р төрлийн тасралттай* бол II төрлийн өргөтгөсөн интегралыг
+
+[$$
+\int_a^bf(x)\,dx=\int_a^cf(x)\,dx+\int_c^bf(x)\,dx \tag{2.4}
+$$]{#e9-2-4}
+
+томьёогоор тодорхойлно. Энэ тохиолдолд баруун талын хоёр өргөтгөсөн интеграл хоёулаа нийлэх үед интегралыг *нийлдэг* гэнэ.
+
+II төрлийн өргөтгөсөн интеграл *нийлэх, сарних* зарим *шинжүүрийг* дурдъя.
+
+1\. $[a;b)$ завсар дээр $f(x)$ ба $\varphi(x)$ функц тасралтгүй, $x=b$ үед 2-р төрлийн тасралттай бөгөөд $0\le f(x)\le\varphi(x)$ нөхцөлийг хангадаг бол $\displaystyle \int_a^b\varphi(x)\,dx$ интеграл нийлэхээс $\displaystyle \int_a^bf(x)\,dx$ интеграл нийлэх нь, харин $\displaystyle \int_a^bf(x)\,dx$ интеграл сарнихаас $\displaystyle \int_a^b\varphi(x)\,dx$ интеграл сарних нь мөрдөнө («жиших шинжүүр»).
+
+2\. $f(x)$ ба $\varphi(x)$ функц $[a;b)$ завсар дээр тасралтгүй, $x=b$ цэгт 2-р төрлийн тасралттай байг. $\lim\limits_{x\to b-0}\dfrac{f(x)}{\varphi(x)}=k$, $0<k<\infty$ хязгаар оршин байвал[^p385] $\displaystyle \int_a^bf(x)\,dx$ ба $\displaystyle \int_a^b\varphi(x)\,dx$ интеграл зэрэг нийлнэ эсвэл зэрэг сарнина («хязгаарын жиших шинжүүр»).
+
+[^p385]: **Орчуулагчийн тайлбар.** Эх номын 385-р хуудсанд хязгаарыг $x\to+\infty$ үед гэж хэвлэжээ.
+
+3\. $[a;b]$ хэрчим дээр тэмдэг хувьсах $f(x)$ функц $x=b$ цэгт тасралттай бөгөөд $\displaystyle \int_a^b|f(x)|\,dx$ өргөтгөсөн интеграл нийлдэг бол $\displaystyle \int_a^bf(x)\,dx$ интеграл мөн нийлнэ.
+
+*Тэмдэглэл.* Функцүүдийг жиших жишиг болгон ихэвчлэн $\varphi(x)=\dfrac1{(b-x)^\alpha}$ функцийг авдаг.
+
+[$$
+\int_a^b\frac{dx}{(b-x)^\alpha}\quad(\alpha>0)\quad\begin{array}{l}\alpha<1\text{ үед нийлж,}\\ \alpha\ge1\text{ үед сарнина}\end{array} \tag{2.5}
+$$]{#e9-2-5}
+
+гэдгийг харуулж болно. Энэ нь $\displaystyle \int_a^b\dfrac{dx}{(x-a)^\alpha}$ интегралд ч хамаарна.
+
+## Бодлого (үргэлжлэл) {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-9.qmd#ans-9-2)
+:::
+
+::: {#p9-2-46 .book-example}
+**9.2.46.** $\displaystyle \int_0^3\dfrac{dx}{\sqrt{9-x^2}}$ өргөтгөсөн интегралыг бод эсвэл сарнихыг тогтоо.
+
+**Бодолт.** Интегралын доорх функц $x=3$ үед тасралттай $\left(\lim\limits_{x\to3}\dfrac1{\sqrt{9-x^2}}=+\infty\right)$. [(2.2)](#e9-2-2) томьёо ёсоор
+$$
+\begin{aligned}\int_0^3\frac{dx}{\sqrt{9-x^2}}&=\lim_{\varepsilon\to0}\int_0^{3-\varepsilon}\frac{dx}{\sqrt{9-x^2}}=\\ &=\lim_{\varepsilon\to0}\arcsin\frac x3\Big|_0^{3-\varepsilon}=\lim_{\varepsilon\to0}\arcsin\frac{3-\varepsilon}3-0=\frac\pi2,\end{aligned}
+$$
+интеграл нийлэх бөгөөд утга нь $\dfrac\pi2$.
+
+:::
+
+::: {#p9-2-47 .book-example}
+**9.2.47.** $\displaystyle \int_0^1\ln x\,dx$ интегралын утгыг бод.
+
+**Бодолт.** $x\to0$ үед $\ln x\to-\infty$. [(2.3)](#e9-2-3) томьёогоор
+$$
+\begin{aligned}\int_0^1\ln x\,dx&=\lim_{\varepsilon\to0}\int_{0+\varepsilon}^1\ln x\,dx=\lim_{\varepsilon\to0}(x\ln x-x)\Big|_\varepsilon^1=\\ &=-1-\lim_{\varepsilon\to0}(\varepsilon\ln\varepsilon-\varepsilon)=-1-0=-1,\end{aligned}
+$$
+учир нь
+$$
+\lim_{\varepsilon\to0}\varepsilon\ln\varepsilon=\lim_{\varepsilon\to0}\frac{\ln\varepsilon}{\frac1\varepsilon}=\lim_{\varepsilon\to0}\frac{\frac1\varepsilon}{-\frac1{\varepsilon^2}}=\lim_{\varepsilon\to0}(-\varepsilon)=0.
+$$
+
+Интеграл нийлэх бөгөөд $-1$-тэй тэнцүү.
+
+:::
+
+*Өргөтгөсөн интегралыг бод эсвэл сарнихыг тогтоо:*
+
+[**9.2.48.**]{#p9-2-48} $\displaystyle \int_0^{\frac\pi4}\dfrac{dx}{1-\cos2x}$.
+
+[**9.2.49.**]{#p9-2-49} $\displaystyle \int_0^1x\ln x\,dx$.
+
+[**9.2.50.**]{#p9-2-50} $\displaystyle \int_0^{\frac14}\dfrac{dx}{x\ln x}$.
+
+::: {#p9-2-51 .book-example}
+**9.2.51.** $\displaystyle \int_{-1}^1\dfrac{dx}{x^2}$ интегралын нийлэлтийг судал.
+
+**Бодолт.** Интегралчлалын $[-1;1]$ хэрчмийн дотор $\dfrac1{x^2}$ функц $x\to0$ үед хязгааргүй өснө. [(2.4)](#e9-2-4) томьёо ёсоор
+$$
+\begin{aligned}\int_{-1}^1\frac{dx}{x^2}&=\int_{-1}^0\frac{dx}{x^2}+\int_0^1\frac{dx}{x^2}=\lim_{\varepsilon\to0}\int_{-1}^{0-\varepsilon}\frac{dx}{x^2}+\lim_{\delta\to0}\int_{0+\delta}^1\frac{dx}{x^2}=\\ &=\lim_{\varepsilon\to0}\left(-\frac1x\right)\Big|_{-1}^{-\varepsilon}+\lim_{\delta\to0}\left(-\frac1x\right)\Big|_\delta^1=\lim_{\varepsilon\to0}\frac1\varepsilon-1+\lim_{\delta\to0}\frac1\delta-1=\infty,\end{aligned}
+$$
+интеграл сарнина.
+
+:::
+
+*Өргөтгөсөн интегралыг бод эсвэл сарнихыг тогтоо:*
+
+[**9.2.52.**]{#p9-2-52} $\displaystyle \int_1^3\dfrac{dx}{\sqrt{3-x}}$.
+
+[**9.2.53.**]{#p9-2-53} $\displaystyle \int_2^5\dfrac{dx}{(x-4)^2}$.
+
+[**9.2.54.**]{#p9-2-54} $\displaystyle \int_2^4\dfrac{dx}{\sqrt[3]{(3-x)^2}}$.
+
+::: {#p9-2-55 .book-example}
+**9.2.55.** $\displaystyle \int_0^1\dfrac{\cos^2x}{\sqrt[3]{(1-x^2)^2}}\,dx$ интегралын нийлэлтийг судал.
+
+**Бодолт.** $f(x)=\dfrac{\cos^2x}{\sqrt[3]{(1-x^2)^2}}$ функц $x=1$ цэгт төгсгөлгүй тасралттай. Түүнийг $f(x)=\dfrac{\cos^2x}{\sqrt[3]{(1+x)^2}}\cdot\dfrac1{(1-x)^{\frac23}}$ хэлбэрээр бичээд $\varphi(x)=\dfrac1{(1-x)^{\frac23}}$ функцтэй жишье. [(2.5)](#e9-2-5) ёсоор $\displaystyle \int_0^1\dfrac1{(1-x)^{\frac23}}\,dx$ интеграл нийлдэг $\left(\alpha=\dfrac23<1\right)$.
+$$
+\begin{aligned}\lim_{x\to1}\frac{f(x)}{\varphi(x)}&=\lim_{x\to1}\frac{\cos^2x}{\sqrt[3]{(1+x)^2}}\cdot\frac1{(1-x)^{\frac23}}\cdot\frac{(1-x)^{\frac23}}1=\\ &=\lim_{x\to1}\frac{\cos^2x}{\sqrt[3]{(1+x)^2}}=\frac{\cos^21}{\sqrt[3]4}\quad(\ne0,\ \ne\infty)\end{aligned}
+$$
+тул хязгаарын жиших шинжүүр ёсоор анхны интеграл мөн нийлнэ.
+
+:::
+
+*Өргөтгөсөн интегралын нийлэлтийг судал:*
+
+[**9.2.56.**]{#p9-2-56} $\displaystyle \int_0^2\dfrac{x^3}{\sqrt{4-x^2}}\,dx$.
+
+[**9.2.57.**]{#p9-2-57} $\displaystyle \int_0^4\dfrac{\cos x}{\sqrt{4-x}}\,dx$.
+
+::: {#p9-2-58 .book-example}
+**9.2.58.** $\displaystyle \int_0^1\dfrac{dx}{3x^2+\sqrt[3]x}$ интегралын нийлэлтийг судал.
+
+**Бодолт.** Интегралын доорх $f(x)=\dfrac1{3x^2+\sqrt[3]x}$ функц $x=0$ цэгт тасралттай. Түүнийг $\varphi(x)=\dfrac1{\sqrt[3]x}$ функцтэй жишье: $\dfrac1{3x^2+\sqrt[3]x}<\dfrac1{\sqrt[3]x}$. Гэтэл $\displaystyle \int_0^1\dfrac{dx}{\sqrt[3]x}$ өргөтгөсөн интеграл нийлдэг ([(2.5)](#e9-2-5)-г үз). Иймд $\displaystyle \int_0^1\dfrac{dx}{3x^2+\sqrt[3]x}$ интеграл жиших шинжүүр ёсоор мөн нийлнэ.
+
+:::
+
+*Өргөтгөсөн интегралын нийлэлтийг судал:*
+
+[**9.2.59.**]{#p9-2-59} $\displaystyle \int_0^1\dfrac{dx}{\sqrt{x-x^2}}$.
+
+[**9.2.60.**]{#p9-2-60} $\displaystyle \int_0^1\dfrac{dx}{\sqrt[3]{1-x^4}}$.
+
+## Нэмэлт бодлого (үргэлжлэл) {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-9.qmd#ans-9-2)
+:::
+
+*Өргөтгөсөн интегралыг бод эсвэл сарнихыг тогтоо:*
+
+[**9.2.61.**]{#p9-2-61} $\displaystyle \int_{\frac{3\pi}4}^\pi\dfrac{dx}{1+\cos x}$.
+
+[**9.2.62.**]{#p9-2-62} $\displaystyle \int_{\frac\pi6}^{\frac\pi2}\operatorname{tg} x\,dx$.
+
+[**9.2.63.**]{#p9-2-63} $\displaystyle \int_{-1}^{2{,}5}\dfrac{dx}{x^2-5x+6}$.
+
+[**9.2.64.**]{#p9-2-64} $\displaystyle \int_{-2}^2\dfrac{dx}{x^2-1}$.
+
+[**9.2.65.**]{#p9-2-65} $\displaystyle \int_{-\frac1{\ln2}}^0\dfrac{e^{\frac1x}\,dx}{x^3}$.
+
+[**9.2.66.**]{#p9-2-66} $\displaystyle \int_0^{\frac1{\ln2}}\dfrac{e^{\frac1x}\,dx}{x^3}$.
+
+[**9.2.67.**]{#p9-2-67} $\displaystyle \int_1^2\dfrac{dx}{x\sqrt{3x^2-2x-1}}$.
+
+[**9.2.68.**]{#p9-2-68} $\displaystyle \int_1^2\dfrac{2\,dx}{\sqrt{(x-1)(2-x)}}$.
+
+## Хяналтын асуулт ба хүндэвтэр бодлого (үргэлжлэл) {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-9.qmd#ans-9-2)
+:::
+
+*Өргөтгөсөн интегралын нийлэлтийг судал:*
+
+[**9.2.69.**]{#p9-2-69} $\displaystyle \int_0^1\dfrac{e^x}{\sin\frac x2}\,dx$.
+
+[**9.2.70.**]{#p9-2-70} $\displaystyle \int_0^1\dfrac{\sin2x}{\sqrt[3]{x^2}}\,dx$.
+
+[**9.2.71.**]{#p9-2-71} $\displaystyle \int_0^1\dfrac{dx}{\operatorname{tg} x-x}$.
+
+[**9.2.72.**]{#p9-2-72} $\displaystyle \int_0^1\dfrac{dx}{e^x-\cos x}$.
+
+[**9.2.73.**]{#p9-2-73} $\displaystyle \int_1^3\dfrac{dx}{\ln x}$.
+
+[**9.2.74.**]{#p9-2-74} $\displaystyle \int_0^7\dfrac{dx}{\sqrt x+2\sqrt[3]x+3\sqrt[4]x}$.
+
+[**9.2.75.**]{#p9-2-75} $\displaystyle \int_0^1\dfrac{\cos\left(x-\frac\pi4\right)}{\sqrt[3]x}\,dx$.
+
+[**9.2.76.**]{#p9-2-76} $\displaystyle \int_0^1\dfrac{dx}{e^{\sqrt[3]x}-1}$.
+
+[**9.2.77.**]{#p9-2-77} $\displaystyle \int_0^1\dfrac{dx}{x^\alpha}$, $\alpha>0$.
+
+[**9.2.78.**]{#p9-2-78} $\displaystyle \int_0^1\dfrac{dx}{x^3-2x^2}$.
+
+[**9.2.79.**]{#p9-2-79} $\displaystyle \int_0^{\frac2{\sqrt\pi}}\sin\dfrac1{x^2}\cdot\dfrac{dx}{x^3}$.
+
+[**9.2.80.**]{#p9-2-80} $\displaystyle J_n=\int_0^1(\ln x)^n\,dx$, $n\in\mathbb N$.
+
+[**9.2.81.**]{#p9-2-81} $\displaystyle J=\int_0^{\frac\pi2}\ln\sin x\,dx$.
+
+[**9.2.82.**]{#p9-2-82} $\displaystyle \int_{\frac12}^{\frac65}\dfrac{\sin x}{\sqrt{|1-x^2|}}\,dx$.
+
+[**9.2.83.**]{#p9-2-83} $a<b$ бол $\displaystyle \int_a^b\dfrac{dx}{(x-a)(x-b)}$ интеграл сарнихыг батал.
+
+[**9.2.84.**]{#p9-2-84} $\alpha$-гийн ямар утганд $\displaystyle \int_0^\pi\dfrac{dx}{\sin^\alpha x}$ интеграл нийлэх вэ?
+
+[**9.2.85.**]{#p9-2-85} $\alpha>0$ үед $\displaystyle \Gamma(\alpha)=\int_0^{+\infty}e^{-x}x^{\alpha-1}\,dx$ Эйлерийн интеграл нийлэхийг батал.

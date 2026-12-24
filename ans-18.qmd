@@ -1,0 +1,585 @@
+---
+title: "18-р бүлгийн хариу"
+---
+
+::: {.ans}
+
+## 18.1 Комплекс хувьсагчийн үндсэн элементар функцүүд {#ans-18-1 .unnumbered}
+
+[**18.1.2.**](18-1.qmd#p18-1-2) $u=x$, $v=y$.
+
+[**18.1.3.**](18-1.qmd#p18-1-3) $u=-y$, $v=x$.
+
+[**18.1.4.**](18-1.qmd#p18-1-4) $u=x^2-y^2$, $v=-2xy$.
+
+[**18.1.5.**](18-1.qmd#p18-1-5) $u=x^2-y^2-2x$, $v=2xy-2y+1$.
+
+[**18.1.6.**](18-1.qmd#p18-1-6) $u=x^3-3xy^2$, $v=3x^2y-y^3$.
+
+[**18.1.7.**](18-1.qmd#p18-1-7) $u=x$, $v=y$.
+
+[**18.1.8.**](18-1.qmd#p18-1-8) $u=2x$, $v=0$.
+
+[**18.1.9.**](18-1.qmd#p18-1-9) $u=\dfrac{x+y-1}{x^2+(y-1)^2}$, $v=\dfrac{x-y+1}{x^2+(y-1)^2}$.
+
+[**18.1.10.**](18-1.qmd#p18-1-10) $u=\dfrac{x^2-y^2}{(x^2+y^2)^2}$, $v=\dfrac{-2xy}{(x^2+y^2)^2}$.
+
+[**18.1.11.**](18-1.qmd#p18-1-11) $u=x-\dfrac x{x^2+y^2}$, $v=y+\dfrac y{x^2+y^2}$.
+
+[**18.1.12.**](18-1.qmd#p18-1-12) $u=e^x\cos y$, $v=-e^x\sin y$.
+
+[**18.1.13.**](18-1.qmd#p18-1-13) $u=e^y\cos x$, $v=-e^y\sin x$.
+
+[**18.1.14.**](18-1.qmd#p18-1-14) $u=\operatorname{sh} x\cos y$, $v=\operatorname{ch} x\sin y$.
+
+[**18.1.15.**](18-1.qmd#p18-1-15) $u=\sin2x\operatorname{ch}2y$, $v=-\cos2x\operatorname{sh}2y$.
+
+[**18.1.16.**](18-1.qmd#p18-1-16) $u=\cos x\operatorname{ch} y$, $v=-\sin x\operatorname{sh} y$.[^a1n16]
+
+[^a1n16]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 575-р хуудсанд $v=-\sin x\sin y$ гэж хэвлэсэн.
+
+[**18.1.17.**](18-1.qmd#p18-1-17) $u=-\arg z=(-1)\cdot\begin{cases}\operatorname{arctg}\dfrac yx,&x>0\text{ үед},\\ \operatorname{sign}(y)\cdot\pi+\operatorname{arctg}\dfrac yx,&x<0\text{ үед},\\ \operatorname{sign}(y)\cdot\dfrac\pi2,&x=0\text{ үед,}\end{cases}$ $v=\dfrac12\ln(x^2+y^2)$.[^a1n17]
+
+[^a1n17]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) Нарийндаа $x<0$, $y=0$ үед $\arg z=\pi$ (575-р хуудасны томьёо энэ цэгүүдийг хамрахгүй).
+
+[**18.1.18.**](18-1.qmd#p18-1-18) $u=\ln(x^2+y^2)$, $v=2\arg z$ (өмнөх бодлогын хариуг үз).
+
+[**18.1.19.**](18-1.qmd#p18-1-19) $u=\operatorname{sh} x\cos(y+1)$, $v=\operatorname{ch} x\sin(y+1)$.
+
+[**18.1.21.**](18-1.qmd#p18-1-21) $|f(z)|=r$, $\operatorname{Arg}f(z)=\varphi+2\pi k$, $k\in\mathbb Z$.
+
+[**18.1.22.**](18-1.qmd#p18-1-22) $|f(z)|=1$, $\operatorname{Arg}f(z)=\varphi+2\pi k$, $k\in\mathbb Z$.
+
+[**18.1.23.**](18-1.qmd#p18-1-23) $|f(z)|=r^3$, $\operatorname{Arg}f(z)=3\varphi+2\pi k$, $k\in\mathbb Z$.
+
+[**18.1.24.**](18-1.qmd#p18-1-24) $|f(z)|=r^n$, $\operatorname{Arg}f(z)=n\varphi+2\pi k$, $k\in\mathbb Z$.
+
+[**18.1.25.**](18-1.qmd#p18-1-25) $|f(z)|=\dfrac1{r^5}$, $\operatorname{Arg}f(z)=-5\varphi+2\pi k$, $k\in\mathbb Z$.
+
+[**18.1.28.**](18-1.qmd#p18-1-28) $f(z)=iz$.
+
+[**18.1.29.**](18-1.qmd#p18-1-29) $f(z)=z^2$.
+
+[**18.1.30.**](18-1.qmd#p18-1-30) $f(z)=\dfrac1{\bar z}$.
+
+[**18.1.31.**](18-1.qmd#p18-1-31) $f(z)=\cos z=\operatorname{ch} iz$.
+
+[**18.1.35.**](18-1.qmd#p18-1-35) $f(z_1)=f(z_2)=-1-17i$.
+
+[**18.1.36.**](18-1.qmd#p18-1-36) $f(z_1)=0{,}5-2{,}5i$, $f(z_2)=0$.
+
+[**18.1.37.**](18-1.qmd#p18-1-37) $f(z_1)=e^{i\frac\pi4}=\cos\dfrac\pi4+i\sin\dfrac\pi4=\dfrac{\sqrt2}2+i\dfrac{\sqrt2}2$, $f(z_2)=e^{i\frac\pi2}=\cos\dfrac\pi2+i\sin\dfrac\pi2=i$.
+
+[**18.1.38.**](18-1.qmd#p18-1-38) $f(z_1)=e^{-i\frac\pi3}=\cos\left(-\dfrac\pi3\right)+i\sin\left(-\dfrac\pi3\right)=\dfrac12-i\dfrac{\sqrt3}2$, $f(z_2)=2e^{-i\frac\pi4}=2\left(\cos\dfrac\pi4-i\sin\dfrac\pi4\right)=\sqrt2-i\sqrt2$.[^a1n38]
+
+[^a1n38]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 575-р хуудсанд алгебр хэлбэрүүдийг $\frac12+i\frac{\sqrt3}2$ ба $\sqrt2+i\sqrt2$ гэж хэвлэсэн.
+
+[**18.1.39.**](18-1.qmd#p18-1-39) $f(z_1)=e\cdot\cos1-i\cdot e\cdot\sin1$, $f(z_2)=2$.
+
+[**18.1.40.**](18-1.qmd#p18-1-40) $f(z_1)=0$, $f(z_2)=i\dfrac43$.
+
+[**18.1.41.**](18-1.qmd#p18-1-41) $f(z_1)=-i\dfrac\pi2$, $f(z_2)=i\dfrac\pi2$.
+
+[**18.1.42.**](18-1.qmd#p18-1-42) $f(z_1)=\operatorname{ch}1$, $f(z_2)=\operatorname{ch}2\pi$.
+
+[**18.1.43.**](18-1.qmd#p18-1-43) $u=-2xy$, $v=x^2-y^2$.
+
+[**18.1.44.**](18-1.qmd#p18-1-44) $u=x^3-3xy^2-1$, $v=-3x^2y+y^3+2$.[^a1n44]
+
+[^a1n44]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 575-р хуудсанд $u=x-3xy^2-1$ гэж хэвлэсэн.
+
+[**18.1.45.**](18-1.qmd#p18-1-45) $u=x^2-y^2$, $v=-2xy$.
+
+[**18.1.46.**](18-1.qmd#p18-1-46) $u=\dfrac{x(x+1)+y(y-1)}{x^2+(y-1)^2}$, $v=\dfrac{x-y+1}{x^2+(y-1)^2}$.
+
+[**18.1.47.**](18-1.qmd#p18-1-47) $u=x\sqrt{(x-1)^2+y^2}$, $v=y\sqrt{(x-1)^2+y^2}$.
+
+[**18.1.48.**](18-1.qmd#p18-1-48) $u=-\sin x\operatorname{sh}(y+1)$, $v=\cos x\operatorname{ch}(y+1)$.
+
+[**18.1.49.**](18-1.qmd#p18-1-49) $u=-\operatorname{sh}(2xy)\cdot\cos(x^2-y^2)$, $v=\operatorname{ch}(2xy)\sin(x^2-y^2)$.
+
+[**18.1.50.**](18-1.qmd#p18-1-50) $u=e^{\frac x{x^2+y^2}}\cos\dfrac y{x^2+y^2}$, $v=-e^{\frac x{x^2+y^2}}\sin\dfrac y{x^2+y^2}$.
+
+[**18.1.51.**](18-1.qmd#p18-1-51) $u=\dfrac{\sin2x}{\operatorname{ch}2y+\cos2x}$, $v=\dfrac{\operatorname{sh}2y}{\operatorname{ch}2y+\cos2x}$.
+
+[**18.1.52.**](18-1.qmd#p18-1-52) $|f(z)|=\alpha r$, $\operatorname{Arg}f(z)=\varphi+2\pi k$, $k\in\mathbb Z$.[^a1n52]
+
+[^a1n52]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 575-р хуудсан дахь энэ ба дараагийн хариу $\alpha>0$, $\rho>0$ үед үнэн; $\alpha<0$ ($\rho<0$) үед модуль нь $|\alpha|r$ ($|\rho|r$) болж, аргументад $\pi$ нэмэгдэнэ.
+
+[**18.1.53.**](18-1.qmd#p18-1-53) $|f(z)|=\rho r$, $\operatorname{Arg}f(z)=\varphi+\theta+2\pi k$, $k\in\mathbb Z$.
+
+[**18.1.54.**](18-1.qmd#p18-1-54) $|f(z)|=\dfrac1{r^n}$, $\operatorname{Arg}f(z)=-n\varphi+2\pi k$, $k\in\mathbb Z$.
+
+[**18.1.55.**](18-1.qmd#p18-1-55) $f(z)=\dfrac1{z^2}$.
+
+[**18.1.56.**](18-1.qmd#p18-1-56) $f(z)=(\bar z)^3$.
+
+[**18.1.57.**](18-1.qmd#p18-1-57) $f(z)=\dfrac1z+z$.
+
+[**18.1.58.**](18-1.qmd#p18-1-58) $0{,}4-0{,}2i$.
+
+[**18.1.59.**](18-1.qmd#p18-1-59) $6-8i$.
+
+[**18.1.60.**](18-1.qmd#p18-1-60) $\dfrac1{64}$.
+
+[**18.1.61.**](18-1.qmd#p18-1-61) $2\operatorname{sh}2$.
+
+[**18.1.62.**](18-1.qmd#p18-1-62) $\cos2\operatorname{sh}2+i\sin2\operatorname{ch}2$.
+
+[**18.1.63.**](18-1.qmd#p18-1-63) а) Тийм; б) тийм; в) үгүй; г) тийм.
+
+[**18.1.64.**](18-1.qmd#p18-1-64) Тийм.
+
+[**18.1.65.**](18-1.qmd#p18-1-65) $z=\pi k$, $k\in\mathbb Z$.
+
+[**18.1.66.**](18-1.qmd#p18-1-66) Тийм, жишээлбэл $z=i\ln2$.
+
+[**18.1.67.**](18-1.qmd#p18-1-67) Тийм. $\lim\limits_{y\to\infty}\sin(iy)$-г авч үз.
+
+[**18.1.68.**](18-1.qmd#p18-1-68) $\operatorname{Im}z=\dfrac\pi2+\pi k$, $k\in\mathbb Z$.
+
+[**18.1.69.**](18-1.qmd#p18-1-69) а) Үгүй ($f(z)=z$ ба $f(z)=\bar z$); б) тийм ($f(z)=z$).
+
+## 18.2 Аналитик функц {#ans-18-2 .unnumbered}
+
+[**18.2.5.**](18-2.qmd#p18-2-5) $f'(z)$ оршин байхгүй $\forall z\in\mathbb C$.
+
+[**18.2.6.**](18-2.qmd#p18-2-6) $f'(z)=1$, $\forall z\in\mathbb C$.
+
+[**18.2.7.**](18-2.qmd#p18-2-7) $f'(z)=2iz-3$, $\forall z\in\mathbb C$.
+
+[**18.2.8.**](18-2.qmd#p18-2-8) $z=0$ үед $f'(z)=0$; $z\ne0$ үед $f'(z)$ оршин байхгүй.
+
+[**18.2.9.**](18-2.qmd#p18-2-9) $f'(z)=6z^5$, $\forall z\in\mathbb C$.
+
+[**18.2.10.**](18-2.qmd#p18-2-10) $f'(z)=-\dfrac3{z^4}$, $\forall z\ne0$.
+
+[**18.2.11.**](18-2.qmd#p18-2-11) $f'(z)=\dfrac2z$, $\forall z\ne0$.[^a2n11]
+
+[^a2n11]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 576-р хуудсан дахь 11 ба 32-р хариу $\ln$-ийн тасралтгүй салааны хувьд үнэн; $\arg\in(-\pi,\pi]$ үндсэн утгыг авбал $\ln w$ функц $w$ сөрөг бодит тоо байх цэгт (11-р бодлогод хуурмаг тэнхлэг дээр) тасралттай тул тэнд уламжлалгүй.
+
+[**18.2.12.**](18-2.qmd#p18-2-12) $f'(z)=\dfrac2z$, $\forall z\ne0$.
+
+[**18.2.13.**](18-2.qmd#p18-2-13) $f'(z)=\operatorname{sh} z$, $\forall z\in\mathbb C$.
+
+[**18.2.14.**](18-2.qmd#p18-2-14) $z=\dfrac\pi2+\pi k$, $k\in\mathbb Z$ үед $f'(z)=0$; бусад цэгт $f'(z)$ оршин байхгүй.[^a2n14]
+
+[^a2n14]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 576-р хуудсанд $k\in\mathbb N$ гэж хэвлэсэн.
+
+[**18.2.15.**](18-2.qmd#p18-2-15) $f'(z)=\cos(z+2i)$, $\forall z\in\mathbb C$.
+
+[**18.2.16.**](18-2.qmd#p18-2-16) $f'(z)=-i\sin(iz)$, $\forall z\in\mathbb C$.
+
+[**18.2.20.**](18-2.qmd#p18-2-20) $\Delta u=0$, $\forall(x,y)\in\mathbb R^2$; $v(x,y)=y+C$; $f(z)=z+iC$, $C\in\mathbb R$.
+
+[**18.2.21.**](18-2.qmd#p18-2-21) $\Delta v=0$, $\forall(x,y)\in\mathbb R^2$; $u(x,y)=2xy+C$; $f(z)=-iz^2-2i+C$, $C\in\mathbb R$.
+
+[**18.2.22.**](18-2.qmd#p18-2-22) $\Delta v\ne0$, $\forall(x,y)\in\mathbb R^2$; аналитик $f(z)=f(x+iy)$ функц оршин байхгүй.
+
+[**18.2.23.**](18-2.qmd#p18-2-23) $\Delta v=0$, $\forall(x,y)\in\mathbb R^2$; $u(x,y)=3x^2y-y^3+7x+C$; $f(z)=-iz^3+7z+C$, $C\in\mathbb R$.
+
+[**18.2.24.**](18-2.qmd#p18-2-24) $\Delta u=0$, $\forall(x,y)\in\mathbb R^2$; $v=\operatorname{sh} x\sin y+C$; $f(z)=\operatorname{ch} z+iC$, $C\in\mathbb R$.
+
+[**18.2.25.**](18-2.qmd#p18-2-25) $\Delta u\ne0$, $\forall(x,y)\in\mathbb R^2$; аналитик $f(z)=f(x+iy)$ функц оршин байхгүй.
+
+[**18.2.26.**](18-2.qmd#p18-2-26) $\Delta v=0$, $\forall(x,y)\in\mathbb R^2\setminus\{(0,0)\}$; $u=\dfrac y{x^2+y^2}+C$; $f(z)=\dfrac iz+C$, $C\in\mathbb R$.
+
+[**18.2.27.**](18-2.qmd#p18-2-27) $\Delta v=0$, $\forall(x,y)\in\mathbb R^2$; $u=-\sin2x\operatorname{ch}2y-3y+C$; $f(z)=-\sin2z+3iz+C$, $C\in\mathbb R$.[^a2n27]
+
+[^a2n27]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 576-р хуудсанд $u$-ийн илэрхийлэлд $C$ тогтмол орхигдсон.
+
+[**18.2.28.**](18-2.qmd#p18-2-28) $\Delta u=0$, $\forall(x,y)\in\mathbb R^2\setminus\{(0,0)\}$; $v=2\operatorname{arctg}\dfrac yx+C$; $f(z)=\ln(z^2)+iC$, $C\in\mathbb R$.
+
+[**18.2.29.**](18-2.qmd#p18-2-29) $\Delta v=0$, $\forall(x,y)\in\mathbb R^2$ ($y\ne0$); $u=-\dfrac12\ln(x^2+y^2)+2x+C$; $f(z)=-\ln(iz)+2z+C$, $C\in\mathbb R$.
+
+[**18.2.30.**](18-2.qmd#p18-2-30) $f'(z)$ оршин байхгүй $\forall z\in\mathbb C$.
+
+[**18.2.31.**](18-2.qmd#p18-2-31) $f'(z)$ оршин байхгүй $\forall z\in\mathbb C$.
+
+[**18.2.32.**](18-2.qmd#p18-2-32) $f'(z)=\dfrac1z$, $\forall z\ne0$.
+
+[**18.2.33.**](18-2.qmd#p18-2-33) $f'(z)$ оршин байхгүй $\forall z\in\mathbb C$.
+
+[**18.2.34.**](18-2.qmd#p18-2-34) $f'(z)=3e^{3z}$, $\forall z\in\mathbb C$.
+
+[**18.2.35.**](18-2.qmd#p18-2-35) $z=i\left(\dfrac\pi2+\pi k\right)$ ($k\in\mathbb Z$) үед $f'(z)=0$; бусад цэгт $f'(z)$ оршин байхгүй.
+
+[**18.2.37.**](18-2.qmd#p18-2-37) $\Delta u=0$, $\forall(x,y)\in\mathbb R^2$; $v(x,y)=2xy-x+C$; $f(z)=z^2-iz+1+iC$, $C\in\mathbb R$.
+
+[**18.2.38.**](18-2.qmd#p18-2-38) $\Delta u=0$, $\forall(x,y)\in\mathbb R^2$; $v(x,y)=e^{-y}\sin x-y+C$; $f(z)=e^{iz}-z+iC$, $C\in\mathbb R$.
+
+[**18.2.39.**](18-2.qmd#p18-2-39) $\Delta u=0$, $\forall(x,y)\in\mathbb R^2\setminus\{(0,0)\}$; $v(x,y)=-\dfrac x{2(x^2+y^2)}+2xy+C$; $f(z)=-\dfrac i{2z}+z^2+iC$, $C\in\mathbb R$.[^a2n39]
+
+[^a2n39]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 576-р хуудсанд $v$ ба $f$-ийн эхний нэмэгдэхүүнийг «+» тэмдэгтэй хэвлэсэн; $\frac i{2z}$-ийн бодит хэсэг $+\frac y{2(x^2+y^2)}$ болно.
+
+[**18.2.40.**](18-2.qmd#p18-2-40) $\Delta u=0$, $\forall(x,y)\in\mathbb R^2\setminus\{(0,0)\}$; $v(x,y)=\dfrac{2xy}{(x^2+y^2)^2}+C$; $f(z)=-\dfrac1{z^2}+iC$, $C\in\mathbb R$.
+
+[**18.2.41.**](18-2.qmd#p18-2-41) Тийм.
+
+[**18.2.42.**](18-2.qmd#p18-2-42) Үгүй.
+
+[**18.2.43.**](18-2.qmd#p18-2-43) а) Тийм; б) тийм; в) тийм; г) үгүй; д) үгүй.
+
+[**18.2.44.**](18-2.qmd#p18-2-44) Үгүй.
+
+[**18.2.45.**](18-2.qmd#p18-2-45) а) $f_1=f_2+Ci$; б) $f_1=f_2+C+Di$; в) $f_1=Cf_2+Di$ ($C,D\in\mathbb R$).
+
+## 18.3 Комплекс хувьсагчийн функцийг интегралчлах {#ans-18-3 .unnumbered}
+
+[**18.3.8.**](18-3.qmd#p18-3-8) $0$.
+
+[**18.3.9.**](18-3.qmd#p18-3-9) а) $0$; б) $0{,}5(1+i)$; в) $\dfrac13+\dfrac12i$.
+
+[**18.3.10.**](18-3.qmd#p18-3-10) а) $1-i$; б) $1-\dfrac43i$.
+
+[**18.3.11.**](18-3.qmd#p18-3-11) а) $-2$; б) $-1$; в) $2\sqrt2(1-i)$.[^a3n11]
+
+[^a3n11]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 577-р хуудсанд б)-г $0$ гэж хэвлэсэн; $\displaystyle \int_1^{-1}|x|\,dx=-1$.
+
+[**18.3.12.**](18-3.qmd#p18-3-12) $2\pi i$.
+
+[**18.3.13.**](18-3.qmd#p18-3-13) $\dfrac23(1+i)$.
+
+[**18.3.14.**](18-3.qmd#p18-3-14) $\dfrac12-\dfrac i3$.[^a3n14]
+
+[^a3n14]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 577-р хуудсанд $-\frac i6$ гэж хэвлэсэн; $\left.\left(\frac{z^3}3-\frac{z^2}2\right)\right|_0^i=\frac12-\frac i3$.
+
+[**18.3.15.**](18-3.qmd#p18-3-15) $-2+i$.
+
+[**18.3.16.**](18-3.qmd#p18-3-16) $-\dfrac{29}{30}-3i$.
+
+[**18.3.17.**](18-3.qmd#p18-3-17) $-\dfrac23+\dfrac43i$.
+
+[**18.3.18.**](18-3.qmd#p18-3-18) $-\dfrac13+\dfrac83i$.[^a3n18]
+
+[^a3n18]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 577-р хуудсанд $-\frac13+\frac13i$ гэж хэвлэсэн; $\left.\left(\frac{z^3}3-\frac{3iz^2}2\right)\right|_1^i=-\frac13+\frac83i$.
+
+[**18.3.19.**](18-3.qmd#p18-3-19) $-2-i$.
+
+[**18.3.20.**](18-3.qmd#p18-3-20) $-3+3i$.
+
+[**18.3.21.**](18-3.qmd#p18-3-21) $\cos1+\sin1-e\cdot\sin1+i(\sin1-\cos1+e\cdot\cos1)$.
+
+[**18.3.22.**](18-3.qmd#p18-3-22) $1-\dfrac\pi2+i$.
+
+[**18.3.23.**](18-3.qmd#p18-3-23) $i(\operatorname{ch}1-\operatorname{sh}1)=\dfrac ie$.[^a3n23]
+
+[^a3n23]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 577-р хуудсанд $i(1-\operatorname{sh}1)$ гэж хэвлэсэн.
+
+[**18.3.24.**](18-3.qmd#p18-3-24) $-\operatorname{sh}\pi$.
+
+[**18.3.27.**](18-3.qmd#p18-3-27) $\dfrac{65}4$.
+
+[**18.3.28.**](18-3.qmd#p18-3-28) $0$.
+
+[**18.3.29.**](18-3.qmd#p18-3-29) $\dfrac{\sqrt{13}}2(3+2i)$.
+
+[**18.3.30.**](18-3.qmd#p18-3-30) $0$.
+
+[**18.3.31.**](18-3.qmd#p18-3-31) $\dfrac43(\sqrt3+i)$.
+
+[**18.3.32.**](18-3.qmd#p18-3-32) $\dfrac23+\dfrac13i$.[^a3n32]
+
+[^a3n32]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 577-р хуудсанд $\frac13+\frac43i$ гэж хэвлэсэн; $\left.\left(\frac{iz^3}3+\frac{z^2}2\right)\right|_i^1=\frac23+\frac i3$.
+
+[**18.3.33.**](18-3.qmd#p18-3-33) $\dfrac23+3i$.[^a3n33]
+
+[^a3n33]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 577-р хуудсанд $\frac47+3i$ гэж хэвлэсэн; $\displaystyle \int_0^14x^5(1+6ix^2)\,dx=\frac23+3i$.
+
+[**18.3.34.**](18-3.qmd#p18-3-34) $-9\pi$.
+
+[**18.3.35.**](18-3.qmd#p18-3-35) $-(e^\pi+1)i$.
+
+[**18.3.36.**](18-3.qmd#p18-3-36) $0$.[^a3n36]
+
+[^a3n36]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 577-р хуудсанд 36-р хариуны оронд 37-р бодлогын хариуг хэвлэж, 37 дугаарыг орхисон; 36-р интеграл $\displaystyle \int_{-1/2}^{1/2}\operatorname{ch} y\operatorname{sh} y\,dy=0$.
+
+[**18.3.37.**](18-3.qmd#p18-3-37) $\dfrac14(\sin2\operatorname{ch}2-2\cos2\operatorname{ch}2-2\sin2\operatorname{sh}2-\sin6+6\cos6)+\dfrac i4(\cos2\operatorname{sh}2-2\cos2\operatorname{ch}2+2\sin2\operatorname{sh}2)$.
+
+[**18.3.38.**](18-3.qmd#p18-3-38) $0$.
+
+[**18.3.39.**](18-3.qmd#p18-3-39) а) $0$; б) $\dfrac{\operatorname{sh}\pi-\pi\operatorname{ch}\pi}{2\pi^2}i$; в) $\dfrac{\operatorname{sh}\pi-\pi\operatorname{ch}\pi}{2\pi^2}i$.[^a3n39]
+
+[^a3n39]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) Эх номд энэ бодлогын хариуг өгөөгүй; орчуулагч бодов.
+
+[**18.3.40.**](18-3.qmd#p18-3-40) а) $-2\pi i$; б) $\pi i$; в) $\pi i$.[^a3n40]
+
+[^a3n40]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 577-р хуудсанд б), в)-г $-\pi i$ гэж хэвлэсэн; гурван цэг дэх суутгалын нийлбэр тэг байх ёстой.
+
+[**18.3.41.**](18-3.qmd#p18-3-41) а) $0$; б) $-2\pi i$.
+
+[**18.3.42.**](18-3.qmd#p18-3-42) а) $-2\pi i$; б) $0$.
+
+[**18.3.43.**](18-3.qmd#p18-3-43) а) $0$; б) $2\pi i$.
+
+[**18.3.44.**](18-3.qmd#p18-3-44) а) $0$; б) $0$.
+
+[**18.3.45.**](18-3.qmd#p18-3-45) а) $0$; б) $0$.
+
+[**18.3.46.**](18-3.qmd#p18-3-46) а) $\pi i$; б) $-\pi i$; в) $0$.
+
+[**18.3.47.**](18-3.qmd#p18-3-47) а) $\dfrac38\pi$; б) $-\dfrac38\pi$; в) $0$.
+
+[**18.3.48.**](18-3.qmd#p18-3-48) а) $-\dfrac38\pi i$; б) $\dfrac38\pi i$; в) $0$.[^a3n48]
+
+[^a3n48]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 577-р хуудсанд а), б)-гийн тэмдгийг сольж хэвлэсэн; $2\pi i\left.\left((z+1)^{-3}\right)'\right|_{z=1}=-\frac38\pi i$.
+
+[**18.3.49.**](18-3.qmd#p18-3-49) Интегралууд зэрэг оршин байна эсвэл зэрэг оршин байхгүй; $\displaystyle \int\limits_{l_1}f(z)\,dz=-\int\limits_{l_2}f(z)\,dz$.
+
+[**18.3.50.**](18-3.qmd#p18-3-50) Интегралын утга — цэвэр хуурмаг тоо эсвэл $0$.
+
+[**18.3.51.**](18-3.qmd#p18-3-51) Үгүй.
+
+[**18.3.53.**](18-3.qmd#p18-3-53) $2\pi i$.
+
+[**18.3.54.**](18-3.qmd#p18-3-54) а) Үгүй; б) үгүй.
+
+[**18.3.55.**](18-3.qmd#p18-3-55) Тийм.
+
+## 18.4 Лораны цуваа. Тусгаарлагдсан онцгой цэгүүд {#ans-18-4 .unnumbered}
+
+[**18.4.5.**](18-4.qmd#p18-4-5) а) $\displaystyle \dfrac1z-\dfrac z{2!}+\dfrac{z^3}{4!}-\ldots=\sum\limits_{n=0}^{+\infty}\dfrac{(-1)^n}{(2n)!}z^{2n-1}$, $0<|z|<+\infty$ ($\dfrac1z$ — гол хэсэг, бусад нь зөв хэсэг); б) $\displaystyle \dfrac1z-\dfrac z{2!}+\dfrac{z^3}{4!}-\ldots=\sum\limits_{n=0}^{+\infty}\dfrac{(-1)^n}{(2n)!}z^{2n-1}$, $0<|z|<+\infty$ ($\dfrac1z$ — зөв хэсэг, бусад нь гол хэсэг).[^a4n5]
+
+[^a4n5]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 577-р хуудсанд а)-д «бүх цуваа гол хэсэг», б)-д «бүх цуваа зөв хэсэг» гэж хэвлэсэн; 18.4.1 бодлогыг үз.
+
+[**18.4.6.**](18-4.qmd#p18-4-6) а) $\displaystyle z^2-\dfrac{z^4}{3!}+\dfrac{z^6}{5!}-\ldots=\sum\limits_{n=1}^{+\infty}\dfrac{(-1)^{n+1}}{(2n-1)!}z^{2n}$, $0<|z|<+\infty$ (бүх цуваа зөв хэсэг); б) $\displaystyle z^2-\dfrac{z^4}{3!}+\dfrac{z^6}{5!}-\ldots=\sum\limits_{n=1}^{+\infty}\dfrac{(-1)^{n+1}}{(2n-1)!}z^{2n}$, $0<|z|<+\infty$ (бүх цуваа гол хэсэг).
+
+[**18.4.7.**](18-4.qmd#p18-4-7) а) $\displaystyle 1+\dfrac1{z+1}+\dfrac1{2!}\cdot\dfrac1{(z+1)^2}+\ldots=\sum\limits_{n=0}^{+\infty}\dfrac1{n!}\cdot\dfrac1{(z+1)^n}=\sum\limits_{n=-\infty}^0\dfrac1{(-n)!}(z+1)^n$, $0<|z+1|<+\infty$ ($1$ — зөв хэсэг, $\dfrac1{z+1}+\dfrac1{2!}\cdot\dfrac1{(z+1)^2}+\ldots$ — гол хэсэг); б) $\displaystyle 1+\dfrac1{z+1}+\dfrac1{2!}\cdot\dfrac1{(z+1)^2}+\ldots=\sum\limits_{n=0}^{+\infty}\dfrac1{n!}\cdot\dfrac1{(z+1)^n}=\sum\limits_{n=-\infty}^0\dfrac1{(-n)!}(z+1)^n$, $0<|z+1|<+\infty$ (бүх цуваа зөв хэсэг).
+
+[**18.4.8.**](18-4.qmd#p18-4-8) а) $\displaystyle e^3+\dfrac{e^3}{z+1}+\dfrac{e^3}{2!}\cdot\dfrac1{(z+1)^2}+\ldots+\dfrac{e^3}{n!}\cdot\dfrac1{(z+1)^n}+\ldots=\sum\limits_{n=0}^{+\infty}\dfrac{e^3}{n!}\cdot\dfrac1{(z+1)^n}=\sum\limits_{n=-\infty}^0\dfrac{e^3}{(-n)!}(z+1)^n$, $0<|z+1|<+\infty$ ($e^3$ — зөв хэсэг, бусад нь гол хэсэг); б) мөн ижил цуваа, $0<|z+1|<+\infty$ (бүх цуваа зөв хэсэг).[^a4n8]
+
+[^a4n8]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 578-р хуудсанд а)-д мөн «бүх цуваа зөв хэсэг» гэж хэвлэсэн.
+
+[**18.4.9.**](18-4.qmd#p18-4-9) а) $\displaystyle \sin2+\cos2\cdot z-\dfrac{\sin2}{2!}z^2-\dfrac{\cos2}{3!}z^3+\ldots+\dfrac{(-1)^n\sin2}{(2n)!}\cdot z^{2n}+\dfrac{(-1)^n\cos2}{(2n+1)!}\cdot z^{2n+1}+\ldots=\sum\limits_{k=0}^{+\infty}C_kz^k$ $\left(C_{2n}=\dfrac{(-1)^n\sin2}{(2n)!},\ C_{2n+1}=\dfrac{(-1)^n\cos2}{(2n+1)!},\ n=0,1,2,\ldots\right)$, $0\le|z|<+\infty$ (бүх цуваа зөв хэсэг); б) мөн ижил цуваа, $0<|z|<+\infty$ ($\sin2$ — зөв хэсэг, бусад нь гол хэсэг).[^a4n9]
+
+[^a4n9]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 578-р хуудсанд б)-д мөн «бүх цуваа зөв хэсэг» гэж хэвлэсэн.
+
+[**18.4.10.**](18-4.qmd#p18-4-10) $\displaystyle \cos3-\sin3\cdot\dfrac1{z+3}-\dfrac{\cos3}{2!}\cdot\dfrac1{(z+3)^2}+\dfrac{\sin3}{3!}\cdot\dfrac1{(z+3)^3}+\ldots+\dfrac{(-1)^n\cos3}{(2n)!}\cdot\dfrac1{(z+3)^{2n}}+\dfrac{(-1)^{n+1}\sin3}{(2n+1)!}\cdot\dfrac1{(z+3)^{2n+1}}+\ldots=\sum\limits_{k=0}^{+\infty}C_k\cdot\dfrac1{(z+3)^k}$ $\left(C_{2n}=\dfrac{(-1)^n\cos3}{(2n)!},\ C_{2n+1}=\dfrac{(-1)^{n+1}\sin3}{(2n+1)!},\ n=0,1,2,\ldots\right)$, $0<|z+3|<+\infty$ ($\cos3$ — зөв хэсэг, бусад нь гол хэсэг).[^a4n10]
+
+[^a4n10]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 578-р хуудсанд $\sin3$ агуулсан гишүүдийн тэмдгийг эсрэгээр, мөн «бүх цуваа зөв хэсэг» гэж хэвлэсэн; $\cos\left(3+\frac1{z+3}\right)=\cos3\cos\frac1{z+3}-\sin3\sin\frac1{z+3}$.
+
+[**18.4.11.**](18-4.qmd#p18-4-11) а) $\dfrac2{z-1}$ (бүх цуваа гол хэсэг); б) $\dfrac2{z-1}$ (бүх цуваа зөв хэсэг).
+
+[**18.4.12.**](18-4.qmd#p18-4-12) а) $\dfrac{3+2i}{(z+i)^2}$ (бүх цуваа гол хэсэг); б) $\dfrac{3+2i}{(z+i)^2}$ (бүх цуваа зөв хэсэг).
+
+[**18.4.13.**](18-4.qmd#p18-4-13) $1+\dfrac1{z-1}$.
+
+[**18.4.14.**](18-4.qmd#p18-4-14) $\dfrac1{z-1}+\dfrac{1+2i}{(z-1)^2}$ (бүх цуваа гол хэсэг).
+
+[**18.4.15.**](18-4.qmd#p18-4-15) $0\le|z-1|<1$ үед: $\displaystyle 1-(z-1)+(z-1)^2-\ldots+(-1)^n(z-1)^n+\ldots=\sum\limits_{n=0}^{+\infty}(-1)^n(z-1)^n$ (бүх цуваа зөв хэсэг); $1<|z-1|<+\infty$ үед: $\displaystyle \dfrac1{z-1}-\dfrac1{(z-1)^2}+\dfrac1{(z-1)^3}-\ldots=\sum\limits_{n=1}^{+\infty}\dfrac{(-1)^{n-1}}{(z-1)^n}=\sum\limits_{n=-\infty}^{-1}(-1)^{n-1}(z-1)^n$.
+
+[**18.4.16.**](18-4.qmd#p18-4-16) а) $0\le|z|<1$ үед: $\displaystyle -2i+2z+2iz^2-\ldots-2i^{n+1}z^n+\ldots=\sum\limits_{n=0}^{+\infty}(-2)i^{n+1}z^n$ (бүх цуваа зөв хэсэг); $1<|z|<+\infty$ үед: $\displaystyle \dfrac2z-\dfrac{2i}{z^2}-\dfrac2{z^3}+\ldots+\dfrac{(-1)^{n-1}\cdot2\cdot i^{n-1}}{z^n}+\ldots=\sum\limits_{n=1}^{+\infty}\dfrac{(-1)^{n-1}\cdot2\cdot i^{n-1}}{z^n}=\sum\limits_{n=-\infty}^{-1}\dfrac{(-1)^{n-1}\cdot2}{i^{n+1}}\cdot z^n$; б) $1<|z|<+\infty$ үед: $\displaystyle \dfrac2z-\dfrac{2i}{z^2}-\dfrac2{z^3}+\ldots=\sum\limits_{n=1}^{+\infty}\dfrac{(-1)^{n-1}\cdot2\cdot i^{n-1}}{z^n}=\sum\limits_{n=-\infty}^{-1}\dfrac{(-1)^{n-1}\cdot2}{i^{n+1}}\cdot z^n$ (бүх цуваа зөв хэсэг).
+
+[**18.4.17.**](18-4.qmd#p18-4-17) $0\le|z+1|<2$ үед: $\displaystyle -\dfrac12+\dfrac34(z+1)-\dfrac1{2^3}(z+1)^2-\ldots-\dfrac1{2^{n+1}}(z+1)^n-\ldots=-\dfrac12+\dfrac34(z+1)+\sum\limits_{n=2}^{+\infty}\dfrac{-1}{2^{n+1}}\cdot(z+1)^n$ (бүх цуваа зөв хэсэг); $2<|z+1|<+\infty$ үед: $\displaystyle (z+1)+\dfrac1{z+1}+\dfrac2{(z+1)^2}+\ldots+\dfrac{2^{n-1}}{(z+1)^n}+\ldots=\sum\limits_{n=-\infty}^{-1}\dfrac1{2^{n+1}}(z+1)^n+(z+1)$.[^a4n17]
+
+[^a4n17]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 579-р хуудсанд эхний нийлбэрт $(z+1)^n$-ийн оронд $z^n$, сүүлчийн илэрхийлэлд $(z+1)$ нэмэгдэхүүнийг хоёр удаа хэвлэсэн.
+
+[**18.4.18.**](18-4.qmd#p18-4-18) $0\le|z-1|<2$ үед: $\displaystyle -\dfrac32-\dfrac5{2^2}(z-1)-\dfrac5{2^3}(z-1)^2-\ldots-\dfrac5{2^{n+1}}(z-1)^n-\ldots=-\dfrac32+\sum\limits_{n=1}^{+\infty}\dfrac{-5}{2^{n+1}}\cdot(z-1)^n$ (бүх цуваа зөв хэсэг); $2<|z-1|<+\infty$ үед: $\displaystyle 1+\dfrac5{z-1}+\dfrac{5\cdot2}{(z-1)^2}+\ldots+\dfrac{5\cdot2^{n-1}}{(z-1)^n}+\ldots=1+\sum\limits_{n=1}^{+\infty}\dfrac{5\cdot2^{n-1}}{(z-1)^n}=\sum\limits_{n=-\infty}^{-1}\dfrac5{2^{n+1}}(z-1)^n+1$.
+
+[**18.4.19.**](18-4.qmd#p18-4-19) а) $0<|z-1|<3$ үед: $\displaystyle -\dfrac13\cdot\dfrac1{z-1}+\dfrac49-\dfrac4{3^3}(z-1)+\ldots+\dfrac{4\cdot(-1)^n}{3^{n+2}}\cdot(z-1)^n+\ldots=-\dfrac13\cdot\dfrac1{z-1}+\sum\limits_{n=0}^{+\infty}\dfrac{4\cdot(-1)^n}{3^{n+2}}(z-1)^n$; $3<|z-1|<+\infty$ үед: $\displaystyle \dfrac1{z-1}-\dfrac4{(z-1)^2}+\dfrac{4\cdot3}{(z-1)^3}+\ldots+\dfrac{(-1)^{n-1}\cdot4\cdot3^{n-2}}{(z-1)^n}+\ldots=\dfrac1{z-1}+\sum\limits_{n=2}^{+\infty}\dfrac{(-1)^{n-1}\cdot4\cdot3^{n-2}}{(z-1)^n}=\sum\limits_{n=-\infty}^{-2}\dfrac{4\cdot(-1)^{n-1}}{3^{n+2}}\cdot(z-1)^n+(z-1)^{-1}$; б) $0<|z+2|<3$ үед: $\displaystyle \dfrac43\cdot\dfrac1{z+2}+\dfrac19+\dfrac1{3^3}(z+2)+\ldots+\dfrac1{3^{n+2}}(z+2)^n+\ldots=\dfrac43\cdot\dfrac1{z+2}+\sum\limits_{n=0}^\infty\dfrac1{3^{n+2}}(z+2)^n$; $3<|z+2|<+\infty$ үед: $\displaystyle \dfrac1{z+2}-\dfrac1{(z+2)^2}-\dfrac3{(z+2)^3}-\ldots-\dfrac{3^{n-2}}{(z+2)^n}-\ldots=\dfrac1{z+2}+\sum\limits_{n=2}^{+\infty}-\dfrac{3^{n-2}}{(z+2)^n}=\sum\limits_{n=-\infty}^{-2}-\dfrac1{3^{n+2}}(z+2)^n+(z+2)^{-1}$.[^a4n19]
+
+[^a4n19]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 579-р хуудсанд сүүлчийн цувааны хоёрдугаар гишүүнийг $\frac1{(z+2)^3}$ гэж хэвлэсэн.
+
+[**18.4.20.**](18-4.qmd#p18-4-20) $0<|z-1|<3$ үед: $\displaystyle \dfrac13\cdot\dfrac1{z-1}-\dfrac19+\dfrac1{3^3}(z-1)-\ldots+\dfrac{(-1)^{n+1}}{3^{n+2}}(z-1)^n+\ldots=\dfrac13\cdot\dfrac1{z-1}+\sum\limits_{n=0}^{+\infty}\dfrac{(-1)^{n+1}}{3^{n+2}}(z-1)^n$; $3<|z-1|<+\infty$ үед: $\displaystyle \dfrac1{(z-1)^2}-\dfrac3{(z-1)^3}+\dfrac{3^2}{(z-1)^4}-\ldots=\sum\limits_{n=2}^{+\infty}\dfrac{(-3)^{n-2}}{(z-1)^n}$.[^a4n20]
+
+[^a4n20]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 579–580-р хуудсанд өөр бодлогын, тухайлбал $\frac1{(z-1)(z-2)}$ функцийн $z_0=0$ цэг дэх задаргааг хэвлэсэн: $0\le|z|<1$ үед $\displaystyle \sum\limits_{n=0}^{+\infty}\frac{2^{n+1}-1}{2^{n+1}}z^n$; $1<|z|<2$ үед $\displaystyle -\sum\limits_{n=-\infty}^{-1}z^n-\sum\limits_{n=0}^{+\infty}\frac{z^n}{2^{n+1}}$; $2<|z|<+\infty$ үед $\displaystyle \sum\limits_{n=2}^{+\infty}\frac{2^{n-1}-1}{z^n}$. Энд 472-р хуудсанд өгсөн бодлогын хариуг орчуулагч бодож бичив.
+
+[**18.4.21.**](18-4.qmd#p18-4-21) $0\le|z+1|<1$ үед: $\displaystyle \dfrac32-\dfrac{15}{12}(z+1)+\dfrac{33}{24}(z+1)^2-\ldots+\left(\dfrac1{2^{n+1}}+4\cdot(-1)^n\right)\cdot\dfrac13\cdot(z+1)^n+\ldots=\sum\limits_{n=0}^{+\infty}\dfrac13\left(\dfrac1{2^{n+1}}+(-1)^n\cdot4\right)\cdot(z+1)^n$ (бүх цуваа зөв хэсэг); $1<|z+1|<2$ үед: $\displaystyle \ldots+\dfrac43\cdot(-1)^{n-1}\cdot\dfrac1{(z+1)^n}+\ldots+\dfrac43\cdot\dfrac1{(z+1)^3}-\dfrac43\cdot\dfrac1{(z+1)^2}+\dfrac43\cdot\dfrac1{z+1}+\dfrac1{3\cdot2}+\dfrac1{3\cdot2^2}(z+1)+\ldots+\dfrac1{3\cdot2^{n+1}}(z+1)^n+\ldots=\sum\limits_{n=-\infty}^{-1}\dfrac43\cdot(-1)^{n-1}\cdot(z+1)^n+\sum\limits_{n=0}^{+\infty}\dfrac1{3\cdot2^{n+1}}(z+1)^n$; $2<|z+1|<+\infty$ үед: $\displaystyle \ldots+\dfrac13(4\cdot(-1)^{n-1}-2^{n-1})\cdot\dfrac1{(z+1)^n}+\ldots-4\cdot\dfrac1{(z+1)^4}+0\cdot\dfrac1{(z+1)^3}-2\cdot\dfrac1{(z+1)^2}+\dfrac1{z+1}=\sum\limits_{n=1}^{+\infty}\dfrac13(4\cdot(-1)^{n-1}-2^{n-1})\cdot\dfrac1{(z+1)^n}=\sum\limits_{n=-\infty}^{-1}\dfrac13\left(4\cdot(-1)^{n-1}-\dfrac1{2^{n+1}}\right)\cdot(z+1)^n$.[^a4n21]
+
+[^a4n21]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 580-р хуудсанд $(z+1)^2$-ийн коэффициентийг $\frac{25}{24}$, $\frac1{(z+1)^4}$-ийнхийг $-\frac43$ гэж хэвлэсэн; ерөнхий гишүүний томьёогоор $\frac{33}{24}$ ба $-4$.
+
+[**18.4.26.**](18-4.qmd#p18-4-26) $2$ — зайлуулж болох онцгой цэг; $\infty$ — 1-р эрэмбийн туйл.
+
+[**18.4.27.**](18-4.qmd#p18-4-27) $2i$ — зайлуулж болох онцгой цэг; $\infty$ — 1-р эрэмбийн туйл.
+
+[**18.4.28.**](18-4.qmd#p18-4-28) $-i$ — 1-р эрэмбийн туйл; $\infty$ — зайлуулж болох онцгой цэг.
+
+[**18.4.29.**](18-4.qmd#p18-4-29) $1$ — 1-р эрэмбийн туйл; $-2$ — 2-р эрэмбийн туйл; $\infty$ — зайлуулж болох онцгой цэг.
+
+[**18.4.30.**](18-4.qmd#p18-4-30) $1$ — жинхэнэ онцгой цэг; $-1$ — жинхэнэ онцгой цэг; $\infty$ — зайлуулж болох онцгой цэг.
+
+[**18.4.31.**](18-4.qmd#p18-4-31) $0$ — жинхэнэ онцгой цэг; $\infty$ — зайлуулж болох онцгой цэг.
+
+[**18.4.32.**](18-4.qmd#p18-4-32) $0$ — зайлуулж болох онцгой цэг; $\pi k$ — 1-р эрэмбийн туйл ($k=\pm1,\pm2,\ldots$); $\infty$ — тусгаарлагдаагүй онцгой цэг.
+
+[**18.4.33.**](18-4.qmd#p18-4-33) $0$ — 3-р эрэмбийн туйл; $\infty$ — жинхэнэ онцгой цэг. *Заавар.* $\{z_k^{(1)}=2\pi k,\ k=1,2,\ldots\}$ ба $\{z_k^{(2)}=\pi+2\pi k,\ k=1,2,\ldots\}$ цэгүүдийн хоёр дарааллыг авч үз.
+
+[**18.4.34.**](18-4.qmd#p18-4-34) $i$ — 1-р эрэмбийн туйл; $-i$ — 1-р эрэмбийн туйл; $0$ — жинхэнэ онцгой цэг; $\infty$ — зайлуулж болох онцгой цэг.
+
+[**18.4.35.**](18-4.qmd#p18-4-35) $2$ — 2-р эрэмбийн туйл; $-2$ — 2-р эрэмбийн туйл; $1$ — жинхэнэ онцгой цэг; $\infty$ — зайлуулж болох онцгой цэг.
+
+[**18.4.36.**](18-4.qmd#p18-4-36) $0$ — зайлуулж болох онцгой цэг; $\infty$ — жинхэнэ онцгой цэг.
+
+[**18.4.37.**](18-4.qmd#p18-4-37) $-1$ — тусгаарлагдаагүй онцгой цэг; $\dfrac1{\pi k}-1$ — 1-р эрэмбийн туйл ($k=\pm1,\pm2,\ldots$); $\infty$ — 4-р эрэмбийн туйл.[^a4n37]
+
+[^a4n37]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 580-р хуудсанд $-1$-ийг жинхэнэ онцгой цэг гэж, мөн $k=0$ утгыг оруулж хэвлэсэн; $k\to\infty$ үед $\frac1{\pi k}-1\to-1$ тул $-1$ туйлуудын хязгаарын цэг.
+
+[**18.4.38.**](18-4.qmd#p18-4-38) $0$ — жинхэнэ онцгой цэг; $\infty$ — жинхэнэ онцгой цэг.
+
+[**18.4.39.**](18-4.qmd#p18-4-39) а) $0<|z|<+\infty$ үед: $\displaystyle \dfrac1{z^2}+\dfrac1z+\dfrac1{2!}+\dfrac1{3!}z+\dfrac1{4!}z^2+\ldots+\dfrac1{(n+2)!}z^n+\ldots=\sum\limits_{n=-2}^{+\infty}\dfrac1{(n+2)!}z^n$; б) $0<|z|<+\infty$ үед: $\displaystyle \dfrac1{z^2}+\dfrac1z+\dfrac1{2!}+\dfrac1{3!}z+\dfrac1{4!}z^2+\ldots+\dfrac1{(n+2)!}z^n+\ldots=\sum\limits_{n=-2}^{+\infty}\dfrac1{(n+2)!}z^n$.
+
+[**18.4.40.**](18-4.qmd#p18-4-40) $0<|z-i|<+\infty$ үед: $\displaystyle \ldots+\left(\dfrac1{(n+1)!}+\dfrac i{n!}\right)\cdot\dfrac1{(z-i)^n}+\ldots+\left(\dfrac1{3!}+\dfrac i{2!}\right)\cdot\dfrac1{(z-i)^2}+\left(\dfrac1{2!}+i\right)\cdot\dfrac1{z-i}+(1+i)+(z-i)=\sum\limits_{n=1}^{+\infty}\left(\dfrac1{(n+1)!}+\dfrac i{n!}\right)\cdot\dfrac1{(z-i)^n}+(1+i)+(z-i)$.[^a4n40]
+
+[^a4n40]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 581-р хуудсанд ерөнхий гишүүний хуваарийг $(z+i)$ гэж хэвлэсэн.
+
+[**18.4.41.**](18-4.qmd#p18-4-41) $0<|z+2|<+\infty$ үед: $\displaystyle \ldots+\dfrac{(-1)^n}{(2n+1)!}\cdot\cos1\cdot\dfrac1{(z+2)^{4n}}+\dfrac{(-1)^n}{(2n)!}\cdot\sin1\cdot\dfrac1{(z+2)^{4n-2}}+\ldots+\dfrac1{5!}\cdot\cos1\cdot\dfrac1{(z+2)^8}+\dfrac1{4!}\cdot\sin1\cdot\dfrac1{(z+2)^6}-\dfrac1{3!}\cdot\cos1\cdot\dfrac1{(z+2)^4}-\dfrac1{2!}\cdot\sin1\cdot\dfrac1{(z+2)^2}+\cos1+\sin1\cdot(z+2)^2=\sum\limits_{k=1}^{+\infty}C_k\cdot\dfrac1{(z+2)^k}+\cos1+\sin1\cdot(z+2)^2$ $\left(C_{4n}=\dfrac{(-1)^n}{(2n+1)!}\cos1,\ n=1,2,\ldots;\ C_{4n-2}=\dfrac{(-1)^n}{(2n)!}\sin1,\ n=1,2,\ldots;\ C_{2n+1}=0,\ n=0,1,2,\ldots\right)$.[^a4n41]
+
+[^a4n41]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 581-р хуудсанд $-\frac1{3!}\cos1\cdot\frac1{(z+2)^4}$ гишүүнийг орхисон.
+
+[**18.4.42.**](18-4.qmd#p18-4-42) а) $0<|z-2|<+\infty$ үед: $1+\dfrac{2+2i}{z-2}$; б) $0<|z-2|<+\infty$ үед: $1+\dfrac{2+2i}{z-2}$.
+
+[**18.4.43.**](18-4.qmd#p18-4-43) $0<|z+2i|<+\infty$ үед: $\dfrac1{(z+2i)^2}-\dfrac{4i}{(z+2i)^3}$.
+
+[**18.4.44.**](18-4.qmd#p18-4-44) $0\le|z-i|<1$ үед: $\displaystyle (2+3i)-(2+3i)(z-i)+(2+3i)(z-i)^2+\ldots+(-1)^n(2+3i)(z-i)^n+\ldots=\sum\limits_{n=0}^{+\infty}(-1)^n(2+3i)(z-i)^n$; $1<|z-i|<+\infty$ үед: $\displaystyle \dfrac{2+3i}{z-i}-\dfrac{2+3i}{(z-i)^2}+\dfrac{2+3i}{(z-i)^3}+\ldots+\dfrac{(-1)^{n-1}(2+3i)}{(z-i)^n}+\ldots=\sum\limits_{n=1}^{+\infty}\dfrac{(-1)^{n-1}(2+3i)}{(z-i)^n}=\sum\limits_{n=-\infty}^{-1}(-1)^{n-1}(2+3i)(z-i)^n$ (бүх цуваа гол хэсэг).
+
+[**18.4.45.**](18-4.qmd#p18-4-45) $2<|z|<+\infty$ үед: $\displaystyle \ldots+\dfrac13(1+(-1)^n2^{n-1})\cdot\dfrac1{z^n}+\ldots+\dfrac3{z^4}-\dfrac1{z^3}+\dfrac1{z^2}=\sum\limits_{n=2}^{+\infty}\dfrac13(1+(-1)^n\cdot2^{n-1})\cdot\dfrac1{z^n}=\sum\limits_{n=-\infty}^{-2}\dfrac13\cdot\left(1+\dfrac{(-1)^n}{2^{n+1}}\right)\cdot z^n$ (бүх цуваа зөв хэсэг).[^a4n45]
+
+[^a4n45]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 581-р хуудсанд «бүх цуваа гол хэсэг» гэж хэвлэсэн; $\infty$ цэгийн хувьд $z$-ийн сөрөг зэргүүд зөв хэсэгт орно.
+
+[**18.4.46.**](18-4.qmd#p18-4-46) $0\le|z-i|<\sqrt2$ үед: $\displaystyle \dfrac13\left(\dfrac4{i+2}-\dfrac1{i-1}\right)+\dfrac13\left(-\dfrac4{(i+2)^2}+\dfrac1{(i-1)^2}\right)(z-i)+\dfrac13\left(\dfrac4{(i+2)^3}-\dfrac1{(i-1)^3}\right)(z-i)^2+\ldots=\sum\limits_{n=0}^{+\infty}\dfrac13\left(\dfrac{(-1)^n\cdot4}{(i+2)^{n+1}}+\dfrac{(-1)^{n+1}}{(i-1)^{n+1}}\right)(z-i)^n$ (бүх цуваа зөв хэсэг); $\sqrt2<|z-i|<\sqrt5$ үед: $\displaystyle \ldots+\dfrac{(-1)^n(i-1)^{n-1}}3\cdot\dfrac1{(z-i)^n}+\ldots-\dfrac{(i-1)^2}3\cdot\dfrac1{(z-i)^3}+\dfrac{i-1}3\cdot\dfrac1{(z-i)^2}-\dfrac13\cdot\dfrac1{z-i}+\dfrac43\cdot\dfrac1{i+2}-\dfrac43\cdot\dfrac1{(i+2)^2}\cdot(z-i)+\dfrac43\cdot\dfrac1{(i+2)^3}(z-i)^2+\ldots=\sum\limits_{n=-\infty}^{-1}\dfrac{(-1)^n}{3(i-1)^{n+1}}(z-i)^n+\sum\limits_{n=0}^{+\infty}\dfrac43\cdot\dfrac{(-1)^n}{(i+2)^{n+1}}(z-i)^n$; $\sqrt5<|z-i|<+\infty$ үед: $\displaystyle \ldots+\dfrac13\left[4\cdot(-1)^{n-1}(i+2)^{n-1}+(-1)^n(i-1)^{n-1}\right]\cdot\dfrac1{(z-i)^n}+\ldots-(3+i)\cdot\dfrac1{(z-i)^2}+\dfrac1{z-i}=\sum\limits_{n=-\infty}^{-1}\dfrac13\cdot\left[\dfrac{4\cdot(-1)^{n-1}}{(i+2)^{n+1}}+\dfrac{(-1)^n}{(i-1)^{n+1}}\right]\cdot(z-i)^n$.[^a4n46]
+
+[^a4n46]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 582-р хуудсанд эхний цувааг «гол хэсэг» гэж, хоёр дахь цувааны $\frac1{(z-i)^2}$ агуулсан гишүүний $\frac{i-1}3$ коэффициентийг орхиж хэвлэсэн.
+
+[**18.4.47.**](18-4.qmd#p18-4-47) $-2$ — 1-р эрэмбийн туйл; $\infty$ — зайлуулж болох онцгой цэг.
+
+[**18.4.48.**](18-4.qmd#p18-4-48) $i$ — 2-р эрэмбийн туйл; $-3$ — 5-р эрэмбийн туйл; $\infty$ — зайлуулж болох онцгой цэг.[^a4n48]
+
+[^a4n48]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 582-р хуудсанд $-3$-ыг 3-р эрэмбийн туйл гэж хэвлэж, $\infty$ цэгийг дурдаагүй.
+
+[**18.4.49.**](18-4.qmd#p18-4-49) $2$ — жинхэнэ онцгой цэг; $\infty$ — жинхэнэ онцгой цэг.
+
+[**18.4.50.**](18-4.qmd#p18-4-50) $\infty$ — жинхэнэ онцгой цэг.
+
+[**18.4.51.**](18-4.qmd#p18-4-51) $\dfrac\pi2+\pi k$ — 1-р эрэмбийн туйл ($k=0,\pm1,\pm2,\ldots$); $\infty$ — тусгаарлагдаагүй онцгой цэг.
+
+[**18.4.52.**](18-4.qmd#p18-4-52) $0$ — зайлуулж болох онцгой цэг; $\pi k$ — 1-р эрэмбийн туйл ($k=\pm1,\pm2,\ldots$); $\infty$ — тусгаарлагдаагүй онцгой цэг.[^a4n52]
+
+[^a4n52]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 582-р хуудсанд туйлуудад $k=0$ утгыг оруулж хэвлэсэн.
+
+[**18.4.53.**](18-4.qmd#p18-4-53) а) Тийм; б) тийм; в) тийм; г) тийм.
+
+[**18.4.54.**](18-4.qmd#p18-4-54) а) Туйл; б) жинхэнэ онцгой цэг; в) зайлуулж болох онцгой цэг.
+
+[**18.4.55.**](18-4.qmd#p18-4-55) а) $c'_n=c_{n-1}$; б) $c'_n=c_{n-3}$; в) $c'_n=c_{n+1}$; г) $c'_n=c_{n+m}$.
+
+[**18.4.56.**](18-4.qmd#p18-4-56) а) $1<|z|<3$; б) $|z|=1$; в) $\varnothing$.
+
+[**18.4.57.**](18-4.qmd#p18-4-57) а) Зайлуулж болох онцгой цэг; б) туйл; в) жинхэнэ онцгой цэг; г) жинхэнэ онцгой цэг; д) $\max(n;m)$ эрэмбийн туйл.[^a4n57]
+
+[^a4n57]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 582-р хуудсан дахь д) хариу $n\ne m$ үед үнэн; $n=m$ үед гол хэсгүүд хоорондоо хураагдаж, туйлын эрэмбэ буурах эсвэл цэг зайлуулж болох онцгой цэг болох боломжтой.
+
+[**18.4.58.**](18-4.qmd#p18-4-58) а) Тийм; б) тийм; в) үгүй; г) тийм; д) тийм; е) тийм; ж) үгүй.
+
+[**18.4.59.**](18-4.qmd#p18-4-59) а) $k\ne1$ үед $(k-1)$-р эрэмбийн туйл, $k=1$ үед зайлуулж болох онцгой цэг; б) $k>3$ үед $(k-3)$-р эрэмбийн туйл, $k\le3$ үед зайлуулж болох онцгой цэг; в) $(k+1)$-р эрэмбийн туйл; г) $(k+5)$-р эрэмбийн туйл.
+
+[**18.4.60.**](18-4.qmd#p18-4-60) Зайлуулж болох онцгой цэг.
+
+[**18.4.61.**](18-4.qmd#p18-4-61) 2-р эрэмбийн туйл.[^a4n61]
+
+[^a4n61]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 583-р хуудсанд «зайлуулж болох онцгой цэг» гэж хэвлэсэн; $\frac1{\cos z}$ нь $\frac\pi2$ цэгт 1-р эрэмбийн туйлтай ($-\frac1{z-\pi/2}+\ldots$) тул $\left(z-\frac\pi2\right)^{-2}$ гишүүнийг хураахгүй. Хэвлэсэн хариу $\frac1{\cos z}+\left(z-\frac\pi2\right)^{-1}$ функцэд тохирно.
+
+[**18.4.62.**](18-4.qmd#p18-4-62) *Заавар.* $(z-z_0)f(z)$ функцийг авч үз.
+
+[**18.4.63.**](18-4.qmd#p18-4-63) *Заавар.* $(z-z_0)^{m+1}\cdot f(z)$ функцийг авч үз.
+
+[**18.4.64.**](18-4.qmd#p18-4-64) *Заавар.* $z_0=\infty$ цэгийн орчин дахь функцийн Лораны цувааны задаргааг авч үз.
+
+## 18.5 Суутгал {#ans-18-5 .unnumbered}
+
+[**18.5.5.**](18-5.qmd#p18-5-5) $2$ — 1-р эрэмбийн туйл, $\underset{2}{\operatorname{res}}\,f(z)=3$; $\underset{\infty}{\operatorname{res}}\,f(z)=-3$.
+
+[**18.5.6.**](18-5.qmd#p18-5-6) $\pi i$ — 1-р эрэмбийн туйл, $\underset{\pi i}{\operatorname{res}}\,f(z)=-1$; $\underset{\infty}{\operatorname{res}}\,f(z)=1$.
+
+[**18.5.7.**](18-5.qmd#p18-5-7) $\dfrac12$ — 1-р эрэмбийн туйл, $\underset{\frac12}{\operatorname{res}}\,f(z)=-\dfrac12\left(\operatorname{ch}\dfrac12+3\right)$; $\underset{\infty}{\operatorname{res}}\,f(z)=\dfrac12\left(\operatorname{ch}\dfrac12+3\right)$.
+
+[**18.5.8.**](18-5.qmd#p18-5-8) $-i$ — 1-р эрэмбийн туйл, $\underset{-i}{\operatorname{res}}\,f(z)=-2i$; $\underset{\infty}{\operatorname{res}}\,f(z)=2i$.[^a5n8]
+
+[^a5n8]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 583-р хуудсанд $-i$-г 2-р эрэмбийн туйл гэж хэвлэсэн; $\frac{z^2+1}{(z+i)^2}=\frac{z-i}{z+i}$.
+
+[**18.5.9.**](18-5.qmd#p18-5-9) $-\dfrac i2$ — 2-р эрэмбийн туйл, $\underset{-\frac i2}{\operatorname{res}}\,f(z)=-\dfrac12e^{-i}=\dfrac12(i\sin1-\cos1)$; $\underset{\infty}{\operatorname{res}}\,f(z)=\dfrac12e^{-i}=\dfrac12(\cos1-i\sin1)$.
+
+[**18.5.10.**](18-5.qmd#p18-5-10) $1$ — 3-р эрэмбийн туйл, $\underset{1}{\operatorname{res}}\,f(z)=\dfrac12\operatorname{ch}1$; $\underset{\infty}{\operatorname{res}}\,f(z)=-\dfrac12\operatorname{ch}1$.
+
+[**18.5.11.**](18-5.qmd#p18-5-11) $-1$ — 1-р эрэмбийн туйл, $\underset{-1}{\operatorname{res}}\,f(z)=\dfrac2{1+2i}=\dfrac{2-4i}5$; $2i$ — 1-р эрэмбийн туйл, $\underset{2i}{\operatorname{res}}\,f(z)=\dfrac{2i-1}{1+2i}=\dfrac{3+4i}5$; $\underset{\infty}{\operatorname{res}}\,f(z)=-1$.
+
+[**18.5.12.**](18-5.qmd#p18-5-12) $-3i$ — 1-р эрэмбийн туйл, $\underset{-3i}{\operatorname{res}}\,f(z)=-\dfrac{3i}{(2-3i)^2}=\dfrac{36+15i}{169}$; $-2$ — 2-р эрэмбийн туйл, $\underset{-2}{\operatorname{res}}\,f(z)=-\dfrac{36+15i}{169}$; $\underset{\infty}{\operatorname{res}}\,f(z)=0$.[^a5n12]
+
+[^a5n12]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 583-р хуудсанд дундын илэрхийллийг $-\frac{3i}{(3i+2)^2}$ гэж хэвлэсэн.
+
+[**18.5.13.**](18-5.qmd#p18-5-13) $0$ — 2-р эрэмбийн туйл, $\underset{0}{\operatorname{res}}\,f(z)=-\dfrac3{\pi^2}$; $\dfrac\pi3$ — 1-р эрэмбийн туйл, $\underset{\frac\pi3}{\operatorname{res}}\,f(z)=\underset{\infty}{\operatorname{res}}\,f(z)=\dfrac3{2\pi^2}$.
+
+[**18.5.14.**](18-5.qmd#p18-5-14) $0$ — 3-р эрэмбийн туйл, $\underset{0}{\operatorname{res}}\,f(z)=1$; $1$ — 1-р эрэмбийн туйл, $\underset{1}{\operatorname{res}}\,f(z)=-\dfrac12$; $-1$ — 1-р эрэмбийн туйл, $\underset{-1}{\operatorname{res}}\,f(z)=-\dfrac12$; $\underset{\infty}{\operatorname{res}}\,f(z)=0$.[^a5n14]
+
+[^a5n14]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 583-р хуудсанд $-1$ цэг дэх суутгалыг $\frac12$, $\infty$ цэгийнхийг $-1$ гэж хэвлэсэн.
+
+[**18.5.15.**](18-5.qmd#p18-5-15) $0$ — 3-р эрэмбийн туйл, $\underset{0}{\operatorname{res}}\,f(z)=\dfrac2{729}$; $3$ — 2-р эрэмбийн туйл, $\underset{3}{\operatorname{res}}\,f(z)=-\dfrac1{729}$; $-3$ — 2-р эрэмбийн туйл, $\underset{-3}{\operatorname{res}}\,f(z)=-\dfrac1{729}$; $\underset{\infty}{\operatorname{res}}\,f(z)=0$.
+
+[**18.5.16.**](18-5.qmd#p18-5-16) $\dfrac\pi2$ — зайлуулж болох онцгой цэг, $\underset{\frac\pi2}{\operatorname{res}}\,f(z)=\underset{\infty}{\operatorname{res}}\,f(z)=0$.
+
+[**18.5.17.**](18-5.qmd#p18-5-17) $0$ — 1-р эрэмбийн туйл, $\underset{0}{\operatorname{res}}\,f(z)=1$; $\underset{\infty}{\operatorname{res}}\,f(z)=-1$.
+
+[**18.5.18.**](18-5.qmd#p18-5-18) $0$ — 2-р эрэмбийн туйл, $\underset{0}{\operatorname{res}}\,f(z)=\underset{\infty}{\operatorname{res}}\,f(z)=0$.
+
+[**18.5.19.**](18-5.qmd#p18-5-19) $\dfrac\pi2+2\pi k$ — 1-р эрэмбийн туйлууд, $\underset{\frac\pi2+2\pi k}{\operatorname{res}}\,f(z)=-1$ ($k\in\mathbb Z$); $-\dfrac\pi2+2\pi k$ — 1-р эрэмбийн туйлууд, $\underset{-\frac\pi2+2\pi k}{\operatorname{res}}\,f(z)=1$ ($k\in\mathbb Z$); $\infty$ — тусгаарлагдаагүй онцгой цэг.
+
+[**18.5.20.**](18-5.qmd#p18-5-20) $0$ — зайлуулж болох онцгой цэг, $\underset{0}{\operatorname{res}}\,f(z)=0$; $\pi k$ — 1-р эрэмбийн туйлууд, $\underset{\pi k}{\operatorname{res}}\,f(z)=\begin{cases}\pi k,&k\text{ — тэгш},\\ -\pi k,&k\text{ — сондгой}\end{cases}$ ($k\in\mathbb Z\setminus\{0\}$); $\infty$ — тусгаарлагдаагүй онцгой цэг.
+
+[**18.5.21.**](18-5.qmd#p18-5-21) $0$ — жинхэнэ онцгой цэг, $\underset{0}{\operatorname{res}}\,f(z)=1$; $\underset{\infty}{\operatorname{res}}\,f(z)=-1$.
+
+[**18.5.22.**](18-5.qmd#p18-5-22) $0$ — жинхэнэ онцгой цэг, $\underset{0}{\operatorname{res}}\,f(z)=-\dfrac12$; $\underset{\infty}{\operatorname{res}}\,f(z)=\dfrac12$.
+
+[**18.5.25.**](18-5.qmd#p18-5-25) а) $\dfrac{2\pi i}3$; б) $-\dfrac{2\pi i}3$; в) $0$.
+
+[**18.5.26.**](18-5.qmd#p18-5-26) $-\dfrac{\pi i}2$.
+
+[**18.5.27.**](18-5.qmd#p18-5-27) $\dfrac\pi2i$ — 1-р эрэмбийн туйл, $\underset{\frac\pi2i}{\operatorname{res}}\,f(z)=\sin(\pi i)=i\operatorname{sh}\pi$; $\underset{\infty}{\operatorname{res}}\,f(z)=-i\operatorname{sh}\pi$.
+
+[**18.5.28.**](18-5.qmd#p18-5-28) $-\dfrac\pi2$ — 1-р эрэмбийн туйл, $\underset{-\frac\pi2}{\operatorname{res}}\,f(z)=-\dfrac34$; $\underset{\infty}{\operatorname{res}}\,f(z)=\dfrac34$.[^a5n28]
+
+[^a5n28]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 583-р хуудсанд 2-р эрэмбийн туйл гэж хэвлэсэн; $\cos3z$ нь $-\frac\pi2$ цэгт тэгтэй тэнцүү тул 1-р эрэмбийнх (18.5.3 бодлогыг харьцуул).
+
+[**18.5.29.**](18-5.qmd#p18-5-29) $-\pi i$ — 3-р эрэмбийн туйл, $\underset{-\pi i}{\operatorname{res}}\,f(z)=2\cos(2\pi i)-2\pi i\sin(2\pi i)=2\operatorname{ch}2\pi+2\pi\operatorname{sh}2\pi$; $\underset{\infty}{\operatorname{res}}\,f(z)=-2\operatorname{ch}2\pi-2\pi\operatorname{sh}2\pi$.[^a5n29]
+
+[^a5n29]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 583-р хуудсанд $-2\pi i\sin(2\pi i)$-г $-2\pi\operatorname{sh}2\pi$ гэж хэвлэсэн; $\sin(2\pi i)=i\operatorname{sh}2\pi$ тул $+2\pi\operatorname{sh}2\pi$ болно.
+
+[**18.5.30.**](18-5.qmd#p18-5-30) $-2$ — 5-р эрэмбийн туйл, $\underset{-2}{\operatorname{res}}\,f(z)=\dfrac{27}8\cos6$; $\underset{\infty}{\operatorname{res}}\,f(z)=-\dfrac{27}8\cos6$.
+
+[**18.5.31.**](18-5.qmd#p18-5-31) $0$ — 2-р эрэмбийн туйл, $\underset{0}{\operatorname{res}}\,f(z)=\dfrac{1-8i}{16}$; $4i$ — 1-р эрэмбийн туйл, $\underset{4i}{\operatorname{res}}\,f(z)=-\dfrac1{16}e^{-8i}$; $\underset{\infty}{\operatorname{res}}\,f(z)=\dfrac1{16}(e^{-8i}+8i-1)$.
+
+[**18.5.32.**](18-5.qmd#p18-5-32) $1$ — 3-р эрэмбийн туйл, $\underset{1}{\operatorname{res}}\,f(z)=-\dfrac3{16}$; $-1$ — 3-р эрэмбийн туйл, $\underset{-1}{\operatorname{res}}\,f(z)=\dfrac3{16}$; $\underset{\infty}{\operatorname{res}}\,f(z)=0$.[^a5n32]
+
+[^a5n32]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 583-р хуудсанд $1$ ба $-1$ цэг дэх суутгалын тэмдгийг сольж хэвлэсэн.
+
+[**18.5.33.**](18-5.qmd#p18-5-33) $1$ — $n$-р эрэмбийн туйл, $\underset{1}{\operatorname{res}}\,f(z)=\begin{cases}1,&n=1,2,\\ 0,&n=3,4,5,\ldots,\\ \end{cases}$ $\underset{\infty}{\operatorname{res}}\,f(z)=\begin{cases}-1,&n=1,2,\\ 0,&n=3,4,5,\ldots\end{cases}$[^a5n33]
+
+[^a5n33]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 583-р хуудсанд $\infty$ цэг дэх суутгалыг $-2$ гэж хэвлэсэн; [Теорем 18.4](18-5.qmd#t18-4) теоремоор $\infty$ цэг дэх суутгал $1$ цэгийнхийн эсрэг тоо.
+
+[**18.5.34.**](18-5.qmd#p18-5-34) $0$ — 2-р эрэмбийн туйл, $\underset{0}{\operatorname{res}}\,f(z)=\dfrac12$; $\underset{\infty}{\operatorname{res}}\,f(z)=-\dfrac12$.
+
+[**18.5.35.**](18-5.qmd#p18-5-35) $k\pi$ — 2-р эрэмбийн туйлууд, $\underset{k\pi}{\operatorname{res}}\,f(z)=0$ ($k\in\mathbb Z$); $\infty$ — тусгаарлагдаагүй онцгой цэг.[^a5n35]
+
+[^a5n35]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 583-р хуудсанд $\infty$ цэг дэх суутгалыг мөн $0$ гэж хэвлэсэн; $\infty$ нь туйлуудын хязгаарын цэг тул тэнд суутгал тодорхойлогдохгүй (19, 20-р бодлогыг харьцуул).
+
+[**18.5.36.**](18-5.qmd#p18-5-36) $0$ — жинхэнэ онцгой цэг, $\underset{0}{\operatorname{res}}\,f(z)=\underset{\infty}{\operatorname{res}}\,f(z)=0$.
+
+[**18.5.37.**](18-5.qmd#p18-5-37) а) $\dfrac{\pi i}4$; б) $0$.
+
+[**18.5.38.**](18-5.qmd#p18-5-38) а) $\dfrac{3\pi i}8$; б) $-\dfrac{3\pi i}8$; в) $0$.
+
+[**18.5.39.**](18-5.qmd#p18-5-39) а) $0$; б) $0$.
+
+[**18.5.40.**](18-5.qmd#p18-5-40) $\dfrac{\pi i}{60}$.
+
+[**18.5.41.**](18-5.qmd#p18-5-41) а) Тийм; б) үгүй; в) үгүй.
+
+[**18.5.42.**](18-5.qmd#p18-5-42) Үгүй.
+
+[**18.5.43.**](18-5.qmd#p18-5-43) Тийм.
+
+[**18.5.46.**](18-5.qmd#p18-5-46) $-\dfrac45$.
+
+[**18.5.47.**](18-5.qmd#p18-5-47) $\underset{0}{\operatorname{res}}\,f(z)=\underset{\infty}{\operatorname{res}}\,f(z)=0$; $\underset{z_k}{\operatorname{res}}\,f(z)=\dfrac{z_k}4(\cos\sqrt2+\operatorname{ch}\sqrt2)$, энд $z_k=e^{\frac{2k+1}4\pi i}$, $k=0,1,2,3$.[^a5n47]
+
+[^a5n47]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 584-р хуудсанд сүүлчийн илэрхийллийн өмнө «$-$» тэмдэг хэвлэсэн; $\underset{z_k}{\operatorname{res}}\,\frac{1+z^8}{z^4(z^4+1)}=\frac2{-4z_k^3}=\frac{z_k}2$, $\cos z_k\operatorname{ch} z_k=\frac12(\cos\sqrt2+\operatorname{ch}\sqrt2)$.
+
+:::

@@ -1,0 +1,241 @@
+project:
+  type: book
+  render:
+    - "*.qmd"
+
+lang: mn
+
+language:
+  title-block-author-single: "Зохиогчид"
+  title-block-author-plural: "Зохиогчид"
+  copy-button-tooltip: "Кодыг хуулах"
+  copy-button-tooltip-success: "Хууллаа!"
+  back-to-top: "Дээш буцах"
+  skip-to-content: "Үндсэн агуулга руу очих"
+  section-title-footnotes: "Зүүлт тайлбар"
+  callout-note-title: "Тэмдэглэл"
+  callout-tip-title: "Зөвлөмж"
+  search-label: "Хайх"
+  search-text-placeholder: "Хайх"
+  search-no-results-text: "Олдсонгүй"
+  search-matching-documents-text: "хуудас олдлоо"
+  search-copy-link-title: "Хайлтын холбоосыг хуулах"
+  search-hide-matches-text: "Нэмэлт илэрцийг нуух"
+  search-more-match-text: "илэрц энэ хуудсанд нэмж бий"
+  search-more-matches-text: "илэрц энэ хуудсанд нэмж бий"
+  search-clear-button-title: "Арилгах"
+  search-detached-cancel-button-title: "Болих"
+  search-submit-button-title: "Хайх"
+  toggle-section: "Хэсгийг дэлгэх, хураах"
+  toggle-sidebar: "Гарчгийг нээх, хаах"
+  toggle-dark-mode: "Харанхуй горим"
+  toggle-navigation: "Цэсийг нээх, хаах"
+  navigation-site-label: "Номын гарчиг"
+  navigation-section-label: "Хэсэг"
+  navigation-toolbar-label: "Хэрэгслийн мөр"
+  navigation-page-label: "Өмнөх ба дараах хуудас"
+  navigation-breadcrumbs-label: "Байрлал"
+  scrollable-code-label: "Гүйлгэж үзэх код"
+  scrollable-output-label: "Гүйлгэж үзэх үр дүн"
+  link-external-newwindow-label: "(шинэ tab-д нээгдэнэ)"
+
+book:
+  title: "Дээд математикийн бодлогын хураамж"
+  subtitle: "1, 2-р курс. Хяналтын ажлын хамт"
+  author: "К. Н. Лунгу, Д. Т. Письменный, С. Н. Федин, Ю. А. Шевченко, В. П. Норин, Е. Д. Куланин"
+  sidebar:
+    logo: images/must-logo.png
+    # Зөвхөн уншиж байгаа бүлэг дэлгээстэй байна
+    collapse-level: 1
+  chapters:
+    - index.qmd
+    - part: "1. Матриц ба тодорхойлогч"
+      chapters:
+        - 1-1.qmd
+        - 1-2.qmd
+        - 1-3.qmd
+        - 1-4.qmd
+        - 1-test.qmd
+    - part: "2. Шугаман тэгшитгэлийн систем"
+      chapters:
+        - 2-1.qmd
+        - 2-2.qmd
+        - 2-3.qmd
+        - 2-test.qmd
+    - part: "3. Вектор алгебр"
+      chapters:
+        - 3-1.qmd
+        - 3-2.qmd
+        - 3-3.qmd
+        - 3-4.qmd
+        - 3-test.qmd
+    - part: "4. Хавтгай дахь аналитик геометр"
+      chapters:
+        - 4-1.qmd
+        - 4-2.qmd
+        - 4-3.qmd
+        - 4-test.qmd
+    - part: "5. Огторгуй дахь аналитик геометр"
+      chapters:
+        - 5-1.qmd
+        - 5-2.qmd
+        - 5-3.qmd
+        - 5-4.qmd
+        - 5-5.qmd
+        - 5-test.qmd
+    - part: "6. Функц ба хязгаар"
+      chapters:
+        - 6-1.qmd
+        - 6-2.qmd
+        - 6-3.qmd
+        - 6-4.qmd
+        - 6-5.qmd
+        - 6-test.qmd
+    - part: "7. Уламжлал ба түүний хэрэглээ"
+      chapters:
+        - 7-1.qmd
+        - 7-2.qmd
+        - 7-3.qmd
+        - 7-4.qmd
+        - 7-test.qmd
+    - part: "8. Тодорхой бус интеграл"
+      chapters:
+        - 8-1.qmd
+        - 8-2.qmd
+        - 8-3.qmd
+        - 8-4.qmd
+        - 8-5.qmd
+        - 8-test.qmd
+    - part: "9. Тодорхой интеграл"
+      chapters:
+        - 9-1.qmd
+        - 9-2.qmd
+        - 9-3.qmd
+        - 9-test.qmd
+    - part: "10. Комплекс тоо"
+      chapters:
+        - 10-1.qmd
+        - 10-2.qmd
+        - 10-test.qmd
+    - part: "11. Олон хувьсагчийн функц"
+      chapters:
+        - 11-1.qmd
+        - 11-2.qmd
+        - 11-3.qmd
+        - 11-4.qmd
+        - 11-5.qmd
+        - 11-6.qmd
+        - 11-7.qmd
+        - 11-test.qmd
+    - part: "12. Цуваа"
+      chapters:
+        - 12-1.qmd
+        - 12-2.qmd
+        - 12-3.qmd
+        - 12-test.qmd
+        - 12-4.qmd
+    - part: "13. Нэгдүгээр эрэмбийн дифференциал тэгшитгэл"
+      chapters:
+        - 13-1.qmd
+        - 13-2.qmd
+        - 13-3.qmd
+        - 13-4.qmd
+        - 13-5.qmd
+        - 13-test.qmd
+        - 13-6.qmd
+        - 13-7.qmd
+        - 13-8.qmd
+        - 13-test2.qmd
+    - part: "14. Давхар интеграл"
+      chapters:
+        - 14-1.qmd
+        - 14-2.qmd
+        - 14-3.qmd
+        - 14-4.qmd
+        - 14-test.qmd
+    - part: "15. Муруй шугаман ба гадаргуун интеграл"
+      chapters:
+        - 15-1.qmd
+        - 15-2.qmd
+        - 15-3.qmd
+        - 15-test.qmd
+    - part: "16. Орны онол"
+      chapters:
+        - 16-1.qmd
+        - 16-2.qmd
+        - 16-3.qmd
+        - 16-4.qmd
+        - 16-5.qmd
+    - part: "17. Магадлалын онол"
+      chapters:
+        - 17-1.qmd
+        - 17-2.qmd
+        - 17-3.qmd
+        - 17-4.qmd
+        - 17-5.qmd
+        - 17-6.qmd
+        - 17-7.qmd
+        - 17-test.qmd
+        - 17-8.qmd
+        - 17-9.qmd
+        - 17-10.qmd
+        - 17-11.qmd
+        - 17-12.qmd
+        - 17-13.qmd
+        - 17-14.qmd
+    - part: "18. Комплекс хувьсагчийн функцийн онол"
+      chapters:
+        - 18-1.qmd
+        - 18-2.qmd
+        - 18-3.qmd
+        - 18-4.qmd
+        - 18-5.qmd
+        - 18-test.qmd
+    - part: "19. Операторын тоолол"
+      chapters:
+        - 19-1.qmd
+        - 19-2.qmd
+        - 19-3.qmd
+        - 19-test.qmd
+    - part: "Бодлогын хариу"
+      chapters:
+        - ans-1.qmd
+        - ans-2.qmd
+        - ans-3.qmd
+        - ans-4.qmd
+        - ans-5.qmd
+        - ans-6.qmd
+        - ans-7.qmd
+        - ans-8.qmd
+        - ans-9.qmd
+        - ans-10.qmd
+        - ans-11.qmd
+        - ans-12.qmd
+        - ans-13.qmd
+        - ans-14.qmd
+        - ans-15.qmd
+        - ans-16.qmd
+        - ans-17.qmd
+        - ans-18.qmd
+        - ans-19.qmd
+    - app.qmd
+
+format:
+  html:
+    toc-title: "Дэд гарчиг"
+    theme:
+      light: cosmo
+      dark: darkly
+    css: custom.css
+    toc: true
+    # Эх номын дугаарлалтыг (1.1, Зураг 1.1.1, (1)) гараар бичсэн тул автомат дугаар хэрэглэхгүй
+    number-sections: false
+    code-copy: true
+    # Гадаад холбоосыг шинэ tab-д нээнэ (номын доторх нь нэг tab-д)
+    link-external-newwindow: true
+    # Хайлтын системд оруулахгүй (зөвхөн холбоос авсан хүн нээнэ)
+    include-in-header:
+      text: |
+        <meta name="robots" content="noindex, nofollow">
+    # Холбоос дээр хулгана аваачихад агуулгыг харуулах цонх
+    include-after-body: xref-hover.html

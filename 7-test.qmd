@@ -1,0 +1,37 @@
+# 7-р бүлгийн хяналтын ажил {#s7-test .unnumbered}
+
+## Хувилбар 1 {.unnumbered}
+
+1. $y=\operatorname{arctg}^3\ln\dfrac{\sqrt x}{x+2}$ функцийн уламжлалыг ол.
+2. $y=(\sqrt x)^{\arcsin x}$ функцийн уламжлалыг ол.
+3. $\sin(x-2y)+\dfrac{x^3}y=7x$ далд функцийн $y'(x)$ уламжлалыг ол.
+4. $x=e^{-t}\cdot\cos t$, $y=e^t\cdot\cos t$ бол $\dfrac{dy}{dx}$-ийг ол.
+5. Лопиталийн дүрмийг ашиглан $\lim\limits_{x\to+\infty}\dfrac{x^2}{e^x}$ хязгаарыг ол.
+6. $f(x)=x^2+\dfrac1{x^2}$ функцийг бүрэн судалж, графикийг байгуул.
+
+## Хувилбар 2 {.unnumbered}
+
+1. $y=\sqrt[5]{\sin^4\left(\dfrac{x-3}x\right)}$ функцийн уламжлалыг ол.
+2. $y=x^{\operatorname{arctg}7x}$ функцийн уламжлалыг ол.
+3. $e^{xy}+\dfrac yx=\cos3x$ далд функцийн $y'(x)$ уламжлалыг ол.
+4. $x=\cos t+\sin t$, $y=\sin t-t\cdot\cos t$ бол $\dfrac{dy}{dx}$-ийг ол.
+5. Лопиталийн дүрмийг ашиглан $\lim\limits_{x\to\frac\pi2}\dfrac{\operatorname{tg}3x}{\operatorname{tg} x}$ хязгаарыг ол.
+6. $f(x)=\dfrac{x^3}{x^2-4}$ функцийг бүрэн судалж, графикийг байгуул.
+
+## Хувилбар 3 {.unnumbered}
+
+1. $y=2^{\operatorname{tg}^7\left(\frac{x^2+4}{\sqrt x}\right)}$ функцийн уламжлалыг ол.
+2. $y=(x^2+3)^{\operatorname{tg} x}$ функцийн уламжлалыг ол.
+3. $x^3y^2-\dfrac{x+1}y=\arcsin4x$ далд функцийн $y'(x)$ уламжлалыг ол.
+4. $x=\dfrac{t+1}t$, $y=\dfrac{t-1}t$ бол $\dfrac{dy}{dx}$-ийг ол.
+5. Лопиталийн дүрмийг ашиглан $\lim\limits_{x\to0}\dfrac{\ln\cos x}x$ хязгаарыг ол.
+6. $f(x)=e^{\frac1{x-2}}$ функцийг бүрэн судалж, графикийг байгуул.
+
+## Хувилбар 4 {.unnumbered}
+
+1. $y=\log_3\arcsin\left(\dfrac{\sqrt x}{x-5}\right)$ функцийн уламжлалыг ол.
+2. $y=(\cos x)^{\frac2x}$ функцийн уламжлалыг ол.
+3. $\dfrac{y-2}{x^3}-\operatorname{tg}(x+5y)=7^x$ далд функцийн $y'(x)$ уламжлалыг ол.
+4. $x=e^t\cdot\sin t$, $y=e^t\cdot\cos t$ бол $\dfrac{dy}{dx}$-ийг ол.
+5. Лопиталийн дүрмийг ашиглан $\lim\limits_{x\to0}\dfrac{e^x-1}{\operatorname{tg} x}$ хязгаарыг ол.
+6. $f(x)=x^2\cdot e^{-x}$ функцийг бүрэн судалж, графикийг байгуул.

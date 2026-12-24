@@ -1,0 +1,299 @@
+# 16.2 Вектор орны дивергенц ба ротор. Гамильтоны оператор {#s16-2 .unnumbered}
+
+## Дивергенц ба ротор {.unnumbered}
+
+::: {.book-def}
+$\bar F(P,Q,R)$ вектор орны *дивергенц* (*сарнилт*) гэж
+
+$$
+\operatorname{div}\bar F=\dfrac{\partial P}{\partial x}+\dfrac{\partial Q}{\partial y}+\dfrac{\partial R}{\partial z}=P'_x+Q'_y+R'_z
+$$
+
+тэнцэтгэлээр тодорхойлогдох скаляр орныг нэрлэнэ.
+:::
+
+::: {.book-def}
+$\bar F(P,Q,R)$ вектор орны *ротор* гэж
+
+$$
+\operatorname{rot}\bar F=\left(\dfrac{\partial R}{\partial y}-\dfrac{\partial Q}{\partial z},\dfrac{\partial P}{\partial z}-\dfrac{\partial R}{\partial x},\dfrac{\partial Q}{\partial x}-\dfrac{\partial P}{\partial y}\right)=(R'_y-Q'_z,P'_z-R'_x,Q'_x-P'_y)
+$$
+
+гэж тодорхойлогдох вектор орныг нэрлэнэ.
+:::
+
+Роторыг тогтооход хялбар болгож
+$$
+\operatorname{rot}\bar F=\begin{vmatrix}\bar i&\bar j&\bar k\\[2pt] \dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\[6pt] P&Q&R\end{vmatrix}
+$$
+гэсэн хэлбэрийн бичлэг хэрэглэдэг; энд дифференциалчлах тэмдгийг аль нэг функцээр «үржүүлэх» гэдгийг уг функцийн харгалзах тухайн уламжлалыг авах гэж ойлгоно.
+
+*Роторын физик утга* (дивергенцийн физик утгыг дараагийн сэдэвт өгүүлнэ): хэрэв $\bar v$ вектор функц нь үл хөдлөх цэгийг тойрон эргэж буй хатуу биеийн хурдны орон бол $\bar v$ вектор орны ротор нь тоон үржигдэхүүний нарийвчлалтайгаар энэ эргэлтийн эгшин зуурын өнцөг хурд $\bar w$-ийг илэрхийлнэ: $\bar w=\dfrac12\operatorname{rot}\bar v$.
+
+Вектор орны роторыг заримдаа вектор орны *хуйлрал* гэж нэрлэдэг.
+
+## Гамильтоны оператор {.unnumbered}
+
+::: {.book-def}
+*Гамильтоны оператор* буюу $\nabla$ (*набла*) оператор
+
+$$
+\nabla\equiv\frac{\partial}{\partial x}\bar i+\frac{\partial}{\partial y}\bar j+\frac{\partial}{\partial z}\bar k
+$$
+
+томьёогоор тодорхойлогдоно.
+:::
+
+Энэ операторыг скаляр ба вектор оронд хэрэглэх нь хэлбэрийн хувьд $\dfrac{\partial}{\partial x}$, $\dfrac{\partial}{\partial y}$, $\dfrac{\partial}{\partial z}$ координаттай вектороор «үржүүлэх» үйлдэлд харгалзана:
+$$
+\begin{aligned}
+\nabla U&\equiv\left(\frac{\partial}{\partial x},\frac{\partial}{\partial y},\frac{\partial}{\partial z}\right)U\equiv\dfrac{\partial U}{\partial x}\bar i+\dfrac{\partial U}{\partial y}\bar j+\dfrac{\partial U}{\partial z}\bar k,\\
+\nabla\cdot\bar F&\equiv\left(\frac{\partial}{\partial x},\frac{\partial}{\partial y},\frac{\partial}{\partial z}\right)\cdot(P,Q,R)\equiv\dfrac{\partial P}{\partial x}+\dfrac{\partial Q}{\partial y}+\dfrac{\partial R}{\partial z},\\
+\nabla\times\bar F&\equiv\left(\frac{\partial}{\partial x},\frac{\partial}{\partial y},\frac{\partial}{\partial z}\right)\times(P,Q,R)\equiv\begin{vmatrix}\bar i&\bar j&\bar k\\[2pt] \dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\[6pt] P&Q&R\end{vmatrix}.
+\end{aligned}
+$$
+Сүүлийн гурван тэнцэтгэлийн баруун талд орны градиент, дивергенц, ротор байгааг хялбархан харж болно:
+$$
+\nabla U=\overrightarrow{\operatorname{grad}}\, U,\quad\nabla\cdot\bar F=\operatorname{div}\bar F,\quad\nabla\times\bar F=\operatorname{rot}\bar F.
+$$
+
+## Лапласын оператор {.unnumbered}
+
+::: {.book-def}
+*Лапласын оператор* ($\nabla^2\equiv\nabla\cdot\nabla$ эсвэл $\Delta$ гэж тэмдэглэнэ)
+
+$$
+\nabla^2\equiv\frac{\partial^2}{\partial x^2}+\frac{\partial^2}{\partial y^2}+\frac{\partial^2}{\partial z^2}
+$$
+
+томьёогоор тодорхойлогдоно.
+:::
+
+Энэ операторыг скаляр ба вектор оронд хэрэглэхийг
+$$
+\begin{gathered}
+\Delta U\equiv\nabla^2U=\left(\frac{\partial^2}{\partial x^2}+\frac{\partial^2}{\partial y^2}+\frac{\partial^2}{\partial z^2}\right)U=\frac{\partial^2U}{\partial x^2}+\frac{\partial^2U}{\partial y^2}+\frac{\partial^2U}{\partial z^2},\\
+\Delta\bar F\equiv\nabla^2\bar F=\nabla^2(P\bar i+Q\bar j+R\bar k)=(\nabla^2P)\bar i+(\nabla^2Q)\bar j+(\nabla^2R)\bar k
+\end{gathered}
+$$
+тэнцэтгэлүүдээр тодорхойлно.
+
+::: {.book-def}
+$\Delta U\equiv0$ бол $U(x,y,z)$ скаляр орныг *гармоник* гэнэ.
+:::
+
+::: {#p16-2-1 .book-example}
+**16.2.1.** $\bar F=xy^2\cdot\bar i-yz\cdot\bar j+z^2\cdot\bar k$ вектор орны дивергенц ба роторыг бод.
+
+**Бодолт.** Тодорхойлолт ёсоор $\operatorname{div}\bar F=P'_x+Q'_y+R'_z$. Манай тохиолдолд $P=xy^2$, $Q=-yz$, $R=z^2$. Эндээс $P'_x=y^2$, $Q'_y=-z$, $R'_z=2z$. Иймд $\operatorname{div}\bar F=y^2-z+2z=y^2+z$.
+
+$\bar F$ орны роторыг бодъё:
+$$
+\begin{aligned}
+\operatorname{rot}\bar F&=\begin{vmatrix}\bar i&\bar j&\bar k\\[2pt] \dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\[6pt] P&Q&R\end{vmatrix}=(R'_y-Q'_z)\bar i+(P'_z-R'_x)\bar j+(Q'_x-P'_y)\bar k=\\
+&=(0+y)\bar i+(0-0)\bar j+(0-2xy)\bar k=(y,0,-2xy).
+\end{aligned}
+$$
+
+:::
+
+*$\bar F$ вектор орны дивергенц ба роторыг бод:*
+
+[**16.2.2.**]{#p16-2-2} $\bar F=\bar c$, энд $\bar c$ нь тогтмол вектор.
+
+[**16.2.3.**]{#p16-2-3} $\bar F=\bar r$, энд $\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k$.
+
+[**16.2.4.**]{#p16-2-4} $\bar F(yz,xz,xy)$.
+
+[**16.2.5.**]{#p16-2-5} $\bar F\left(\dfrac12(y^2+z^2),\dfrac12(z^2+x^2),\dfrac12(x^2+y^2)\right)$.
+
+[**16.2.6.**]{#p16-2-6} $\bar F=x^2y\cdot\bar i+y^2z\cdot\bar j+z^2x\cdot\bar k$.
+
+[**16.2.7.**]{#p16-2-7} $U=U(x,y,z)$ скаляр орны градиентын дивергенц ба роторыг бод.
+
+::: {#p16-2-8 .book-example}
+**16.2.8.** $\operatorname{div}\dfrac{\bar r}r$-ийг бод, энд $\bar r(x,y,z)$, $r=|\bar r|$.
+
+**Бодолт.** $\dfrac{\bar r}r=\dfrac xr\cdot\bar i+\dfrac yr\cdot\bar j+\dfrac zr\cdot\bar k$. Дараахыг олъё:
+$$
+\begin{aligned}
+P'_x&=\left(\frac xr\right)'_x=\frac{r-x\cdot r'_x}{r^2}=\frac{r-x(\sqrt{x^2+y^2+z^2})'_x}{r^2}=\\
+&=\frac{r-\dfrac{x^2}{\sqrt{x^2+y^2+z^2}}}{r^2}=\frac{r-\dfrac{x^2}r}{r^2}=\frac{r^2-x^2}{r^3}.
+\end{aligned}
+$$
+Үүнтэй адилаар
+$$
+Q'_y=\left(\frac yr\right)'_y=\frac{r^2-y^2}{r^3}\quad\text{ба}\quad R'_z=\left(\frac zr\right)'_z=\frac{r^2-z^2}{r^3}.
+$$
+Иймд
+$$
+\operatorname{div}\frac{\bar r}r=\frac{r^2-x^2}{r^3}+\frac{r^2-y^2}{r^3}+\frac{r^2-z^2}{r^3}=\frac{3r^2-r^2}{r^3}=\frac2r.
+$$
+
+:::
+
+[**16.2.9.**]{#p16-2-9} $\operatorname{div}(r\cdot\bar r)$-ийг бод.
+
+[**16.2.10.**]{#p16-2-10} $\operatorname{div}(f(r)\cdot\bar r)$-ийг бод.
+
+::: {#p16-2-11 .book-example}
+**16.2.11.** $\operatorname{div}(f\cdot\bar F)=\overrightarrow{\operatorname{grad}}\, f\cdot\bar F+f\cdot\operatorname{div}\bar F$ тэнцэтгэлийг батал.
+
+**Бодолт.** $\bar F=P\cdot\bar i+Q\cdot\bar j+R\cdot\bar k$ байг. Тэгвэл $f\cdot\bar F=f\cdot P\cdot\bar i+f\cdot Q\cdot\bar j+f\cdot R\cdot\bar k$ ба
+$$
+\begin{aligned}
+\operatorname{div}(f\cdot\bar F)&=(fP)'_x+(fQ)'_y+(fR)'_z=\\
+&=(f'_x\cdot P+f\cdot P'_x)+(f'_y\cdot Q+f\cdot Q'_y)+(f'_z\cdot R+f\cdot R'_z)=\\
+&=(f'_x\cdot P+f'_y\cdot Q+f'_z\cdot R)+f\cdot(P'_x+Q'_y+R'_z).
+\end{aligned}
+$$
+Эхний хаалтад $f$ скаляр орны градиентыг $\bar F$ вектороор үржүүлсэн скаляр үржвэр, хоёр дахь хаалтад $\bar F$ вектор орны дивергенц байна. Иймд $\operatorname{div}(f\cdot\bar F)=\overrightarrow{\operatorname{grad}}\, f\cdot\bar F+f\cdot\operatorname{div}\bar F$.
+
+:::
+
+[**16.2.12.**]{#p16-2-12} Дивергенцийн шугаман чанаруудыг батал:
+а) $\operatorname{div}(\bar F_1+\bar F_2)=\operatorname{div}\bar F_1+\operatorname{div}\bar F_2$;
+б) $\operatorname{div}(c\cdot\bar F)=c\cdot\operatorname{div}\bar F$, энд $c$ нь тогтмол.
+
+[**16.2.13.**]{#p16-2-13} $\operatorname{div}(U\cdot\bar c)=\overrightarrow{\operatorname{grad}}\, U\cdot\bar c$ тэнцэтгэлийг батал, энд $\bar c$ нь тогтмол вектор.
+
+[**16.2.14.**]{#p16-2-14} $\operatorname{div}(U\cdot\overrightarrow{\operatorname{grad}}\, V)$-г бод.
+
+[**16.2.15.**]{#p16-2-15} $\operatorname{div}(\bar F_1\times\bar F_2)=\bar F_2\cdot\operatorname{rot}\bar F_1-\bar F_1\cdot\operatorname{rot}\bar F_2$ тэнцэтгэлийг батал.
+
+[**16.2.16.**]{#p16-2-16} Роторын шугаман чанаруудыг батал:
+а) $\operatorname{rot}(\bar F_1+\bar F_2)=\operatorname{rot}\bar F_1+\operatorname{rot}\bar F_2$;
+б) $\operatorname{rot}(c\cdot\bar F)=c\cdot\operatorname{rot}\bar F$, энд $c$ нь дурын тогтмол.
+
+::: {#p16-2-17 .book-example}
+**16.2.17.** $\operatorname{rot}(f\cdot\bar F)=f\cdot\operatorname{rot}\bar F+\overrightarrow{\operatorname{grad}}\, f\times\bar F$ болохыг батал.
+
+**Бодолт.** $\bar F=P\cdot\bar i+Q\cdot\bar j+R\cdot\bar k$ байг. Тэгвэл $f\cdot\bar F=f\cdot P\cdot\bar i+f\cdot Q\cdot\bar j+f\cdot R\cdot\bar k$. $\operatorname{rot}(f\cdot\bar F)$-ийг олъё:
+$$
+\begin{aligned}
+\operatorname{rot}(f\cdot\bar F)&=\begin{vmatrix}\bar i&\bar j&\bar k\\[2pt] \dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\[6pt] fP&fQ&fR\end{vmatrix}=\\
+&=\bar i[(fR)'_y-(fQ)'_z]-\bar j[(fR)'_x-(fP)'_z]+\bar k[(fQ)'_x-(fP)'_y]=\\
+&=\bar i[f'_yR+fR'_y-f'_zQ-fQ'_z]-\bar j[f'_xR+fR'_x-f'_zP-fP'_z]+\\
+&\quad+\bar k[f'_xQ+fQ'_x-f'_yP-fP'_y]=\\
+&=f[\bar i(R'_y-Q'_z)-\bar j(R'_x-P'_z)+\bar k(Q'_x-P'_y)]+\\
+&\quad+[\bar i(f'_yR-f'_zQ)-\bar j(f'_xR-f'_zP)+\bar k(f'_xQ-f'_yP)]=\\
+&=f\cdot\begin{vmatrix}\bar i&\bar j&\bar k\\[2pt] \dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\[6pt] P&Q&R\end{vmatrix}+\begin{vmatrix}\bar i&\bar j&\bar k\\ f'_x&f'_y&f'_z\\ P&Q&R\end{vmatrix}=f\cdot\operatorname{rot}\bar F+\overrightarrow{\operatorname{grad}}\, f\times\bar F.
+\end{aligned}
+$$
+
+:::
+
+[**16.2.18.**]{#p16-2-18} $\operatorname{div}(\operatorname{rot}\bar F)=0$ болохыг батал.
+
+[**16.2.19.**]{#p16-2-19} $\bar F=r\cdot\bar c$ вектор орны роторыг бод, энд $\bar c$ нь тогтмол вектор, $r$ нь $\bar r$ радиус-векторын модуль.
+
+[**16.2.20.**]{#p16-2-20} $\bar F(xy,yz,zx)$ вектор орны хувьд $\operatorname{rot}(\operatorname{rot}\bar F)$-ийг бод.
+
+[**16.2.21.**]{#p16-2-21} $\bar F(xyz^2,xy-z,zx^2)$ бол $\overrightarrow{\operatorname{grad}}\,(\operatorname{div}\bar F)$-ийг ол.
+
+::: {#p16-2-22 .book-example}
+**16.2.22.** $\nabla$ (набла) операторын тусламжтайгаар дараах вектор орнуудыг бич:
+а) $\overrightarrow{\operatorname{grad}}\,(\operatorname{div}\bar F)$;
+б) $\operatorname{rot}(\overrightarrow{\operatorname{grad}}\, U)$.
+
+**Бодолт.** а) $\bar F$ вектор орны дивергенцийг $\nabla$ операторын тусламжтайгаар $\nabla\cdot\bar F$ гэж бичнэ. $U$ скаляр орны градиент $\nabla$ оператороор $\nabla U$ гэж илэрхийлэгдэнэ. Иймд
+$$
+\overrightarrow{\operatorname{grad}}\,(\operatorname{div}\bar F)=\nabla(\operatorname{div}\bar F)=\nabla(\nabla\cdot\bar F).
+$$
+
+б) $\bar F$ вектор орны роторыг $\nabla$ оператор ашиглан $\nabla\times\bar F$ гэж бичнэ. Иймд
+$$
+\operatorname{rot}(\overrightarrow{\operatorname{grad}}\, U)=\nabla\times(\overrightarrow{\operatorname{grad}}\, U)=\nabla\times(\nabla U).
+$$
+
+:::
+
+[**16.2.23.**]{#p16-2-23} Дараах илэрхийллүүдийг Гамильтоны операторын тусламжтайгаар бич:
+а) $\operatorname{div}(\overrightarrow{\operatorname{grad}}\, U)$;
+б) $\operatorname{div}(\operatorname{rot}\bar F)$;
+в) $\operatorname{rot}(\operatorname{rot}\bar F)$;
+г) $\operatorname{rot}(\overrightarrow{\operatorname{grad}}\,(\operatorname{div}\bar F))$.
+
+[**16.2.24.**]{#p16-2-24} Дараах тэнцэтгэлүүдийг батал:
+а) $\nabla\times(\nabla U)=0$;
+б) $\nabla\cdot(\nabla\times\bar F)=0$;
+в) $\nabla\cdot(\nabla U)=\nabla^2U\equiv\Delta U$.
+
+[**16.2.25.**]{#p16-2-25} Гамильтоны операторын шугаман чанаруудыг батал:
+а) $\nabla(C_1U_1+C_2U_2)=C_1\cdot\nabla U_1+C_2\cdot\nabla U_2$;
+б) $\nabla\cdot(C_1\bar F_1+C_2\bar F_2)=C_1(\nabla\cdot\bar F_1)+C_2(\nabla\cdot\bar F_2)$;
+в) $\nabla\times(C_1\bar F_1+C_2\bar F_2)=C_1(\nabla\times\bar F_1)+C_2(\nabla\times\bar F_2)$, энд $C_1$, $C_2$ нь дурын тогтмол, $U_1$, $U_2$ нь скаляр орон, $\bar F_1$, $\bar F_2$ нь вектор орон.
+
+[**16.2.26.**]{#p16-2-26} Тэнцэтгэлүүдийг батал ($U$, $V$ нь скаляр орон, $\bar F$, $\bar F_1$, $\bar F_2$ нь вектор орон):
+а) $\nabla(U\cdot V)=U\nabla V+V\nabla U$;
+б) $\nabla\cdot(U\cdot\bar F)=U(\nabla\cdot\bar F)+(\nabla U)\cdot\bar F$;
+в) $\nabla\cdot(\bar F_1\times\bar F_2)=\bar F_2\cdot(\nabla\times\bar F_1)-\bar F_1\cdot(\nabla\times\bar F_2)$;[^s16b]
+г) $\nabla\times(U\bar F)=U(\nabla\times\bar F)+(\nabla U)\times\bar F$.
+
+## Нэмэлт бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-16.qmd#ans-16-2)
+:::
+
+*$\bar F$ вектор орны дивергенц ба роторыг бод:*
+
+[**16.2.27.**]{#p16-2-27} $\bar F=y\cdot\bar i+z\cdot\bar j+x\cdot\bar k$.
+
+[**16.2.28.**]{#p16-2-28} $\bar F=xy\cdot\bar i+yz\cdot\bar j+zx\cdot\bar k$.
+
+[**16.2.29.**]{#p16-2-29} $\bar F=(x^3+y^2+z)\cdot\bar i+(y^3+z^2+x)\cdot\bar j+(z^3+x^2+y)\cdot\bar k$.
+
+[**16.2.30.**]{#p16-2-30} $\bar F=\dfrac{zy}x\cdot\bar i+\dfrac{xz}y\cdot\bar j+\dfrac{xy}z\cdot\bar k$.
+
+[**16.2.31.**]{#p16-2-31} $\bar F_1(x^2y,y^2z,z^2x)$ ба $\bar F_2(z,x,y)$ вектор орнуудын роторуудын $M_0(1,1,1)$ цэг дээрх хоорондох өнцгийг ол.
+
+[**16.2.32.**]{#p16-2-32} $\bar F(x-z^2,yz,x^2+y^2)$ вектор орны роторын $M(1,2,-1)$ цэг дээрх уртыг ол.
+
+[**16.2.33.**]{#p16-2-33} Огторгуйн ямар цэгүүдэд $\bar F(y^2+z^2,z^2+x^2,x^2+y^2)$ вектор орны ротор $Ox$ тэнхлэгт перпендикуляр байх вэ?
+
+[**16.2.34.**]{#p16-2-34} Огторгуйн ямар цэгүүдэд $\bar F(x^2y,y^2z,z^2x)$ вектор орны ротор $x+y+z=2$ хавтгайд перпендикуляр байх вэ?
+
+[**16.2.35.**]{#p16-2-35} Огторгуйн ямар цэгүүдэд $\bar F_1(xy,yz,zx)$ ба $\bar F_2(z,x,y)$ вектор орнуудын роторууд коллинеар байх вэ?
+
+*Дараах бодлогуудад $\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k$, $r=|\bar r|$:*
+
+[**16.2.36.**]{#p16-2-36} $\operatorname{div}(\bar c\times\bar r)$-ийг бод, энд $\bar c$ нь тогтмол вектор.
+
+[**16.2.37.**]{#p16-2-37} $\operatorname{div}\bar b(\bar r\cdot\bar a)$-г бод, энд $\bar a$, $\bar b$ нь тогтмол векторууд.
+
+[**16.2.38.**]{#p16-2-38} $\operatorname{div}\bar r(\bar r\cdot\bar a)$-г бод, энд $\bar a$ нь тогтмол вектор.
+
+[**16.2.39.**]{#p16-2-39} $\operatorname{rot}(\bar c\times\bar r)$-ийг бод, энд $\bar c$ нь тогтмол вектор.
+
+[**16.2.40.**]{#p16-2-40} $\operatorname{rot}\bar r(\bar r\cdot\bar a)$-г бод, энд $\bar a$ нь тогтмол вектор.
+
+[**16.2.41.**]{#p16-2-41} $\operatorname{rot}\bar b(\bar r\cdot\bar a)$-г бод, энд $\bar a$, $\bar b$ нь тогтмол векторууд.
+
+[**16.2.42.**]{#p16-2-42} Лапласын операторын чанаруудыг батал:
+а) $\Delta(C_1U_1+C_2U_2)=C_1\Delta U_1+C_2\Delta U_2$;
+б) $\Delta(U_1\cdot U_2)=U_1\cdot\Delta U_2+2(\nabla U_1)\cdot(\nabla U_2)+U_2\cdot\Delta U_1$.
+
+## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-16.qmd#ans-16-2)
+:::
+
+*Дараах бодлогуудад $\bar r=x\cdot\bar i+y\cdot\bar j+z\cdot\bar k$, $r=|\bar r|$:*
+
+[**16.2.43.**]{#p16-2-43} $\bar F=f(r)\cdot\bar c$ вектор орны дивергенц ба роторыг бод, энд $\bar c$ нь тогтмол вектор.
+
+[**16.2.44.**]{#p16-2-44} $\operatorname{div}(f(r)\cdot\bar r)=0$ бол $f(r)=\dfrac k{r^3}$ болохыг батал.
+
+[**16.2.45.**]{#p16-2-45} $\operatorname{div}(\overrightarrow{\operatorname{grad}}\, f(r))$-ийг бод. $\operatorname{div}(\overrightarrow{\operatorname{grad}}\, f(r))=0$ байхын тулд $f(r)$ функц ямар байх ёстой вэ?
+
+[**16.2.46.**]{#p16-2-46} $\operatorname{rot}[\bar c\times f(r)\cdot\bar r]$-ийг бод, энд $\bar c$ нь тогтмол вектор.
+
+[**16.2.47.**]{#p16-2-47} $\overrightarrow{\operatorname{grad}}\,(\operatorname{div}\bar F)=\nabla^2\bar F+\nabla\times(\nabla\times\bar F)$ тэнцэтгэлийг батал.
+
+[**16.2.48.**]{#p16-2-48} $\operatorname{rot}(\operatorname{rot}\bar F)=\nabla(\nabla\cdot\bar F)-\nabla^2\bar F$ тэнцэтгэлийг батал.
+
+[**16.2.49.**]{#p16-2-49} $\bar F$ вектор орон $\bar F=\bar c\cdot\ln r$ тэнцэтгэлээр өгөгджээ, энд $r$ нь цэгийн радиус-векторын модуль. $\nabla\cdot\bar F$, $\nabla\times\bar F$, $\nabla^2\bar F$-ийг ол.
+
+[^s16b]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 246-р хуудсанд энэ бодлогын б), в)-ийн зүүн талд $\nabla$-ийн ард скаляр үржвэрийн цэг дутуу, в)-ийн баруун талын хоёр дахь нэмэгдэхүүн «$+$» тэмдэгтэй хэвлэгджээ (16.2.15 бодлоготой харьцуул). 16.2.49 бодлогод ч (247-р хуудас) $\nabla\cdot\bar F$-ийн цэг дутуу.

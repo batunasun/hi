@@ -1,0 +1,150 @@
+# 11.6 Чиглэлээр авсан уламжлал. Градиент {#s11-6 .unnumbered}
+
+## Чиглэлээр авсан уламжлалын тодорхойлолт {.unnumbered}
+
+$\dfrac{\partial f}{\partial x}$ ба $\dfrac{\partial f}{\partial y}$ тухайн уламжлал нь $z=f(x;y)$ функцийн $Ox$ ба $Oy$ тэнхлэгийн хоёр тухайн чиглэлээр авсан уламжлал юм.
+
+$z=f(x;y)$ нь ямар нэгэн $D$ мужид дифференциалчлагддаг функц, $M_0(x_0;y_0)\in D$ байг. $\bar l$ нь ямар нэгэн чиглэл ($M_0$ цэгт эхлэлтэй вектор), $\bar e=(\cos\alpha;\sin\alpha)$ нь энэ чиглэлийн орт байг. $M(x_0+\Delta x;y_0+\Delta y)$ нь $M_0$-оос $\bar l$ чиглэлд орших цэг байг. $\Delta\rho=\sqrt{\Delta x^2+\Delta y^2}$ гэж тэмдэглэе. Тэгвэл $\dfrac{\Delta x}{\Delta\rho}=\cos\alpha$, $\dfrac{\Delta y}{\Delta\rho}=\sin\alpha$.
+
+::: {.book-def}
+
+$$
+\lim_{\Delta\rho\to0}\frac{\Delta_lf}{\Delta\rho}=\lim_{\Delta\rho\to0}\frac{f(x_0+\Delta x;y_0+\Delta y)-f(x_0;y_0)}{\Delta\rho}=\dfrac{\partial f}{\partial l}(x_0;y_0)
+$$
+хязгаарыг $f$ функцийн $\bar l$ *чиглэлээр авсан уламжлал* гэнэ.
+:::
+
+Энэ хязгаар оршин байх ба түүнийг $\dfrac{\partial f}{\partial x}$, $\dfrac{\partial f}{\partial y}$, $\cos\alpha$, $\sin\alpha$-аар илэрхийлэх нь дараах харьцаанаас мөрдөнө:
+$$
+\begin{aligned}\frac{\Delta_lf}{\Delta\rho}&=\frac{f(x_0+\Delta\rho\cos\alpha;y_0+\Delta\rho\sin\alpha)-f(x_0;y_0+\Delta\rho\sin\alpha)}{\Delta\rho\cos\alpha}\cos\alpha+\\ &\quad+\frac{f(x_0;y_0+\Delta\rho\sin\alpha)-f(x_0;y_0)}{\Delta\rho\sin\alpha}\sin\alpha\to\\ &\to\dfrac{\partial f}{\partial x}\cos\alpha+\dfrac{\partial f}{\partial y}\sin\alpha,\quad\Delta\rho\to0.\end{aligned}
+$$
+
+Иймд
+$$
+\dfrac{\partial f}{\partial l}=\dfrac{\partial f}{\partial x}\cos\alpha+\dfrac{\partial f}{\partial y}\sin\alpha.
+$$
+
+::: {#t11-14 .book-theorem}
+**Теорем 11.14.** $z=f(x;y)$ гадаргуугийн түвшний шугамын шүргэгч чиглэлээр авсан уламжлал тэгтэй тэнцүү.
+
+:::
+
+## Хэд хэдэн хувьсагчтай тохиолдол {.unnumbered}
+
+Хоёр хувьсагчийн функцийн тохиолдолтой адилаар гурван хувьсагчийн $u=f(x;y;z)$ функцийн чиглэлээр авсан уламжлалыг тодорхойлж болно. Эцсийн томьёо нь:
+$$
+\dfrac{\partial u}{\partial l}=\dfrac{\partial f}{\partial x}\cos\alpha+\dfrac{\partial f}{\partial y}\cos\beta+\dfrac{\partial f}{\partial z}\cos\gamma,
+$$
+энд $\bar e=(\cos\alpha;\cos\beta;\cos\gamma)$ — $\bar l$ чиглэлийн орт буюу $\cos\alpha$, $\cos\beta$, $\cos\gamma$ — $\bar l$ чиглэлийн чиглүүлэгч косинусууд.
+
+::: {#t11-15 .book-theorem}
+**Теорем 11.15.** $u=f(x;y;z)$ функцийн түвшний гадаргуугийн шүргэгч чиглэлээр авсан уламжлал тэгтэй тэнцүү.
+
+:::
+
+## Градиент {.unnumbered}
+
+::: {.book-def}
+$\dfrac{\partial f}{\partial x}$, $\dfrac{\partial f}{\partial y}$ координаттай векторыг $z=f(x;y)$ функцийн (скаляр орны) *градиент* гэнэ. Тэмдэглэгээ: $\overrightarrow{\operatorname{grad}}\, z=\left(\dfrac{\partial f}{\partial x};\dfrac{\partial f}{\partial y}\right)$.
+:::
+
+::: {#t11-16 .book-theorem}
+**Теорем 11.16.** $\dfrac{\partial f}{\partial l}=\overrightarrow{\operatorname{grad}}\, z\cdot\bar e$ тэнцэтгэл хүчинтэй, өөрөөр хэлбэл $\bar l$ чиглэлээр авсан уламжлал нь градиент ба $\bar l$ чиглэлийн ортын скаляр үржвэртэй тэнцүү.
+
+:::
+
+*Мөрдлөгөө.* $\overrightarrow{\operatorname{grad}}\, z$ вектор цэг бүрд өгсөн цэгийг дайрсан түвшний шугамын нормалийн дагуу функцийн өсөх тал руу чиглэнэ. Ингэхдээ
+$$
+\max_{\{l\}}\dfrac{\partial f}{\partial l}=|\overrightarrow{\operatorname{grad}}\, z|=\sqrt{\left(\dfrac{\partial f}{\partial x}\right)^2+\left(\dfrac{\partial f}{\partial y}\right)^2}.
+$$
+
+::: {#t11-17 .book-theorem}
+**Теорем 11.17.** $f$ функцийн ямар нэгэн $\bar l$ чиглэлийн дагуух өөрчлөлтийн хурд нь градиент векторын энэ чиглэл дээрх проекцтой тэнцүү, өөрөөр хэлбэл $\dfrac{\partial f}{\partial l}=\text{пр}_{\bar l}\overrightarrow{\operatorname{grad}}\, f$.
+
+:::
+
+## Бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-11.qmd#ans-11-6)
+:::
+
+::: {#p11-6-1 .book-example}
+**11.6.1.** $z=2{,}5x^2-5xy+3y^2+5y$ функцийн $A(1;2)$ цэг дээрх, $Ox$ тэнхлэгтэй $30^\circ$ өнцөг үүсгэсэн чиглэлээр авсан уламжлалыг ол. Өгсөн цэгт функцийн хамгийн хурдан өсөх чиглэлийг тодорхойл.
+
+::: {.book-figure}
+![](images/11-6-127.png)
+
+Зураг 127
+:::
+
+**Бодолт.** $z'_x=5x-5y$, $z'_y=-5x+6y+5$, $z'_x(1;2)=-5$, $z'_y(1;2)=12$. Иймд өгсөн чиглэлийг $\bar l$ гэж тэмдэглэвэл $\dfrac{\partial f}{\partial l}=-5\cos30^\circ+12\sin30^\circ=-\dfrac{5\sqrt3}2+6$. Өгсөн цэг дээрх функцийн градиент $\overrightarrow{\operatorname{grad}}\, z(1;2)=(-5;12)=-5\bar i+12\bar j$. Энэ вектор функцийн бусад чиглэлийнхээс хурдан өсөх чиглэлийг заана. 127-р зурагт $A(1;2)$ цэг, $\alpha=30^\circ$ байх $\bar l$ чиглэл, $\overrightarrow{\operatorname{grad}}\, z$-ийн чиглэлийг бүдүүвчээр дүрслэв. $A(1;2)$ цэг дээрх уламжлалын хамгийн их утга градиентын модультай тэнцүү: $\sqrt{5^2+12^2}=13$.
+
+:::
+
+::: {#p11-6-2 .book-example}
+**11.6.2.** $z=f(x;y)=3x^2+5y^2$ функцийн $A(1;-1)$ цэг дээрх, $B(2;1)$ цэг рүү чиглэсэн чиглэлээр авсан уламжлалыг ол.
+
+**Бодолт.** $\overline{AB}=\bar l=(2-1;1+1)=(1;2)$, $|\bar l|=\sqrt5$, $\cos\alpha=\dfrac1{\sqrt5}$, $\sin\alpha=\dfrac2{\sqrt5}$. Тэгвэл $\bar e=\left(\dfrac1{\sqrt5};\dfrac2{\sqrt5}\right)$ — $\bar l$ чиглэлийн орт. Цаашилбал $z'_x=6x$, $z'_y=10y$, $z'_x(1;-1)=6$, $z'_y(1;-1)=-10$, иймд $\dfrac{\partial z}{\partial l}\Big|_{(1;-1)}=6\cdot\dfrac1{\sqrt5}-\dfrac{10\cdot2}{\sqrt5}=-\dfrac{14}{\sqrt5}$. $\dfrac{\partial z}{\partial l}$ сөрөг байгаа нь функц энэ чиглэлд буурна гэсэн үг.
+
+:::
+
+::: {#p11-6-3 .book-example}
+**11.6.3.** $z=3x^2+xy-2y^2$ функцийн $A(2;1)$ цэг дээрх хамгийн хурдан өсөх чиглэлийг ол. Мөн $A$ цэг дээрх янз бүрийн чиглэлээр авсан уламжлалуудын хамгийн их утгыг ол.
+
+**Бодолт.** 
+$$
+z'_x=6x+y,\quad z'_y=x-4y,\quad z'_x(2;1)=13,\quad z'_y(2;1)=-2.
+$$
+
+Өгсөн цэг дээрх $z$ функцийн градиент нь $\overrightarrow{\operatorname{grad}}\, z(2;1)=(13;-2)$ вектор. Энэ вектор (түүний чиглэл) функцийн $A(2;1)$ цэг дээрх хамгийн хурдан өсөх чиглэлийг заана. $A(2;1)$ дээрх уламжлалын хамгийн их утга $\sqrt{13^2+2^2}=\sqrt{173}$.
+
+:::
+
+::: {#p11-6-4 .book-example}
+**11.6.4.** $z=x^2+3y^3-xy$ функц, $A(1;1)$ цэг, $\bar a=(-5;12)$ вектор өгөгдөв. Ол: **а)** $\overrightarrow{\operatorname{grad}}\, z(A)$; **б)** $A$ цэг дээрх $\bar a$ чиглэлээр авсан уламжлал.
+
+**Бодолт.** **а)** $z'_x=2x-y$, $z'_y=9y^2-x$, $z'_x(1;1)=1$, $z'_y(1;1)=8$, иймд $\overrightarrow{\operatorname{grad}}\, z(1;1)=(1;8)$.
+
+**б)** $\bar a$ векторын чиглүүлэгч косинусуудыг олъё: $|\bar a|=13$, $\cos\alpha=-\dfrac5{13}$, $\sin\alpha=\dfrac{12}{13}$. Иймд $\dfrac{\partial z}{\partial a}=-1\cdot\dfrac5{13}+8\cdot\dfrac{12}{13}=7$.
+
+$A(1;1)$ цэг дээрх хамгийн их уламжлал $|\overrightarrow{\operatorname{grad}}\, z(1;1)|=\sqrt{1^2+8^2}=\sqrt{65}$-тай, харин $\bar a$ чиглэлээр авсан уламжлалын хэмжээ 7-той тэнцүү.
+
+:::
+
+[**11.6.5.**]{#p11-6-5} $z=4-x^2-y^2$ функцийн $A(1;1)$ цэгийг дайрсан түвшний шугамыг байгуул. $\overrightarrow{\operatorname{grad}}\, z(1;1)$-ийг байгуулж, байгуулсан түвшний шугамд перпендикуляр болохыг шалга.
+
+[**11.6.6.**]{#p11-6-6} $z=\operatorname{arctg}\dfrac yx$ функцийн түвшний шугамууд ба градиентыг байгуул. $(1;1)$ ба $(1;-1)$ цэгт чиглэлийг нь харьцуул.
+
+[**11.6.7.**]{#p11-6-7} $z=xy$ гадаргуугийн $(4;2)$ цэг дээрх хамгийн их өсөлтийг (хамгийн их эгцийг) ол.
+
+[**11.6.8.**]{#p11-6-8} $z=\ln(e^x+e^y)$ функцийн координатын өнцгийн биссектристэй параллель чиглэлээр авсан уламжлалыг ол.
+
+::: {#p11-6-9 .book-example}
+**11.6.9.** $f(x;y;z)=x^2y^2+x^2z^2+y^2z^2$ функцийн $A\left(\dfrac1{\sqrt[3]4};\dfrac1{\sqrt[3]4};\dfrac1{\sqrt[3]4}\right)$ цэг дээрх, $Ox$, $Oy$, $Oz$ тэнхлэгтэй харгалзан $\alpha$, $\beta$, $\gamma$ өнцөг үүсгэсэн $\bar l$ чиглэлээр авсан уламжлал, мөн энэ функцийн градиент, түүний хэмжээ ба чиглүүлэгч косинусуудыг тодорхойл.
+
+**Бодолт.** 
+$$
+\dfrac{\partial f}{\partial x}=2x(y^2+z^2);\quad\dfrac{\partial f}{\partial y}=2y(x^2+z^2);\quad\dfrac{\partial f}{\partial z}=2z(y^2+x^2).
+$$
+
+Иймд
+$$
+\dfrac{\partial f}{\partial l}=2x(y^2+z^2)\cos\alpha+2y(x^2+z^2)\cos\beta+2z(y^2+x^2)\cos\gamma.
+$$
+
+$A$ цэгт $\dfrac{\partial f}{\partial l}$-ийн утга $\dfrac{\partial f(A)}{\partial l}=\cos\alpha+\cos\beta+\cos\gamma$-тай тэнцүү.
+
+Нөгөө талаас
+$$
+\overrightarrow{\operatorname{grad}}\, f=2x(y^2+z^2)\bar i+2y(x^2+z^2)\bar j+2z(x^2+y^2)\bar k,
+$$
+харин $\overrightarrow{\operatorname{grad}}\, f(A)=\bar i+\bar j+\bar k=(1;1;1)$. Иймд $|\overrightarrow{\operatorname{grad}}\, f(A)|=\sqrt{1+1+1}=\sqrt3$. Градиентын чиглүүлэгч косинусууд $\cos\alpha_1=\dfrac1{\sqrt3}$, $\cos\beta_1=\dfrac1{\sqrt3}$, $\cos\gamma_1=\dfrac1{\sqrt3}$. Градиентын чиглэлд $\dfrac{\partial f}{\partial l}$ хамгийн их утгаа авна.[^p499]
+
+:::
+
+[^p499]: **Орчуулагчийн тайлбар.** Эх номын 499-р хуудсанд $\frac{\partial f}{\partial l}$-ийн оронд $\frac{\partial z}{\partial l}$ гэж хэвлэжээ.
+
+[**11.6.10.**]{#p11-6-10} $u=x^2+y^2+z^2$ функцийн градиент ба $A(1;1;1)$ цэг дээрх $\bar l=(\cos45^\circ;\cos60^\circ;\cos60^\circ)$ чиглэлээр авсан уламжлалыг ол. $A$-г дайрсан түвшний гадаргууг байгуул.
+
+[**11.6.11.**]{#p11-6-11} $u=x^2+y^2-2z$ функцийн түвшний гадаргуунуудыг байгуул. Мөн $u=4$ гадаргуу $Ox$ тэнхлэгтэй огтлолцох цэгүүдэд $\overrightarrow{\operatorname{grad}}\, u$-г олж байгуул.

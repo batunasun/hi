@@ -1,0 +1,435 @@
+# 18.2 Аналитик функц {#s18-2 .unnumbered}
+
+$f(z)$ функц комплекс хавтгайн $z_0$ цэгийн ямар нэгэн орчинд тодорхойлогдсон байг.
+
+::: {.book-def}
+$f(z)$ функцийн $z_0$ цэг дэх $f'(z_0)$ *уламжлал* гэж
+$$
+\lim_{\Delta z\to0}\frac{f(z_0+\Delta z)-f(z_0)}{\Delta z}=f'(z_0)
+$$
+хязгаарыг (хэрэв тэр оршин бөгөөд төгсгөлөг бол) хэлнэ.
+:::
+
+::: {.book-def}
+$f'(z_0)$ уламжлал оршин байвал $f(z)$ функцийг $z_0$ цэгт *дифференциалчлагдах* функц гэнэ.
+:::
+
+Өргөтгөсөн $\mathbb C\cup\{\infty\}$ комплекс хавтгайн цэгүүдийн $D$ олонлог
+
+1) нээлттэй, өөрөөр хэлбэл $D$-д харьяалагдах цэг бүрийн хувьд $D$-д харьяалагдах орчин нь оршдог;
+
+2) холбоост, өөрөөр хэлбэл $D$-ийн дурын хоёр цэгийг бүх цэг нь $D$-д харьяалагдах тасралтгүй муруйгаар холбож болдог
+
+бол түүнийг *муж* гэнэ.
+
+::: {.book-def}
+$f(z)$ функц $D$ мужийн цэг бүрд дифференциалчлагдаж байвал түүнийг *$D$ мужид аналитик* функц гэнэ.
+:::
+
+$f(z)$ функц $z_0$ цэгийн ямар нэгэн орчны цэг бүрд дифференциалчлагдаж байвал түүнийг *$z_0$ цэгт аналитик* функц гэнэ.
+
+::: {#t18-1 .book-theorem}
+**Теорем 18.1.** $f(z)=u(x,y)+iv(x,y)$ ($z=x+iy$) функц $z_0=x_0+iy_0$ цэгт дифференциалчлагдах байхад дараах нөхцөл хангалттай:
+
+1) ($x$ ба $y$ хоёр бодит хувьсагчийн функцийн хувьд)
+$$
+\dfrac{\partial u(x,y)}{\partial x},\ \dfrac{\partial u(x,y)}{\partial y},\ \dfrac{\partial v(x,y)}{\partial x},\ \dfrac{\partial v(x,y)}{\partial y}
+$$
+тухайн уламжлалууд $(x_0,y_0)$ цэгийн ямар нэгэн орчинд оршин бөгөөд тасралтгүй;
+
+2) $(x_0,y_0)$ цэгт *Коши–Риманы нөхцөл*
+[$$
+\dfrac{\partial u(x,y)}{\partial x}=\dfrac{\partial v(x,y)}{\partial y},\quad\dfrac{\partial u(x,y)}{\partial y}=-\dfrac{\partial v(x,y)}{\partial x} \tag{2.1}
+$$]{#e18-2-1}
+биелдэг.
+
+:::
+
+Коши–Риманы нөхцөл нь $f(z)$ функц $z_0=x_0+iy_0$ цэгт дифференциалчлагдах зайлшгүй нөхцөл болно гэдгийг тэмдэглэе.
+
+$(r,\varphi)$ туйлын координатад Коши–Риманы нөхцөлийг дараах байдлаар бичнэ:
+[$$
+\dfrac{\partial u(r,\varphi)}{\partial r}=\frac1r\dfrac{\partial v(r,\varphi)}{\partial \varphi},\quad\dfrac{\partial v(r,\varphi)}{\partial r}=-\frac1r\dfrac{\partial u(r,\varphi)}{\partial \varphi}. \tag{2.2}
+$$]{#e18-2-2}
+$f'(z)$ уламжлал оршин байвал түүнийг дараах аргуудын аль нэгээр бичиж болно:
+$$
+f'(z)=\dfrac{\partial u}{\partial x}+i\dfrac{\partial v}{\partial x}=\dfrac{\partial v}{\partial y}-i\dfrac{\partial u}{\partial y}=\dfrac{\partial u}{\partial x}-i\dfrac{\partial u}{\partial y}=\dfrac{\partial v}{\partial y}+i\dfrac{\partial v}{\partial x}
+$$
+эсвэл
+$$
+f'(z)=\frac rz\left(\dfrac{\partial u}{\partial r}+i\dfrac{\partial v}{\partial r}\right)=\frac1z\left(\dfrac{\partial v}{\partial \varphi}-i\dfrac{\partial u}{\partial \varphi}\right).
+$$
+Комплекс хувьсагчийн функцийн уламжлалын хувьд бодит хувьсагчийн функцийн уламжлалын харгалзах дүрмүүдтэй адил дүрмүүд биелнэ. Тухайлбал: $z$ цэгт $f'(z)$ ба $g'(z)$ уламжлал оршин байвал $(C\cdot f(z))'$, $(f(z)\pm g(z))'$, $(f(z)\cdot g(z))'$, $(f(z)/g(z))'$ уламжлал оршин байх бөгөөд дараах тэнцэтгэлүүд биелнэ:
+$$
+\begin{gathered}
+(C\cdot f(z))'=C\cdot f'(z),\quad C\in\mathbb C,\\
+(f(z)\pm g(z))'=f'(z)\pm g'(z),\\
+(f(z)\cdot g(z))'=f'(z)\cdot g(z)+f(z)\cdot g'(z),\\
+\left(\frac{f(z)}{g(z)}\right)'=\frac{f'(z)\cdot g(z)-f(z)\cdot g'(z)}{g^2(z)}\quad(g(z)\ne0\text{ үед}).
+\end{gathered}
+$$
+$f(z)$ функц $D$ мужид аналитик бол түүний $u(x,y)$ бодит хэсэг ба $v(x,y)$ хуурмаг хэсэг $D$ дээр *гармоник* функц болно. Энэ нь $u(x,y)$ ба $v(x,y)$ функц тус бүр $D$ дээр тасралтгүй 2-р эрэмбийн тухайн уламжлалтай бөгөөд тэдгээр тус бүрийн хувьд *Лапласын тэгшитгэл*
+$$
+\Delta u=\frac{\partial^2u}{\partial x^2}+\frac{\partial^2u}{\partial y^2}=0,\quad\Delta v=\frac{\partial^2v}{\partial x^2}+\frac{\partial^2v}{\partial y^2}=0\quad\forall(x,y)\in D
+$$
+биелнэ гэсэн үг, энд $\Delta$ — Лапласын оператор ([16.2](16-2.qmd)-ыг үз). $u(x,y)$ функц ($v(x,y)$ функц) ямар нэгэн (ерөнхийдөө нэг холбоост[^s18c]) $D$ мужид гармоник бол бодит хэсэг нь $u(x,y)$ (харгалзан хуурмаг хэсэг нь $v(x,y)$) байх, тогтмол нэмэгдэхүүний нарийвчлалтайгаар тодорхойлогдох $D$ дээр аналитик $f(z)$ функц оршин байна.
+
+::: {#p18-2-1 .book-example}
+**18.2.1.** $e^z$ функцийн уламжлал оршин байх цэгүүдийг олж, уг уламжлалыг бод.
+
+**Бодолт.** $e^z=e^x\cos y+i\cdot e^x\sin y$ ([18.1.1](18-1.qmd#p18-1-1) бодлогын в)-г үз) тул
+$$
+u(x,y)=e^x\cos y,\quad v(x,y)=e^x\sin y.
+$$
+$\dfrac{\partial u}{\partial x}$, $\dfrac{\partial u}{\partial y}$, $\dfrac{\partial v}{\partial x}$, $\dfrac{\partial v}{\partial y}$ тухайн уламжлалуудыг олж, тэдгээр ямар цэгүүдийн орчинд оршин бөгөөд тасралтгүй байхыг, мөн хавтгайн ямар цэгүүдэд [(2.1)](#e18-2-1) Коши–Риманы нөхцөл биелэхийг тогтооё:
+$$
+\dfrac{\partial u}{\partial x}=\frac\partial{\partial x}(e^x\cos y)=e^x\cos y,\quad\dfrac{\partial v}{\partial y}=\frac\partial{\partial y}(e^x\sin y)=e^x\cos y,
+$$
+өөрөөр хэлбэл дурын бодит $x$ ба $y$-ийн хувьд $\dfrac{\partial u}{\partial x}=\dfrac{\partial v}{\partial y}$ бөгөөд эдгээр тухайн уламжлал $\mathbb R^2$ хавтгай даяар тасралтгүй; түүнээс гадна
+$$
+\dfrac{\partial u}{\partial y}=\frac\partial{\partial y}(e^x\cos y)=-e^x\sin y,\quad\dfrac{\partial v}{\partial x}=\frac\partial{\partial x}(e^x\sin y)=e^x\sin y,
+$$
+өөрөөр хэлбэл дурын бодит $x$ ба $y$-ийн хувьд $\dfrac{\partial u}{\partial y}=-\dfrac{\partial v}{\partial x}$ бөгөөд эдгээр тухайн уламжлал $\mathbb R^2$ хавтгай даяар тасралтгүй.
+
+[(2.1)](#e18-2-1) Коши–Риманы нөхцөл бодит тооны дурын $(x,y)$ хосын хувьд биелж, $\dfrac{\partial u}{\partial x}$, $\dfrac{\partial u}{\partial y}$, $\dfrac{\partial v}{\partial x}$, $\dfrac{\partial v}{\partial y}$ тухайн уламжлалууд дурын $(x,y)$ цэгийн орчинд оршин бөгөөд тасралтгүй тул $f'(z)$ уламжлал $\mathbb C$ комплекс хавтгайн дурын $z=x+iy$ цэгт оршин байна.
+
+Энэ уламжлалыг олъё:
+$$
+f'(z)=\dfrac{\partial u}{\partial x}+i\dfrac{\partial v}{\partial x}=e^x\cos y+i\cdot e^x\sin y=e^x(\cos y+i\sin y)=e^z.
+$$
+Ингээд $f'(z)=(e^z)'=e^z$ ($\forall z\in\mathbb C$).
+
+:::
+
+::: {#p18-2-2 .book-example}
+**18.2.2.** $f(z)=\bar z$ функцийн дифференциалчлагдах мужийг зааж, уламжлалыг бод.
+
+**Бодолт.** $\bar z=x-iy$ тул $u(x,y)=x$, $v(x,y)=-y$ ба дурын бодит $x$ ба $y$-ийн хувьд
+$$
+\dfrac{\partial u}{\partial x}=\frac{\partial x}{\partial x}=1,\quad\dfrac{\partial v}{\partial y}=\frac{\partial(-y)}{\partial y}=-1.
+$$
+Иймд $\dfrac{\partial u}{\partial x}=1\ne-1=\dfrac{\partial v}{\partial y}$ бөгөөд [(2.1)](#e18-2-1) Коши–Риманы хоёр нөхцөлийн эхнийх нь бодит тооны ямар ч $(x,y)$ хосын хувьд биелэхгүй. Энэ нь $f(z)=\bar z$ функц ямар ч $z\in\mathbb C$ цэгт дифференциалчлагдахгүй гэсэн үг.
+
+:::
+
+::: {#p18-2-3 .book-example}
+**18.2.3.** $\dfrac1z$ функцийн уламжлал оршин байх цэгүүдийг олж, уг уламжлалыг бод.
+
+**Бодолт.** *1-р арга.*
+$$
+f(z)=\frac1z=\frac1{x+iy}=\frac{x-iy}{(x+iy)(x-iy)}=\frac{x-iy}{x^2+y^2}
+$$
+тул
+$$
+u(x,y)=\frac x{x^2+y^2},\quad v(x,y)=-\frac y{x^2+y^2}.
+$$
+$\dfrac{\partial u}{\partial x}$, $\dfrac{\partial u}{\partial y}$, $\dfrac{\partial v}{\partial x}$, $\dfrac{\partial v}{\partial y}$ тухайн уламжлалуудыг олж, тэдгээр ямар цэгүүдийн орчинд оршин бөгөөд тасралтгүй байхыг, мөн ямар цэгүүдэд [(2.1)](#e18-2-1) Коши–Риманы нөхцөл биелэхийг тогтооё:
+$$
+\dfrac{\partial u}{\partial x}=\frac\partial{\partial x}\left(\frac x{x^2+y^2}\right)=\frac{\frac{\partial x}{\partial x}\cdot(x^2+y^2)-\frac\partial{\partial x}(x^2+y^2)\cdot x}{(x^2+y^2)^2}=\frac{(x^2+y^2)-2x\cdot x}{(x^2+y^2)^2}=\frac{y^2-x^2}{(x^2+y^2)^2},
+$$
+$$
+\dfrac{\partial v}{\partial y}=\frac\partial{\partial y}\left(-\frac y{x^2+y^2}\right)=-\frac{\frac{\partial y}{\partial y}\cdot(x^2+y^2)-\frac\partial{\partial y}(x^2+y^2)\cdot y}{(x^2+y^2)^2}=-\frac{(x^2+y^2)-2y\cdot y}{(x^2+y^2)^2}=\frac{y^2-x^2}{(x^2+y^2)^2},
+$$
+өөрөөр хэлбэл $x^2+y^2\ne0$ бол бодит тооны дурын $(x,y)$ хосын хувьд $\dfrac{\partial u}{\partial x}=\dfrac{\partial v}{\partial y}$. Эдгээр тухайн уламжлал $\mathbb R^2$ хавтгайн $(0,0)$-ээс бусад цэг бүрийн орчинд оршин бөгөөд тасралтгүй. Цаашилбал
+$$
+\dfrac{\partial u}{\partial y}=\frac\partial{\partial y}\left(\frac x{x^2+y^2}\right)=\frac{\frac{\partial x}{\partial y}\cdot(x^2+y^2)-\frac\partial{\partial y}(x^2+y^2)\cdot x}{(x^2+y^2)^2}=\frac{0\cdot(x^2+y^2)-2y\cdot x}{(x^2+y^2)^2}=-\frac{2xy}{(x^2+y^2)^2},
+$$
+$$
+\dfrac{\partial v}{\partial x}=\frac\partial{\partial x}\left(-\frac y{x^2+y^2}\right)=-\frac{\frac{\partial y}{\partial x}\cdot(x^2+y^2)-\frac\partial{\partial x}(x^2+y^2)\cdot y}{(x^2+y^2)^2}=-\frac{0\cdot(x^2+y^2)-2x\cdot y}{(x^2+y^2)^2}=\frac{2xy}{(x^2+y^2)^2},
+$$
+өөрөөр хэлбэл $x^2+y^2\ne0$ бол бодит тооны дурын $(x,y)$ хосын хувьд $\dfrac{\partial u}{\partial y}=-\dfrac{\partial v}{\partial x}$. Эдгээр тухайн уламжлал $\mathbb R^2$-ын $(0,0)$-ээс бусад цэг бүрийн орчинд оршин бөгөөд тасралтгүй.
+
+[(2.1)](#e18-2-1) Коши–Риманы нөхцөл $(0,0)$-ээс бусад бодит тооны дурын $(x,y)$ хосын хувьд биелж, $\dfrac{\partial u}{\partial x}$, $\dfrac{\partial u}{\partial y}$, $\dfrac{\partial v}{\partial x}$, $\dfrac{\partial v}{\partial y}$ тухайн уламжлалууд $\mathbb R^2\setminus\{(0,0)\}$-ийн дурын цэгийн орчинд оршин бөгөөд тасралтгүй тул $f'(z)$ уламжлал $\mathbb C$ комплекс хавтгайн $z=0$-ээс бусад дурын $z=x+iy$ цэгт оршин байна.
+
+Энэ уламжлалыг олъё:
+$$
+\begin{aligned}
+f'(z)&=\dfrac{\partial u}{\partial x}+i\dfrac{\partial v}{\partial x}=\frac{y^2-x^2}{(x^2+y^2)^2}+i\cdot\frac{2xy}{(x^2+y^2)^2}=\frac{y^2-x^2+i\cdot2xy}{(x^2+y^2)^2}=\\
+&=\frac{y^2-x^2+i\cdot2xy}{(x+iy)^2(x-iy)^2}=\frac{-(x^2-y^2-i\cdot2xy)}{(x+iy)^2(x^2-y^2-i\cdot2xy)}=-\frac1{(x+iy)^2}=-\frac1{z^2}.
+\end{aligned}
+$$
+Ингээд $f'(z)=\left(\dfrac1z\right)'=-\dfrac1{z^2}$ $\forall z\in\mathbb C$, $z\ne0$.
+
+Бодолтоос харахад энэ аргаар уламжлалыг олох нь тийм ч илэрхий биш байна. Энэ жишээнд уламжлалыг туйлын координатад бодох нь илүү зохимжтой.
+
+*2-р арга.*
+$$
+f(z)=\frac1z=\frac1{re^{i\varphi}}=\frac1r\cdot e^{-i\varphi}=\frac1r(\cos\varphi-i\sin\varphi)=\frac1r\cos\varphi+i\left(-\frac1r\sin\varphi\right)
+$$
+тул
+$$
+u(r,\varphi)=\frac1r\cos\varphi,\quad v(r,\varphi)=-\frac1r\sin\varphi.
+$$
+$\dfrac{\partial u}{\partial r}$ ба $\dfrac{\partial v}{\partial r}$ тухайн уламжлалыг олъё:
+$$
+\dfrac{\partial u}{\partial r}=\frac\partial{\partial r}\left(\frac1r\cos\varphi\right)=-\frac1{r^2}\cos\varphi,\quad\dfrac{\partial v}{\partial r}=\frac\partial{\partial r}\left(-\frac1r\sin\varphi\right)=\frac1{r^2}\sin\varphi.
+$$
+$\dfrac{\partial u}{\partial \varphi}$ ба $\dfrac{\partial v}{\partial \varphi}$ тухайн уламжлалыг бодох, мөн [(2.2)](#e18-2-2) Коши–Риманы нөхцөлийг шалгахыг уншигчид үлдээе.
+
+$f(z)=\dfrac1z$ функцийн уламжлалыг олъё:
+$$
+\begin{aligned}
+f'(z)&=\frac rz\left(\dfrac{\partial u}{\partial r}+i\dfrac{\partial v}{\partial r}\right)=\frac rz\left(-\frac1{r^2}\cos\varphi+i\cdot\frac1{r^2}\sin\varphi\right)=\\
+&=-\frac1{zr}(\cos\varphi-i\sin\varphi)=-\frac1{re^{i\varphi}\cdot r}\cdot e^{-i\varphi}=-\frac1{re^{i\varphi}\cdot re^{i\varphi}}=-\frac1{z^2}.
+\end{aligned}
+$$
+Нэгдүгээр аргаар бодсонтой ижил үр дүн гарлаа.
+
+:::
+
+::: {#p18-2-4 .book-example}
+**18.2.4.** $f(z)=z^n$ ($n\in\mathbb N$) функцийн дифференциалчлагдах мужийг зааж, $f'(z)$-ийг ол.
+
+**Бодолт.** 
+$$
+f(z)=z^n=(re^{i\varphi})^n=r^ne^{in\varphi}=r^n(\cos n\varphi+i\sin n\varphi)
+$$
+тул
+$$
+u(r,\varphi)=r^n\cos n\varphi,\quad v(r,\varphi)=r^n\sin n\varphi.
+$$
+$\dfrac{\partial u}{\partial r}$, $\dfrac{\partial v}{\partial r}$, $\dfrac{\partial u}{\partial \varphi}$, $\dfrac{\partial v}{\partial \varphi}$ тухайн уламжлалуудыг олж, тэдгээр хаана оршин бөгөөд тасралтгүй байхыг, мөн ямар цэгүүдэд [(2.2)](#e18-2-2) Коши–Риманы нөхцөл биелэхийг тогтооё:
+$$
+\dfrac{\partial u}{\partial r}=\frac\partial{\partial r}(r^n\cos n\varphi)=nr^{n-1}\cos n\varphi,\quad\dfrac{\partial v}{\partial \varphi}=\frac\partial{\partial\varphi}(r^n\sin n\varphi)=nr^n\cos n\varphi,
+$$
+өөрөөр хэлбэл дурын $(r,\varphi)$, $r>0$ хосын хувьд $\dfrac{\partial u}{\partial r}=\dfrac1r\dfrac{\partial v}{\partial \varphi}$; эдгээр тухайн уламжлал $r>0$ үед дурын $(r,\varphi)$ цэгт оршин бөгөөд тасралтгүй. Цаашилбал
+$$
+\dfrac{\partial v}{\partial r}=\frac\partial{\partial r}(r^n\sin n\varphi)=nr^{n-1}\sin n\varphi,\quad\dfrac{\partial u}{\partial \varphi}=\frac\partial{\partial\varphi}(r^n\cos n\varphi)=-nr^n\sin n\varphi,
+$$
+өөрөөр хэлбэл дурын $(r,\varphi)$, $r>0$ хосын хувьд $\dfrac{\partial v}{\partial r}=-\dfrac1r\dfrac{\partial u}{\partial \varphi}$; эдгээр тухайн уламжлал $r>0$ үед дурын $(r,\varphi)$ цэгт оршин бөгөөд тасралтгүй.
+
+[(2.2)](#e18-2-2) Коши–Риманы нөхцөл ($r>0$ үед) дурын $(r,\varphi)$ хосын хувьд биелж, $\dfrac{\partial u}{\partial r}$, $\dfrac{\partial u}{\partial \varphi}$, $\dfrac{\partial v}{\partial r}$, $\dfrac{\partial v}{\partial \varphi}$ тухайн уламжлалууд ($r>0$ үед) $(r,\varphi)$ цэг бүрийн орчинд оршин бөгөөд тасралтгүй тул $f'(z)$ уламжлал $\mathbb C$ комплекс хавтгайн дурын $z=re^{i\varphi}$ цэгт ($z=0$ цэгийг эс тооцож магадгүй) оршин байна.
+
+Энэ уламжлалыг олъё:
+$$
+\begin{aligned}
+f'(z)&=(z^n)'=\frac rz\left(\dfrac{\partial u}{\partial r}+i\dfrac{\partial v}{\partial r}\right)=\frac r{re^{i\varphi}}\left(nr^{n-1}\cos n\varphi+inr^{n-1}\sin n\varphi\right)=\\
+&=\frac{nr^{n-1}}{e^{i\varphi}}(\cos n\varphi+i\sin n\varphi)=nr^{n-1}\cdot\frac{e^{in\varphi}}{e^{i\varphi}}=nr^{n-1}\cdot e^{i(n-1)\varphi}=n\cdot\left(re^{i\varphi}\right)^{n-1}=nz^{n-1}.
+\end{aligned}
+$$
+Ингээд $f'(z)=(z^n)'=nz^{n-1}$ $\forall z\in\mathbb C$ ($z\ne0$). $z=0$ цэгт [(2.1)](#e18-2-1) Коши–Риманы нөхцөлийг шалгах, энэ цэг дэх функцийн уламжлалыг бодохыг уншигчид үлдээе.
+
+:::
+
+*Өгсөн $f(z)$ функцийн $f'(z)$ уламжлал оршин байх цэгүүдийг зааж, эдгээр цэг дэх уламжлалыг ол:*
+
+[**18.2.5.**]{#p18-2-5} $f(z)=i\bar z$.
+
+[**18.2.6.**]{#p18-2-6} $f(z)=z+2i$.
+
+[**18.2.7.**]{#p18-2-7} $f(z)=iz^2-3z+1$.
+
+[**18.2.8.**]{#p18-2-8} $f(z)=z\operatorname{Re}z$.
+
+[**18.2.9.**]{#p18-2-9} $f(z)=z^6$.
+
+[**18.2.10.**]{#p18-2-10} $f(z)=\dfrac1{z^3}$.
+
+[**18.2.11.**]{#p18-2-11} $f(z)=\ln(z^2)$.
+
+[**18.2.12.**]{#p18-2-12} $f(z)=\operatorname{Ln}(z^2)$.
+
+[**18.2.13.**]{#p18-2-13} $f(z)=\operatorname{ch} z$.
+
+[**18.2.14.**]{#p18-2-14} $f(z)=\sin\bar z$.
+
+[**18.2.15.**]{#p18-2-15} $f(z)=\sin(z+2i)$.
+
+[**18.2.16.**]{#p18-2-16} $f(z)=\cos(iz)$.
+
+::: {#p18-2-17 .book-example}
+**18.2.17.** $v(x,y)=2xy-3$ функц $\Delta v=0$ нөхцөлийг хангах цэгүүдийн олонлогийг ол. $\operatorname{Im}f=v$ байх, ямар нэгэн $D$ мужид аналитик $f(z)$ ($z=x+iy$) функц оршин байх эсэхийг тогтоо. Ийм $f(z)$ функц оршин байвал түүнийг ол.
+
+**Бодолт.** 1. Тухайн уламжлалуудыг олъё:
+$$
+\dfrac{\partial v}{\partial x}=2y,\quad\dfrac{\partial v}{\partial y}=2x,\quad\frac{\partial^2v}{\partial x^2}=0,\quad\frac{\partial^2v}{\partial y^2}=0.
+$$
+Иймд дурын бодит $x$ ба $y$-ийн хувьд
+$$
+\Delta v=\frac{\partial^2v}{\partial x^2}+\frac{\partial^2v}{\partial y^2}=0,
+$$
+өөрөөр хэлбэл $v(x,y)$ функц $\mathbb R^2$ хавтгай даяар гармоник. Энэ нь
+$$
+f(z)=f(x+iy)=u(x,y)+iv(x,y)
+$$
+байх, $\mathbb C$ комплекс хавтгай даяар аналитик $f(z)$ функц оршин байна гэсэн үг.
+
+2. $u(x,y)$ бодит хэсгийг олъё. [(2.1)](#e18-2-1) Коши–Риманы нөхцөлийн эхнийх нь $\dfrac{\partial u}{\partial x}=\dfrac{\partial v}{\partial y}=2x$ тэнцэтгэлийг өгөх ба эндээс $u(x,y)$ функцийг $\varphi(y)$ нэмэгдэхүүний (зөвхөн $y$-ээс хамаарах, $x$-ээс хамаарахгүй функцийн) нарийвчлалтайгаар дараах байдлаар тодорхойлж болно:
+$$
+u(x,y)=\int\dfrac{\partial u}{\partial x}\,dx+\varphi(y)=\int2x\,dx+\varphi(y)=x^2+\varphi(y).
+$$
+[(2.1)](#e18-2-1) нөхцөлийн хоёр дахиар $\dfrac{\partial u}{\partial y}=-\dfrac{\partial v}{\partial x}=-2y$ тэнцэтгэл биелэх тул
+$$
+\dfrac{\partial u(x,y)}{\partial y}=\frac\partial{\partial y}(x^2+\varphi(y))=-2y,
+$$
+өөрөөр хэлбэл
+$$
+\frac\partial{\partial y}(x^2)+\frac\partial{\partial y}(\varphi(y))=0+\varphi'(y)=-2y.
+$$
+Сүүлчийн тэнцэтгэлээс
+$$
+\varphi(y)=\int(-2y)\,dy=-y^2+C,
+$$
+энд $C=\text{const}$, $C\in\mathbb R$. Тэгэхээр $u(x,y)=x^2-y^2+C$, эндээс эцэст нь
+$$
+\begin{aligned}
+f(z)&=f(x+iy)=u(x,y)+iv(x,y)=(x^2-y^2+C)+i(2xy-3)=\\
+&=(x^2-y^2+i\cdot2xy)+C-3i=(x+iy)^2+C-3i=z^2+C-3i.
+\end{aligned}
+$$
+
+:::
+
+::: {#p18-2-18 .book-example}
+**18.2.18.** $u(x,y)=e^x\cos y$ функц $\Delta u=0$ нөхцөлийг хангах цэгүүдийн олонлогийг ол. $\operatorname{Re}f=u$ байх, ямар нэгэн $D$ мужид аналитик $f(z)$ ($z=x+iy$)[^s18d] функц оршин байх эсэхийг тогтоо. Ийм $f(z)$ функц оршин байвал түүнийг ол.
+
+**Бодолт.** 1. Тухайн уламжлалуудыг олъё:
+$$
+\dfrac{\partial u}{\partial x}=\frac\partial{\partial x}(e^x\cos y)=e^x\cos y,\quad\dfrac{\partial u}{\partial y}=\frac\partial{\partial y}(e^x\cos y)=-e^x\sin y,
+$$
+$$
+\frac{\partial^2u}{\partial x^2}=\frac\partial{\partial x}(e^x\cos y)=e^x\cos y,\quad\frac{\partial^2u}{\partial y^2}=\frac\partial{\partial y}(-e^x\sin y)=-e^x\cos y.
+$$
+Иймд
+$$
+\Delta u=\frac{\partial^2u}{\partial x^2}+\frac{\partial^2u}{\partial y^2}=e^x\cos y-e^x\cos y=0\quad\forall(x,y)\in\mathbb R^2.
+$$
+Ингээд $u(x,y)$ функц $\mathbb C$ хавтгайд гармоник, иймд $f(z)=f(x+iy)=u(x,y)+iv(x,y)$ байх, $\mathbb C$ дээр аналитик $f(z)$ функц оршин байна.
+
+2. $v(x,y)$ хуурмаг хэсгийг олъё. [(2.1)](#e18-2-1) Коши–Риманы нөхцөлийн эхнийх нь $\dfrac{\partial u}{\partial x}=\dfrac{\partial v}{\partial y}=e^x\cos y$ тэнцэтгэлийг өгөх ба эндээс $v(x,y)$ функцийг $\varphi(x)$ нэмэгдэхүүний (зөвхөн $x$-ээс хамаарах, $y$-ээс хамаарахгүй функцийн) нарийвчлалтайгаар дараах байдлаар тодорхойлж болно:
+$$
+v(x,y)=\int\dfrac{\partial v}{\partial y}\,dy+\varphi(x)=\int e^x\cos y\,dy+\varphi(x)=e^x\sin y+\varphi(x).
+$$
+[(2.1)](#e18-2-1) нөхцөлийн хоёр дахиар
+$$
+\dfrac{\partial v}{\partial x}=-\dfrac{\partial u}{\partial y}=-(-e^x\sin y)=e^x\sin y
+$$
+тул
+$$
+\frac\partial{\partial x}(e^x\sin y+\varphi(x))=e^x\sin y,
+$$
+$$
+\frac\partial{\partial x}(e^x\sin y)+\frac\partial{\partial x}(\varphi(x))=e^x\sin y+\varphi'(x)=e^x\sin y.
+$$
+Иймд $\varphi'(x)=0$, эндээс $\varphi(x)=C$, энд $C\in\mathbb R$. Тэгэхээр $v(x,y)=e^x\sin y+C$ ба
+$$
+\begin{aligned}
+f(z)&=f(x+iy)=u(x,y)+iv(x,y)=e^x\cos y+i(e^x\sin y+C)=\\
+&=e^x(\cos y+i\sin y)+iC=e^z+iC.
+\end{aligned}
+$$
+
+:::
+
+::: {#p18-2-19 .book-example}
+**18.2.19.** $v(x,y)=\dfrac{\cos x}y$ скаляр орон гармоник байх эсэхийг тогтоо ([16.2](16-2.qmd)-ыг үз). $\operatorname{Im}f=v$ байх, ямар нэгэн $D$ мужид аналитик $f(z)$ ($z=x+iy$) функц оршин байх уу? Ийм $f(z)$ функц оршин байвал түүнийг ол.
+
+**Бодолт.** Тухайн уламжлалуудыг олъё:
+$$
+\dfrac{\partial v}{\partial x}=\frac\partial{\partial x}\left(\frac{\cos x}y\right)=-\frac{\sin x}y,\quad\dfrac{\partial v}{\partial y}=\frac\partial{\partial y}\left(\frac{\cos x}y\right)=-\frac{\cos x}{y^2},
+$$
+$$
+\frac{\partial^2v}{\partial x^2}=-\frac{\cos x}y,\quad\frac{\partial^2v}{\partial y^2}=\frac{2\cos x}{y^3}.
+$$
+Иймд
+$$
+\Delta v=\frac{\partial^2v}{\partial x^2}+\frac{\partial^2v}{\partial y^2}=-\frac{\cos x}y+\frac{2\cos x}{y^3}=\frac{\cos x}{y^3}(2-y^2).
+$$
+Эндээс $y=\pm\sqrt2$ үед эсвэл $x=\dfrac\pi2+\pi k$, $k\in\mathbb Z$, $y\ne0$ үед $\Delta v=0$ болох нь харагдаж байна.
+
+$\Delta v=0$ байх бүх цэгийн олонлог $\mathbb R^2$ дээр ямар ч муж үүсгэхгүй, иймд $v(x,y)$ хуурмаг хэсэгтэй ямар ч аналитик $f(z)=f(x+iy)$ функц оршин байхгүй.
+
+:::
+
+*$u(x,y)$ (эсвэл $v(x,y)$) функц гармоник байх цэгүүдийн олонлогийг ол. $\operatorname{Re}f=u$ (харгалзан $\operatorname{Im}f=v$) байх, ямар нэгэн $D$ мужид аналитик $f(z)$ ($z=x+iy$) функц оршин байх эсэхийг тогтоо. Ийм $f(z)$ функц оршин байвал түүнийг ол.*
+
+[**18.2.20.**]{#p18-2-20} $u(x,y)=x$.
+
+[**18.2.21.**]{#p18-2-21} $v(x,y)=y^2-x^2-2$.
+
+[**18.2.22.**]{#p18-2-22} $v(x,y)=-\dfrac1y$.
+
+[**18.2.23.**]{#p18-2-23} $v(x,y)=3xy^2-x^3+7y$.
+
+[**18.2.24.**]{#p18-2-24} $u(x,y)=\cos y\operatorname{ch} x$.
+
+[**18.2.25.**]{#p18-2-25} $u(x,y)=e^x\operatorname{ch} y$.
+
+[**18.2.26.**]{#p18-2-26} $v(x,y)=\dfrac x{x^2+y^2}$.
+
+[**18.2.27.**]{#p18-2-27} $v(x,y)=-\cos2x\operatorname{sh}2y+3x$.
+
+[**18.2.28.**]{#p18-2-28} $u(x,y)=\ln(x^2+y^2)$.
+
+[**18.2.29.**]{#p18-2-29} $v(x,y)=\operatorname{arctg}\dfrac xy+2y$.
+
+## Нэмэлт бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-18.qmd#ans-18-2)
+:::
+
+*Өгсөн $f(z)$ функцийн $f'(z)$ уламжлал оршин байх цэгүүдийг зааж, эдгээр цэг дэх уламжлалыг ол:*
+
+[**18.2.30.**]{#p18-2-30} $f(z)=\operatorname{Im}z$.
+
+[**18.2.31.**]{#p18-2-31} $f(z)=\dfrac1{\bar z}$.
+
+[**18.2.32.**]{#p18-2-32} $f(z)=\ln(iz)$.
+
+[**18.2.33.**]{#p18-2-33} $f(z)=\dfrac z{|z|}$.
+
+[**18.2.34.**]{#p18-2-34} $f(z)=e^{3z}$.
+
+[**18.2.35.**]{#p18-2-35} $f(z)=i\operatorname{sh}\bar z$.
+
+[**18.2.36.**]{#p18-2-36} Хуурмаг хэсэг нь $x^2-y$ байх, $\mathbb C$ хавтгай даяар аналитик функц оршин байхгүй гэж батал.
+
+*$u(x,y)$ функц гармоник байх цэгүүдийн олонлогийг ол. Энэ олонлог дээр аналитик, бодит хэсэг нь $u(x,y)$ байх $f(z)=f(x+iy)$ функцийг ол. Харгалзах $v(x,y)$ хуурмаг хэсгийг заа.*
+
+[**18.2.37.**]{#p18-2-37} $u(x,y)=y+x^2-y^2+1$.
+
+[**18.2.38.**]{#p18-2-38} $u(x,y)=e^{-y}\cos x-x$.
+
+[**18.2.39.**]{#p18-2-39} $u(x,y)=-\dfrac y{2(x^2+y^2)}+x^2-y^2$.
+
+[**18.2.40.**]{#p18-2-40} $u(x,y)=\dfrac{y^2-x^2}{(x^2+y^2)^2}$.
+
+## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-18.qmd#ans-18-2)
+:::
+
+[**18.2.41.**]{#p18-2-41} Функц $z_0$ цэгт дифференциалчлагдах боловч энэ цэгт аналитик биш байж болох уу?
+
+[**18.2.42.**]{#p18-2-42} Функц зөвхөн ганц цэгт аналитик байж болох уу?
+
+[**18.2.43.**]{#p18-2-43} Мужид аналитик функц
+а) энэ мужид аналитик биш хоёр функцийн нийлбэр;
+б) энэ мужид аналитик биш хоёр функцийн үржвэр;
+в) энэ мужид аналитик биш хоёр функцийн ноогдвор;
+г) энэ мужид аналитик ба аналитик биш функцийн нийлбэр;
+д) тэгээс ялгаатай аналитик функц ба энэ мужид аналитик биш функцийн үржвэр
+байж болох уу?
+
+[**18.2.44.**]{#p18-2-44} $\operatorname{Re}f(z)$ ба $\operatorname{Im}f(z)$ нь $D$ мужид гармоник функц бол $f(z)$ функц энэ мужид аналитик гэдэг үнэн үү?
+
+[**18.2.45.**]{#p18-2-45} Нэг холбоост мужид аналитик хоёр функцийн бодит хэсэг нь
+а) давхцдаг;
+б) тогтмол нэмэгдэхүүнээр ялгагддаг;
+в) тогтмол үржигдэхүүнээр ялгагддаг
+бол тэдгээр функцийн талаар юу хэлж болох вэ?
+
+[**18.2.46.**]{#p18-2-46} Дифференциалчлагдах $f(z)$ функцийн хувьд дараахыг батал:
+а) $\dfrac\partial{\partial z}(\operatorname{Re}f(z))=\dfrac12f'(z)$;
+б) $\dfrac\partial{\partial z}(\operatorname{Im}f(z))=\dfrac1{2i}f'(z)$.
+
+[**18.2.47.**]{#p18-2-47} Лапласын тэгшитгэлийг дараах хэлбэрээр бичиж болно гэж батал:
+$$
+\frac{\partial^2f}{\partial z\,\partial\bar z}=0.
+$$
+
+[^s18c]: Өөрөөр хэлбэл өөрийгөө огтлолцдоггүй битүү шугамаар хязгаарлагдсан муж. Цаашдын бодлогуудад гарах мужууд нэг холбоост.
+
+[^s18d]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 450, 451-р хуудсанд энд ба 18.2.19 бодлогод $z=x+iv$ гэж хэвлэсэн. Мөн 450-р хуудсанд доорх $\frac{\partial^2u}{\partial y^2}$-ийг $\frac\partial{\partial y}(-e^x\cos y)$ гэж, 451-р хуудсанд $\varphi(x)=C$-г $\varphi(y)=C$ гэж хэвлэсэн.

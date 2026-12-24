@@ -1,0 +1,496 @@
+# 18.3 Комплекс хувьсагчийн функцийг интегралчлах {#s18-3 .unnumbered}
+
+::: {.book-def}
+Комплекс хавтгайд чиглэлтэй, хэсэгчлэн гөлгөр $l$ муруй өгөгдсөн ба түүн дээр $f(z)$ функц тодорхойлогдсон байг. Энэ муруйг $l$ муруйн эхлэл $z_0$ цэгээс $l$-ийн төгсгөл $z_n$ цэг рүү чиглэлд дугаарласан $z_0,z_1,\ldots,z_n$ цэгүүдээр $n$ хэсэгт $(z_{k-1},z_k)$ хувааж, хэсэг бүр дээр ямар нэг $c_k$ ($k=1,2,\ldots,n$) цэг сонгоё. *$f(z)$ функцийн $l$ муруйгаарх интеграл* гэж
+[$$
+\lim_{\max|z_k-z_{k-1}|\to0}\sum_{k=1}^nf(c_k)(z_k-z_{k-1})=\int\limits_{l}f(z)\,dz \tag{3.1}
+$$]{#e18-3-1}
+хязгаарыг (хэрэв энэ хязгаар оршин бөгөөд $z_k$ хуваалтын цэгүүд ба $c_k$ завсрын цэгүүдийн сонголтоос хамаарахгүй бол) хэлнэ.
+:::
+
+$f(z)$ функц $l$ муруй дээр тасралтгүй бол [(3.1)](#e18-3-1) интеграл оршин байна.
+
+$z=x+iy$ ба $f(z)=u(x,y)+iv(x,y)$ бол
+[$$
+\begin{aligned}
+\int\limits_{l}f(z)\,dz&=\int\limits_{l}(u(x,y)+iv(x,y))\,d(x+iy)=\int\limits_{l}(u(x,y)+iv(x,y))(dx+i\,dy)=\\
+&=\int\limits_{l}(u(x,y)\,dx-v(x,y)\,dy)+i\int\limits_{l}(v(x,y)\,dx+u(x,y)\,dy),
+\end{aligned} \tag{3.2}
+$$]{#e18-3-2}
+өөрөөр хэлбэл [(3.1)](#e18-3-1) интегралыг 2-р төрлийн хоёр муруй шугаман интегралын нийлбэр хэлбэрээр бичиж болно.
+
+$l$ муруй $y=y(x)$ тэгшитгэлээр эсвэл $y=y(t)$, $x=x(t)$ параметрт хос тэгшитгэлээр өгөгдсөн бол [(3.2)](#e18-3-2) томьёонд
+$$
+dy=dy(x)=y'(x)\,dx
+$$
+эсвэл харгалзан
+$$
+dx=dx(t)=x'(t)\,dt,\quad dy=dy(t)=y'(t)\,dt
+$$
+гэж бичиж болно.
+
+$t$ параметрээр $\varphi=\arg z$ өнцгийг сонгох нь элбэг.
+
+::: {.book-def}
+$F(z)$ функц $D$ мужид дифференциалчлагддаг ба $F'(z)=f(z)$ $\forall z\in D$ бол түүнийг $f(z)$ функцийн $D$ муж дахь *эх функц* гэнэ.
+:::
+
+::: {#t18-2 .book-theorem}
+**Теорем 18.2.** $f(z)$ функц нэг холбоост $D$ мужид аналитик, $l$ нь $D$-д бүхлээрээ орших ($z_1$ эхлэлийн ба $z_2$ төгсгөлийн цэгтэй) ямар нэгэн муруй байг. Тэгвэл
+
+1) $D$ дээр $f(z)$-ийн $F(z)$ эх функц оршин байх ба $\displaystyle \int\limits_{l}f(z)\,dz$ интегралын хувьд *Ньютон–Лейбницийн томьёо*
+[$$
+\int\limits_{l}f(z)\,dz=F(z_2)-F(z_1) \tag{3.3}
+$$]{#e18-3-3}
+биелнэ, өөрөөр хэлбэл энэ интеграл $l$ муруйн хэлбэрээс хамаарахгүй, $z_1$ эхлэлийн ба $z_2$ төгсгөлийн цэгээс хамаарна;
+
+2) $l$ битүү муруй бол *Кошийн теорем*
+[$$
+\oint\limits_{l}f(z)\,dz=0 \tag{3.4}
+$$]{#e18-3-4}
+биелнэ ($\displaystyle \oint\limits_{l}$-ээр битүү $l$ муруйгаарх интегралыг тэмдэглэнэ);
+
+3) $z_0$ цэг битүү $l$ муруйн дотор оршиж байвал *Кошийн интеграл томьёо*
+[$$
+f(z_0)=\frac1{2\pi i}\oint\limits_{l}\frac{f(z)}{z-z_0}\,dz \tag{3.5}
+$$]{#e18-3-5}
+ба
+[$$
+f^{(n)}(z_0)=\frac{n!}{2\pi i}\oint\limits_{l}\frac{f(z)}{(z-z_0)^{n+1}}\,dz,\quad n=1,2,\ldots \tag{3.6}
+$$]{#e18-3-6}
+биелнэ ($l$ муруйг цагийн зүүний эсрэг тойрно).
+
+:::
+
+::: {#p18-3-1 .book-example}
+**18.3.1.** $l$ нь дараах байх $\displaystyle J=\int\limits_{l}\operatorname{Im}z\,dz$ интегралыг бод:
+а) $0$ цэгээс $1+2i$ цэг хүртэлх шулууны хэрчим;
+б) $y=2x^2$ параболын $0$ цэгээс $1+2i$ цэг хүртэлх нум.
+
+**Бодолт.** а) $l$ нь $y=2x$ шулууны хэрчим (Зураг 237) ба $\operatorname{Im}z=y$ тул
+$$
+\begin{aligned}
+J&=\int\limits_{l}y\,d(x+iy)=\int\limits_{0}^{1}2x\,d(x+i\cdot2x)=\int\limits_{0}^{1}2x\cdot(dx+2i\,dx)=\int\limits_{0}^{1}2x\,dx+\int\limits_{0}^{1}2x\cdot2i\,dx=\\
+&=2\int\limits_{0}^{1}x\,dx+4i\int\limits_{0}^{1}x\,dx=(2+4i)\cdot\frac{x^2}2\Big|_0^1=(1+2i)\cdot(1^2-0^2)=1+2i.
+\end{aligned}
+$$
+
+::: {.book-figure}
+![](images/18-3-237.png)
+
+Зураг 237
+:::
+
+::: {.book-figure}
+![](images/18-3-238.png)
+
+Зураг 238
+:::
+
+б) $l$-ийн бүх цэгийн хувьд $y=2x^2$ тул (Зураг 238)
+$$
+\begin{aligned}
+J&=\int\limits_{l}y\,d(x+iy)=\int\limits_{0}^{1}2x^2\,d(x+i\cdot2x^2)=\int\limits_{0}^{1}2x^2(dx+2i\,d(x^2))=\\
+&=\int\limits_{0}^{1}2x^2(dx+2i\cdot2x\,dx)=2\int\limits_{0}^{1}x^2\,dx+8i\int\limits_{0}^{1}x^3\,dx=\\
+&=2\cdot\frac{x^3}3\Big|_0^1+8i\cdot\frac{x^4}4\Big|_0^1=\frac23(1-0)+2i(1-0)=\frac23+2i.
+\end{aligned}
+$$
+Энэ жишээ $l$ нь $D$ муж дахь $z_1$ эхлэлийн ба $z_2$ төгсгөлийн цэгтэй муруй, $f(z)$ нь $D$ дээр аналитик биш функц бол
+$$
+\int\limits_{l}f(z)\,dz
+$$
+интеграл ерөнхийдөө зөвхөн $z_1$ ба $z_2$ цэгээс биш, мөн $l$ муруйн хэлбэрээс хамаардгийг харуулж байна.
+
+:::
+
+::: {#p18-3-2 .book-example}
+**18.3.2.** $l$ нь $|z|=2$ тойргийн $\arg z\in\left[\dfrac\pi2,\pi\right]$ хэсэг байх
+$$
+J=\int\limits_{l}(i\bar z+z^2)\,dz
+$$
+интегралыг бод.
+
+**Бодолт.** $l$-ийн бүх цэгийн хувьд $r=|z|=2$ тэнцэтгэл биелэх тул (Зураг 239)
+$$
+z=re^{i\varphi}=2e^{i\varphi},\quad\bar z=2e^{-i\varphi},\quad z^2=\left(2e^{i\varphi}\right)^2=4e^{i\cdot2\varphi},
+$$
+$$
+dz=d(2e^{i\varphi})=2ie^{i\varphi}\,d\varphi,\quad\varphi=\arg z\in\left[\frac\pi2,\pi\right].
+$$
+Эндээс
+$$
+\begin{aligned}
+J&=\int\limits_{\frac\pi2}^\pi(i\cdot2e^{-i\varphi}+4e^{2i\varphi})2ie^{i\varphi}\,d\varphi=\int\limits_{\frac\pi2}^\pi\left(i^2\cdot4e^{-i\varphi+i\varphi}+8ie^{2i\varphi+i\varphi}\right)d\varphi=\\
+&=\int\limits_{\frac\pi2}^\pi(-4+8ie^{3i\varphi})\,d\varphi=-4\int\limits_{\frac\pi2}^\pi d\varphi+8i\int\limits_{\frac\pi2}^\pi e^{3i\varphi}\,d\varphi=-4\varphi\Big|_{\frac\pi2}^\pi+8i\cdot\frac{e^{3i\varphi}}{3i}\Big|_{\frac\pi2}^\pi=\\
+&=-4\left(\pi-\frac\pi2\right)+\frac83\left(e^{3i\pi}-e^{3i\frac\pi2}\right)=-4\cdot\frac\pi2+\frac83(-1-(-i))=-2\pi-\frac83+\frac83i.
+\end{aligned}
+$$
+
+::: {.book-figure}
+![](images/18-3-239.png)
+
+Зураг 239
+:::
+
+:::
+
+::: {#p18-3-3 .book-example}
+**18.3.3.** $l$ нь $0$ цэгээс $\pi+i\pi$ цэг хүртэлх шулууны хэрчим байх
+$$
+J=\int\limits_{l}\sin z\,dz
+$$
+интегралыг бод.
+
+**Бодолт.** $l$ дээр хаа сайгүй $y=x$ (Зураг 240), харин $\sin z=\sin x\operatorname{ch} y+i\cos x\operatorname{sh} y$ ([18.1.1](18-1.qmd#p18-1-1) бодлогыг үз) тул
+$$
+\begin{aligned}
+J&=\int\limits_{l}(\sin x\operatorname{ch} y+i\cos x\operatorname{sh} y)\,d(x+iy)=\int\limits_{0}^{\pi}(\sin x\operatorname{ch} x+i\cos x\operatorname{sh} x)\,d(x+ix)=\\
+&=\int\limits_{0}^{\pi}(\sin x\operatorname{ch} x-\cos x\operatorname{sh} x)\,dx+i\int\limits_{0}^{\pi}(\sin x\operatorname{ch} x+\cos x\operatorname{sh} x)\,dx=(J_1-J_2)+i(J_1+J_2),
+\end{aligned}
+$$
+энд
+$$
+J_1=\int\limits_{0}^{\pi}\sin x\operatorname{ch} x\,dx;\quad J_2=\int\limits_{0}^{\pi}\cos x\operatorname{sh} x\,dx.
+$$
+
+::: {.book-figure}
+![](images/18-3-240.png)
+
+Зураг 240
+:::
+
+Хэсэгчлэн интегралчлах томьёог хоёр удаа хэрэглэж, $d(\sin x)=\cos x\,dx$, $d(\cos x)=-\sin x\,dx$, $d(\operatorname{sh} x)=\operatorname{ch} x\,dx$, $d(\operatorname{ch} x)=\operatorname{sh} x\,dx$ гэдгийг тооцон $J_1$ ба $J_2$-ыг олъё:
+$$
+\begin{aligned}
+J_1&=\int\limits_{0}^{\pi}\sin x\,d(\operatorname{sh} x)=\sin x\operatorname{sh} x\Big|_0^\pi-\int\limits_{0}^{\pi}\operatorname{sh} x\,d(\sin x)=\\
+&=\sin\pi\operatorname{sh}\pi-\sin0\operatorname{sh}0-\int\limits_{0}^{\pi}\operatorname{sh} x\cos x\,dx=0-\int\limits_{0}^{\pi}\cos x\,d(\operatorname{ch} x)=\\
+&=-\left(\cos x\operatorname{ch} x\Big|_0^\pi-\int\limits_{0}^{\pi}\operatorname{ch} x\,d(\cos x)\right)=-(\cos\pi\operatorname{ch}\pi-\cos0\operatorname{ch}0)+\int\limits_{0}^{\pi}\operatorname{ch} x(-\sin x)\,dx=\\
+&=-(-1\cdot\operatorname{ch}\pi-1\cdot1)-\int\limits_{0}^{\pi}\sin x\operatorname{ch} x\,dx=\operatorname{ch}\pi+1-J_1,
+\end{aligned}
+$$
+эндээс $2J_1=\operatorname{ch}\pi+1$, иймд $J_1=\dfrac12(\operatorname{ch}\pi+1)$.
+
+Үүнтэй адилаар
+$$
+\begin{aligned}
+J_2&=\int\limits_{0}^{\pi}\cos x\,d(\operatorname{ch} x)=\cos x\operatorname{ch} x\Big|_0^\pi-\int\limits_{0}^{\pi}\operatorname{ch} x\,d(\cos x)=\\
+&=\cos\pi\operatorname{ch}\pi-\cos0\operatorname{ch}0+\int\limits_{0}^{\pi}\operatorname{ch} x\sin x\,dx=-\operatorname{ch}\pi-1+\int\limits_{0}^{\pi}\sin x\,d(\operatorname{sh} x)=\\
+&=-\operatorname{ch}\pi-1+\sin x\operatorname{sh} x\Big|_0^\pi-\int\limits_{0}^{\pi}\operatorname{sh} x\,d(\sin x)=\\
+&=-\operatorname{ch}\pi-1+(\sin\pi\operatorname{sh}\pi-\sin0\operatorname{sh}0)-\int\limits_{0}^{\pi}\operatorname{sh} x\cos x\,dx=-\operatorname{ch}\pi-1-J_2,
+\end{aligned}
+$$
+эндээс $2J_2=-(\operatorname{ch}\pi+1)$, өөрөөр хэлбэл $J_2=-\dfrac12(\operatorname{ch}\pi+1)=-J_1$.
+
+Ингээд
+$$
+J=\int\limits_{l}\sin z\,dz=(J_1-J_2)+i(J_1+J_2)=2J_1+i\cdot0=\operatorname{ch}\pi+1.
+$$
+
+:::
+
+::: {#p18-3-4 .book-example}
+**18.3.4.** $l$ нь дараах байх
+$$
+J=\int\limits_{l}z^k\,dz
+$$
+интегралыг бод:
+а) $|z|=1$, $\arg z\in[0,2\pi]$ тойрог ($z$ цэг $|z|=1$ тойргоор бүтэн нэг эргэнэ);
+б) $|z|=1$, $\arg z\in[0,4\pi]$ тойрог ($z$ цэг $|z|=1$ тойргоор бүтэн хоёр эргэнэ).
+
+**Бодолт.** $l$-ийн бүх цэгийн хувьд $r=|z|=1$ тэнцэтгэл биелэх тул (Зураг 241)
+$$
+z=re^{i\varphi}=e^{i\varphi},\quad z^k=e^{ik\varphi},\quad dz=d(e^{i\varphi})=ie^{i\varphi}\,d\varphi.
+$$
+
+::: {.book-figure}
+![](images/18-3-241.png)
+
+Зураг 241
+:::
+
+а) $\varphi=\arg z\in[0,2\pi]$ үед интегралыг бодъё:
+$$
+J=\int\limits_{0}^{2\pi}e^{ik\varphi}\cdot ie^{i\varphi}\,d\varphi=i\int\limits_{0}^{2\pi}e^{i(k+1)\varphi}\,d\varphi=
+$$
+$$
+=\begin{cases}i\int\limits_0^{2\pi}e^0\,d\varphi=i\varphi\Big|_0^{2\pi}=2\pi i,&k+1=0\text{, өөрөөр хэлбэл }k=-1\text{ үед},\\ i\dfrac{e^{i(k+1)\varphi}}{i(k+1)}\Big|_0^{2\pi}=\dfrac1{k+1}\left(e^{i(k+1)\cdot2\pi}-e^{i(k+1)\cdot0}\right)=0,&k+1\ne0\text{ үед.}\end{cases}
+$$
+Ингээд
+$$
+\int\limits_{l}\frac{dz}z=2\pi i\ (k=-1\text{ тохиолдолд})\quad\text{ба}\quad\int\limits_{l}z^k\,dz=0\ (k\ne-1\text{ үед}),
+$$
+тухайлбал
+$$
+\int\limits_{l}z\,dz=\int\limits_{l}z^2\,dz=\int\limits_{l}z^{10}\,dz=\int\limits_{l}\frac{dz}{z^2}=\int\limits_{l}\frac{dz}{z^3}=\int\limits_{l}\frac{dz}{z^{100}}=0.
+$$
+
+б) $\varphi=\arg z\in[0,4\pi]$ үед интегралыг бодъё:
+$$
+J=\int\limits_{0}^{4\pi}e^{ik\varphi}\cdot ie^{i\varphi}\,d\varphi=i\int\limits_{0}^{4\pi}e^{i(k+1)\varphi}\,d\varphi=
+$$
+$$
+=\begin{cases}i\int\limits_0^{4\pi}e^0\,d\varphi=i\varphi\Big|_0^{4\pi}=4\pi i,&k=-1\text{ үед},\\ i\dfrac{e^{i(k+1)\varphi}}{i(k+1)}\Big|_0^{4\pi}=\dfrac1{k+1}\left(e^{i(k+1)\cdot4\pi}-e^{i(k+1)\cdot0}\right)=0,&k\ne-1\text{ үед.}\end{cases}
+$$
+Ингээд ийм $l$ муруйн хувьд
+$$
+\int\limits_{l}\frac{dz}z=4\pi i\ (k=-1\text{ тохиолдолд})\quad\text{ба}\quad\int\limits_{l}z^k\,dz=0\ (k\ne-1\text{ үед}).
+$$
+
+:::
+
+::: {#p18-3-5 .book-example}
+**18.3.5.** Интеграл доорх функцийн аналитик чанарыг ашиглан
+$$
+\int\limits_{l}\sin z\,dz
+$$
+интегралыг бод, энд $l$ — $O$ цэгээс $\pi+i\pi$ цэг хүртэлх шулууны хэрчим.
+
+**Бодолт.** $\sin z$ функц $\mathbb C$ комплекс хавтгай даяар аналитик, харин $(-\cos z)$ функц $\mathbb C$ дээр $\sin z$-ийн эх функц болох нь илэрхий, иймд
+$$
+\begin{aligned}
+\int\limits_{l}\sin z\,dz&=(-\cos z)\Big|_0^{\pi+i\pi}=-(\cos(\pi+i\pi)-\cos0)=\\
+&=[\cos(x+iy)=\cos x\operatorname{ch} y-i\sin x\operatorname{sh} y\text{ тул}]=\\
+&=-(\cos\pi\operatorname{ch}\pi-i\sin\pi\operatorname{sh}\pi-1)=-(-\operatorname{ch}\pi-1)=\operatorname{ch}\pi+1
+\end{aligned}
+$$
+([18.3.3](#p18-3-3) бодлоготой харьцуул).
+
+:::
+
+::: {#p18-3-6 .book-example}
+**18.3.6.** [(3.4)](#e18-3-4), [(3.5)](#e18-3-5) эсвэл [(3.6)](#e18-3-6) томьёог ашиглан битүү $l$ муруйгаар
+$$
+\oint\limits_{l}\frac{z^2\,dz}{z+i}
+$$
+интегралыг бод (муруйг цагийн зүүний эсрэг тойрно).
+а) $l$: $|z|=\dfrac12$;
+б) $l$: $|z+i|=1$.
+
+**Бодолт.** а)
+$$
+\frac{z^2}{z+i}
+$$
+функц $\mathbb C$ комплекс хавтгайд $-i$-ээс бусад бүх цэгт аналитик, харин $-i$ цэг $|z|=\dfrac12$ тойргийн дотор ч, тойрог дээр ч оршихгүй тул [(3.4)](#e18-3-4) Кошийн теоремоор
+$$
+\oint\limits_{|z|=\frac12}\frac{z^2\,dz}{z+i}=0.
+$$
+
+б) $f(z)=z^2$ функц $\mathbb C$ комплекс хавтгай даяар аналитик, $z_0=-i$ цэг $|z+i|=1$ тойргийн дотор оршдог тул [(3.5)](#e18-3-5) Кошийн интеграл томьёогоор
+$$
+f(z_0=-i)=\frac1{2\pi i}\oint\limits_{|z+i|=1}\frac{z^2}{z+i}\,dz,
+$$
+эндээс
+$$
+\oint\limits_{|z+i|=1}\frac{z^2}{z+i}\,dz=2\pi i\cdot f(z_0=-i)=2\pi i\cdot(-i)^2=2\pi i\cdot(-1)=-2\pi i.
+$$
+
+:::
+
+::: {#p18-3-7 .book-example}
+**18.3.7.** [(3.4)](#e18-3-4)–[(3.6)](#e18-3-6) томьёог ашиглан битүү $l$ муруйгаар
+$$
+\oint\limits_{l}\frac{dz}{(z+2)^3z}
+$$
+интегралыг бод (муруйг цагийн зүүний эсрэг тойрно).
+а) $l$: $|z-2|=1$;
+б) $l$: $|z|=1$;
+в) $l$: $|z+2|=1$.
+
+**Бодолт.** а) Интеграл доорх $\dfrac1{(z+2)^3z}$ функц $\mathbb C$ комплекс хавтгайд $(-2)$ ба $0$-ээс бусад бүх цэгт аналитик, харин эдгээр цэг $|z-2|=1$ тойргийн дотор ч, тойрог дээр ч оршихгүй тул Кошийн теоремоор
+$$
+\oint\limits_{|z-2|=1}\frac{dz}{(z+2)^3z}=0.
+$$
+
+б) $f(z)=\dfrac1{(z+2)^3}$ функц $\mathbb C$ комплекс хавтгайд $(-2)$-оос бусад бүх цэгт аналитик бөгөөд $(-2)$ цэг $|z|=1$ тойргийн дотор ч, тойрог дээр ч оршихгүй, харин $z_0=0$ цэг энэ тойргийн дотор оршдог тул Кошийн интеграл томьёогоор
+$$
+f(z_0=0)=\frac1{2\pi i}\oint\limits_{|z|=1}\frac{\frac1{(z+2)^3}}{z-0}\,dz,
+$$
+эндээс
+$$
+\oint\limits_{|z|=1}\frac{dz}{(z+2)^3z}=2\pi i\cdot f(z_0=0)=2\pi i\cdot\frac1{(0+2)^3}=2\pi i\cdot\frac18=\frac{\pi i}4.
+$$
+
+в) $f(z)=\dfrac1z$ функц $\mathbb C$ комплекс хавтгайд тэг цэгээс бусад бүх цэгт аналитик бөгөөд тэг цэг $|z+2|=1$ тойргийн дотор ч, тойрог дээр ч оршихгүй, харин $z_0=-2$ цэг энэ тойргийн дотор оршдог тул [(3.6)](#e18-3-6) томьёогоор
+$$
+f''(z_0=-2)=\frac{2!}{2\pi i}\oint\limits_{|z+2|=1}\frac{\frac1z}{(z+2)^3}\,dz,
+$$
+эндээс
+$$
+\begin{aligned}
+\oint\limits_{|z+2|=1}\frac{dz}{(z+2)^3z}&=\frac{2\pi i}{2!}f''(z_0=-2)=\pi i\cdot\left(\frac1z\right)''\Big|_{z_0=-2}=\\
+&=\pi i\cdot\left(-\frac1{z^2}\right)'\Big|_{z_0=-2}=\pi i\cdot\frac2{z^3}\Big|_{z_0=-2}=\pi i\cdot\frac2{(-2)^3}=-\frac{\pi i}4.
+\end{aligned}
+$$
+
+:::
+
+*Интегралуудыг бод:*
+
+[**18.3.8.**]{#p18-3-8} $\displaystyle \int\limits_{l}\operatorname{Re}z\,dz$, энд $l$ — $z_1=0$ цэгээс $z_2=i$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.9.**]{#p18-3-9} $\displaystyle \int\limits_{l}\operatorname{Im}z\,dz$, энд
+а) $l$ — $z_1=2$ цэгээс $z_2=3$ цэг хүртэлх шулууны хэрчим;
+б) $l$ — $z_1=0$ цэгээс $z_2=1+i$ цэг хүртэлх шулууны хэрчим;
+в) $l$ — $y=x^2$ параболын $z_1=0$ цэгээс $z_2=1+i$ цэг хүртэлх нум.
+
+[**18.3.10.**]{#p18-3-10} $\displaystyle \int\limits_{l}(z+\bar z)\,dz$, энд
+а) $l$ — $z_1=0$ цэгээс $z_2=-1+i$ цэг хүртэлх шулууны хэрчим;
+б) $l$ — $y=x^2$ параболын $z_1=0$ цэгээс $z_2=-1+i$ цэг хүртэлх нум.
+
+[**18.3.11.**]{#p18-3-11} $\displaystyle \int\limits_{l}|z|\,dz$, энд
+а) $l$ — $|z|=1$ тойргийн $z_1=1$ цэгээс $z_2=-1$ цэг хүртэлх нум;
+б) $l$ — $z_1=1$ цэгээс $z_2=-1$ цэг хүртэлх шулууны хэрчим;
+в) $l$ — $z_1=0$ цэгээс $z_2=2-2i$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.12.**]{#p18-3-12} $\displaystyle \int\limits_{l}\dfrac{dz}z$, энд $l$ — $|z|=2$ тойргийн $z_1=2$ цэгээс $z_2=2e^{2\pi i}$ цэг хүртэлх нум.
+
+[**18.3.13.**]{#p18-3-13} $\displaystyle \int\limits_{l}|z|^2\,dz$, энд $l$ — $z_1=0$ цэгээс $z_2=\sqrt2e^{i\frac\pi4}$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.14.**]{#p18-3-14} $\displaystyle \int\limits_{l}(z^2-z)\,dz$, энд $l$ — $z_1=0$ цэгээс $z_2=i$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.15.**]{#p18-3-15} $\displaystyle \int\limits_{l}(2i-z)\,dz$, энд $l$ — $z_1=0$ цэгээс $z_2=1+i$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.16.**]{#p18-3-16} $\displaystyle \int\limits_{l}\operatorname{Re}(z^2-z)\,dz$, энд $l$ — $y=2x^2$ параболын $z_1=0$ цэгээс $z_2=1+2i$ цэг хүртэлх нум.
+
+[**18.3.17.**]{#p18-3-17} $\displaystyle \int\limits_{l}(iz^2+2z)\,dz$, энд $l$ — $z_1=0$ цэгээс $z_2=1+i$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.18.**]{#p18-3-18} $\displaystyle \int\limits_{l}(z^2-3iz)\,dz$, энд $l$ — $z_1=1$ цэгээс $z_2=i$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.19.**]{#p18-3-19} $\displaystyle \int\limits_{l}(z^3-1)\,dz$, энд $l$ — $z_1=0$ цэгээс $z_2=1+i$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.20.**]{#p18-3-20} $\displaystyle \int\limits_{l}(iz^3+3)\,dz$, энд $l$ — $z_1=1$ цэгээс $z_2=i$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.21.**]{#p18-3-21} $\displaystyle \int\limits_{l}ze^z\,dz$, энд $l$ — $z_1=i$ цэгээс $z_2=1+i$ цэг хүртэлх шулууны хэрчим.[^s18e]
+
+[**18.3.22.**]{#p18-3-22} $\displaystyle \int\limits_{l}ze^{\bar z}\,dz$, энд $l$ — $z_1=0$ цэгээс $z_2=\dfrac\pi2i$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.23.**]{#p18-3-23} $\displaystyle \int\limits_{l}\bar z\sin z\,dz$, энд $l$ — $z_1=0$ цэгээс $z_2=i$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.24.**]{#p18-3-24} $\displaystyle \int\limits_{l}\operatorname{ch} z\,dz$, энд $l$ — $z_1=0$ цэгээс $z_2=\pi-\pi i$ цэг хүртэлх шулууны хэрчим.
+
+*Интеграл доорх функцийн аналитик чанарыг ашиглан интегралуудыг бод:*
+
+[**18.3.25.**]{#p18-3-25} $\displaystyle \int\limits_{l}(iz^3+3)\,dz$, энд $l$ — $z_1=1$ цэгээс $z_2=i$ цэг хүртэлх шулууны хэрчим (мөн [18.3.20](#p18-3-20) бодлогыг үз).
+
+[**18.3.26.**]{#p18-3-26} $\displaystyle \int\limits_{l}\operatorname{ch} z\,dz$, энд $l$ — $z_1=0$ цэгээс $z_2=\pi-\pi i$ цэг хүртэлх шулууны хэрчим (мөн [18.3.24](#p18-3-24) бодлогыг үз).
+
+[**18.3.27.**]{#p18-3-27} $\displaystyle \int\limits_{l}z^3\,dz$, энд $l$ — $\dfrac{x^2}9+\dfrac{y^2}4=1$ эллипсийн $z_1=2i$ цэгээс $z_2=-3$ цэг хүртэлх хэсэг (цагийн зүүний эсрэг тойрно).
+
+## Нэмэлт бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-18.qmd#ans-18-3)
+:::
+
+*Интегралуудыг бод:*
+
+[**18.3.28.**]{#p18-3-28} $\displaystyle \int\limits_{l}(z-\bar z)\,dz$, энд $l$ — $z_1=\dfrac\pi2$ цэгээс $z_2=2\pi$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.29.**]{#p18-3-29} $\displaystyle \int\limits_{l}|z|\,dz$, энд $l$ — $z_1=0$ цэгээс $z_2=3+2i$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.30.**]{#p18-3-30} $\displaystyle \int\limits_{l}z|z|\,dz$, энд $l$ — $|z|=1$ тойргийн $z_1=1$ цэгээс $z_2=e^{2\pi i}$ цэг хүртэлх нум.
+
+[**18.3.31.**]{#p18-3-31} $\displaystyle \int\limits_{l}|z|^2\,dz$, энд $l$ — $z_1=0$ цэгээс $z_2=\sqrt3+i$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.32.**]{#p18-3-32} $\displaystyle \int\limits_{l}(iz^2+z)\,dz$, энд $l$ — $z_1=i$ цэгээс $z_2=1$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.33.**]{#p18-3-33} $\displaystyle \int\limits_{l}\operatorname{Re}z\cdot\operatorname{Im}(z^2)\,dz$, энд $l$ — $y=2x^3$ параболын $z_1=0$ цэгээс $z_2=1+2i$ цэг хүртэлх нум.
+
+[**18.3.34.**]{#p18-3-34} $\displaystyle \int\limits_{l}\operatorname{Im}z\,dz$, энд $l$ — $|z|=3$ тойргийн $z_1=3$ цэгээс $z_2=3e^{2\pi i}$ цэг хүртэлх нум.
+
+[**18.3.35.**]{#p18-3-35} $\displaystyle \int\limits_{l}e^{\bar z}\,dz$, энд $l$ — $z_1=0$ цэгээс $z_2=\pi+\pi i$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.36.**]{#p18-3-36} $\displaystyle \int\limits_{l}\operatorname{Re}(\sin z)\cos z\,dz$, энд $l$ — $z_1=\dfrac12(\pi-i)$ цэгээс $z_2=\dfrac12(\pi+i)$ цэг хүртэлх шулууны хэрчим.
+
+[**18.3.37.**]{#p18-3-37} $\displaystyle \int\limits_{l}z\sin2z\,dz$, энд $l$ — $z_1=3$ цэгээс $z_2=1+i$ цэг хүртэлх шулууны хэрчим ($z\sin2z$ функц $\mathbb C$ дээр аналитик).
+
+*[(3.4)](#e18-3-4), [(3.5)](#e18-3-5) эсвэл [(3.6)](#e18-3-6) томьёог ашиглан битүү муруйгаарх интегралуудыг бод (муруйг цагийн зүүний эсрэг тойрно).*
+
+[**18.3.38.**]{#p18-3-38} $\displaystyle \oint\limits_{|z|=2}\dfrac{\sin z\cdot\sin(z-1)}{z(z-1)}\,dz$.
+
+[**18.3.39.**]{#p18-3-39} $\displaystyle \oint\limits_{l}\dfrac{\sin z}{(z^2+\pi^2)^2}\,dz$.
+а) $l$: $|z|=1$;
+б) $l$: $|z-\pi i|=1$;
+в) $l$: $|z+\pi i|=1$.
+
+[**18.3.40.**]{#p18-3-40} $\displaystyle \oint\limits_{l}\dfrac{dz}{z^5-z^3}$.
+а) $l$: $|z|=\dfrac12$;
+б) $l$: $|z-1|=\dfrac12$;
+в) $l$: $|z+1|=\dfrac12$.
+
+[**18.3.41.**]{#p18-3-41} $\displaystyle \oint\limits_{l}\dfrac z{z+1}\,dz$.
+а) $l$: $|z|=\dfrac12$;
+б) $l$: $|z|=2$.
+
+[**18.3.42.**]{#p18-3-42} $\displaystyle \oint\limits_{l}\dfrac{\cos z}{z-\pi}\,dz$.
+а) $l$: $|z-\pi|=1$;
+б) $l$: $|z|=1$.
+
+[**18.3.43.**]{#p18-3-43} $\displaystyle \oint\limits_{l}\dfrac{z\,dz}{(z-1)^2}$.
+а) $l$: $|z|=\dfrac12$;
+б) $l$: $|z|=2$.
+
+[**18.3.44.**]{#p18-3-44} $\displaystyle \oint\limits_{l}\dfrac{\sin z\,dz}z$.
+а) $l$: $|z|=1$;
+б) $l$: $|z-1|=\dfrac12$.
+
+[**18.3.45.**]{#p18-3-45} $\displaystyle \oint\limits_{l}\dfrac{\sin z\,dz}{z^3}$.
+а) $l$: $|z|=1$;
+б) $l$: $|z-1|=\dfrac12$.
+
+[**18.3.46.**]{#p18-3-46} $\displaystyle \oint\limits_{l}\dfrac{dz}{z^2-1}$.
+а) $l$: $|z-1|=1$;
+б) $l$: $|z+1|=1$;
+в) $l$: $|z|=\dfrac12$.
+
+[**18.3.47.**]{#p18-3-47} $\displaystyle \oint\limits_{l}\dfrac{dz}{(z^2+1)^3}$.
+а) $l$: $|z-i|=1$;
+б) $l$: $|z+i|=1$;
+в) $l$: $|z|=\dfrac12$.
+
+[**18.3.48.**]{#p18-3-48} $\displaystyle \oint\limits_{l}\dfrac{dz}{(z+1)^3(z-1)^2}$.
+а) $l$: $|z-1|=1$;
+б) $l$: $|z+1|=1$;
+в) $l$: $|z|=\dfrac12$.
+
+## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-18.qmd#ans-18-3)
+:::
+
+[**18.3.49.**]{#p18-3-49} $l_1$ нь ямар нэгэн $l$ муруйн $z_1$ эхлэлийн ба $z_2$ төгсгөлийн цэгтэй нум, $l_2$ нь мөн энэ муруйн $z_2$ эхлэлийн ба $z_1$ төгсгөлийн цэгтэй нум байг ($l_1$ ба $l_2$ дээрх цэгүүдийн олонлог давхцана).
+$$
+\int\limits_{l_1}f(z)\,dz\quad\text{ба}\quad\int\limits_{l_2}f(z)\,dz
+$$
+интегралуудын талаар юу хэлж болох вэ?
+
+[**18.3.50.**]{#p18-3-50} $l$ нь хуурмаг тэнхлэг дээрх хэрчим, $f(z)$ нь энэ хэрчим дээр тасралтгүй функц бол
+$$
+\int\limits_{l}\operatorname{Re}f(z)\,dz
+$$
+интегралын талаар юу хэлж болох вэ?
+
+[**18.3.51.**]{#p18-3-51} 
+$$
+\oint\limits_{l}f(z)\,dz=0
+$$
+бол үүнээс $f(z)$ нь битүү $l$ муруйн дотор аналитик функц гэж мөрдөх үү?
+
+[**18.3.52.**]{#p18-3-52} Дараах тэнцэтгэлийг батал:
+$$
+\int\limits_{l}\alpha f(z)\,dz=\alpha\int\limits_{l}f(z)\,dz.
+$$
+
+[**18.3.53.**]{#p18-3-53} $\displaystyle \int\limits_{|z|=1}\operatorname{ctg} z\,dz$-ийг бод.
+
+[**18.3.54.**]{#p18-3-54} Дурын $f(z)$ функц ба дурын $l$ муруйн хувьд дараах тэнцэтгэл биш биелдэг гэдэг үнэн үү?
+а) $\displaystyle \int\limits_{l}|f(z)|\,dz\ge0$;
+б) $\displaystyle \int\limits_{l}f^2(z)\,dz\ge0$.
+
+[**18.3.55.**]{#p18-3-55} Дараах тэнцэтгэл үнэн үү?
+$$
+\int\limits_{l}(f_1(z)+f_2(z))^2\,dz=\int\limits_{l}f_1^2(z)\,dz+2\int\limits_{l}f_1(z)f_2(z)\,dz+\int\limits_{l}f_2^2(z)\,dz
+$$
+
+[^s18e]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 462-р хуудсанд 21–23-р бодлогын интеграл доорх $z$, $z$, $\bar z$ үржигдэхүүн интегралын тэмдгийн дээр шилжиж хэвлэгджээ; 577-р хуудсан дахь хариу эдгээр үржигдэхүүнтэй интегралд тохирно.

@@ -1,0 +1,216 @@
+# 8.5 Тригонометр функцийг интегралчлах {#s8-5 .unnumbered}
+
+Тригонометр функцийн интегралыг олон тохиолдолд рационалчлах эсвэл ихээхэн хялбарчлах боломжтой. Хамгийн түгээмэл зургаан тохиолдлыг авч үзье.
+
+1\. Интегралын тэмдгийн доор $\sin x$, $\cos x$ функц ба зарим тогтмолоос арифметикийн дөрвөн үйлдлээр гарах $R(\sin x,\cos x)$ илэрхийлэл байвал ($R(\sin x,\cos x)$-ийг $\sin x$ ба $\cos x$-ийн рационал функц гэнэ) $\displaystyle\int R(\sin x,\cos x)\,dx$ интеграл $t=\operatorname{tg}\dfrac x2$ *универсал тригонометр орлуулгаар* рационал бутархайн интегралд шилжинэ. Энд
+$$
+\sin x=\frac{2t}{1+t^2},\quad\cos x=\frac{1-t^2}{1+t^2},\quad dx=\frac{2\,dt}{1+t^2}.
+$$
+
+Универсал орлуулга $\displaystyle\int R(\sin x,\cos x)\,dx$ хэлбэрийн дурын интегралыг олох боломж олгодог боловч ихэнх тохиолдолд хэт төвөгтэй тооцоонд хүргэдэг тул өөр, илүү үр ашигтай орлуулгуудыг ашиглах нь тохиромжтой. Гэсэн ч зарим интеграл чухам энэ орлуулгаар хамгийн хурдан бодогддог. Тухайлбал $a$ эсвэл $b$ нь тэгтэй тэнцүү биш $\displaystyle\int\frac{dx}{a\sin x+b\cos x+c}$ хэлбэрийн интеграл ийм байна.
+
+2\. $\sin x$ ба $\cos x$-ийн тэмдгийг зэрэг солиход интегралын доорх $R(\sin x,\cos x)$ функц өөрчлөгдөхгүй, өөрөөр хэлбэл
+
+[$$
+R(\sin x,\cos x)=R(-\sin x,-\cos x) \tag{5.1}
+$$]{#e8-5-1}
+
+бол $t=\operatorname{tg} x$ орлуулгыг хэрэглэх нь зүйтэй. Тухайлбал $\displaystyle\int\frac{dx}{a\sin^2x+b\sin x\cdot\cos x+c\cdot\cos^2x+d}$ хэлбэрийн интеграл ийм байна.
+
+3\. $\sin x$-ийг $-\sin x$-ээр солиход интегралын доорх $R(\sin x,\cos x)$ функц тэмдгээ солих, өөрөөр хэлбэл[^p360]
+$$
+R(-\sin x,\cos x)=-R(\sin x,\cos x)
+$$
+бол интегралыг $t=\cos x$ орлуулгаар рационалчилна. Тухайлбал $\displaystyle\int\sin^{2n+1}x\cdot\cos^{2k}x\,dx$ хэлбэрийн интеграл ийм байна, энд $n=0,1,2,3,\ldots$
+
+[^p360]: **Орчуулагчийн тайлбар.** Эх номын 360-р хуудсанд зүүн талыг $R(-\sin x,-\cos x)$ гэж хэвлэжээ.
+
+Харин $\cos x$-ийг $-\cos x$-ээр солиход интегралын доорх $R(\sin x,\cos x)$ функц тэмдгээ солих, өөрөөр хэлбэл
+$$
+R(\sin x,-\cos x)=-R(\sin x,\cos x)
+$$
+бол интегралыг $t=\sin x$ орлуулгаар рационалчилна. Тухайлбал $\displaystyle\int\sin^{2n}x\cdot\cos^{2k+1}x\,dx$ хэлбэрийн интеграл ийм байна, $k=0,1,2,3,\ldots$
+
+4\. Интегралын доорх функц нь синус, косинусын тэгш зэргүүдийн үржвэр, өөрөөр хэлбэл интеграл
+$$
+\int\sin^{2n}x\cdot\cos^{2k}x\,dx,\quad\text{энд }n=0,1,2,\ldots,\quad k=0,1,2,\ldots
+$$
+хэлбэртэй бол $\sin^2x=\dfrac{1-\cos2x}2$, $\cos^2x=\dfrac{1+\cos2x}2$, $\sin x\cos x=\dfrac12\sin2x$ томьёогоор хялбарчлах хэрэгтэй.
+
+5\. $\displaystyle\int\sin nx\cdot\cos kx\,dx$, $\displaystyle\int\sin nx\cdot\sin kx\,dx$, $\displaystyle\int\cos nx\cdot\cos kx\,dx$ интегралыг бодохдоо үржвэрийг нийлбэрт хувиргах тригонометрийн томьёог ашиглана:
+
+[$$
+\begin{gathered}\sin\alpha\cdot\cos\beta=\frac12[\sin(\alpha-\beta)+\sin(\alpha+\beta)],\\ \sin\alpha\cdot\sin\beta=\frac12[\cos(\alpha-\beta)-\cos(\alpha+\beta)],\\ \cos\alpha\cdot\cos\beta=\frac12[\cos(\alpha-\beta)+\cos(\alpha+\beta)].\end{gathered} \tag{5.2}
+$$]{#e8-5-2}
+
+6\. $\displaystyle\int\operatorname{tg}^nx\,dx$ ба $\displaystyle\int\operatorname{ctg}^nx\,dx$ хэлбэрийн интегралыг тангенс, котангенсын зэргийг бууруулах боломж олгодог $\operatorname{tg}^2x=\dfrac1{\cos^2x}-1$ ба $\operatorname{ctg}^2x=\dfrac1{\sin^2x}-1$ томьёогоор бодно.
+
+## Бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-8.qmd#ans-8-5)
+:::
+
+::: {#p8-5-1 .book-example}
+**8.5.1.** $\displaystyle\int\frac{dx}{4\sin x-3\cos x-5}$ интегралыг ол.
+
+**Бодолт.** Универсал тригонометр орлуулгыг (1-р тохиолдол) ашиглая:
+$$
+\begin{aligned}\int\frac{dx}{4\sin x-3\cos x-5}&=\int\frac{\frac{2\,dt}{1+t^2}}{4\cdot\frac{2t}{1+t^2}-3\cdot\frac{1-t^2}{1+t^2}-5}=\\ &=\int\frac{2\,dt}{8t-3(1-t^2)-5(1+t^2)}=-\int\frac{dt}{t^2-4t+4}=\\ &=-\int\frac{dt}{(t-2)^2}=\frac1{t-2}+C=\frac1{\operatorname{tg}\frac x2-2}+C.\end{aligned}
+$$
+
+:::
+
+*Интегралыг ол:*
+
+[**8.5.2.**]{#p8-5-2} $\displaystyle \int\dfrac{dx}{\sin x}$.
+
+[**8.5.3.**]{#p8-5-3} $\displaystyle \int\dfrac{dx}{5\cos x+3}$.
+
+::: {#p8-5-4 .book-example}
+**8.5.4.** $\displaystyle\int\frac{dx}{1+\sin^2x}$ интегралыг ол.
+
+**Бодолт.** Интегралын доорх функц [(5.1)](#e8-5-1) нөхцөлийг хангаж байгаа тул $t=\operatorname{tg} x$ орлуулгыг хэрэглэе (2-р тохиолдол; тэгвэл $dx=\dfrac{dt}{1+t^2}$, $\sin x=\dfrac t{\sqrt{1+t^2}}$, $\cos x=\dfrac1{\sqrt{1+t^2}}$). Тохиромжтой болгох үүднээс интегралын доорх бутархайн хүртвэр ба хуваарийг $\cos^2x$-д хувааж, $\dfrac1{\cos^2x}=1+\operatorname{tg}^2x$ адилтгалыг ашиглая. Тэгвэл
+$$
+\begin{aligned}\int\frac{dx}{1+\sin^2x}&=\int\frac{\frac{dx}{\cos^2x}}{\frac1{\cos^2x}+\frac{\sin^2x}{\cos^2x}}=\int\frac{d\operatorname{tg} x}{(1+\operatorname{tg}^2x)+\operatorname{tg}^2x}=[t=\operatorname{tg} x]=\\ &=\int\frac{dt}{2t^2+1}=\frac12\int\frac{dt}{t^2+\left(\frac1{\sqrt2}\right)^2}=\frac12\cdot\frac1{\left(\frac1{\sqrt2}\right)}\operatorname{arctg}\frac t{\left(\frac1{\sqrt2}\right)}+C=\\ &=\frac1{\sqrt2}\operatorname{arctg}\sqrt2t+C=\frac1{\sqrt2}\operatorname{arctg}(\sqrt2\operatorname{tg} x)+C.\end{aligned}
+$$
+
+:::
+
+*Интегралыг ол:*
+
+[**8.5.5.**]{#p8-5-5} $\displaystyle \int\dfrac{dx}{3\sin^2x+5\cos^2x}$.
+
+[**8.5.6.**]{#p8-5-6} $\displaystyle \int\dfrac{dx}{\sin^5x\cdot\cos x}$.
+
+::: {#p8-5-7 .book-example}
+**8.5.7.** Интегралыг ол: **1)** $\displaystyle\int\sin^3x\sqrt{\cos x}\,dx$; **2)** $\displaystyle\int\frac{dx}{\sin x\cdot\sin2x}$.
+
+**Бодолт.** 1) $\sin x$-ийг $(-\sin x)$-ээр солиход интегралын доорх функц тэмдгээ солих тул $t=\cos x$ орлуулгыг (3-р тохиолдол) хэрэглэнэ. Тэгвэл
+$$
+\begin{aligned}\int\sin^3x\cdot\sqrt{\cos x}\,dx&=\int\sin^2x\cdot\sqrt{\cos x}\cdot\sin x\,dx=\\ &=\int(1-\cos^2x)\cdot\sqrt{\cos x}\cdot\sin x\,dx=\\ &=[t=\cos x\Rightarrow dt=-\sin x\,dx]=\int(1-t^2)\sqrt t(-dt)=\\ &=\int(t^{5/2}-t^{1/2})\,dt=\frac27t^{7/2}-\frac23t^{3/2}+C=\\ &=\frac27\sqrt{\cos^7x}-\frac23\sqrt{\cos^3x}+C.\end{aligned}
+$$
+
+2) Интегралын доорх функцийг хувиргая:
+$$
+\frac1{\sin x\cdot\sin2x}=\frac1{\sin x\cdot2\sin x\cdot\cos x}=\frac1{2\sin^2x\cdot\cos x}.
+$$
+
+Одоо $\cos x$-ийг $-\cos x$-ээр солиход энэ функц тэмдгээ солих нь *харагдаж* байна. Иймд хувиргасан интегралын доорх бутархайн хүртвэр ба хуваарийг урьдчилан $\cos x$-ээр үржүүлээд, $t=\sin x$ орлуулгыг (3-р тохиолдол) ашиглая:
+$$
+\begin{aligned}\int\frac1{2\sin^2x\cdot\cos x}\,dx&=\frac12\int\frac{\cos x\,dx}{\sin^2x\cdot\cos^2x}=\frac12\int\frac{\cos x\,dx}{\sin^2x\cdot(1-\sin^2x)}=\\ &=[t=\sin x\Rightarrow dt=\cos x\,dx]=\\ &=\frac12\int\frac{dt}{t^2(1-t^2)}=\frac12\int\frac{(1-t^2+t^2)}{t^2(1-t^2)}\,dt=\\ &=\frac12\left(\int\frac{dt}{t^2}+\int\frac{dt}{1-t^2}\right)=\frac12\left(-\frac1t-\frac12\ln\left|\frac{t-1}{t+1}\right|\right)+C=\\ &=-\frac14\left(\frac2{\sin x}+\ln\left|\frac{\sin x-1}{\sin x+1}\right|\right)+C.\end{aligned}
+$$
+
+:::
+
+*Интегралыг ол:*
+
+[**8.5.8.**]{#p8-5-8} $\displaystyle \int\sin^3x\,dx$.
+
+[**8.5.9.**]{#p8-5-9} $\displaystyle \int\dfrac{\cos^3x\,dx}{\sin^4x}$.
+
+::: {#p8-5-10 .book-example}
+**8.5.10.** $\displaystyle\int\sin^4x\cdot\cos^2x\,dx$ интегралыг ол.
+
+**Бодолт.** Энэ жишээнд 4-р тохиолдол байгаа тул эхлээд интегралын доорх илэрхийллийг хялбарчилъя.
+$$
+\begin{aligned}\int\sin^4x\cdot\cos^2x\,dx&=\int\sin^2x\cdot(\sin x\cos x)^2dx=\\ &=\int\frac{1-\cos2x}2\cdot\left(\frac12\sin2x\right)^2dx=\frac18\int(1-\cos2x)\sin^22x\,dx=\\ &=\frac18\int\sin^22x\,dx-\frac18\int\sin^22x\cdot\cos2x\,dx=\\ &=[t=\sin2x\Rightarrow dt=2\cos2x\,dx]=\\ &=\frac18\int\frac{1-\cos4x}2\,dx-\frac18\int t^2\cdot\frac{dt}2=\\ &=\frac1{16}\left(\int dx-\int\cos4x\,dx\right)-\frac1{16}\cdot\frac{t^3}3=\\ &=\frac1{16}\left(x-\frac{\sin4x}4-\frac{\sin^32x}3\right)+C.\end{aligned}
+$$
+
+:::
+
+*Интегралыг ол:*
+
+[**8.5.11.**]{#p8-5-11} $\displaystyle \int\cos^4x\,dx$.
+
+[**8.5.12.**]{#p8-5-12} $\displaystyle \int\sin^2x\cdot\cos^2x\,dx$.
+
+::: {#p8-5-13 .book-example}
+**8.5.13.** $\displaystyle\int\cos5x\cdot\cos3x\,dx$ интегралыг ол.
+
+**Бодолт.** Энд [(5.2)](#e8-5-2) томьёог ашиглах нь тохиромжтой. $\cos5x\cdot\cos3x=\dfrac12(\cos2x+\cos8x)$ гэдгийг харгалзвал
+$$
+\begin{aligned}\int\cos5x\cdot\cos3x\,dx&=\frac12\int(\cos2x+\cos8x)\,dx=\\ &=\frac12\left(\int\cos2x\,dx+\int\cos8x\,dx\right)=\frac12\left(\frac{\sin2x}2+\frac{\sin8x}8\right)+C=\\ &=\frac14\sin2x+\frac1{16}\sin8x+C.\end{aligned}
+$$
+
+:::
+
+*Интегралыг ол:*
+
+[**8.5.14.**]{#p8-5-14} $\displaystyle \int\cos2x\cdot\sin4x\,dx$.
+
+[**8.5.15.**]{#p8-5-15} $\displaystyle \int\sin\dfrac x2\sin\dfrac{3x}2\,dx$.
+
+::: {#p8-5-16 .book-example}
+**8.5.16.** $\displaystyle\int\operatorname{tg}^5x\,dx$ интегралыг ол.
+
+**Бодолт.** 6-р тохиолдол байна. Иймд $\operatorname{tg}^2x$-ийн томьёог ашиглая:[^p364]
+$$
+\begin{aligned}\int\operatorname{tg}^5x\,dx&=\int\operatorname{tg}^3x\cdot\operatorname{tg}^2x\,dx=\int\operatorname{tg}^3x\cdot\left(\frac1{\cos^2x}-1\right)dx=\\ &=\int\operatorname{tg}^3x\cdot\frac{dx}{\cos^2x}-\int\operatorname{tg}^3x\,dx=\left[t=\operatorname{tg} x\Rightarrow dt=\frac{dx}{\cos^2x}\right]=\\ &=\int t^3dt-\int\operatorname{tg} x\cdot\operatorname{tg}^2x\,dx=\frac{t^4}4-\int\operatorname{tg} x\left(\frac1{\cos^2x}-1\right)dx=\\ &=\frac{\operatorname{tg}^4x}4-\int\operatorname{tg} x\cdot\frac{dx}{\cos^2x}+\int\operatorname{tg} x\,dx=[t=\operatorname{tg} x]=\\ &=\frac{\operatorname{tg}^4x}4-\int t\,dt+\int\frac{\sin x\,dx}{\cos x}=[y=\cos x\Rightarrow dy=-\sin x\,dx]=\\ &=\frac{\operatorname{tg}^4x}4-\frac{t^2}2-\int\frac{dy}y=\frac{\operatorname{tg}^4x}4-\frac{\operatorname{tg}^2x}2-\ln|y|+C=\\ &=\frac{\operatorname{tg}^4x}4-\frac{\operatorname{tg}^2x}2-\ln|\cos x|+C.\end{aligned}
+$$
+
+:::
+
+[^p364]: **Орчуулагчийн тайлбар.** Эх номын 364-р хуудсанд хаалт задлахдаа $\displaystyle \int\operatorname{tg} x\,dx$-ийн өмнөх тэмдгийг андуурч, хариуг $\dfrac{\operatorname{tg}^4x}4-\dfrac{\operatorname{tg}^2x}2+\ln|\cos x|+C$ гэж хэвлэжээ.
+
+*Интегралыг ол:*
+
+[**8.5.17.**]{#p8-5-17} $\displaystyle \int\operatorname{ctg}^3x\,dx$.
+
+[**8.5.18.**]{#p8-5-18} $\displaystyle \int\operatorname{tg}^2x\,dx$.
+
+## Нэмэлт бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-8.qmd#ans-8-5)
+:::
+
+*Интегралыг ол:*
+
+[**8.5.19.**]{#p8-5-19} $\displaystyle \int\dfrac{dx}{\cos x}$.
+
+[**8.5.20.**]{#p8-5-20} $\displaystyle \int\dfrac{dx}{1-\sin x}$.
+
+[**8.5.21.**]{#p8-5-21} $\displaystyle \int\dfrac{dx}{5+4\sin x}$.
+
+[**8.5.22.**]{#p8-5-22} $\displaystyle \int\dfrac{2-\sin x}{2+\cos x}\,dx$.
+
+[**8.5.23.**]{#p8-5-23} $\displaystyle \int\dfrac{dx}{2\sin x-\cos x+5}$.
+
+[**8.5.24.**]{#p8-5-24} $\displaystyle \int\dfrac{1+\sin x}{(1+\cos x)\sin x}\,dx$.
+
+[**8.5.25.**]{#p8-5-25} $\displaystyle \int\dfrac{dx}{5\sin^2x-3\cos^2x+4}$.
+
+[**8.5.26.**]{#p8-5-26} $\displaystyle \int\dfrac{dx}{4\sin^2x+9\cos^2x}$.
+
+[**8.5.27.**]{#p8-5-27} $\displaystyle \int\dfrac{dx}{1+3\cos^2x}$.
+
+[**8.5.28.**]{#p8-5-28} $\displaystyle \int\dfrac{dx}{\sin^4x}$.
+
+[**8.5.29.**]{#p8-5-29} $\displaystyle \int\sin^5x\,dx$.
+
+[**8.5.30.**]{#p8-5-30} $\displaystyle \int\sin^4x\cdot\cos^5x\,dx$.
+
+[**8.5.31.**]{#p8-5-31} $\displaystyle \int\dfrac{\sin2x\,dx}{\cos^7x}$.
+
+[**8.5.32.**]{#p8-5-32} $\displaystyle \int\dfrac{\sin^4x\,dx}{\cos x}$.
+
+[**8.5.33.**]{#p8-5-33} $\displaystyle \int\sin^6x\,dx$.
+
+[**8.5.34.**]{#p8-5-34} $\displaystyle \int\sin^2x\cdot\cos^4x\,dx$.
+
+[**8.5.35.**]{#p8-5-35} $\displaystyle \int\sin^4x\cdot\cos^4x\,dx$.
+
+[**8.5.36.**]{#p8-5-36} $\displaystyle \int\sin x\cdot\sin3x\,dx$.
+
+[**8.5.37.**]{#p8-5-37} $\displaystyle \int\sin\dfrac x{12}\cdot\cos\dfrac x3\,dx$.
+
+[**8.5.38.**]{#p8-5-38} $\displaystyle \int\cos x\cdot\cos3x\,dx$.
+
+[**8.5.39.**]{#p8-5-39} $\displaystyle \int\cos x\cdot\cos3x\cdot\cos5x\,dx$.
+
+[**8.5.40.**]{#p8-5-40} $\displaystyle \int\operatorname{ctg}^6x\,dx$.
+
+[**8.5.41.**]{#p8-5-41} $\displaystyle \int\operatorname{tg}^4\dfrac x2\,dx$.
+
+[**8.5.42.**]{#p8-5-42} $\displaystyle \int\operatorname{tg}^7x\,dx$.

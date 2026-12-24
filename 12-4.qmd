@@ -1,0 +1,356 @@
+# 12.4 Фурьегийн цуваа {#s12-4 .unnumbered}
+
+## Фурьегийн цуваа {.unnumbered}
+
+::: {.book-def}
+$f(x)$ нь интегралчлагддаг, $2\pi$ үетэй функц байг.
+:::
+
+[$$
+a_0=\frac1\pi\int_{-\pi}^{\pi}f(x)\,dx, \tag{4.1}
+$$]{#e12-4-1}
+
+[$$
+a_n=\frac1\pi\int_{-\pi}^{\pi}f(x)\cos nx\,dx\quad(n=1,2,\ldots), \tag{4.2}
+$$]{#e12-4-2}
+
+[$$
+b_n=\frac1\pi\int_{-\pi}^{\pi}f(x)\sin nx\,dx\quad(n=1,2,\ldots) \tag{4.3}
+$$]{#e12-4-3}
+
+томьёогоор олох $a_0,a_1,a_2,\ldots,a_n,\ldots$, $b_1,b_2,\ldots,b_n,\ldots$ тоонуудыг[^p42] $f(x)$ функцийн *Фурьегийн коэффициентүүд* гэнэ.
+$$
+\frac{a_0}2+\sum\limits_{n=1}^{\infty}(a_n\cos nx+b_n\sin nx)
+$$
+цувааг $f(x)$ функцийн *Фурьегийн цуваа* гэнэ.
+
+[^p42]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 42-р хуудасны жагсаалтад $b_0$ бас орсон боловч (4.3) томьёо $n=1$-ээс эхэлнэ.
+
+## Фурьегийн цувааны нийлэх нөхцөл {.unnumbered}
+
+Интегралчлагддаг $f(x)$ функцийн Фурьегийн цуваа сарних ч, нийлэх ч боломжтой бөгөөд нийлэхдээ $f(x)$ функц рүү ч, түүнээс ялгаатай функц рүү ч нийлж болно. Фурьегийн цувааны нийлэх нөхцөлийг Германы математикч Дирихле тогтоосон.
+
+::: {#t12-6 .book-theorem}
+**Теорем 12.6.** (Дирихлегийн). $f(x)$ функц $[-\pi;\pi]$ хэрчимд тасралтгүй эсвэл төгсгөлөг тооны тасралтын цэгтэй, ингэхдээ $[-\pi;\pi]$ дээр монотон эсвэл төгсгөлөг тооны экстремумтай бол $f(x)$ функцийн Фурьегийн цуваа $[-\pi;\pi]$-ийн дурын $x$-ийн хувьд нийлэх ба нийлбэр нь:
+
+1\) $(-\pi;\pi)$ интервалын бүх $x$ тасралтгүйн цэгт $f(x)$;
+
+2\) бүх $x_0$ тасралтын цэгт $\dfrac12(f(x_0-0)+f(x_0+0))$;
+
+3\) $x=-\pi$ ба $x=\pi$ үед $\dfrac12(f(-\pi+0)+f(\pi-0))$
+
+байна.
+
+:::
+
+## Тэгш ба сондгой функцийн Фурьегийн цуваа {.unnumbered}
+
+$f(x)$ нь тэгш функц ($f(-x)=f(x)$, $\forall x\in[-\pi;\pi]$) байг. Тэгвэл $b_n=0$ $(n=1,2,\ldots)$, иймд тэгш функц косинусаар Фурьегийн цуваанд задарна:
+$$
+f(x)=\frac{a_0}2+\sum\limits_{n=1}^{\infty} a_n\cos nx,
+$$
+
+энд
+
+[$$
+a_0=\frac2\pi\int_0^\pi f(x)\,dx,\quad a_n=\frac2\pi\int_0^\pi f(x)\cos nx\,dx\quad(n=1,2,\ldots). \tag{4.4}
+$$]{#e12-4-4}
+
+Үүнтэй адил сондгой $f(x)$ функц (өөрөөр хэлбэл $f(-x)=-f(x)$, $\forall x\in[-\pi;\pi]$) синусаар Фурьегийн цуваанд задарна:
+$$
+f(x)=\sum\limits_{n=1}^{\infty} b_n\sin nx,
+$$
+
+энд
+
+[$$
+b_n=\frac2\pi\int_0^\pi f(x)\sin nx\,dx\quad(n=1,2,\ldots). \tag{4.5}
+$$]{#e12-4-5}
+
+## Дурын завсарт өгөгдсөн функцийн Фурьегийн цуваа {.unnumbered}
+
+$f(x)$ нь $2l$ үетэй, $(-l;l)$ интервалд Дирихлегийн теоремын нөхцөлийг хангадаг функц байг. Тэгвэл түүний Фурьегийн цуваан дахь задаргаа дараах хэлбэртэй:
+$$
+f(x)=\frac{a_0}2+\sum\limits_{n=1}^{\infty}\left(a_n\cos\frac{n\pi x}l+b_n\sin\frac{n\pi x}l\right),
+$$
+энд
+$$
+\begin{gathered}a_0=\frac1l\int_{-l}^lf(x)\,dx,\\ a_n=\frac1l\int_{-l}^lf(x)\cos\frac{n\pi x}l\,dx,\quad b_n=\frac1l\int_{-l}^lf(x)\sin\frac{n\pi x}l\,dx\quad(n=1,2,\ldots).\end{gathered}
+$$
+
+Тэгш $f(x)$ функцийн Фурьегийн цуваа зөвхөн сул гишүүн ба косинусуудыг агуулна:[^p44]
+$$
+f(x)=\frac{a_0}2+\sum\limits_{n=1}^{\infty} a_n\cos\frac{n\pi x}l,
+$$
+энд
+$$
+a_0=\frac2l\int_0^lf(x)\,dx,\quad a_n=\frac2l\int_0^lf(x)\cos\frac{n\pi x}l\,dx\quad(n=1,2,\ldots).
+$$
+
+Сондгой $f(x)$ функц синусаар Фурьегийн цуваанд задарна:
+
+[$$
+f(x)=\sum\limits_{n=1}^{\infty} b_n\sin\frac{n\pi x}l, \tag{4.6}
+$$]{#e12-4-6}
+
+энд
+
+[$$
+b_n=\frac2l\int_0^lf(x)\sin\frac{n\pi x}l\,dx\quad(n=1,2,\ldots). \tag{4.7}
+$$]{#e12-4-7}
+
+[^p44]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 44-р хуудсанд косинусын хуваарь дахь $l$-ийг $T$ гэж хэвлэжээ.
+
+## Бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-12.qmd#ans-12-4)
+:::
+
+::: {#p12-4-1 .book-example}
+**12.4.1.** $(-\pi;\pi)$ интервалд өгөгдсөн $f(x)\equiv1$ функцийг Фурьегийн цуваанд задал.
+
+**Бодолт.** Функц тэгш тул косинусаар Фурьегийн цуваанд задрах ба $a_n$ коэффициентийг [(4.4)](#e12-4-4) томьёогоор олж болно:
+$$
+\begin{aligned}a_0&=\frac2\pi\int_0^\pi f(x)\,dx=\frac2\pi\int_0^\pi dx=\frac2\pi x\Big|_0^\pi=\frac2\pi\cdot\pi=2,\\ a_n&=\frac2\pi\int_0^\pi f(x)\cos nx\,dx=\frac2\pi\int_0^\pi\cos nx\,dx=\frac2{\pi n}\sin nx\Big|_0^\pi=\\ &=\frac2{\pi n}(\sin\pi n-\sin0)=\frac2{\pi n}(0-0)=0.\end{aligned}
+$$
+
+Ийнхүү $a_0=2$, $a_n=0$ $(n=1,2,\ldots)$. Иймд энэ тохиолдолд Фурьегийн цуваа тэгээс ялгаатай цор ганц нэмэгдэхүүнээс тогтох ба тэр нь $\dfrac{a_0}2=\dfrac22=1$, задаргаа нь $1=1$ гэсэн илэрхий хэлбэртэй.
+
+:::
+
+*$(-\pi;\pi)$ интервалд өгөгдсөн дараах функцийг Фурьегийн цуваанд задал:*
+
+[**12.4.2.**]{#p12-4-2} $f(x)=\cos^2x$.
+
+[**12.4.3.**]{#p12-4-3} $f(x)=\sin^2x$.
+
+::: {#p12-4-4 .book-example}
+**12.4.4.** $f(x)=\begin{cases}-1,&-\pi<x<0,\\ 1,&0<x<\pi\end{cases}$ функцийг Фурьегийн цуваанд задал.
+
+**Бодолт.** Функц сондгой тул синусаар Фурьегийн цуваанд задарна. $b_n$ коэффициентийг [(4.5)](#e12-4-5) томьёогоор олъё:
+$$
+\begin{aligned}b_n&=\frac2\pi\int_0^\pi f(x)\sin nx\,dx=\frac2\pi\int_0^\pi\sin nx\,dx=-\frac2{\pi n}\cos nx\Big|_0^\pi=\\ &=-\frac2{\pi n}(\cos\pi n-\cos0)=-\frac2{\pi n}((-1)^n-1)=\\ &=\frac2{\pi n}(1-(-1)^n)=\begin{cases}0,&n=2k,\\ \dfrac4{\pi(2k-1)},&n=2k-1,\end{cases}\quad k=1,2,\ldots\end{aligned}
+$$
+
+Эцэст нь
+$$
+f(x)=\frac4\pi\sum_{k=1}^\infty\frac{\sin(2k-1)x}{2k-1}=\frac4\pi\left(\frac{\sin x}1+\frac{\sin3x}3+\frac{\sin5x}5+\ldots\right).
+$$
+
+Энэ тэнцэтгэлд $x=\dfrac\pi2$ гэж авъя.[^p45] Тэгвэл
+$$
+1=\frac4\pi\left(\frac{\sin\frac\pi2}1+\frac{\sin\frac{3\pi}2}3+\frac{\sin\frac{5\pi}2}5+\ldots\right)=\frac4\pi\left(1-\frac13+\frac15-\ldots\right),
+$$
+эндээс $\dfrac\pi4=1-\dfrac13+\dfrac15-\ldots+(-1)^{k+1}\dfrac1{2k-1}+\ldots$, өөрөөр хэлбэл $\dfrac\pi4$ тооны төгсгөлгүй цуваан дахь задаргаа гарлаа. Энэ задаргааг анх Германы нэрт математикч, гүн ухаантан Лейбниц (1646–1716) нээсэн.
+
+:::
+
+[^p45]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 45-р хуудсанд $x=\frac\pi4$ гэж хэвлэжээ. Дараагийн тооцоо $x=\frac\pi2$ үед хийгдсэн.
+
+[**12.4.5.**]{#p12-4-5} $f(x)=\begin{cases}3,&-\pi<x<0,\\ -3,&0<x<\pi\end{cases}$ функцийг Фурьегийн цуваанд задал.
+
+::: {#p12-4-6 .book-example}
+**12.4.6.** $f(x)=x$ функцийг Фурьегийн цуваанд задал.
+
+**Бодолт.** Функц сондгой тул $a_n=0$ $(n=0,1,2,\ldots)$. $b_n$ коэффициентийг [(4.5)](#e12-4-5) томьёогоор тодорхойлоход л болно, өөрөөр хэлбэл
+$$
+b_n=\frac2\pi\int_0^\pi x\sin nx\,dx.
+$$
+
+Сүүлчийн интегралыг бодоход хэсэгчлэн интегралчлах аргыг хэрэглэе. $u=x$, $dv=\sin nx\,dx$ гэе. Тэгвэл $du=dx$, $\displaystyle v=\int\sin nx\,dx=-\dfrac1n\cos nx$, эндээс
+$$
+\begin{aligned}\int_0^\pi x\sin nx\,dx&=-\frac1nx\cos nx\Big|_0^\pi+\frac1n\int_0^\pi\cos nx\,dx=\\ &=-\frac1n(\pi\cos\pi n-0)+\frac1{n^2}\sin nx\Big|_0^\pi=\\ &=-\frac\pi n(-1)^n=\frac\pi n(-1)^{n+1}.\end{aligned}
+$$
+
+Эцэст нь $b_n=\dfrac2\pi\cdot\dfrac\pi n(-1)^{n+1}=\dfrac2n(-1)^{n+1}$, иймд
+$$
+\begin{aligned}f(x)=x&=2\sum\limits_{n=1}^{\infty}\frac{(-1)^{n+1}\sin nx}n=\\ &=2\left(\frac{\sin x}1-\frac{\sin2x}2+\frac{\sin3x}3-\frac{\sin4x}4+\ldots\right).\end{aligned}
+$$
+
+Энэ тэнцэтгэлд $x=\dfrac\pi2$ утгыг орлуулбал [12.4.4](#p12-4-4) бодлогод тааралдсан Лейбницийн цуваа гарна:
+$$
+\frac\pi2=2\left(\frac{\sin\frac\pi2}1-\frac{\sin\pi}2+\frac{\sin\frac{3\pi}2}3-\frac{\sin2\pi}4+\ldots\right)
+$$
+буюу
+$$
+\frac\pi4=1-\frac13+\frac15-\ldots+(-1)^{k+1}\frac1{2k-1}+\ldots
+$$
+
+:::
+
+*$(-\pi;\pi)$ интервалд өгөгдсөн функцийг Фурьегийн цуваанд задал:*
+
+[**12.4.7.**]{#p12-4-7} $f(x)=1-2x$.
+
+[**12.4.8.**]{#p12-4-8} $f(x)=\dfrac12x-3$.
+
+::: {#p12-4-9 .book-example}
+**12.4.9.** $f(x)=\begin{cases}2,&-\pi<x<0,\\ -4,&0<x<\pi\end{cases}$ функцийг Фурьегийн цуваанд задал.
+
+**Бодолт.** Функц ерөнхий хэлбэртэй тул Фурьегийн коэффициентүүдийг [(4.1)](#e12-4-1)–[(4.3)](#e12-4-3) томьёогоор олъё:
+$$
+\begin{aligned}a_0&=\frac1\pi\int_{-\pi}^\pi f(x)\,dx=\frac1\pi\int_{-\pi}^02\,dx+\frac1\pi\int_0^\pi(-4)\,dx=\\ &=\frac2\pi x\Big|_{-\pi}^0-\frac4\pi x\Big|_0^\pi=2-4=-2,\\ a_n&=\frac1\pi\int_{-\pi}^\pi f(x)\cos nx\,dx=\\ &=\frac1\pi\int_{-\pi}^02\cos nx\,dx+\frac1\pi\int_0^\pi(-4)\cos nx\,dx=\\ &=\frac2\pi\frac{\sin nx}n\Big|_{-\pi}^0-\frac4\pi\frac{\sin nx}n\Big|_0^\pi=0,\\ b_n&=\frac1\pi\int_{-\pi}^\pi f(x)\sin nx\,dx=\\ &=\frac1\pi\int_{-\pi}^02\sin nx\,dx+\frac1\pi\int_0^\pi(-4)\sin nx\,dx=\\ &=-\frac2{\pi n}\cos nx\Big|_{-\pi}^0+\frac4{\pi n}\cos nx\Big|_0^\pi=\\ &=-\frac2{\pi n}(1-(-1)^n)+\frac4{\pi n}((-1)^n-1)=\\ &=\begin{cases}0,&n=2k,\\ -\dfrac{12}{\pi n},&n=2k-1,\end{cases}\quad(k=1,2,\ldots).\end{aligned}
+$$
+
+Үр дүнд
+$$
+f(x)=\frac{a_0}2+\sum\limits_{n=1}^{\infty} b_n\sin nx=-1-\frac{12}\pi\sum_{k=1}^\infty\frac{\sin(2k-1)x}{2k-1}.
+$$
+
+:::
+
+*$(-\pi;\pi)$ интервалд өгөгдсөн функцийг Фурьегийн цуваанд задал:*
+
+[**12.4.10.**]{#p12-4-10} $f(x)=\begin{cases}5,&-\pi<x<0,\\ -3,&0<x<\pi.\end{cases}$
+
+[**12.4.11.**]{#p12-4-11} $f(x)=\begin{cases}-7,&-\pi<x<0,\\ 2,&0<x<\pi.\end{cases}$
+
+*$[-\pi;\pi]$ хэрчимд өгөгдсөн функцийг Фурьегийн цуваанд задал:*
+
+[**12.4.12.**]{#p12-4-12} $f(x)=x^2$.
+
+[**12.4.13.**]{#p12-4-13} $f(x)=|x|$.
+
+[**12.4.14.**]{#p12-4-14} [12.4.12](#p12-4-12) бодлогын задаргааг ашиглан $\sum\limits_{n=1}^{\infty}\dfrac1{n^2}$ цувааны нийлбэрийг бод.
+
+[**12.4.15.**]{#p12-4-15} [12.4.13](#p12-4-13) бодлогын задаргааг ашиглан $\displaystyle \sum\limits_{k=1}^\infty\dfrac1{(2k-1)^2}$ цувааны нийлбэрийг ол.
+
+*$(-\pi;\pi)$ интервалд дараах функцийг Фурьегийн цуваанд задал:*
+
+[**12.4.16.**]{#p12-4-16} $f(x)=1-\dfrac14|x|$.
+
+[**12.4.17.**]{#p12-4-17} $f(x)=\sin ax$ ($a$ — бүхэл биш тоо).
+
+[**12.4.18.**]{#p12-4-18} $f(x)=\begin{cases}-x,&-\pi<x\le0,\\ 0,&0<x<\pi.\end{cases}$
+
+[**12.4.19.**]{#p12-4-19} [12.4.18](#p12-4-18) бодлогын задаргааг ашиглан $1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots+\dfrac1{(2k-1)^2}+\ldots$ цувааны нийлбэрийг ол.
+
+::: {#p12-4-20 .book-example}
+**12.4.20.** $f(x)=\begin{cases}x,&0\le x<\dfrac\pi2,\\[2mm] \pi-x,&\dfrac\pi2\le x\le\pi\end{cases}$ функцийг $[0;\pi]$ хэрчимд синусаар Фурьегийн цуваанд задал.
+
+**Бодолт.** Функцийг $[-\pi;0]$ хэрчимд сондгойгоор үргэлжлүүлье (зураг 135). Тэгвэл гарсан функц сондгой бөгөөд Фурьегийн цуваа нь зөвхөн синусуудыг агуулна.
+
+::: {.book-figure}
+![](images/12-4-135.png)
+
+Зураг 135
+:::
+
+$b_n$ $(n=1,2,\ldots)$ коэффициентүүдийг олъё:
+$$
+\begin{aligned}b_n&=\frac2\pi\int_0^\pi f(x)\sin nx\,dx=\frac2\pi\int_0^{\frac\pi2}x\sin nx\,dx+\frac2\pi\int_{\frac\pi2}^\pi(\pi-x)\sin nx\,dx=\\ &=\frac2\pi\left(-\frac{x\cos nx}n\Big|_0^{\frac\pi2}+\frac1n\int_0^{\frac\pi2}\cos nx\,dx\right)+\frac2\pi\cdot\pi\int_{\frac\pi2}^\pi\sin nx\,dx-\\ &\quad-\frac2\pi\int_{\frac\pi2}^\pi x\sin nx\,dx=\frac2\pi\left(-\frac{\pi\cos\frac\pi2n}{2n}+\frac{\sin nx}{n^2}\Big|_0^{\frac\pi2}\right)+\\ &\quad+2\left(-\frac{\cos nx}n\Big|_{\frac\pi2}^\pi\right)-\frac2\pi\left(-\frac{x\cos nx}n\Big|_{\frac\pi2}^\pi+\frac1n\int_{\frac\pi2}^\pi\cos nx\,dx\right)=\\ &=-\frac{\cos\frac\pi2n}n+\frac{2\sin\frac\pi2n}{\pi n^2}-\frac{2\cos\pi n}n+\frac{2\cos\frac\pi2n}n+\\ &\quad+\frac{2\cos\pi n}n-\frac{\cos\frac\pi2n}n-\frac2{\pi n^2}\sin nx\Big|_{\frac\pi2}^\pi=\\ &=\frac{2\sin\frac\pi2n}{\pi n^2}+\frac{2\sin\frac\pi2n}{\pi n^2}=\frac{4\sin\frac\pi2n}{\pi n^2}=\begin{cases}0,&n=2k,\\ \dfrac{4(-1)^{k+1}}{\pi(2k-1)^2},&n=2k-1.\end{cases}\end{aligned}
+$$
+
+Ийнхүү $\displaystyle f(x)=\dfrac4\pi\sum\limits_{k=1}^\infty\dfrac{(-1)^{k+1}\sin(2k-1)x}{(2k-1)^2}$.
+
+$x=\dfrac\pi2$ үед $\dfrac\pi2=\dfrac4\pi\left(1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots+\dfrac1{(2k-1)^2}+\ldots\right)$, эндээс $1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots+\dfrac1{(2k-1)^2}+\ldots$ цувааны нийлбэр $\dfrac{\pi^2}8$-тай тэнцүү болохыг дахин олно.
+
+:::
+
+[**12.4.21.**]{#p12-4-21} Дараах функцийг $(0;\pi)$ интервалд синусаар Фурьегийн цуваанд задал: **а)** $f(x)=x$; **б)** $f(x)=\dfrac\pi4-\dfrac x2$.
+
+::: {#p12-4-22 .book-example}
+**12.4.22.** $f(x)=\dfrac\pi4-\dfrac x2$ функцийг $[0;\pi]$ хэрчимд косинусаар Фурьегийн цуваанд задал.
+
+**Бодолт.** Өгсөн функцийг $[-\pi;0]$ хэрчимд тэгшээр үргэлжлүүлье (зураг 136). Үр дүнд нь Фурьегийн цуваа нь зөвхөн косинусуудаас тогтох тэгш функц гарна.
+
+::: {.book-figure}
+![](images/12-4-136.png)
+
+Зураг 136
+:::
+
+$a_n$ $(n=0,1,2,\ldots)$ коэффициентүүдийг [(4.4)](#e12-4-4) томьёогоор бодъё:
+$$
+\begin{aligned}a_0&=\frac2\pi\int_0^\pi f(x)\,dx=\frac2\pi\int_0^\pi\left(\frac\pi4-\frac x2\right)dx=\\ &=\frac2\pi\left(\frac\pi4x-\frac{x^2}4\right)\Big|_0^\pi=\frac2\pi\left(\frac{\pi^2}4-\frac{\pi^2}4\right)=0,\\ a_n&=\frac2\pi\int_0^\pi f(x)\cos nx\,dx=\frac2\pi\int_0^\pi\left(\frac\pi4-\frac x2\right)\cos nx\,dx=\\ &=\frac12\int_0^\pi\cos nx\,dx-\frac1\pi\int_0^\pi x\cos nx\,dx=\\ &=\frac{\sin nx}{2n}\Big|_0^\pi-\frac{x\sin nx}{\pi n}\Big|_0^\pi+\frac1{\pi n}\int_0^\pi\sin nx\,dx=\\ &=\frac1{2n}(\sin\pi n-\sin0)-\frac1{\pi n}(\pi\sin\pi n-0\cdot\sin0)-\frac{\cos nx}{\pi n^2}\Big|_0^\pi=\\ &=-\frac1{\pi n^2}(\cos\pi n-\cos0)=\frac1{\pi n^2}(1-(-1)^n)=\begin{cases}0,&n=2k,\\ \dfrac2{\pi n^2},&n=2k-1.\end{cases}\end{aligned}
+$$
+
+Ийнхүү $\displaystyle f(x)=\dfrac2\pi\sum\limits_{k=1}^\infty\dfrac{\cos(2k-1)x}{(2k-1)^2}$. Энэ томьёонд $x=0$ гэж авъя. Тэгвэл $\displaystyle \dfrac\pi4=\dfrac2\pi\sum\limits_{k=1}^\infty\dfrac1{(2k-1)^2}$, эндээс $\displaystyle \sum\limits_{k=1}^\infty\dfrac1{(2k-1)^2}=1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots=\dfrac{\pi^2}8$ болох нь энэ цувааны нийлбэрийн өмнө олсон утгатай давхцаж байна.
+
+:::
+
+[**12.4.23.**]{#p12-4-23} Дараах функцийг $[0;\pi]$ хэрчимд косинусаар Фурьегийн цуваанд задал: **а)** $f(x)=-x$; **б)** $f(x)=\dfrac12x-1$; **в)** $f(x)=-x^2$; **г)** $f(x)=\dfrac12x^2+3$.
+
+::: {#p12-4-24 .book-example}
+**12.4.24.** $f(x)=x$ функцийг $(-3;3)$ интервалд Фурьегийн цуваанд задал.
+
+**Бодолт.** Функц сондгой тул синусаар Фурьегийн цуваанд задарна ([(4.6)](#e12-4-6)–[(4.7)](#e12-4-7) томьёо). Манай тохиолдолд $f(x)=x$, $l=3$, иймд $u=x$, $dv=\sin\dfrac{n\pi x}3dx$, $du=dx$, $\displaystyle v=\int\sin\dfrac{n\pi x}3dx=-\dfrac3{\pi n}\cos\dfrac{n\pi x}3$ гэж хэсэгчлэн интегралчилбал
+$$
+\begin{aligned}b_n&=\frac23\int_0^3x\sin\frac{n\pi x}3dx=\\ &=-\frac2{\pi n}x\cos\frac{n\pi x}3\Big|_0^3+\frac2{\pi n}\int_0^3\cos\frac{n\pi x}3dx=\\ &=-\frac6{\pi n}\cos\pi n+\frac{2\cdot3}{(\pi n)^2}\sin\frac{n\pi x}3\Big|_0^3=\\ &=-\frac6{\pi n}(-1)^n+\frac6{\pi^2n^2}(\sin\pi n-\sin0)=\frac6{\pi n}(-1)^{n+1}.\end{aligned}
+$$
+
+Ийнхүү
+$$
+\begin{aligned}f(x)=x&=\frac6\pi\sum\limits_{n=1}^{\infty}\frac{(-1)^{n+1}\sin\frac{n\pi x}3}n=\\ &=\frac6\pi\left(\frac{\sin\frac{\pi x}3}1-\frac{\sin\frac{2\pi x}3}2+\frac{\sin\frac{3\pi x}3}3-\ldots\right).\end{aligned}
+$$
+
+:::
+
+*Дараах функцийг заасан завсарт Фурьегийн цуваанд задал:*
+
+[**12.4.25.**]{#p12-4-25} $f(x)=x$, $(-2;2)$.
+
+[**12.4.26.**]{#p12-4-26} $f(x)=x$, $\left(-\dfrac12;\dfrac12\right)$.
+
+[**12.4.27.**]{#p12-4-27} $f(x)=|x|$, $(-2;2)$.
+
+[**12.4.28.**]{#p12-4-28} $f(x)=|x|$, $\left(-\dfrac14;\dfrac14\right)$.
+
+[**12.4.29.**]{#p12-4-29} $f(x)=x^2$, $(-3;3)$.
+
+[**12.4.30.**]{#p12-4-30} $f(x)=x^2$, $\left(-\dfrac12;\dfrac12\right)$.
+
+## Нэмэлт бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-12.qmd#ans-12-4)
+:::
+
+*Дараах функцийг $(-\pi;\pi)$ интервалд Фурьегийн цуваанд задал:*
+
+[**12.4.31.**]{#p12-4-31} $f(x)=\begin{cases}9,&-\pi<x<0,\\ 5,&0<x<\pi.\end{cases}$
+
+[**12.4.32.**]{#p12-4-32} $f(x)=\begin{cases}a,&-\pi<x<0,\\ b,&0<x<\pi.\end{cases}$
+
+[**12.4.33.**]{#p12-4-33} $f(x)=\dfrac\pi2-|x|$.
+
+[**12.4.34.**]{#p12-4-34} $f(x)=\cos ax$ ($a$ — бүхэл биш тоо).
+
+[**12.4.35.**]{#p12-4-35} $f(x)=\begin{cases}\dfrac{2a}\pi\left(\dfrac\pi2+x\right),&-\pi<x<0,\\[2mm] \dfrac{2a}\pi\left(\dfrac\pi2-x\right),&0\le x<\pi.\end{cases}$
+
+[**12.4.36.**]{#p12-4-36} $f(x)=\begin{cases}0,&-\pi<x<0,\\ x,&0\le x<\pi.\end{cases}$
+
+[**12.4.37.**]{#p12-4-37} [12.4.35](#p12-4-35) бодлогын задаргааг ашиглан $1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots+\dfrac1{(2k-1)^2}+\ldots$ цувааны нийлбэрийг бод.
+
+[**12.4.38.**]{#p12-4-38} [12.4.36](#p12-4-36) бодлогын задаргааг ашиглан цувааны нийлбэрийг ол: **а)** $1+\dfrac1{3^2}+\dfrac1{5^2}+\ldots+\dfrac1{(2k-1)^2}+\ldots$; **б)** $1-\dfrac13+\dfrac15-\dfrac17+\dfrac19-\ldots$ (Лейбницийн цуваа).[^p51]
+
+[**12.4.39.**]{#p12-4-39} $f(x)=\begin{cases}x,&0\le x<\dfrac\pi2,\\[2mm] 0,&\dfrac\pi2\le x<\pi\end{cases}$ функцийг синусаар Фурьегийн цуваанд задал.
+
+[^p51]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 51-р хуудсанд б)-г $1-\frac12+\frac13-\frac14+\frac15-\ldots$ гэж хэвлэжээ. Энэ цувааны нийлбэр $\ln2$ бөгөөд номын хариу $\frac\pi4$ нь Лейбницийн цуваанд харгалзана.
+
+*Дараах функцийг $(-l;l)$ интервалд Фурьегийн цуваанд задал:*
+
+[**12.4.40.**]{#p12-4-40} $f(x)=x$.
+
+[**12.4.41.**]{#p12-4-41} $f(x)=|x|$.
+
+[**12.4.42.**]{#p12-4-42} $f(x)=x^2$.
+
+## Хүндэвтэр бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-12.qmd#ans-12-4)
+:::
+
+[**12.4.43.**]{#p12-4-43} $f(x)=e^x$ функцийг $(-\pi;\pi)$ интервалд Фурьегийн цуваанд задал.
+
+[**12.4.44.**]{#p12-4-44} Дараах функцийг $(0;\pi)$ интервалд синусаар Фурьегийн цуваанд задал: **а)** $f(x)=x^2$; **б)** $f(x)=\cos ax$, энд $a$ — бүхэл тоо.
+
+[**12.4.45.**]{#p12-4-45} $f(x)=\sin ax$ функцийг ($a$ — бүхэл тоо) $(0;\pi)$ интервалд косинусаар Фурьегийн цуваанд задал.
+
+[**12.4.46.**]{#p12-4-46} $f(x)=x^2$ функцийг $\left[0;\dfrac12\right]$ хэрчимд синусаар Фурьегийн цуваанд задал.
+
+[**12.4.47.**]{#p12-4-47} $f(x)=\begin{cases}x,&0\le x\le1;\\ 1,&1<x<2;\\ 3-x,&2\le x\le3\end{cases}$ функцийг $[0;3]$ хэрчимд Фурьегийн цуваанд задал.
+
+[**12.4.48.**]{#p12-4-48} $f(x)=e^x$ функцийг $[-l;l]$ хэрчимд Фурьегийн цуваанд задал.

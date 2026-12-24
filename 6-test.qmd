@@ -1,0 +1,43 @@
+# 6-р бүлгийн хяналтын ажил {#s6-test .unnumbered}
+
+## Хувилбар 1 {.unnumbered}
+
+*1–4-р бодлогод хязгаарыг ол:*
+
+1. $\lim\limits_{x\to1}\dfrac{x^3+x^2-3x+1}{x^3-1}$.
+2. $\lim\limits_{x\to3}\dfrac{\sqrt{x+1}-2}{\sqrt{x-2}-1}$.
+3. $\lim\limits_{x\to0}\dfrac{\operatorname{tg} x-\sin x}{x\cdot\sin^2x}$.
+4. $\lim\limits_{x\to\infty}\left(\dfrac{x+2}{x-3}\right)^{5x}$.
+5. $f(x)=\begin{cases}0,&x<-\pi,\\ \sin x,&-\pi<x<0,\\ \pi,&x\ge0\end{cases}$ функцийн: а) тасралтын цэгүүдийг ол; б) тасралтын цэг бүр дэх үсрэлтийг ол; в) графикийг зур.
+
+## Хувилбар 2 {.unnumbered}
+
+*1–4-р бодлогод хязгаарыг ол:*
+
+1. $\lim\limits_{x\to-2}\dfrac{x^3+8}{x^3-x^2-8x-4}$.
+2. $\lim\limits_{x\to2}\dfrac{\sqrt{x+7}-3}{1-\sqrt{3-x}}$.
+3. $\lim\limits_{x\to0}\dfrac{\operatorname{tg} x-\sin x}{x^3}$.
+4. $\lim\limits_{x\to\infty}\left(\dfrac{1-x^2}{3+x^2}\right)^{4x^2}$.[^p286]
+5. $f(x)=\begin{cases}x+1,&x<0,\\ (x+1)^2,&0<x\le2,\\ -x+4,&x>2\end{cases}$ функцийн: а) тасралтын цэгүүдийг ол; б) тасралтын цэг бүр дэх үсрэлтийг ол; в) графикийг зур.
+
+## Хувилбар 3 {.unnumbered}
+
+*1–4-р бодлогод хязгаарыг ол:*
+
+1. $\lim\limits_{x\to1}\dfrac{2x^3-2x^2+x-1}{x^3-x^2+3x-3}$.
+2. $\lim\limits_{x\to+\infty}(x-\sqrt{x^2-x+1})$.
+3. $\lim\limits_{x\to0}\dfrac{\operatorname{tg} x+\sin x}{2x}$.
+4. $\lim\limits_{x\to\infty}\left(\dfrac{2x-5}{2x+3}\right)^{7x}$.
+5. $f(x)=\begin{cases}-x,&x<0,\\ x^3,&0\le x<2,\\ 3,&x>2\end{cases}$ функцийн: а) тасралтын цэгүүдийг ол; б) тасралтын цэг бүр дэх үсрэлтийг ол; в) графикийг зур.
+
+## Хувилбар 4 {.unnumbered}
+
+*1–4-р бодлогод хязгаарыг ол:*
+
+1. $\lim\limits_{x\to2}\left[\dfrac{3x^2+x}{(x-2)(x^2+x+1)}-\dfrac2{x-2}\right]$.
+2. $\lim\limits_{x\to\infty}\dfrac{5x^3-x^2+4}{-7x^3+x}$.
+3. $\lim\limits_{x\to0}\dfrac{\sin3x}{\sqrt{x+2}-\sqrt2}$.
+4. $\lim\limits_{x\to\infty}\left(\dfrac{3x^2+1}{3x^2-2}\right)^{5x^2}$.
+5. $f(x)=\begin{cases}-2,&x<-\dfrac\pi2,\\ 2\sin x,&-\dfrac\pi2<x\le\dfrac\pi2,\\ 1,&x>\dfrac\pi2\end{cases}$ функцийн: а) тасралтын цэгүүдийг ол; б) тасралтын цэг бүр дэх үсрэлтийг ол; в) графикийг зур.
+
+[^p286]: **Орчуулагчийн тайлбар.** Эх номын 286-р хуудсанд хэвлэснээр өгөв. $|x|>1$ үед зэргийн суурь сөрөг тул илэрхийлэл ерөнхийдөө тодорхойлогдохгүй; $\left(\dfrac{x^2-1}{x^2+3}\right)^{4x^2}$ гэж авбал $1^\infty$ хэлбэрийн, утга төгөлдөр хязгаар болно.

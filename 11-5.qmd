@@ -1,0 +1,478 @@
+# 11.5 Дээд эрэмбийн тухайн уламжлал ба дифференциал {#s11-5 .unnumbered}
+
+## Хоёрдугаар эрэмбийн тухайн уламжлалын тодорхойлолт {.unnumbered}
+
+$z=f(x;y)$ функц өгөгдөж, түүний $\dfrac{\partial f}{\partial x}(x;y)$ ба $\dfrac{\partial f}{\partial y}(x;y)$ тухайн уламжлалуудыг олсон бол тэдгээр нь ерөнхийдөө мөн $x$ ба $y$ хоёр үл хамаарах хувьсагчийн дифференциалчлагддаг функц байж болно. Дараах тэмдэглэгээг хэрэглэнэ:
+
+$\dfrac{\partial }{\partial x}\left(\dfrac{\partial z}{\partial x}\right)=\dfrac{\partial ^2z}{\partial x^2}$ — $x$-ээрх хоёрдугаар тухайн уламжлал;
+
+$\dfrac{\partial }{\partial y}\left(\dfrac{\partial z}{\partial x}\right)=\dfrac{\partial ^2z}{\partial x\partial y}$ ба $\dfrac{\partial }{\partial x}\left(\dfrac{\partial z}{\partial y}\right)=\dfrac{\partial ^2z}{\partial y\partial x}$ — хоёрдугаар эрэмбийн *холимог тухайн уламжлал*;
+
+$\dfrac{\partial }{\partial y}\left(\dfrac{\partial z}{\partial y}\right)=\dfrac{\partial ^2z}{\partial y^2}$ — $y$-ээрх хоёрдугаар тухайн уламжлал.
+
+::: {#t11-13 .book-theorem}
+**Теорем 11.13.** (Шварцын). Хоёрдугаар эрэмбийн холимог тухайн уламжлалууд тасралтгүй бол тэдгээр нь хоорондоо тэнцүү. Өөрөөр хэлбэл холимог дифференциалчлалын үр дүн дарааллаас хамаарахгүй.
+
+:::
+
+## Хоёрдугаар эрэмбийн дифференциал {.unnumbered}
+
+$$
+d^2z=d(dz)=\dfrac{\partial ^2z}{\partial x^2}dx^2+2\dfrac{\partial ^2z}{\partial x\partial y}dx\,dy+\dfrac{\partial ^2z}{\partial y^2}dy^2
+$$
+илэрхийллийг $z$ функцийн *хоёрдугаар дифференциал* буюу хоёрдугаар эрэмбийн дифференциал гэнэ.
+
+## Дээд эрэмбийн уламжлал ба дифференциал {.unnumbered}
+
+Үүнтэй адилаар дээд эрэмбийн тухайн ба холимог уламжлалуудыг тодорхойлж болох бөгөөд Шварцын теорем ёсоор тэдгээрийн зарим нь хоорондоо тэнцүү.
+
+Ийнхүү хоёрдугаар эрэмбийн гурван ялгаатай уламжлал, гуравдугаар эрэмбийн дөрвөн ялгаатай уламжлал
+$$
+\dfrac{\partial ^3z}{\partial x^3},\quad\dfrac{\partial ^3z}{\partial x^2\partial y},\quad\dfrac{\partial ^3z}{\partial x\partial y^2},\quad\dfrac{\partial ^3z}{\partial y^3}
+$$
+байна гэх мэт.
+
+Хоёр хувьсагчийн функцийн $n$-р эрэмбийн ялгаатай тухайн уламжлалын тоо $n+1$-тэй тэнцүү:
+$$
+\dfrac{\partial ^nz}{\partial x^n},\ \dfrac{\partial ^nz}{\partial x^{n-1}\partial y},\ \dfrac{\partial ^nz}{\partial x^{n-2}\partial y^2},\ \ldots,\ \dfrac{\partial ^nz}{\partial x^2\partial y^{n-2}},\ \dfrac{\partial ^nz}{\partial x\partial y^{n-1}},\ \dfrac{\partial ^nz}{\partial y^n}.
+$$
+
+Дээд эрэмбийн дифференциал адилхан тодорхойлогдоно:
+$$
+d^3z=d(d^2z)=\dfrac{\partial ^3z}{\partial x^3}dx^3+3\dfrac{\partial ^3z}{\partial x^2\partial y}dx^2\,dy+3\dfrac{\partial ^3z}{\partial x\partial y^2}dx\,dy^2+\dfrac{\partial ^3z}{\partial y^3}dy^3.
+$$
+
+$d^nz$-ийн илэрхийллийг хэлбэрийн хувьд
+$$
+d^nz=\left(\dfrac{\partial }{\partial x}dx+\dfrac{\partial }{\partial y}dy\right)^n(z)
+$$
+гэж бичиж болох бөгөөд энэ нь Ньютоны биномын томьёог санагдуулна.
+
+## Бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-11.qmd#ans-11-5)
+:::
+
+::: {#p11-5-1 .book-example}
+**11.5.1.** $z=x^3-x^2y-y^3$ функцийн нэгдүгээр, хоёрдугаар, гуравдугаар эрэмбийн бүх тухайн уламжлалыг ол.
+
+**Бодолт.** 1\)
+$$
+\dfrac{\partial z}{\partial x}=3x^2-2xy;\quad\dfrac{\partial z}{\partial y}=-x^2-3y^2.
+$$
+
+2\)
+$$
+\begin{aligned}\dfrac{\partial ^2z}{\partial x^2}&=\dfrac{\partial }{\partial x}(3x^2-2xy)=6x-2y;\\ \dfrac{\partial ^2z}{\partial x\partial y}&=\dfrac{\partial }{\partial y}(3x^2-2xy)=-2x;\\ \dfrac{\partial ^2z}{\partial y\partial x}&=\dfrac{\partial }{\partial x}(-x^2-3y^2)=-2x\quad\left(\dfrac{\partial ^2z}{\partial x\partial y}=\dfrac{\partial ^2z}{\partial y\partial x}\text{ байна}\right);\\ \dfrac{\partial ^2z}{\partial y^2}&=\dfrac{\partial }{\partial y}(-x^2-3y^2)=-6y.\end{aligned}
+$$
+
+3\)[^p487]
+$$
+\begin{aligned}\dfrac{\partial ^3z}{\partial x^3}&=\dfrac{\partial }{\partial x}\left(\dfrac{\partial ^2z}{\partial x^2}\right)=\dfrac{\partial }{\partial x}(6x-2y)=6;\\ \dfrac{\partial ^3z}{\partial x^2\partial y}&=\dfrac{\partial }{\partial y}(6x-2y)=-2;\\ \dfrac{\partial ^3z}{\partial x\partial y^2}&=\dfrac{\partial }{\partial y}(-2x)=0;\\ \dfrac{\partial ^3z}{\partial y^3}&=\dfrac{\partial }{\partial y}(-6y)=-6.\end{aligned}
+$$
+
+Дараагийн, дөрөвдүгээр эрэмбийн бүх тухайн уламжлал тэгтэй тэнцүү нь илэрхий:
+$$
+\dfrac{\partial ^4z}{\partial x^i\partial y^j}=0\quad(i+j=4).
+$$
+
+:::
+
+[^p487]: **Орчуулагчийн тайлбар.** Эх номын 487-р хуудсанд 2)-ын сүүлийн мөрийн хаалтанд $x^2-3y^2$ гэж хэвлэжээ ($-x^2-3y^2$ байх ёстой). Үр дүн нь зөв.
+
+::: {#p11-5-2 .book-example}
+**11.5.2.** $z=e^{xy^3}$ функцийн хувьд $\dfrac{\partial ^4z}{\partial x^4}$, $\dfrac{\partial ^4z}{\partial x^3\partial y}$, $\dfrac{\partial ^4z}{\partial x^2\partial y^2}$-ийг ол.
+
+**Бодолт.** 1\) $x$-ээр дифференциалчилъя:
+$$
+\dfrac{\partial z}{\partial x}=y^3e^{xy^3};\quad\dfrac{\partial ^2z}{\partial x^2}=y^6e^{xy^3};\quad\dfrac{\partial ^3z}{\partial x^3}=y^9e^{xy^3};\quad\dfrac{\partial ^4z}{\partial x^4}=\underline{y^{12}e^{xy^3}}.
+$$
+
+2\) Бусад холимог уламжлалыг олъё:
+$$
+\dfrac{\partial ^4z}{\partial x^3\partial y}=\dfrac{\partial }{\partial y}\left(\dfrac{\partial ^3z}{\partial x^3}\right)=\dfrac{\partial }{\partial y}(y^9e^{xy^3})=\underline{9y^8e^{xy^3}+3y^{11}xe^{xy^3}}.
+$$
+
+3\) Цаашилбал
+$$
+\begin{aligned}\dfrac{\partial ^3z}{\partial x^2\partial y}&=\dfrac{\partial }{\partial y}\left(\dfrac{\partial ^2z}{\partial x^2}\right)=\dfrac{\partial }{\partial y}(y^6e^{xy^3})=\\ &=6y^5e^{xy^3}+3y^8xe^{xy^3}=3y^5e^{xy^3}(2+y^3x).\end{aligned}
+$$
+
+Эцэст нь
+$$
+\begin{aligned}\dfrac{\partial ^4z}{\partial x^2\partial y^2}&=\dfrac{\partial ^2}{\partial y^2}\left(\dfrac{\partial ^2z}{\partial x^2}\right)=\dfrac{\partial }{\partial y}\left(\dfrac{\partial ^3z}{\partial x^2\partial y}\right)=\dfrac{\partial }{\partial y}\left[3y^5e^{xy^3}(2+y^3x)\right]=\\ &=3\left[5y^4e^{xy^3}(2+y^3x)+3xy^7e^{xy^3}(2+y^3x)+3y^7xe^{xy^3}\right]=\\ &=\underline{3y^4e^{xy^3}[10+14xy^3+3x^2y^6]}.\end{aligned}
+$$
+
+Хэрэгтэй тухайн уламжлалуудын доогуур зурав.
+
+:::
+
+::: {#p11-5-3 .book-example}
+**11.5.3.** $z=\operatorname{arctg}\dfrac yx$ бол $d^2z$-ийг ол.
+
+**Бодолт.** 1\) Нэгдүгээр дифференциалыг олъё:
+$$
+dz=\dfrac{\partial z}{\partial x}dx+\dfrac{\partial z}{\partial y}dy=-\frac y{x^2+y^2}dx+\frac x{x^2+y^2}dy.
+$$
+
+2\) Дараа нь хоёрдугаар тухайн уламжлалуудыг тусад нь бодъё:
+$$
+\begin{aligned}\dfrac{\partial ^2z}{\partial x^2}&=\dfrac{\partial }{\partial x}\left(-\frac y{x^2+y^2}\right)=\frac{2xy}{(x^2+y^2)^2};\\ \dfrac{\partial ^2z}{\partial x\partial y}&=\dfrac{\partial }{\partial y}\left(-\frac y{x^2+y^2}\right)=\frac{y^2-x^2}{(x^2+y^2)^2};\\ \dfrac{\partial ^2z}{\partial y^2}&=\dfrac{\partial }{\partial y}\left(\frac x{x^2+y^2}\right)=-\frac{2xy}{(x^2+y^2)^2};\end{aligned}
+$$
+эцэст нь хоёрдугаар дифференциалыг зохиоё:
+$$
+d^2z=\frac{2[xy\,dx^2+(y^2-x^2)\,dx\,dy-xy\,dy^2]}{(x^2+y^2)^2}.
+$$
+
+:::
+
+::: {#p11-5-4 .book-example}
+**11.5.4.** $z=\dfrac{xy}{x-y}$ бол $d^2z$-ийг ол. $z''_{x^2}+2z''_{xy}+z''_{y^2}=\dfrac2{x-y}$ болохыг батал.
+
+**Бодолт.** $d^2z$-ийг олъё:
+$$
+\begin{gathered}z'_x=-\frac{y^2}{(x-y)^2},\quad z'_y=\frac{x^2}{(x-y)^2},\\ z''_{x^2}=\frac{2y^2}{(x-y)^3},\quad z''_{xy}=-\frac{2xy}{(x-y)^3},\quad z''_{y^2}=\frac{2x^2}{(x-y)^3},\\ d^2\left(\frac{xy}{x-y}\right)=\frac{2(y^2\,dx^2-2xy\,dx\,dy+x^2\,dy^2)}{(x-y)^3}.\end{gathered}
+$$
+
+Цаашилбал[^p488]
+$$
+z''_{x^2}+2z''_{xy}+z''_{y^2}=\frac{2y^2-4xy+2x^2}{(x-y)^3}=\frac{2(x-y)^2}{(x-y)^3}=\frac2{x-y}.
+$$
+
+:::
+
+[^p488]: **Орчуулагчийн тайлбар.** Эх номын 488-р хуудсанд хүртвэрийн $2y^2$-ийг $2y^4$ гэж хэвлэжээ.
+
+::: {#p11-5-5 .book-example}
+**11.5.5.** $z=\dfrac{xy}{x+y}$ бол $d^3z$-ийг ол.
+
+**Бодолт.** Дараалан олъё (доор $\left(\dfrac1f\right)'=-\dfrac{f'}{f^2}$, $\left(\dfrac1{f^2}\right)'=-\dfrac{2f'}{f^3}$ томьёог ашиглана; түүнчлэн адил төстэй үйлдлүүд олонтаа тааралдсан тул заримыг нь алгасна):
+
+1\) $z'_x=\dfrac{y^2}{(x+y)^2}$; $z'_y=\dfrac{x^2}{(x+y)^2}$;
+
+2\) $z''_{x^2}=-\dfrac{2y^2}{(x+y)^3}$; $z''_{xy}=\dfrac{2xy}{(x+y)^3}$; $z''_{y^2}=-\dfrac{2x^2}{(x+y)^3}$;
+
+3\)
+$$
+\begin{aligned}d^2z&=-\frac{2y^2}{(x+y)^3}dx^2+4\frac{xy}{(x+y)^3}dx\,dy-\frac{2x^2}{(x+y)^3}dy^2=\\ &=-\frac{2(y^2\,dx^2-2xy\,dx\,dy+x^2\,dy^2)}{(x+y)^3}=-2\frac{(y\,dx-x\,dy)^2}{(x+y)^3};\end{aligned}
+$$
+
+4\) $d^3z=z'''_{x^3}dx^3+3z'''_{x^2y}dx^2\,dy+3z'''_{xy^2}dx\,dy^2+z'''_{y^3}dy^3$,
+$$
+\begin{aligned}d^3z=\frac6{(x+y)^4}\bigl[y^2dx^3&-(2xy-y^2)dx^2\,dy-\\ &-(2xy-x^2)dx\,dy^2+x^2dy^3\bigr].\end{aligned}
+$$
+
+:::
+
+::: {#p11-5-6 .book-example}
+**11.5.6.** $z=\ln(x^2+y^2)$ бол $d^2z$-ийг ол.
+
+**Бодолт.** Энэ жишээг бодоход өөр арга хэрэглэе, тухайлбал $d^2z=d(dz)$ тодорхойлолтоос гаръя. $dz=2\dfrac{x\,dx+y\,dy}{x^2+y^2}$. Дараагийн дифференциалчлалд $dx$ ба $dy$-г тогтмол гэж үзнэ.
+$$
+\begin{aligned}d^2z&=2\dfrac{\partial }{\partial x}\left(\frac{x\,dx+y\,dy}{x^2+y^2}\right)dx+2\dfrac{\partial }{\partial y}\left(\frac{x\,dx+y\,dy}{x^2+y^2}\right)dy=\\ &=2\frac{(x^2+y^2)\,dx-2x(x\,dx+y\,dy)}{(x^2+y^2)^2}dx+\\ &\quad+2\frac{(x^2+y^2)\,dy-2y(x\,dx+y\,dy)}{(x^2+y^2)^2}dy=\\ &=2\frac{(y^2-x^2)\,dx^2-4xy\,dx\,dy+(x^2-y^2)\,dy^2}{(x^2+y^2)^2}.\end{aligned}
+$$
+
+:::
+
+*Дараах функцийн шаардсан тухайн уламжлал эсвэл дифференциалыг ол:*
+
+[**11.5.7.**]{#p11-5-7} $z=\sin x\sin y$, $d^2z$.
+
+[**11.5.8.**]{#p11-5-8} $z=4x^3+3x^2y+3xy^2-y^3$, $\dfrac{\partial ^2z}{\partial x^2}$.
+
+[**11.5.9.**]{#p11-5-9} $z=xy+\sin(x+y)$, $\dfrac{\partial ^2z}{\partial x^2}$.
+
+[**11.5.10.**]{#p11-5-10} $z=\ln\operatorname{tg}(x+y)$, $\dfrac{\partial ^2z}{\partial x\partial y}$.
+
+[**11.5.11.**]{#p11-5-11} $z=\operatorname{arctg}\dfrac{x+y}{1-xy}$, $\dfrac{\partial ^2z}{\partial x\partial y}$.
+
+[**11.5.12.**]{#p11-5-12} $z=x^2\ln(x+y)$, $\dfrac{\partial ^2z}{\partial x\partial y}$.
+
+[**11.5.13.**]{#p11-5-13} $z=x\sin xy+y\cos xy$, $\dfrac{\partial ^2z}{\partial x^2}$.
+
+[**11.5.14.**]{#p11-5-14} $z=\sin(x+\cos y)$, $\dfrac{\partial ^3z}{\partial x^2\partial y}$.
+
+[**11.5.15.**]{#p11-5-15} $z=\ln\sqrt{x^2+y^2}$, $d^2z$.
+
+[**11.5.16.**]{#p11-5-16} $z=\cos(x+y)$, $d^2z$.
+
+*Дараах функцийн $dz$ ба $d^2z$-ийг ол:*
+
+[**11.5.17.**]{#p11-5-17} $z=x^2y-xy^2+7$.
+
+[**11.5.18.**]{#p11-5-18} $z=xy-\dfrac yx$.
+
+[**11.5.19.**]{#p11-5-19} $z=(x^2+y^2)^3$.
+
+[**11.5.20.**]{#p11-5-20} $z=(\sin x)^{\cos y}$.
+
+[**11.5.21.**]{#p11-5-21} $z=x-3\sin y$.
+
+[**11.5.22.**]{#p11-5-22} $z=\ln\sqrt{x^2+y}$.
+
+::: {#p11-5-23 .book-example}
+**11.5.23.** $x^3y^2-xy^5+5x-y=0$ тэгшитгэлээр далд тодорхойлогдсон $y(x)$ функцийн $y'''(0)$-ийг ол.
+
+**Бодолт.** $y=y(x)$ болохыг тооцон өгсөн тэгшитгэлийг $x$-ээр гурван удаа дифференциалчилъя:
+
+[$$
+3x^2y^2+2x^3yy'-y^5-5xy^4y'+5-y'=0, \tag{5.1}
+$$]{#e11-5-1}
+
+$$
+\begin{aligned}6xy^2&+6x^2yy'+6x^2yy'+2x^3(y')^2+2x^3yy''-\\ &-5y^4y'-5y^4y'-20xy^3(y')^2-5xy^4y''-y''=0,\end{aligned}
+$$
+өөрөөр хэлбэл
+
+[$$
+\begin{aligned}6xy^2&+12x^2yy'+2x^3(y')^2+2x^3yy''-\\ &-10y^4y'-20xy^3(y')^2-5xy^4y''-y''=0,\end{aligned} \tag{5.2}
+$$]{#e11-5-2}
+
+[$$
+\begin{aligned}6y^2&+12xyy'+24xyy'+12x^2(y')^2+12x^2yy''+\\ &+6x^2(y')^2+4x^3y'y''+6x^2yy''+2x^3y'y''+2x^3yy'''-\\ &-40y^3(y')^2-10y^4y''-20y^3(y')^2-60xy^2(y')^3-\\ &-40xy^3y'y''-5y^4y''-20xy^3y'y''-5xy^4y'''-y'''=0.\end{aligned} \tag{5.3}
+$$]{#e11-5-3}
+
+Өгсөн тэгшитгэлд $x=0$ гэж орлуулбал $y=0$ гарна. [(5.1)](#e11-5-1)-д $x=0$, $y=0$ гэж орлуулбал $y'(0)=5$. [(5.2)](#e11-5-2)-д $x=0$, $y=0$, $y'(0)=5$ гэж орлуулбал $y''(0)=0$. [(5.3)](#e11-5-3)-д $x=0$, $y=0$, $y'(0)=5$, $y''(0)=0$ гэж орлуулбал $y'''(0)=0$.
+
+:::
+
+::: {#p11-5-24 .book-example}
+**11.5.24.** $ye^x+e^y=0$ тэгшитгэлээр далд тодорхойлогдсон $y(x)$ функцийн $y''$-ийг ол.
+
+**Бодолт.** $y=y(x)$ болохыг тооцон өгсөн тэгшитгэлийг дараалан хоёр удаа дифференциалчилбал
+
+[$$
+y'e^x+e^xy+e^yy'=0, \tag{5.4}
+$$]{#e11-5-4}
+
+[$$
+y''e^x+e^xy'+e^xy+e^xy'+e^y(y')^2+e^yy''=0. \tag{5.5}
+$$]{#e11-5-5}
+
+[(5.5)](#e11-5-5)-аас
+
+[$$
+y''=-\frac{2e^xy'+e^xy+e^y(y')^2}{e^x+e^y}. \tag{5.6}
+$$]{#e11-5-6}
+
+[(5.4)](#e11-5-4)-өөс $y'=-\dfrac{ye^x}{e^x+e^y}$-ийг олж [(5.6)](#e11-5-6)-д орлуулъя:
+$$
+\begin{aligned}y''&=-\frac{-2e^x\dfrac{ye^x}{e^x+e^y}+e^xy+e^y\left(\dfrac{ye^x}{e^x+e^y}\right)^2}{e^x+e^y}=\\ &=-\frac{-2e^{2x}y(e^x+e^y)+e^xy(e^x+e^y)^2+y^2e^ye^{2x}}{(e^x+e^y)^3}.\end{aligned}
+$$
+
+:::
+
+[**11.5.25.**]{#p11-5-25} $x^2-xy+2y^2+x-y=1$ тэгшитгэлээр далд өгөгдсөн $y=y(x)$ функцийн хувьд $y(0)=1$ бол $x=0$ үеийн $y'$, $y''$, $y'''$-ийг ол.
+
+[**11.5.26.**]{#p11-5-26} $xz^5+y^3z-x^3=0$ тэгшитгэлээр тодорхойлогдсон $z(x;y)$ далд функцийн хувьд $z(1;0)=1$ бол $(1;0)$ цэг дээрх $d^2z$-ийг ол.
+
+[**11.5.27.**]{#p11-5-27} $x-yz+e^z=2$ тэгшитгэлээр тодорхойлогдсон $z(x;y)$ далд функцийн хувьд $z(1;2)=0$ бол $(1;2)$ цэг дээрх $d^2z$-ийг ол.
+
+[**11.5.28.**]{#p11-5-28} $y(2)=1$ ба $x^2+y^2+\ln(x^2+y^2)=5+\ln5$ бол $y'(2)$, $y''(2)$-ыг ол.
+
+[**11.5.29.**]{#p11-5-29} $x^2+yx+y^2=3$ бол $y'$, $y''$, $y'''$-ийг ол.
+
+[**11.5.30.**]{#p11-5-30} $y^x=x^y$ бол $y'$ ба $y''$-ийг ол.
+
+::: {#p11-5-31 .book-example}
+**11.5.31.** $y^2-3x^2+2x+3y-9=0$ бол $y'$ ба $y''$-ийг ол.
+
+**Бодолт.** Товч бодолт. Тэгшитгэл $(x_0;y_0)=(1;2)$ шийдтэй болохыг тэмдэглэе. Эхний дифференциалчлалын дараа харьцангуй хялбархан $y'=2\dfrac{3x-1}{2y+3}$ гэж гарна. Одоо энэ функцийг $y=y(x)$ болохыг мөн тооцон ноогдвор мэтээр дифференциалчилъя:
+$$
+y''=2\frac{3(2y+3)-2y'(3x-1)}{(2y+3)^2},
+$$
+энд $y'=2\dfrac{3x-1}{2y+3}$ гэж солиход
+$$
+y''=2\frac{3(2y+3)^2-4(3x-1)^2}{(2y+3)^3}
+$$
+гарна.
+
+Дараагийн уламжлалуудыг олохын тулд сүүлчийн тэнцэтгэлийг дифференциалчлаад дараа нь $y'$-ийн утгыг орлуулж болно.
+
+Өөр замаар явж болно:
+
+[$$
+2yy'-6x+2+3y'=0 \tag{5.7}
+$$]{#e11-5-7}
+
+тэгшитгэлийг цааш олон удаа дифференциалчилж болно:
+
+[$$
+2(y')^2+2yy''-6+3y''=0, \tag{5.8}
+$$]{#e11-5-8}
+
+[$$
+4y'y''+2y'y''+2yy'''+3y'''=0\quad\text{гэх мэт.} \tag{5.9}
+$$]{#e11-5-9}
+
+[(5.7)](#e11-5-7)-оос $y'$-ийг олж, гарсан илэрхийллийг [(5.8)](#e11-5-8)-д орлуулан, эндээс $y''$-ийг олж, түүнийг [(5.9)](#e11-5-9)-д орлуулна гэх мэт.
+
+Өгсөн цэг дээрх уламжлалын тухай яригдаж байвал энэ үйл явц ихээхэн хялбарших нь илэрхий.
+
+:::
+
+[**11.5.32.**]{#p11-5-32} $(xy-a)^2+(xy-b)^2=R^2$ өгөгдөв. $y(x)$ далд функцийн $y'$, $y''$-ийг ол.
+
+[**11.5.33.**]{#p11-5-33} $x+y-e^{x+y}=0$ өгөгдөв. $y'(x)$, $y''(x)$-ийг ол.[^p492]
+
+[**11.5.34.**]{#p11-5-34} $1+xy-\ln(e^{xy}+e^{-xy})=0$ өгөгдөв. $y'(x)$, $y''(x)$-ийг ол.
+
+[^p492]: **Орчуулагчийн тайлбар.** Дурын бодит $t$-ийн хувьд $e^t>t$ тул энэ тэгшитгэл (эх номын 492-р хуудас) бодит шийдгүй. Хариу нь зөвхөн дифференциалчлах дүрмийг хэлбэрийн төдий хэрэглэсэн үр дүн.
+
+::: {#p11-5-35 .book-example}
+**11.5.35.** $z(x;y)$ функц
+
+[$$
+x^2+2y^2+3z^2+xy-z-9=0 \tag{5.10}
+$$]{#e11-5-10}
+
+тэгшитгэлээр далд өгөгдсөн бол $\dfrac{\partial ^2z}{\partial x^2}$, $\dfrac{\partial ^2z}{\partial x\partial y}$, $\dfrac{\partial ^2z}{\partial y^2}$-ийг ол.
+
+**Бодолт.** Хоёр ба түүнээс олон хувьсагчийн далд өгөгдсөн функцийн дээд уламжлалыг практикт нэгдүгээр уламжлалтай ижил дүрмээр олдог. Өгсөн тэгшитгэлийг $x$-ээр дифференциалчилъя ($y$ — тогтмол):
+
+[$$
+2x+6zz'_x+y-z'_x=0. \tag{5.11}
+$$]{#e11-5-11}
+
+Эндээс
+
+[$$
+z'_x=\frac{2x+y}{1-6z}. \tag{5.12}
+$$]{#e11-5-12}
+
+[(5.11)](#e11-5-11)-ийг $x$-ээр дифференциалчилбал $2+6(z'_x)^2+6zz''_{x^2}-z''_{x^2}=0$, иймд
+
+[$$
+z''_{x^2}=2\frac{1+3(z'_x)^2}{1-6z}. \tag{5.13}
+$$]{#e11-5-13}
+
+[(5.11)](#e11-5-11)-ийг $y$-ээр дифференциалчилбал $6z'_yz'_x+6zz''_{xy}+1-z''_{xy}=0$, иймд
+
+[$$
+z''_{xy}=\frac{1+6z'_xz'_y}{1-6z}. \tag{5.14}
+$$]{#e11-5-14}
+
+[(5.10)](#e11-5-10)-ийг $y$-ээр дифференциалчилъя:
+
+[$$
+4y+6zz'_y+x-z'_y=0, \tag{5.15}
+$$]{#e11-5-15}
+
+[$$
+z'_y=\frac{x+4y}{1-6z}. \tag{5.16}
+$$]{#e11-5-16}
+
+[(5.15)](#e11-5-15)-ыг $y$-ээр дифференциалчилбал $4+6(z'_y)^2+6zz''_{y^2}-z''_{y^2}=0$, иймд
+
+[$$
+z''_{y^2}=\frac{4+6(z'_y)^2}{1-6z}. \tag{5.17}
+$$]{#e11-5-17}
+
+Олох уламжлалуудыг гаргахын тулд [(5.13)](#e11-5-13), [(5.14)](#e11-5-14), [(5.17)](#e11-5-17)-ийн баруун талд $z'_x$ ба $z'_y$-ийг [(5.12)](#e11-5-12) ба [(5.16)](#e11-5-16)-ийн харгалзах илэрхийллээр солих хэрэгтэй.
+
+[(5.12)](#e11-5-12)-ыг [(5.13)](#e11-5-13)-д орлуулбал
+$$
+z''_{x^2}=2\frac{1+3\left(\dfrac{2x+y}{1-6z}\right)^2}{1-6z}=2\frac{(1-6z)^2+3(2x+y)^2}{(1-6z)^3}.
+$$
+
+[(5.12)](#e11-5-12) ба [(5.16)](#e11-5-16)-г [(5.14)](#e11-5-14)-д орлуулбал
+$$
+z''_{xy}=\frac{1+6\dfrac{(2x+y)(x+4y)}{(1-6z)^2}}{1-6z}=\frac{(1-6z)^2+6(2x+y)(x+4y)}{(1-6z)^3}.
+$$
+
+[(5.16)](#e11-5-16)-г [(5.17)](#e11-5-17)-д орлуулбал
+$$
+z''_{y^2}=\frac{4+6\left(\dfrac{x+4y}{1-6z}\right)^2}{1-6z}=\frac{4(1-6z)^2+6(x+4y)^2}{(1-6z)^3}.
+$$
+
+:::
+
+::: {#p11-5-36 .book-example}
+**11.5.36.** 
+$$
+x^2+2y^2+3z^2+xy-z-9=0
+$$
+бол (өмнөх бодлогыг үз) $x=1$, $y=-2$, $z=1$ үеийн $\dfrac{\partial ^2z}{\partial x^2}$, $\dfrac{\partial ^2z}{\partial x\partial y}$, $\dfrac{\partial ^2z}{\partial y^2}$-ийг ол.
+
+**Бодолт.** Харгалзах тухайн уламжлалуудыг өмнөх жишээнд олсон тул энд зөвхөн нэг зүйлийг тэмдэглэе: олох хэмжигдэхүүнүүдийг [(5.12)](#e11-5-12)–[(5.14)](#e11-5-14) ба [(5.16)](#e11-5-16)–[(5.17)](#e11-5-17) тэнцэтгэлээс ч, өмнөх бодлогын сүүлийн гурван тэнцэтгэлээс ч олж болно. Аль ч тохиолдолд $x=1$, $y=-2$, $z=1$ үед $z''_{x^2}=-\dfrac25$, $z''_{xy}=-\dfrac15$, $z''_{y^2}=-\dfrac{394}{125}$.
+
+:::
+
+*$z=z(x;y)$ нь дараах тэгшитгэлээр тодорхойлогдох далд функц бол $dz$ ба $d^2z$-ийг ол:*
+
+[**11.5.37.**]{#p11-5-37} $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1$.
+
+[**11.5.38.**]{#p11-5-38} $xyz=x+y+z$.
+
+[**11.5.39.**]{#p11-5-39} $\dfrac xz=\ln\dfrac zy+1$.
+
+[**11.5.40.**]{#p11-5-40} $x+\operatorname{arctg}\dfrac y{z-x}=z$.
+
+## Нэмэлт бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-11.qmd#ans-11-5)
+:::
+
+[**11.5.41.**]{#p11-5-41} $z=\cos(ax+e^y)$ өгөгдөв. $\dfrac{\partial ^3z}{\partial x\partial y^2}$-ийг ол.
+
+[**11.5.42.**]{#p11-5-42} $z=\dfrac{x^4-8xy^3}{x-2y}$ өгөгдөв. $\dfrac{\partial ^3z}{\partial x^2\partial y}$-ийг ол.
+
+[**11.5.43.**]{#p11-5-43} $u=x\ln(xy)$ өгөгдөв. $\dfrac{\partial ^3u}{\partial x^2\partial y}$-ийг ол.
+
+[**11.5.44.**]{#p11-5-44} $u=x^3\sin y+y^3\sin x$ өгөгдөв. $\dfrac{\partial ^6u}{\partial x^3\partial y^3}$-ийг ол.[^p493]
+
+[**11.5.45.**]{#p11-5-45} $u=e^{xyz}$ өгөгдөв. $\dfrac{\partial ^3u}{\partial x\partial y\partial z}$-ийг ол.
+
+[**11.5.46.**]{#p11-5-46} $z=\ln\dfrac1{\sqrt{(x-u)^2+(y-v)^2}}$ өгөгдөв. $\dfrac{\partial ^4z}{\partial x\partial y\partial u\partial v}$-ийг ол.
+
+[**11.5.47.**]{#p11-5-47} $u=(x-x_0)^p(y-y_0)^q$ өгөгдөв. $\dfrac{\partial ^{p+q}u}{\partial x^p\partial y^q}$-ийг ол.
+
+[**11.5.48.**]{#p11-5-48} $u=\dfrac{x+y}{x-y}$ өгөгдөв. $\dfrac{\partial ^{m+n}u}{\partial x^m\partial y^n}$-ийг ол.
+
+[**11.5.49.**]{#p11-5-49} $u=(x^2+y^2)e^{x+y}$ өгөгдөв. $\dfrac{\partial ^{m+n}u}{\partial x^m\partial y^n}$-ийг ол.
+
+[**11.5.50.**]{#p11-5-50} $u=\operatorname{arctg}\dfrac{x+y+z-xyz}{1-xy-xz-yz}$ өгөгдөв. $\dfrac{\partial ^3u}{\partial x\partial y\partial z}$-ийг ол.
+
+[^p493]: **Орчуулагчийн тайлбар.** Эх номын 493-р хуудсанд $\frac{\partial^3u}{\partial x\partial y\partial z}$ гэж хэвлэсэн боловч $u$ нь $z$-ээс хамаарахгүй. Номын хариу $-6(\cos x+\cos y)$ нь $\frac{\partial^6u}{\partial x^3\partial y^3}$-д харгалзана.
+
+*Дараах дифференциалыг ол:*
+
+[**11.5.51.**]{#p11-5-51} $u=\ln(x+y)$ бол $d^{10}u$.
+
+[**11.5.52.**]{#p11-5-52} $u=\ln(x^xy^yz^z)$ бол $d^4u$.
+
+[**11.5.53.**]{#p11-5-53} $u=e^{ax+by}$ бол $d^nu$.
+
+[**11.5.54.**]{#p11-5-54} $u=e^{ax+by+cz}$ бол $d^nu$.
+
+[**11.5.55.**]{#p11-5-55} $x^2y^2+x^2+y^2-1=0$ тэнцэтгэлээс $\dfrac{dx}{\sqrt{1-x^4}}+\dfrac{dy}{\sqrt{1-y^4}}=0$ гэж мөрдөхийг батал.
+
+*Дараах $z(x;y)$ функцийн $d^2z$-ийг ол:*
+
+[**11.5.56.**]{#p11-5-56} $z=\left(\dfrac yx\right)^x$.
+
+[**11.5.57.**]{#p11-5-57} $z=\ln\operatorname{tg}\dfrac yx$.
+
+[**11.5.58.**]{#p11-5-58} $z=\dfrac xye^{xy}$.
+
+[**11.5.59.**]{#p11-5-59} $z=x^4+3x^3y-4x^2y^2+5xy^3-y^4$ функцийн нэгдүгээр, хоёрдугаар, гуравдугаар тухайн уламжлалуудыг бод.
+
+[**11.5.60.**]{#p11-5-60} $z=e^{xy}$ функцийн хоёрдугаар эрэмбийн тухайн уламжлалуудыг ол.
+
+[**11.5.61.**]{#p11-5-61} $u=\sin xyz$ бол $u'''_{xyz}$-ийг ол.
+
+[**11.5.62.**]{#p11-5-62} $z=\ln\sqrt{(x-x_0)^2+(y-y_0)^2}$ ба $z=\operatorname{arctg}\dfrac yx$ функц Лапласын $\dfrac{\partial ^2z}{\partial x^2}+\dfrac{\partial ^2z}{\partial y^2}=0$ тэгшитгэлийг хангахыг харуул.
+
+[**11.5.63.**]{#p11-5-63} $u=\dfrac1{\sqrt{(x-x_0)^2+(y-y_0)^2+(z-z_0)^2}}$ функц Лапласын $\dfrac{\partial ^2u}{\partial x^2}+\dfrac{\partial ^2u}{\partial y^2}+\dfrac{\partial ^2u}{\partial z^2}=0$ тэгшитгэлийг хангахыг харуул.
+
+[**11.5.64.**]{#p11-5-64} $z=f(u;v)$ бөгөөд $u$ ба $v$ хувьсагч нь үл хамаарах $x$, $y$ хувьсагчийн функц: $u=u(x;y)$, $v=v(x;y)$. $\dfrac{\partial ^2z}{\partial x^2}$, $\dfrac{\partial ^2z}{\partial y^2}$, $\dfrac{\partial ^2z}{\partial x\partial y}$-ийг тодорхойл.
+
+[**11.5.65.**]{#p11-5-65} $z=z(u;v)$, $u=x^2+y^2$, $v=xy$ бол $\dfrac{\partial ^2z}{\partial x^2}$, $\dfrac{\partial ^2z}{\partial x\partial y}$ ба $\dfrac{\partial ^2z}{\partial y^2}$-ийг ол.
+
+[**11.5.66.**]{#p11-5-66} $z=z(u;v)$, $u=x+y$, $v=x-y$ бол $\dfrac{\partial ^2z}{\partial x^2}$, $\dfrac{\partial ^2z}{\partial x\partial y}$ ба $\dfrac{\partial ^2z}{\partial y^2}$-ийг ол.
+
+[**11.5.67.**]{#p11-5-67} $z=xf(x+y)+y\varphi(x+y)$ функц $\dfrac{\partial ^2z}{\partial x^2}-2\dfrac{\partial ^2z}{\partial x\partial y}+\dfrac{\partial ^2z}{\partial y^2}=0$ тэгшитгэлийг хангахыг батал.
+
+[**11.5.68.**]{#p11-5-68} $z=\cos(x+2y^2)$ бол $d^3z$-ийг ол.

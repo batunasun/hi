@@ -1,0 +1,608 @@
+# 12.1 Цувааны тухай ойлголт. Эерэг гишүүдтэй цуваа {#s12-1 .unnumbered}
+
+## Цуваа. Цувааны нийлэлт. Цувааны нийлбэр {.unnumbered}
+
+::: {.book-def}
+(Бодит эсвэл комплекс) тооны төгсгөлгүй дараалал
+$$
+a_1,a_2,a_3,\ldots,a_n,\ldots
+$$
+өгөгдсөн байг.
+$$
+a_1+a_2+a_3+\ldots+a_n+\ldots
+$$
+хэлбэрийн илэрхийллийг *тоон цуваа* гэнэ.
+:::
+
+Цувааг товчоор $\sum\limits_{n=1}^{\infty} a_n$ гэж тэмдэглэнэ. Ингэхдээ $a_1,a_2,a_3,\ldots,a_n,\ldots$ тоонуудыг цувааны *гишүүд*, $a_n$ тоог цувааны *ерөнхий гишүүн* гэнэ.
+
+::: {.book-def}
+
+$$
+S_1=a_1,\ S_2=a_1+a_2,\ \ldots,\ S_n=a_1+a_2+a_3+\ldots+a_n,\ldots
+$$
+хэлбэрийн нийлбэрүүдийг цувааны *хэсгийн нийлбэрүүд* гэнэ. Хэсгийн нийлбэрүүдийн $\{S_n\}$ дарааллын төгсгөлөг хязгаар
+$$
+S=\lim\limits_{n\to\infty} S_n
+$$
+оршин байвал тоон цувааг *нийлдэг* гэнэ. Энэ тохиолдолд заасан хязгаарыг *цувааны нийлбэр* гэнэ. $\lim\limits_{n\to\infty} S_n$ оршин байхгүй эсвэл төгсгөлгүйтэй тэнцүү бол тоон цувааг *сарнидаг* гэх ба нийлбэргүй байна.
+:::
+
+## Цувааны энгийн чанарууд. Нийлэх зайлшгүй нөхцөл {.unnumbered}
+
+::: {#t12-1 .book-theorem}
+**Теорем 12.1.** Нийлдэг цуваанаас төгсгөлөг тооны гишүүнийг хасахад гарсан цуваа мөн нийлнэ. Урвуу нь ч үнэн: өгсөн цуваанаас төгсгөлөг тооны гишүүнийг хасахад гарсан цуваа нийлдэг бол өгсөн цуваа мөн нийлнэ.
+
+:::
+
+Ийнхүү цуваанаас дурын төгсгөлөг тооны гишүүнийг хасахад цувааны нийлэлт өөрчлөгдөхгүй.
+
+::: {#t12-2 .book-theorem}
+**Теорем 12.2.** $\sum\limits_{n=1}^{\infty} a_n$ цуваа нийлдэг, нийлбэр нь $S$ байг. Тэгвэл дурын $\alpha$ тооны хувьд $\sum\limits_{n=1}^{\infty}\alpha a_n=\alpha a_1+\alpha a_2+\ldots+\alpha a_n+\ldots$ цуваа мөн нийлэх ба нийлбэр нь $\alpha S$ байна.
+
+:::
+
+::: {#t12-3 .book-theorem}
+**Теорем 12.3.** $\sum\limits_{n=1}^{\infty} a_n$ ба $\sum\limits_{n=1}^{\infty} b_n$ цуваа нийлдэг, нийлбэр нь харгалзан $S_1$ ба $S_2$ байг. Тэгвэл $\sum\limits_{n=1}^{\infty}(a_n+b_n)=(a_1+b_1)+(a_2+b_2)+\ldots$ цуваа мөн нийлэх ба нийлбэр нь $S_1+S_2$ байна.
+
+:::
+
+### Нийлэх зайлшгүй шинжүүр {.unnumbered} {.unnumbered}
+
+$\sum\limits_{n=1}^{\infty} a_n$ цуваа нийлдэг бол $n\to\infty$ үед цувааны ерөнхий гишүүн $a_n$ тэг рүү тэмүүлнэ, өөрөөр хэлбэл:
+$$
+\lim\limits_{n\to\infty} a_n=0.
+$$
+
+Ийнхүү $\lim\limits_{n\to\infty} a_n\ne0$ бол $\sum\limits_{n=1}^{\infty} a_n$ цуваа сарнина.
+
+$q$ хуваарьтай, $a\ne0$ эхний гишүүнтэй төгсгөлгүй геометр прогрессийн гишүүдээс зохиосон $a+aq+aq^2+\ldots+aq^{n-1}+\ldots$ цувааг *геометр цуваа* гэнэ. $|q|\ge1$ бол геометр цуваа сарнина, $|q|<1$ бол нийлнэ (энэ үед нийлбэрийг нь $S=\dfrac a{1-q}$ томьёогоор олно).
+
+$1+\dfrac12+\dfrac13+\ldots+\dfrac1n+\ldots$ буюу $\sum\limits_{n=1}^{\infty}\dfrac1n$ цувааг *гармоник* цуваа гэнэ. Гармоник цуваа сарнина. $1+\dfrac1{2^p}+\dfrac1{3^p}+\ldots+\dfrac1{n^p}+\ldots$ цувааг ($p>0$) *Дирихлегийн цуваа* гэнэ. Энэ цуваа $p>1$ үед нийлж, $0<p\le1$ үед сарнина. Дирихлегийн цувааны тухайн тохиолдол нь ($p=1$ үед) гармоник цуваа юм.
+
+## Эерэг гишүүдтэй цувааны нийлэлтийн шинжүүрүүд {.unnumbered}
+
+### Жиших 1-р шинжүүр {.unnumbered} {.unnumbered}
+
+$\sum\limits_{n=1}^{\infty} a_n$ ба $\sum\limits_{n=1}^{\infty} b_n$ нь эерэг гишүүдтэй цуваа бөгөөд ямар нэгэн дугаараас эхлэн бүх $n$-ийн хувьд $a_n\le b_n$ байг. Тэгвэл:
+
+1\) $\sum\limits_{n=1}^{\infty} b_n$ цуваа нийлдэг бол $\sum\limits_{n=1}^{\infty} a_n$ цуваа мөн нийлнэ;
+
+2\) $\sum\limits_{n=1}^{\infty} a_n$ цуваа сарнидаг бол $\sum\limits_{n=1}^{\infty} b_n$ цуваа мөн сарнина.
+
+### Жиших 2-р шинжүүр {.unnumbered} {.unnumbered}
+
+$\sum\limits_{n=1}^{\infty} a_n$ ба $\sum\limits_{n=1}^{\infty} b_n$ нь эерэг гишүүдтэй цуваа бөгөөд төгсгөлөг, тэгээс ялгаатай
+$$
+\lim\limits_{n\to\infty}\frac{a_n}{b_n}
+$$
+хязгаар оршин байг. Тэгвэл $\sum\limits_{n=1}^{\infty} a_n$ ба $\sum\limits_{n=1}^{\infty} b_n$ цуваа зэрэг нийлэх эсвэл зэрэг сарнина.
+
+Жиших 1 ба 2-р шинжүүрийг хэрэглэхдээ анхны цувааг ихэвчлэн харгалзах Дирихлегийн цуваатай жишдэг. Ингэхдээ дараах багасашгүй бага дарааллуудын эквивалент чанарыг ($n\to\infty$ үед) байнга ашигладаг:
+$$
+\sin\frac1n\sim\operatorname{tg}\frac1n\sim\arcsin\frac1n\sim\operatorname{arctg}\frac1n\sim\ln\left(1+\frac1n\right)\sim\frac1n.
+$$
+
+### Даламберын шинжүүр {.unnumbered} {.unnumbered}
+
+$\sum\limits_{n=1}^{\infty} a_n$ нь эерэг гишүүдтэй цуваа бөгөөд төгсгөлөг
+$$
+\lim\limits_{n\to\infty}\frac{a_{n+1}}{a_n}=l
+$$
+хязгаар оршин байг. Тэгвэл $l<1$ бол өгсөн цуваа нийлнэ; $l>1$ бол сарнина.
+
+$l=1$ бол цуваа нийлэх ч, сарних ч боломжтой; энэ тохиолдолд цувааг өөр аргаар судлах шаардлагатай.
+
+### Кошийн шинжүүр {.unnumbered} {.unnumbered}
+
+$\sum\limits_{n=1}^{\infty} a_n$ нь эерэг гишүүдтэй цуваа бөгөөд төгсгөлөг
+$$
+\lim\limits_{n\to\infty}\sqrt[n]{a_n}=l
+$$
+хязгаар оршин байг. Тэгвэл $l<1$ бол өгсөн цуваа нийлнэ; $l>1$ бол сарнина.
+
+$l=1$ бол цуваа нийлэх ч, сарних ч боломжтой; энэ тохиолдолд цувааг өөр аргаар судлах шаардлагатай.
+
+### Нийлэлтийн интеграл шинжүүр {.unnumbered} {.unnumbered}
+
+$\sum\limits_{n=1}^{\infty} a_n$ нь эерэг гишүүдтэй цуваа бөгөөд $[1;+\infty)$ завсарт эерэг, тасралтгүй, монотон буурдаг, $f(n)=a_n$, $n=1,2,\ldots$ байх $f(x)$ функц оршин байг.
+
+Тэгвэл $\sum\limits_{n=1}^{\infty} a_n$ цуваа ба $\displaystyle \int_1^{+\infty}f(x)\,dx$ өргөтгөсөн интеграл зэрэг нийлэх эсвэл зэрэг сарнина.
+
+## Бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-12.qmd#ans-12-1)
+:::
+
+::: {#p12-1-1 .book-example}
+**12.1.1.** Цуваа бүрийн хувьд $S_n$ хэсгийн нийлбэрийн томьёог бич; $\lim\limits_{n\to\infty} S_n$-ийг ол эсвэл энэ хязгаар оршин байхгүйг батал; цуваа нийлэх эсвэл сарних тухай дүгнэлт хий: **а)** $1+2+3+\ldots+n+\ldots$; **б)** $\dfrac1{1\cdot2}+\dfrac1{2\cdot3}+\dfrac1{3\cdot4}+\ldots+\dfrac1{n(n+1)}+\ldots$
+
+**Бодолт.** **а)** $1+2+3+\ldots+n+\ldots$ цувааны гишүүд нь 1-тэй тэнцүү эхний гишүүнтэй, 1-тэй тэнцүү ялгавартай арифметик прогресс тул арифметик прогрессийн эхний $n$ гишүүний нийлбэрийн томьёогоор:
+$$
+S_n=\frac{1+n}2\cdot n.
+$$
+
+Эндээс $\lim\limits_{n\to\infty} S_n=\lim\limits_{n\to\infty}\dfrac{1+n}2\cdot n=\lim\limits_{n\to\infty}\dfrac12(n+n^2)=+\infty$. Иймд цуваа сарнина. Ийнхүү $S_n=\dfrac{1+n}2\cdot n$; $\lim\limits_{n\to\infty} S_n=+\infty$; цуваа сарнина.
+
+**б)** $\dfrac1{n(n+1)}=\dfrac1n-\dfrac1{n+1}$ тул
+$$
+\begin{aligned}S_n&=\frac1{1\cdot2}+\frac1{2\cdot3}+\frac1{3\cdot4}+\ldots+\frac1{n(n+1)}=\\ &=\left(1-\frac12\right)+\left(\frac12-\frac13\right)+\left(\frac13-\frac14\right)+\ldots+\left(\frac1{n-1}-\frac1n\right)+\left(\frac1n-\frac1{n+1}\right)=\\ &=1-\frac12+\frac12-\frac13+\frac13-\frac14+\ldots+\frac1{n-1}-\frac1n+\frac1n-\frac1{n+1}=\\ &=1+0+0+\ldots+0-\frac1{n+1}=1-\frac1{n+1}.\end{aligned}
+$$
+
+Эндээс $\lim\limits_{n\to\infty} S_n=\lim\limits_{n\to\infty}\left(1-\dfrac1{n+1}\right)=1$. Иймд цуваа нийлэх ба нийлбэр нь 1-тэй тэнцүү.
+
+Эцэст нь: $S_n=1-\dfrac1{n+1}$; $\lim\limits_{n\to\infty} S_n=1$; цуваа нийлнэ.
+
+:::
+
+*12.1.2–12.1.8 бодлогын цуваа бүрийн хувьд: 1) $S_n$ хэсгийн нийлбэрийн томьёог бич; 2) $\lim\limits_{n\to\infty} S_n$-ийг ол эсвэл энэ хязгаар оршин байхгүйг батал; 3) цуваа нийлэх эсвэл сарних тухай дүгнэлт хий.*
+
+[**12.1.2.**]{#p12-1-2} $1-1+1-1+\ldots+(-1)^{n-1}+\ldots$
+
+[**12.1.3.**]{#p12-1-3} $1+3+5+\ldots+(2n-1)+\ldots$
+
+[**12.1.4.**]{#p12-1-4} $2-4+6-8+\ldots+(-1)^{n+1}\cdot2n+\ldots$
+
+[**12.1.5.**]{#p12-1-5} $1+2+4+\ldots+2^{n-1}+\ldots$
+
+[**12.1.6.**]{#p12-1-6} $\sum\limits_{n=1}^{\infty}\dfrac23\cdot\dfrac1{2^{n-1}}$
+
+[**12.1.7.**]{#p12-1-7} $\sum\limits_{n=1}^{\infty}\dfrac1{(2n-1)(2n+1)}$
+
+[**12.1.8.**]{#p12-1-8} $\ln2+\ln\dfrac32+\ln\dfrac43+\ldots+\ln\left(1+\dfrac1n\right)+\ldots$
+
+::: {#p12-1-9 .book-example}
+**12.1.9.** Цувааны $a_n$ ерөнхий гишүүний $n\to\infty$ үеийн хязгаарыг ол. $\lim\limits_{n\to\infty} a_n\ne0$ бол нийлэх зайлшгүй шинжүүрийг хэрэглэн цуваа сарнихыг тогтоо. **а)** $\sum\limits_{n=1}^{\infty}\dfrac{n+1}{2n+1}$; **б)** $\sum\limits_{n=1}^{\infty}\dfrac{n+2}{\ln(n+1)}$; **в)** $\sum\limits_{n=1}^{\infty}\dfrac{n^2}{n^3+2}$.
+
+**Бодолт.** **а)** Цувааны ерөнхий гишүүний хязгаарыг олъё. Бутархайн хүртвэр ба хуваарийг $n$-д хуваавал
+$$
+\lim\limits_{n\to\infty} a_n=\lim\limits_{n\to\infty}\frac{n+1}{2n+1}=\lim\limits_{n\to\infty}\frac{1+\dfrac1n}{2+\dfrac1n}=\frac{\lim\limits_{n\to\infty}\left(1+\dfrac1n\right)}{\lim\limits_{n\to\infty}\left(2+\dfrac1n\right)}=\frac12\ne0,
+$$
+иймд цуваа сарнина.
+
+Ийнхүү $\lim\limits_{n\to\infty} a_n=\dfrac12$; цуваа сарнина.
+
+**б)** $n\to\infty$ үед $(n+2)\to\infty$ ба $\ln(n+1)\to\infty$ тул $\lim\limits_{n\to\infty} a_n$ хязгаарыг олохдоо Лопиталийн дүрмийг ашиглая:
+$$
+\begin{aligned}\lim_{x\to\infty}\frac{x+2}{\ln(x+1)}&=\lim_{x\to\infty}\frac{(x+2)'}{(\ln(x+1))'}=\lim_{x\to\infty}\frac1{\dfrac1{x+1}}=\\ &=\lim_{x\to\infty}(x+1)=\infty.\end{aligned}
+$$
+
+Эндээс $\lim\limits_{n\to\infty} a_n=\lim\limits_{n\to\infty}\dfrac{n+2}{\ln(n+1)}=\infty\ne0$ болж, цуваа сарнина.
+
+**в)** Цувааны ерөнхий гишүүний хязгаарыг олъё. Хүртвэр ба хуваарийг $n^3$-д хуваавал
+$$
+\begin{aligned}\lim\limits_{n\to\infty} a_n&=\lim\limits_{n\to\infty}\frac{n^2}{n^3+2}=\lim\limits_{n\to\infty}\frac{n^2:n^3}{(n^3+2):n^3}=\\ &=\lim\limits_{n\to\infty}\frac{\dfrac1n}{1+\dfrac2{n^3}}=\frac{\lim\limits_{n\to\infty}\dfrac1n}{\lim\limits_{n\to\infty}\left(1+\dfrac2{n^3}\right)}=\frac01=0.\end{aligned}
+$$
+
+$\lim\limits_{n\to\infty} a_n=0$ тул өгсөн цуваа нийлэх ч, сарних ч боломжтой.
+
+Үнэндээ энэ цуваа, доор үзүүлэхчлэн, сарнидаг боловч зөвхөн нийлэх зайлшгүй шинжүүрийг ашиглан үүнийг баталж болохгүй.
+
+Ийнхүү $\lim\limits_{n\to\infty} a_n=0$; цуваа нийлэх эсвэл сарних боломжтой.
+
+:::
+
+*12.1.10–12.1.17 бодлогод цувааны $a_n$ ерөнхий гишүүний $n\to\infty$ үеийн хязгаарыг ол. $\lim\limits_{n\to\infty} a_n\ne0$ бол нийлэх зайлшгүй шинжүүрийг хэрэглэн цуваа сарнихыг тогтоо.*
+
+[**12.1.10.**]{#p12-1-10} $\sum\limits_{n=1}^{\infty}\dfrac{n+2}{2n-3}$.
+
+[**12.1.11.**]{#p12-1-11} $\sum\limits_{n=1}^{\infty}\dfrac{n^2+1}{(n+2)^3}$.
+
+[**12.1.12.**]{#p12-1-12} $\sum\limits_{n=1}^{\infty}\dfrac{5^n}{n+1}$.
+
+[**12.1.13.**]{#p12-1-13} $\sum\limits_{n=1}^{\infty}\operatorname{arctg}\dfrac{n^2+1}{n+3}$.
+
+[**12.1.14.**]{#p12-1-14} $\sum\limits_{n=1}^{\infty}\sin\dfrac1n$.
+
+[**12.1.15.**]{#p12-1-15} $\sum\limits_{n=1}^{\infty}\dfrac{(-1)^{n-1}\cdot n}{\ln(n+1)}$.
+
+[**12.1.16.**]{#p12-1-16} $\sum\limits_{n=1}^{\infty}\dfrac1{(2+(-1)^n)^n}$.
+
+[**12.1.17.**]{#p12-1-17} $\sum\limits_{n=1}^{\infty}\left(1+\dfrac3n\right)^n$.
+
+::: {#p12-1-18 .book-example}
+**12.1.18.** Жиших 1-р шинжүүрийг хэрэглэн $\sum\limits_{n=1}^{\infty}\dfrac{2+\sin n}n$ цувааны нийлэлтийг судал.
+
+**Бодолт.** $\sin n\ge-1$ тул $2+\sin n\ge1$, эндээс $\dfrac{2+\sin n}n\ge\dfrac1n$. $\sum\limits_{n=1}^{\infty}\dfrac1n$ цуваа сарнидаг тул түүнээс их $\sum\limits_{n=1}^{\infty}\dfrac{2+\sin n}n$ цуваа мөн сарнина.
+
+:::
+
+*Жиших 1-р шинжүүрийг хэрэглэн цувааны нийлэлтийг судал. Өгсөн цуваатай жишиж буй цувааны ерөнхий гишүүнийг заа.*
+
+[**12.1.19.**]{#p12-1-19} $\sum\limits_{n=1}^{\infty}\dfrac{\operatorname{arctg} n+1}{n^2}$.
+
+[**12.1.20.**]{#p12-1-20} $\sum\limits_{n=1}^{\infty}\dfrac{5^n+1}{2^n}$.
+
+[**12.1.21.**]{#p12-1-21} $\sum\limits_{n=1}^{\infty}\dfrac{\ln n}{\sqrt n}$.
+
+[**12.1.22.**]{#p12-1-22} $\sum\limits_{n=1}^{\infty}\dfrac1{(n+1)!}$.
+
+::: {#p12-1-23 .book-example}
+**12.1.23.** Жиших 2-р шинжүүрийг хэрэглэн цувааны нийлэлтийг судал. Өгсөн цуваатай жишиж буй цувааны ерөнхий гишүүнийг заа. **а)** $\sum\limits_{n=1}^{\infty}\dfrac{n+2}{n^2+n+1}$; **б)** $\sum\limits_{n=1}^{\infty}\dfrac{n\sqrt n+2}{\sqrt{n^6+2n-2}}$; **в)** $\sum\limits_{n=1}^{\infty}\dfrac1{\sqrt[3]n}\ln\dfrac{n+1}n$.
+
+**Бодолт.** **а)** $\dfrac{n+2}{n^2+n+1}$ бутархайн хүртвэр ба хуваарь $n\to\infty$ үед хязгааргүй өснө. Хүртвэрийн $(n+2)$ өсөх хурдыг $n$ нэмэгдэхүүн тодорхойлно, өөрөөр хэлбэл $n\to\infty$ үед хүртвэр «$n$ шиг өснө». Илүү хатуу хэлбэл: $\lim\limits_{n\to\infty}\dfrac{n+2}n=1$. Үүнийг мөн $n+2\sim n$, $n\to\infty$ гэж бичиж болно (өөрөөр хэлбэл $n+2$ ба $n$ дараалал $n\to\infty$ үед эквивалент). Үүнтэй адил хуваарийн $(n^2+n+1)$ өсөх хурдыг $n^2$ нэмэгдэхүүн тодорхойлно, өөрөөр хэлбэл $n\to\infty$ үед хуваарь «$n^2$ шиг өснө». Илүү хатуу хэлбэл: $\lim\limits_{n\to\infty}\dfrac{n^2+n+1}{n^2}=1$. Үүнийг мөн $n^2+n+1\sim n^2$, $n\to\infty$ гэж бичиж болно ($n^2+n+1$ ба $n^2$ дараалал $n\to\infty$ үед эквивалент).
+
+Ийнхүү $\dfrac{(n+2)\sim n}{(n^2+n+1)\sim n^2}\sim\dfrac n{n^2}=\dfrac1n$. Өөр тэмдэглэгээгээр:
+$$
+\begin{aligned}\lim\limits_{n\to\infty}\left(\frac{n+2}{n^2+n+1}:\frac1n\right)&=\lim\limits_{n\to\infty}\frac{n^2+2n}{n^2+n+1}=\\ &=\lim\limits_{n\to\infty}\frac{(n^2+2n):n^2}{(n^2+n+1):n^2}=\lim\limits_{n\to\infty}\frac{1+\dfrac2n}{1+\dfrac1n+\dfrac1{n^2}}=1.\end{aligned}
+$$
+
+$\sum\limits_{n=1}^{\infty}\dfrac1n$ цуваа сарнидаг тул анхны цуваа мөн сарнина.
+
+**б)** $\dfrac{n\sqrt n+2}{\sqrt{n^6+2n-2}}$ бутархайн хүртвэр ч, хуваарь ч $n\to\infty$ үед хязгааргүй өсдөгийг тооцон тэдгээрт эквивалент илэрхийллүүдээс зохиосон бутархайг бичье:
+$$
+\frac{n\sqrt n+2}{\sqrt{n^6+2n-2}}\sim\frac{n\sqrt n}{\sqrt{n^6}}=\frac{n^{\frac32}}{n^3}=\frac1{n^{\frac32}}\quad(n\to\infty).
+$$
+
+$\sum\limits_{n=1}^{\infty}\dfrac1{n^{\frac32}}$ цуваа нийлдэг тул анхны цуваа мөн нийлнэ.
+
+**в)** $\ln\dfrac{n+1}n=\ln\left(1+\dfrac1n\right)\sim\dfrac1n$ $(n\to\infty)$ тул $\dfrac1{\sqrt[3]n}\ln\dfrac{n+1}n\sim\dfrac1{\sqrt[3]n}\cdot\dfrac1n=\dfrac1{n^{\frac43}}$ $(n\to\infty)$. $\sum\limits_{n=1}^{\infty}\dfrac1{n^{\frac43}}$ цуваа нийлдэг, иймд анхны цуваа мөн нийлнэ.
+
+:::
+
+*Жиших 2-р шинжүүрийг хэрэглэн цувааны нийлэлтийг судал. Өгсөн цуваатай жишиж буй цувааны ерөнхий гишүүнийг заа.*
+
+[**12.1.24.**]{#p12-1-24} $\sum\limits_{n=1}^{\infty}\dfrac{n+5}{n^2-2}$.
+
+[**12.1.25.**]{#p12-1-25} $\sum\limits_{n=1}^{\infty}\dfrac{2-n}{n^3+n-1}$.
+
+[**12.1.26.**]{#p12-1-26} $\sum\limits_{n=1}^{\infty}\dfrac{n^2+2}{3n+1}$.
+
+[**12.1.27.**]{#p12-1-27} $\sum\limits_{n=1}^{\infty}\dfrac1{\sqrt{n^2+3}}$.
+
+[**12.1.28.**]{#p12-1-28} $\sum\limits_{n=1}^{\infty}\dfrac{n-1}{\sqrt{n^3+3n-1}}$.
+
+[**12.1.29.**]{#p12-1-29} $\sum\limits_{n=1}^{\infty}\dfrac{\sqrt n+\sqrt[3]n}{n+\sqrt[3]{n^5}}$.
+
+[**12.1.30.**]{#p12-1-30} $\sum\limits_{n=1}^{\infty}\ln\left(\dfrac{n^2+1}{n^2}\right)$.
+
+[**12.1.31.**]{#p12-1-31} $\sum\limits_{n=1}^{\infty}\arcsin^2\dfrac1{\sqrt n}$.
+
+[**12.1.32.**]{#p12-1-32} $\sum\limits_{n=1}^{\infty}\sqrt n\cdot\sin\dfrac\pi{n^2}$.
+
+[**12.1.33.**]{#p12-1-33} $\sum\limits_{n=1}^{\infty} n^5\cdot\operatorname{tg}^3\dfrac2{n^2}$.
+
+[**12.1.34.**]{#p12-1-34} $\sum\limits_{n=1}^{\infty}\dfrac{2^n+3}{5^n+2}$.
+
+::: {#p12-1-35 .book-example}
+**12.1.35.** Даламберын шинжүүрийг хэрэглэн цувааны нийлэлтийг судал: **а)** $\sum\limits_{n=1}^{\infty}\dfrac{n^5}{3^{n+1}}$; **б)** $\sum\limits_{n=1}^{\infty}\dfrac{n^n}{n!}$.
+
+**Бодолт.** **а)** $\dfrac{a_{n+1}}{a_n}$ илэрхийллийг хувиргая:
+$$
+\frac{a_{n+1}}{a_n}=\frac{(n+1)^5}{3^{(n+1)+1}}:\frac{n^5}{3^{n+1}}=\frac{(n+1)^5}{n^5}\cdot\frac{3^{n+1}}{3^{n+2}}=\frac13\cdot\left(1+\frac1n\right)^5.
+$$
+
+$n\to\infty$ үед $\dfrac1n\to0$ тул $n\to\infty$ үед $\left(1+\dfrac1n\right)\to1$ ба $\left(1+\dfrac1n\right)^5\to1$.[^p14] Иймд
+$$
+\lim\limits_{n\to\infty}\frac{a_{n+1}}{a_n}=\frac13\lim\limits_{n\to\infty}\left(1+\frac1n\right)^5=\frac13<1
+$$
+бөгөөд анхны цуваа Даламберын шинжүүрээр нийлнэ.
+
+**б)**
+$$
+\begin{aligned}\frac{a_{n+1}}{a_n}&=\frac{(n+1)^{n+1}}{(n+1)!}:\frac{n^n}{n!}=\frac{(n+1)^{n+1}}{n^n}\cdot\frac{n!}{(n+1)!}=\\ &=\frac{(n+1)^n\cdot(n+1)}{n^n}\cdot\frac{1\cdot2\cdot3\cdot\ldots\cdot n}{1\cdot2\cdot3\cdot\ldots\cdot n\cdot(n+1)}=\\ &=\left(\frac{n+1}n\right)^n=\left(1+\frac1n\right)^n\end{aligned}
+$$
+тул
+$$
+\lim\limits_{n\to\infty}\frac{a_{n+1}}{a_n}=\lim\limits_{n\to\infty}\left(1+\frac1n\right)^n=e>1\quad\text{(хоёрдугаар гайхамшигт хязгаар)}
+$$
+бөгөөд анхны цуваа сарнина.
+
+:::
+
+[^p14]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 14-р хуудсанд эдгээр хязгаарыг 0 гэж хэвлэжээ. Дараагийн мөрийн тооцоо зөв.
+
+*Даламберын шинжүүрийг хэрэглэн цувааны нийлэлтийг судал. $\lim\limits_{n\to\infty}\dfrac{a_{n+1}}{a_n}$-ийг заа.*
+
+[**12.1.36.**]{#p12-1-36} $\sum\limits_{n=1}^{\infty}\dfrac{2^n}{n^2}$.
+
+[**12.1.37.**]{#p12-1-37} $\sum\limits_{n=1}^{\infty}\dfrac{n^3}{3^n}$.
+
+[**12.1.38.**]{#p12-1-38} $\sum\limits_{n=1}^{\infty}\dfrac{3^n}{n!}$.
+
+[**12.1.39.**]{#p12-1-39} $\sum\limits_{n=1}^{\infty}\dfrac{(n!)^2}{(2n)!}$.
+
+[**12.1.40.**]{#p12-1-40} $\sum\limits_{n=1}^{\infty}\dfrac{n^n}{n!2^n}$.
+
+[**12.1.41.**]{#p12-1-41} $\sum\limits_{n=1}^{\infty}\dfrac{1\cdot4\cdot\ldots\cdot(3n-2)}{n!2^n}$.
+
+[**12.1.42.**]{#p12-1-42} $\sum\limits_{n=1}^{\infty}\dfrac{1\cdot3\cdot5\cdot\ldots\cdot(2n-1)}{2\cdot7\cdot12\cdot\ldots\cdot(5n-3)}$.
+
+::: {#p12-1-43 .book-example}
+**12.1.43.** Кошийн шинжүүрийг хэрэглэн цувааны нийлэлтийг судал: **а)** $\sum\limits_{n=1}^{\infty}\left(\dfrac{n+2}{2n+1}\right)^{3n+1}$; **б)** $\sum\limits_{n=1}^{\infty} n\cdot\left(1-\dfrac1n\right)^{n^2}$.
+
+**Бодолт.** **а)**
+$$
+\sqrt[n]{a_n}=\sqrt[n]{\left(\frac{n+2}{2n+1}\right)^{3n+1}}=\left(\frac{n+2}{2n+1}\right)^{\frac{3n+1}n}=\left(\frac{n+2}{2n+1}\right)^{3+\frac1n},
+$$
+харин $\lim\limits_{n\to\infty}\dfrac{n+2}{2n+1}=\dfrac12$ ба $\lim\limits_{n\to\infty}\left(3+\dfrac1n\right)=3$ болохыг тооцвол
+$$
+\lim\limits_{n\to\infty}\sqrt[n]{a_n}=\lim\limits_{n\to\infty}\left(\frac{n+2}{2n+1}\right)^{3+\frac1n}=\left(\frac12\right)^3=\frac18<1.
+$$
+
+Анхны цуваа Кошийн шинжүүрээр нийлнэ.
+
+**б)**
+$$
+\sqrt[n]{a_n}=\sqrt[n]{n\cdot\left(1-\frac1n\right)^{n^2}}=n^{\frac1n}\cdot\left(1-\frac1n\right)^{\frac{n^2}n}=n^{\frac1n}\cdot\left(1-\frac1n\right)^n
+$$
+тул $\lim\limits_{n\to\infty} n^{\frac1n}$ ба $\lim\limits_{n\to\infty}\left(1-\dfrac1n\right)^n$ хязгаарыг олоход л болно.
+
+1\) $n^{\frac1n}=e^{\ln\left(n^{\frac1n}\right)}$, энд $\ln\left(n^{\frac1n}\right)=\dfrac1n\ln n$ тул Лопиталийн дүрмээр
+$$
+\lim\limits_{n\to\infty}\frac{\ln n}n=\lim\limits_{n\to\infty}\frac{(\ln n)'}{(n)'}=\lim\limits_{n\to\infty}\frac{\dfrac1n}1=0,
+$$
+эндээс $\lim\limits_{n\to\infty} n^{\frac1n}=\lim\limits_{n\to\infty} e^{\frac1n\ln n}=e^0=1$.
+
+2\) $\lim\limits_{n\to\infty}\left(1+\dfrac\alpha n\right)^n=e^\alpha$ (хоёрдугаар гайхамшигт хязгаарын мөрдлөгөө) тул $\lim\limits_{n\to\infty}\left(1-\dfrac1n\right)^n=e^{-1}$. Эндээс
+$$
+\begin{aligned}\lim\limits_{n\to\infty}\sqrt[n]{a_n}&=\lim\limits_{n\to\infty} n^{\frac1n}\cdot\left(1-\frac1n\right)^n=\\ &=\lim\limits_{n\to\infty} n^{\frac1n}\cdot\lim\limits_{n\to\infty}\left(1-\frac1n\right)^n=e^{-1}=\frac1e<1\end{aligned}
+$$
+бөгөөд анхны цуваа нийлнэ.
+
+:::
+
+*Кошийн шинжүүрийг хэрэглэн цувааны нийлэлтийг судал. $\lim\limits_{n\to\infty}\sqrt[n]{a_n}$-ийг заа.*
+
+[**12.1.44.**]{#p12-1-44} $\sum\limits_{n=1}^{\infty}\left(1+\dfrac1n\right)^{n^2}$.
+
+[**12.1.45.**]{#p12-1-45} $\sum\limits_{n=1}^{\infty}\left(\dfrac{n-1}{2n+1}\right)^n$.
+
+[**12.1.46.**]{#p12-1-46} $\sum\limits_{n=1}^{\infty}\left(\dfrac{2n-1}{3n+1}\right)^{\frac n2}$.
+
+[**12.1.47.**]{#p12-1-47} $\sum\limits_{n=1}^{\infty}\left(\dfrac{n-1}{n+1}\right)^{n(n-1)}$.
+
+[**12.1.48.**]{#p12-1-48} $\sum\limits_{n=1}^{\infty}\left(\arcsin\dfrac1n\right)^n$.
+
+[**12.1.49.**]{#p12-1-49} $\sum\limits_{n=1}^{\infty} n\cdot\left(\dfrac{3n+2}{2n+1}\right)^n$.
+
+::: {#p12-1-50 .book-example}
+**12.1.50.** Интеграл шинжүүрийг хэрэглэн $\sum\limits_{n=2}^{\infty}\dfrac1{n\ln n}$ цувааны нийлэлтийг судал. $f(x)$ функцийн эх функц ба $\displaystyle \int_a^{+\infty}f(x)\,dx$-ийг заа.
+
+**Бодолт.** $a_n=\dfrac1{n\ln n}$ тул $f(x)=\dfrac1{x\ln x}$. Кошийн интеграл шинжүүрийг хэрэглэж болохыг шалгая. $f(x)$ функц $(2;+\infty)$ завсарт тасралтгүй, зөвхөн эерэг утга авах нь илэрхий. $f(x)$ энэ завсарт монотон буурдагийг шалгая.
+
+$2<x_1<x_2$ байг. Тэгвэл $\ln x_1<\ln x_2$ ба $x_1\ln x_1<x_2\ln x_2$, эндээс
+$$
+f(x_1)=\frac1{x_1\ln x_1}>\frac1{x_2\ln x_2}=f(x_2).
+$$
+
+Ийнхүү $f(x)$ функц $(2;+\infty)$ завсарт эерэг, тасралтгүй, монотон буурах тул өгсөн цувааны нийлэлтийг судлахад интеграл шинжүүрийг хэрэглэж болно.
+
+$\displaystyle \int f(x)\,dx$ тодорхойгүй интегралыг олъё:
+$$
+\int\frac{dx}{x\ln x}=\int\frac{d(\ln x)}{\ln x}=\int d(\ln\ln x)=\ln\ln x+C.
+$$
+
+$f(x)$ функцийн эх функц нь жишээлбэл $\ln\ln x$ функц. $\displaystyle \int_2^{+\infty}$ өргөтгөсөн интегралыг бодвол
+$$
+\begin{aligned}\int_2^{+\infty}\frac{dx}{x\ln x}&=\lim_{M\to+\infty}\int_2^M\frac{dx}{x\ln x}=\lim_{M\to+\infty}\left(\ln\ln x\Big|_2^M\right)=\\ &=\lim_{M\to+\infty}(\ln\ln M-\ln\ln2)=+\infty.\end{aligned}
+$$
+
+$\displaystyle \int_2^{+\infty}\dfrac{dx}{x\ln x}$ өргөтгөсөн интеграл сарнидаг тул $\sum\limits_{n=2}^{\infty}\dfrac1{n\ln n}$ цуваа мөн сарнина.
+
+:::
+
+*Интеграл шинжүүрийг хэрэглэн цувааны нийлэлтийг судал. $f(x)$ функцийн эх функц ба $\displaystyle \int_a^{+\infty}f(x)\,dx$-ийг заа.*
+
+[**12.1.51.**]{#p12-1-51} $\sum\limits_{n=2}^{\infty}\dfrac1{n\sqrt{\ln n}}$.
+
+[**12.1.52.**]{#p12-1-52} $\sum\limits_{n=1}^{\infty}\dfrac1{(n+1)\ln(n+1)}$.
+
+[**12.1.53.**]{#p12-1-53} $\sum\limits_{n=1}^{\infty}\dfrac1{(n+1)\ln^2(n+1)}$.
+
+[**12.1.54.**]{#p12-1-54} $\sum\limits_{n=1}^{\infty}\dfrac1{n^p}$, $p>0$.
+
+*Цувааны нийлэлтийг судал. Хэрэглэсэн шинжүүрээ заа. Нэмж заах зүйл: 1) зайлшгүй шинжүүрийн хувьд — $\lim\limits_{n\to\infty} a_n$; 2) жиших 1 ба 2-р шинжүүрийн хувьд — өгсөн цуваатай жишиж буй цувааны ерөнхий гишүүн; 3) Даламберын шинжүүрийн хувьд — $\lim\limits_{n\to\infty}\dfrac{a_{n+1}}{a_n}$; 4) Кошийн шинжүүрийн хувьд — $\lim\limits_{n\to\infty}\sqrt[n]{a_n}$; 5) интеграл шинжүүрийн хувьд — $f(x)$-ийн эх функц ба $\displaystyle \int_a^{+\infty}f(x)\,dx$.*
+
+[**12.1.55.**]{#p12-1-55} $\sum\limits_{n=1}^{\infty}\dfrac{2n+3}{3n-2}$.
+
+[**12.1.56.**]{#p12-1-56} $\sum\limits_{n=1}^{\infty}\dfrac{n^2}{3^n}$.
+
+[**12.1.57.**]{#p12-1-57} $\sum\limits_{n=1}^{\infty}\dfrac{3^n+1}{2^n-1}$.
+
+[**12.1.58.**]{#p12-1-58} $\sum\limits_{n=1}^{\infty}\dfrac1{\sqrt[3]n+2}$.
+
+[**12.1.59.**]{#p12-1-59} $\sum\limits_{n=1}^{\infty}\left(1-\dfrac1n\right)^{n^2}$.
+
+[**12.1.60.**]{#p12-1-60} $\sum\limits_{n=1}^{\infty}\ln\left(\dfrac{n^3+1}{n^3}\right)$.
+
+[**12.1.61.**]{#p12-1-61} $\sum\limits_{n=2}^{\infty}\left(\dfrac{n+2}{n-1}\right)^{n+1}$.
+
+[**12.1.62.**]{#p12-1-62} $\sum\limits_{n=2}^{\infty}\dfrac1{n\sqrt[3]{\ln n}}$.
+
+[**12.1.63.**]{#p12-1-63} $\sum\limits_{n=1}^{\infty}\left(\dfrac{2n-1}{5n+2}\right)^{3n-2}$.
+
+[**12.1.64.**]{#p12-1-64} $\sum\limits_{n=1}^{\infty}\dfrac{n+3}{n^2+n}$.
+
+[**12.1.65.**]{#p12-1-65} $\sum\limits_{n=1}^{\infty}\operatorname{tg}\dfrac1{n\sqrt n}$.
+
+[**12.1.66.**]{#p12-1-66} $\sum\limits_{n=1}^{\infty}\ln\left(\dfrac{n^2+3}{n+2}\right)$.
+
+[**12.1.67.**]{#p12-1-67} $\sum\limits_{n=1}^{\infty}\dfrac{3^nn^3}{5^{\frac n2}}$.
+
+[**12.1.68.**]{#p12-1-68} $\sum\limits_{n=2}^{\infty}\dfrac1{\ln n}$.
+
+[**12.1.69.**]{#p12-1-69} $\sum\limits_{n=1}^{\infty}\left(\dfrac{3n+1}{2n+1}\right)^{n+1}$.
+
+[**12.1.70.**]{#p12-1-70} $\sum\limits_{n=1}^{\infty}\dfrac{1\cdot4\cdot\ldots\cdot(3n-2)}{n!}$.
+
+## Нэмэлт бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-12.qmd#ans-12-1)
+:::
+
+*Цуваа бүрийн хувьд: а) $n$-р хэсгийн нийлбэр $S_n$-ийн томьёог бич; б) $\lim\limits_{n\to\infty} S_n$ хязгаарыг ол эсвэл энэ хязгаар оршин байхгүйг батал; в) цуваа нийлэх эсвэл сарних тухай дүгнэлт хий.*
+
+[**12.1.71.**]{#p12-1-71} $\sum\limits_{n=1}^{\infty}1=1+1+1+\ldots+1+\ldots$
+
+[**12.1.72.**]{#p12-1-72} $\sum\limits_{n=1}^{\infty}(-n)=-1-2-3-\ldots-n-\ldots$
+
+[**12.1.73.**]{#p12-1-73} $\sum\limits_{n=1}^{\infty}(-1)^n\cdot(2n-1)=-1+3-5+7-\ldots+(-1)^n\cdot(2n-1)+\ldots$
+
+[**12.1.74.**]{#p12-1-74} $\sum\limits_{n=1}^{\infty}\dfrac1{5^{n-1}}=1+\dfrac15+\dfrac1{5^2}+\ldots+\dfrac1{5^{n-1}}+\ldots$
+
+[**12.1.75.**]{#p12-1-75} $\sum\limits_{n=1}^{\infty}\left(\dfrac52+(-1)^n\cdot\dfrac12\right)=2+3+2+3+\ldots+2+3+\ldots$
+
+[**12.1.76.**]{#p12-1-76} $\sum\limits_{n=1}^{\infty}\dfrac{2n+1}{n^2(n+1)^2}=\dfrac3{1^2\cdot2^2}+\dfrac5{2^2\cdot3^2}+\ldots+\dfrac{2n+1}{n^2(n+1)^2}+\ldots$[^p17]
+
+[^p17]: **Орчуулагчийн тайлбар.** Эх номын (2-р курс) 17-р хуудсанд хоёр дахь гишүүнийг $\frac7{3^2\cdot4^2}$ гэж хэвлэжээ. Энэ нь $n=3$ үеийн гишүүн.
+
+*Цувааны $a_n$ ерөнхий гишүүний хязгаарыг ол. $\lim\limits_{n\to\infty} a_n\ne0$ бол нийлэх зайлшгүй шинжүүрийг хэрэглэн цуваа сарнихыг тогтоо.*
+
+[**12.1.77.**]{#p12-1-77} $\sum\limits_{n=1}^{\infty}\dfrac n{3n-1}$.
+
+[**12.1.78.**]{#p12-1-78} $\sum\limits_{n=1}^{\infty}\ln\dfrac{3n-1}{2n+3}$.
+
+[**12.1.79.**]{#p12-1-79} $\sum\limits_{n=1}^{\infty}\cos\dfrac1{n^2}$.
+
+[**12.1.80.**]{#p12-1-80} $\sum\limits_{n=1}^{\infty}\operatorname{arcctg}\dfrac{n+1}{n^2-3}$.
+
+[**12.1.81.**]{#p12-1-81} $\sum\limits_{n=1}^{\infty}\dfrac{(-1)^{n+1}}{\sqrt[n+1]{10}}$.
+
+[**12.1.82.**]{#p12-1-82} $\sum\limits_{n=1}^{\infty}\dfrac{2n}{3^n}$.
+
+[**12.1.83.**]{#p12-1-83} $\sum\limits_{n=1}^{\infty}\dfrac{2n}{\sqrt{n^2+1}}$.
+
+[**12.1.84.**]{#p12-1-84} $\sum\limits_{n=1}^{\infty}\dfrac{n+3}{3n^2-1}$.
+
+*Жиших 1-р шинжүүрийг хэрэглэн цувааны нийлэлтийг судал. Өгсөн цуваатай жишиж буй цувааны ерөнхий гишүүнийг заа.*
+
+[**12.1.85.**]{#p12-1-85} $\sum\limits_{n=1}^{\infty}\dfrac{\cos\left(\frac1n\right)}n$.
+
+[**12.1.86.**]{#p12-1-86} $\sum\limits_{n=1}^{\infty}\dfrac1{n\cdot3^n}$.
+
+[**12.1.87.**]{#p12-1-87} $\sum\limits_{n=1}^{\infty}\dfrac{\ln(n+1)}n$.
+
+[**12.1.88.**]{#p12-1-88} $\sum\limits_{n=1}^{\infty}\dfrac{2^{n-1}}{5^n+1}$.
+
+*Жиших 2-р шинжүүрийг хэрэглэн цувааны нийлэлтийг судал. Өгсөн цуваатай жишиж буй цувааны ерөнхий гишүүнийг заа.*
+
+[**12.1.89.**]{#p12-1-89} $\sum\limits_{n=1}^{\infty}\dfrac{2+n}{n^2-3}$.
+
+[**12.1.90.**]{#p12-1-90} $\sum\limits_{n=1}^{\infty}\dfrac{2n+3}{3n-2}$.
+
+[**12.1.91.**]{#p12-1-91} $\sum\limits_{n=1}^{\infty}\dfrac{n^3+3n^2-2}{2n+5-n^5}$.
+
+[**12.1.92.**]{#p12-1-92} $\sum\limits_{n=1}^{\infty}\dfrac1{\sqrt{n^4+n^2-1}}$.
+
+[**12.1.93.**]{#p12-1-93} $\sum\limits_{n=1}^{\infty}\dfrac{2+3\sqrt n}{2n-5}$.
+
+[**12.1.94.**]{#p12-1-94} $\sum\limits_{n=1}^{\infty}\dfrac{\sqrt[3]{n^2}+\sqrt{n^2}}{\sqrt{n^4+\sqrt{n^3}}}$.
+
+[**12.1.95.**]{#p12-1-95} $\sum\limits_{n=1}^{\infty}\ln\left(\dfrac{n+2}n\right)$.
+
+[**12.1.96.**]{#p12-1-96} $\sum\limits_{n=1}^{\infty}\operatorname{arctg}^3\dfrac1{\sqrt[3]n}$.
+
+[**12.1.97.**]{#p12-1-97} $\sum\limits_{n=1}^{\infty} n\ln\dfrac{n^2+4}{n^2+3}$.
+
+[**12.1.98.**]{#p12-1-98} $\sum\limits_{n=1}^{\infty} n^4\cdot\sin^2\dfrac{2\pi}{n^3}$.
+
+[**12.1.99.**]{#p12-1-99} $\sum\limits_{n=1}^{\infty}\dfrac{5^n}{2^n+n}$.
+
+*Даламберын шинжүүрийг хэрэглэн цувааны нийлэлтийг судал. $\lim\limits_{n\to\infty}\dfrac{a_{n+1}}{a_n}$-ийг заа.*
+
+[**12.1.100.**]{#p12-1-100} $\sum\limits_{n=1}^{\infty}\dfrac{n^7}{5^{\frac n2}}$.
+
+[**12.1.101.**]{#p12-1-101} $\sum\limits_{n=1}^{\infty}\dfrac{3^{n+1}}{2^n\cdot n^4}$.
+
+[**12.1.102.**]{#p12-1-102} $\sum\limits_{n=1}^{\infty}\dfrac{n^3}{n!}$.
+
+[**12.1.103.**]{#p12-1-103} $\sum\limits_{n=1}^{\infty}\dfrac{(n+1)!}{5^n}$.
+
+[**12.1.104.**]{#p12-1-104} $\sum\limits_{n=1}^{\infty}\dfrac{n!3^n}{n^n}$.
+
+[**12.1.105.**]{#p12-1-105} $\sum\limits_{n=1}^{\infty}\dfrac{1\cdot3\cdot5\cdot\ldots\cdot(2n-1)}{n^2\cdot3^n}$.
+
+[**12.1.106.**]{#p12-1-106} $\sum\limits_{n=1}^{\infty}\dfrac{2\cdot5\cdot8\cdot\ldots\cdot(3n-1)}{1\cdot5\cdot9\cdot\ldots\cdot(4n-3)}$.
+
+*Кошийн шинжүүрийг хэрэглэн цувааны нийлэлтийг судал. $\lim\limits_{n\to\infty}\sqrt[n]{a_n}$-ийг заа.*
+
+[**12.1.107.**]{#p12-1-107} $\sum\limits_{n=1}^{\infty}\dfrac1{2^n}\left(1+\dfrac1n\right)^{n^2}$.
+
+[**12.1.108.**]{#p12-1-108} $\sum\limits_{n=1}^{\infty}\left(\dfrac{n+1}{3n-1}\right)^{n-1}$.
+
+[**12.1.109.**]{#p12-1-109} $\sum\limits_{n=1}^{\infty}\left(\dfrac n{3n+1}\right)^{2n+1}$.
+
+[**12.1.110.**]{#p12-1-110} $\sum\limits_{n=1}^{\infty}\dfrac1{\ln^n(n+1)}$.
+
+[**12.1.111.**]{#p12-1-111} $\sum\limits_{n=1}^{\infty}\left(\dfrac n{n+1}\right)^{n^2}$.
+
+[**12.1.112.**]{#p12-1-112} $\sum\limits_{n=1}^{\infty}\dfrac1n\left(\dfrac{2n-1}{3n+1}\right)^n$.
+
+*Интеграл шинжүүрийг хэрэглэн цувааны нийлэлтийг судал. $f(x)$ функцийн эх функц ба $\displaystyle \int_a^{+\infty}f(x)\,dx$-ийг заа.*
+
+[**12.1.113.**]{#p12-1-113} $\sum\limits_{n=2}^{\infty}\dfrac{\ln n}n$.
+
+[**12.1.114.**]{#p12-1-114} $\sum\limits_{n=2}^{\infty}\dfrac1{(2n+1)\ln(2n+1)}$.
+
+[**12.1.115.**]{#p12-1-115} $\sum\limits_{n=2}^{\infty}\dfrac1{n\ln n\ln\ln n}$.
+
+[**12.1.116.**]{#p12-1-116} $\sum\limits_{n=2}^{\infty}\dfrac1{n\ln n(\ln\ln n)^2}$.
+
+*12.1.117–12.1.131 бодлогод цувааны нийлэлтийг судалж, хэрэглэсэн шинжүүрээ заа. Нэмж заах зүйл: 1) зайлшгүй шинжүүрийн хувьд — $\lim\limits_{n\to\infty} a_n$; 2) жиших 1 ба 2-р шинжүүрийн хувьд — өгсөн цуваатай жишиж буй цувааны ерөнхий гишүүн; 3) Даламберын шинжүүрийн хувьд — $\lim\limits_{n\to\infty}\dfrac{a_{n+1}}{a_n}$; 4) Кошийн шинжүүрийн хувьд — $\lim\limits_{n\to\infty}\sqrt[n]{a_n}$; 5) интеграл шинжүүрийн хувьд — $f(x)$-ийн эх функц ба $\displaystyle \int_a^{+\infty}f(x)\,dx$.*
+
+[**12.1.117.**]{#p12-1-117} $\sum\limits_{n=1}^{\infty}\dfrac{2n+1}{n(n+2)}$.
+
+[**12.1.118.**]{#p12-1-118} $\sum\limits_{n=1}^{\infty}\dfrac{3^n}{n!2^{n+1}}$.
+
+[**12.1.119.**]{#p12-1-119} $\sum\limits_{n=1}^{\infty}\dfrac1{3^n}\left(1+\dfrac1n\right)^{n^2}$.
+
+[**12.1.120.**]{#p12-1-120} $\sum\limits_{n=2}^{\infty}\dfrac1{n\ln^2n}$.
+
+[**12.1.121.**]{#p12-1-121} $\sum\limits_{n=1}^{\infty}\ln\left(\dfrac{n^2+3}{n^2}\right)$.
+
+[**12.1.122.**]{#p12-1-122} $\sum\limits_{n=1}^{\infty}\dfrac{2+(-1)^n}n$.
+
+[**12.1.123.**]{#p12-1-123} $\sum\limits_{n=1}^{\infty}\cos\dfrac{2n+1}{3n+2}$.
+
+[**12.1.124.**]{#p12-1-124} $\sum\limits_{n=1}^{\infty}\dfrac1{n^n}$.
+
+[**12.1.125.**]{#p12-1-125} $\sum\limits_{n=1}^{\infty}\dfrac{(3n)!}{(n!)^32^{3n}}$.
+
+[**12.1.126.**]{#p12-1-126} $\sum\limits_{n=1}^{\infty}\dfrac{3\cdot5\cdot\ldots\cdot(2n+1)}{2\cdot5\cdot\ldots\cdot(3n-1)}\cdot2^n$.
+
+[**12.1.127.**]{#p12-1-127} $\sum\limits_{n=1}^{\infty}\dfrac1{(3n-1)\ln(3n-1)}$.
+
+[**12.1.128.**]{#p12-1-128} $\sum\limits_{n=1}^{\infty}\dfrac2{\sqrt[n]3}$.
+
+[**12.1.129.**]{#p12-1-129} $\sum\limits_{n=1}^{\infty}\sqrt n\cdot\left(\dfrac{5n-3}{3n+2}\right)^{n+1}$.
+
+[**12.1.130.**]{#p12-1-130} $\sum\limits_{n=1}^{\infty}\dfrac1{3n-\sqrt n}$.
+
+[**12.1.131.**]{#p12-1-131} $\sum\limits_{n=1}^{\infty}\sin\dfrac{2n+1}{n^3}$.
+
+## Хяналтын асуулт ба хүндэвтэр бодлого {.unnumbered}
+
+::: {.to-ans}
+[Хариу →](ans-12.qmd#ans-12-1)
+:::
+
+[**12.1.132.**]{#p12-1-132} $\lim\limits_{n\to\infty} a_n=0$ бол $\sum\limits_{n=1}^{\infty} a_n$ цуваа нийлнэ гэж баталж болох уу?
+
+[**12.1.133.**]{#p12-1-133} $\sum\limits_{n=1}^{\infty} a_n$ цуваа нийлэхэд дараах нөхцөл зайлшгүй юу: **а)** $\lim\limits_{n\to\infty} a_n\ne2$; **б)** цувааны бүх гишүүн $a_n$ 2-той тэнцүү биш; **в)** $\lim\limits_{n\to\infty} a_n\ne0$; **г)** цувааны бүх гишүүн $a_n$ 0-тэй тэнцүү биш?
+
+[**12.1.134.**]{#p12-1-134} Дараах нь үнэн үү: **а)** цуваа нийлдэг бол хэсгийн нийлбэрүүд нь зааглагдсан; **б)** цувааны хэсгийн нийлбэрүүд зааглагдсан бол цуваа нийлнэ?
+
+[**12.1.135.**]{#p12-1-135} Дараах цуваа оршин байх уу: **а)** Даламберын шинжүүрээр нийлэх боловч Кошийн шинжүүрээр сарних; **б)** Кошийн шинжүүрээр нийлэх боловч Даламберын шинжүүрээр сарних; **в)** Даламберын шинжүүрээр сарних боловч интеграл шинжүүрээр нийлэх?
+
+[**12.1.136.**]{#p12-1-136} Дараах тохиолдолд $\sum\limits_{n=1}^{\infty}(a_n+b_n)$ цувааны нийлэлтийн тухай юу хэлж болох вэ: **а)** $\sum\limits_{n=1}^{\infty} a_n$ ба $\sum\limits_{n=1}^{\infty} b_n$ цуваа нийлдэг; **б)** $\sum\limits_{n=1}^{\infty} a_n$ ба $\sum\limits_{n=1}^{\infty} b_n$ цуваа сарнидаг; **в)** $\sum\limits_{n=1}^{\infty} a_n$ цуваа нийлдэг, $\sum\limits_{n=1}^{\infty} b_n$ цуваа сарнидаг?
+
+[**12.1.137.**]{#p12-1-137} $\sum\limits_{n=1}^{\infty}(a_n+b_n)$ цуваа нийлдгээс дараах нь мөрдөх үү: **а)** $\sum\limits_{n=1}^{\infty} a_n$ ба $\sum\limits_{n=1}^{\infty} b_n$ хоёр цуваа нийлнэ; **б)** $\sum\limits_{n=1}^{\infty} a_n$ ба $\sum\limits_{n=1}^{\infty} b_n$ хоёр цуваа сарнина; **в)** $\sum\limits_{n=1}^{\infty} a_n$ ба $\sum\limits_{n=1}^{\infty} b_n$ цувааны нэг нь нийлж, нөгөө нь сарнина?
+
+[**12.1.138.**]{#p12-1-138} $\sum\limits_{n=1}^{\infty}\dfrac{\sqrt{n^2+n+1}-\sqrt{n^2-n-1}}n$ цувааны нийлэлтийг судал.
+
+[**12.1.139.**]{#p12-1-139} $\sum\limits_{n=1}^{\infty}\dfrac{e^nn!}{n^n}$ цувааны нийлэлтийг судал.
+
+[**12.1.140.**]{#p12-1-140} 
+$$
+a_n=\begin{cases}\dfrac{3^{k-1}}{4^{k-1}},&n=2k-1;\\[2mm] \dfrac{3^{k-1}}{4^k},&n=2k,\end{cases}\qquad k=1,2,\ldots
+$$
+бол $\sum\limits_{n=1}^{\infty} a_n$ цувааны нийлэлтийг судал: **а)** Даламберын шинжүүрээр; **б)** Кошийн шинжүүрээр.
+
+[**12.1.141.**]{#p12-1-141} $\sum\limits_{n=1}^{\infty}(a_n+b_n)$ цуваа нийлдэг, харин $\sum\limits_{n=1}^{\infty}(a_n-b_n)$ цуваа сарнидаг $\sum\limits_{n=1}^{\infty} a_n$ ба $\sum\limits_{n=1}^{\infty} b_n$ хоёр цувааны жишээ гарга.
+
+[**12.1.142.**]{#p12-1-142} $\sum\limits_{n=1}^{\infty}\dfrac{n^n}{(n!)^2}$ цувааны нийлэлтийг судалж, $\lim\limits_{n\to\infty}\dfrac{n^n}{(n!)^2}=0$ болохыг батал.
+
+[**12.1.143.**]{#p12-1-143} Хязгаарыг бод: $\lim\limits_{n\to\infty}\dfrac{(n!)^n}{n^{n^2}}$.

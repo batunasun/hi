@@ -1,0 +1,25 @@
+# 12-р бүлгийн хяналтын ажил {#s12-test .unnumbered}
+
+## Хувилбар 1 {.unnumbered}
+
+1. Цувааны нийлэлтийг судал: **а)** $\sum\limits_{n=1}^{\infty} n^3\operatorname{tg}^2\dfrac1{n^2}$; **б)** $\sum\limits_{n=1}^{\infty}\dfrac{n!}{3^{n+2}}$; **в)** $\sum\limits_{n=1}^{\infty}\left(\dfrac{n+1}n\right)$; **г)** $\sum\limits_{n=2}^{\infty}\dfrac1{n\ln n\ln(\ln n)}$; **д)** $\sum\limits_{n=1}^{\infty}\dfrac{(-1)^nn!}{2\cdot5\cdot8\cdot\ldots\cdot(3n-1)}$; **е)** $\sum\limits_{n=1}^{\infty}\dfrac{2i+(-1)^nn}{n^2}$.
+2. $\sum\limits_{n=1}^{\infty}\dfrac{(2-x)^n}{n+1}$ цувааны нийлэлтийн мужийг ол.
+3. $\sum\limits_{n=1}^{\infty}\dfrac{(z-2i)^n}{3n}$ цувааны нийлэлтийн дугуйг ол.
+
+## Хувилбар 2 {.unnumbered}
+
+1. Цувааны нийлэлтийг судал: **а)** $\sum\limits_{n=1}^{\infty}\dfrac{\operatorname{arcctg}(n+3)}{2-n^3}$; **б)** $\sum\limits_{n=1}^{\infty}\dfrac{n^3}{(n+1)!}$; **в)** $\sum\limits_{n=1}^{\infty}\dfrac1{3^n}\left(\dfrac{n+1}n\right)^{n^2}$; **г)** $\sum\limits_{n=1}^{\infty}\dfrac1{(n+1)\ln(n+1)}$; **д)** $\sum\limits_{n=1}^{\infty}\dfrac{(-1)^n}{n+\sqrt n}$; **е)** $\sum\limits_{n=1}^{\infty}\dfrac{i^n}{n+2}$.
+2. $\sum\limits_{n=1}^{\infty}(x+1)^n\left(\dfrac{3n+1}{3n}\right)^n$ цувааны нийлэлтийн мужийг ол.
+3. $\sum\limits_{n=1}^{\infty}\dfrac{(z+i)^n}{2^{n+1}}$ цувааны нийлэлтийн дугуйг ол.
+
+## Хувилбар 3 {.unnumbered}
+
+1. Цувааны нийлэлтийг судал: **а)** $\sum\limits_{n=1}^{\infty}\ln\left(\dfrac{n^2+2}{n^2}\right)$; **б)** $\sum\limits_{n=1}^{\infty}\dfrac{2^{n+1}}{n^2\cdot5^n}$; **в)** $\sum\limits_{n=1}^{\infty}\left(\dfrac{n+1}{3n+2}\right)^n$; **г)** $\sum\limits_{n=1}^{\infty}\dfrac1{(n+2)\ln^2(n+2)}$; **д)** $\sum\limits_{n=1}^{\infty}(-1)^{n+1}\sin\dfrac1{n\sqrt n}$; **е)** $\sum\limits_{n=1}^{\infty}\dfrac1{n(3+i)^n}$.
+2. $\sum\limits_{n=1}^{\infty}\dfrac{(-1)^nx^n}{n+2}$ цувааны нийлэлтийн мужийг ол.
+3. $\sum\limits_{n=1}^{\infty}\dfrac{(z-i)^{2n}}{n+1}$ цувааны нийлэлтийн дугуйг ол.
+
+## Хувилбар 4 {.unnumbered}
+
+1. Цувааны нийлэлтийг судал: **а)** $\sum\limits_{n=1}^{\infty}\operatorname{arctg}^2\dfrac1{\sqrt[3]n}$; **б)** $\sum\limits_{n=1}^{\infty}\dfrac{3\cdot5\cdot7\cdot\ldots\cdot(2n+1)}{2\cdot5\cdot8\cdot\ldots\cdot(3n-1)}$; **в)** $\sum\limits_{n=1}^{\infty}\left(\dfrac{2n+3}{n+2}\right)^{2n}$; **г)** $\sum\limits_{n=1}^{\infty}\dfrac1{(2n+1)\sqrt{\ln(2n+1)}}$; **д)** $\sum\limits_{n=1}^{\infty}\dfrac{(-1)^{n+1}(n+1)}{n^2+3n}$; **е)** $\sum\limits_{n=1}^{\infty}\dfrac{n(i+1)^n}{3+i}$.
+2. $\sum\limits_{n=1}^{\infty}\left(\dfrac{n+2}n\right)x^{3n}$ цувааны нийлэлтийн мужийг ол.
+3. $\sum\limits_{n=1}^{\infty}\dfrac{(z+2i)^{n+1}}{n^2}$ цувааны нийлэлтийн дугуйг ол.

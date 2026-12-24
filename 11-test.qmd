@@ -1,0 +1,41 @@
+# 11-р бүлгийн хяналтын ажил {#s11-test .unnumbered}
+
+## Хувилбар 1 {.unnumbered}
+
+1. $z=\cos^2\dfrac{x-y^2}{x^2-y}$ функцийн бүтэн дифференциалыг ол.
+2. $u=\arccos\sqrt{xy}$, $v=\arcsin(x-y)$ бол $z=u^{\sin v}$ функцийн $\dfrac{\partial z}{\partial x}$ ба $\dfrac{\partial z}{\partial y}$ тухайн уламжлалыг ол.
+3. $z=\arcsin(xy)$ функц $\dfrac xy\cdot\dfrac{\partial ^2z}{\partial x^2}+\dfrac yx\cdot\dfrac{\partial ^2z}{\partial y^2}-2\dfrac{\partial ^2z}{\partial x\partial y}+\dfrac2y\cdot\dfrac{\partial z}{\partial x}=0$ тэгшитгэлийг хангахыг харуул.
+4. $\operatorname{arctg}\dfrac{7{,}02}{6{,}97}$-г ойролцоогоор бод.
+5. $x(y+z)(xy-z)+8=0$ гадаргуугийн $(2;1;3)$ цэг дээрх шүргэгч хавтгай ба нормалийн тэгшитгэлийг ол.
+6. $f(x;y)=3x^2-6xy+y^2$ функцийн $M_0\left(\dfrac13;\dfrac12\right)$ цэг дээрх чиглэлээр авсан уламжлалын хамгийн их ба хамгийн бага утгыг ол.
+7. $x^2+4y^2=4$ эллипс дээр $A\left(-\sqrt3;\dfrac12\right)$ ба $B\left(1;\dfrac{\sqrt3}2\right)$ хоёр цэг өгөгдөв. $ABC$ гурвалжин хамгийн их талбайтай байхаар энэ эллипс дээр гурав дахь $C$ цэгийг ол (гурвалжны талбайг оройн координатаар илэрхийл).
+
+## Хувилбар 2 {.unnumbered}
+
+1. $u(x;y;z)=\dfrac{xy}z\ln(x^2+y^2+z^2)$ функцийн бүтэн дифференциалыг ол.
+2. $u=\operatorname{arctg}\sqrt{xy}$, $v=\dfrac yx$ бол $z=\dfrac{\operatorname{tg}2u}{v^2}$ функцийн $\dfrac{\partial z}{\partial x}$ ба $\dfrac{\partial z}{\partial y}$ тухайн уламжлалыг ол.
+3. $z\operatorname{tg}(x+y+z)-\dfrac{xy^2}z=0$ тэгшитгэлээр тодорхойлогдох $z=z(x;y)$ далд функцийн $\dfrac{\partial z}{\partial x}$ ба $\dfrac{\partial z}{\partial y}$ тухайн уламжлалыг ол.
+4. $x$ нь 2-оос 2,15 хүртэл, $y$ нь 1-ээс 1,25 хүртэл өөрчлөгдөхөд $z=x^2-xy+y^2$ функцийн өөрчлөлтийг ойролцоогоор бод.
+5. $z=4x-xy+y^2$ гадаргуугийн $4x+y+2z+9=0$ хавтгайтай параллель шүргэгч хавтгайн тэгшитгэлийг зохио.
+6. $z=\operatorname{tg} xy+\dfrac xy$ функц $x^2\dfrac{\partial ^2z}{\partial x^2}-y^2\dfrac{\partial ^2z}{\partial y^2}+x\dfrac{\partial z}{\partial x}-y\dfrac{\partial z}{\partial y}=0$ тэгшитгэлийг хангахыг харуул.
+7. $d$ урттай диагональтай, хамгийн их эзлэхүүнтэй тэгш өнцөгт параллелепипедийг ол.
+
+## Хувилбар 3 {.unnumbered}
+
+1. $f(x;y)=3x^2+xy-y^2+1$ функцийн $M_0(1;2)$ цэг дээрх $\Delta x=0{,}15$, $\Delta y=-0{,}25$ үеийн тухайн ба бүтэн өөрчлөлтийг ол.
+2. $z=e^{\frac{x+y}y}$, $y=\cos^4x$ бол $\dfrac{dz}{dx}$-ийг ол.
+3. $z=xy+x\cdot f\left(\dfrac yx\right)$ функц $x\dfrac{\partial z}{\partial x}+y\dfrac{\partial z}{\partial y}=xy+z$ тэгшитгэлийг хангахыг батал.
+4. $x^2-xy-8x+z+5=0$ ба $x+2y-\ln z+4=0$ гадаргуунууд $M_0(2;-3;1)$ цэгт ерөнхий шүргэгч хавтгайтай болохыг харуул.
+5. $z=\operatorname{tg} x\cdot\operatorname{ctg} y$ функцийн тасралтын цэгүүдийг ол.
+6. $2x^2+3y^2+5z^2=10$ гадаргуугийн $M_0(-1;1;-1)$ цэг дээрх шүргэгч хавтгай ба нормалийн тэгшитгэлийг зохио.
+7. $4x^2+36y^2=9$ эллипс дээр $4x+9y=25$ шулуунаас хамгийн хол ба хамгийн ойр орших цэгүүдийг ол.
+
+## Хувилбар 4 {.unnumbered}
+
+1. $u=x^3y^2$ функцийн $(2;1)$ цэг дээрх $\Delta x=0{,}15$, $\Delta y=-0{,}18$ үеийн $\Delta u-du$ ялгаврыг ол.
+2. $\operatorname{arctg}(xz)+\dfrac{x^2+y^2}z=0$ тэгшитгэлээр тодорхойлогдох $z=z(x;y)$ далд функцийн $\dfrac{\partial z}{\partial x}$ ба $\dfrac{\partial z}{\partial y}$-ийг ол.
+3. $u=e^{xyz}$ функц $\dfrac{\partial ^3u}{\partial x\partial y\partial z}-xy\dfrac{\partial ^2u}{\partial x\partial y}-2x\dfrac{\partial u}{\partial x}-u=0$ тэгшитгэлийг хангахыг харуул.
+4. $z=x^4+3x^3y+9x^2y-8xy^2+5y^3$ функцийн $(1;1)$ цэг дээрх $(2;2)$ цэг рүү чиглэсэн чиглэлээр авсан уламжлалыг ол. Мөн $\dfrac{\partial z}{\partial l}$ хамгийн их, хамгийн бага, тэгтэй тэнцүү утга авах чиглэлүүдийг ол.
+5. $\lim\limits_{\substack{x\to0\\ y\to0}}\dfrac{x^2y}{4-\sqrt{x^2y+16}}$ хязгаарыг бод.
+6. $x^2-2x+6y-z^2=4$ гадаргуугийн $\dfrac x1=\dfrac{y-2}3=\dfrac{z-1}4$ шулуунтай параллель нормалийн тэгшитгэлийг зохио.
+7. $R=10$ радиустай хагас бөмбөлөгт хамгийн их эзлэхүүнтэй тэгш өнцөгт параллелепипед багтаа.

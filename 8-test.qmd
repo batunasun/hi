@@ -1,0 +1,45 @@
+# 8-р бүлгийн хяналтын ажил {#s8-test .unnumbered}
+
+## Хувилбар 1 {.unnumbered}
+
+Интегралыг ол:
+
+1. $\displaystyle\int\dfrac{x\,dx}{(5-3x^2)^7}$.
+2. $\displaystyle\int(x^3+5x)\ln x\,dx$.
+3. $\displaystyle\int\dfrac{2x+5}{x^3-x^2+2x-2}\,dx$.
+4. $\displaystyle\int\dfrac{dx}{1+\sqrt{2x+1}}$.
+5. $\displaystyle\int\dfrac{dx}{2\cos^2x+3\sin^2x}$.
+6. $\displaystyle\int x\arcsin2x\,dx$.
+
+## Хувилбар 2 {.unnumbered}
+
+Интегралыг ол:
+
+1. $\displaystyle\int\dfrac{x^2\,dx}{\sqrt[6]{7-x^3}}$.
+2. $\displaystyle\int\dfrac{7+5x}{4^x}\,dx$.
+3. $\displaystyle\int\dfrac{(3x^2-4)\,dx}{(x+7)(x^2-2x+1)}$.
+4. $\displaystyle\int\dfrac{(8-x)\,dx}{\sqrt{x^2+4x+8}}$.
+5. $\displaystyle\int\operatorname{tg}^42x\,dx$.
+6. $\displaystyle\int\operatorname{arctg}\sqrt{\dfrac x2}\,dx$.
+
+## Хувилбар 3 {.unnumbered}
+
+Интегралыг ол:
+
+1. $\displaystyle\int\dfrac{\sqrt[5]{\operatorname{arctg}3x-4}}{9x^2+1}\,dx$.
+2. $\displaystyle\int(8x-1)\cdot\sin2x\,dx$.
+3. $\displaystyle\int\dfrac{x^4-1}{x^3+4x}\,dx$.
+4. $\displaystyle\int\dfrac{\sqrt{x-1}}x\,dx$.
+5. $\displaystyle\int\sin^32x\,dx$.
+6. $\displaystyle\int\arccos(3-x)\,dx$.
+
+## Хувилбар 4 {.unnumbered}
+
+Интегралыг ол:
+
+1. $\displaystyle\int\sqrt[7]{\sin2x+1}\cos2x\,dx$.
+2. $\displaystyle\int(x^2-4x)\cdot\log_3x\,dx$.
+3. $\displaystyle\int\dfrac{(x^2-2x)\,dx}{x^3+6x^2+9x}$.
+4. $\displaystyle\int\dfrac{(4x-1)\,dx}{\sqrt{x^2+2x+5}}$.
+5. $\displaystyle\int\dfrac{dx}{2+\cos x}$.
+6. $\displaystyle\int(x+2)\operatorname{arctg} x\,dx$.
