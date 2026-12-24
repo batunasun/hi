@@ -26,6 +26,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -1271,6 +1306,15 @@ window.Quarto = {
   <ul>
   <li><a href="#tab1" id="toc-tab1" class="nav-link active" data-scroll-target="#tab1">1-р хавсралт. <span class="math inline">\(\varphi(x)=\dfrac1{\sqrt{2\pi}}e^{-\frac{x^2}2}\)</span> функцийн утга</a></li>
   <li><a href="#tab2" id="toc-tab2" class="nav-link" data-scroll-target="#tab2">2-р хавсралт. <span class="math inline">\(\Phi_0(x)=\displaystyle\dfrac1{\sqrt{2\pi}}\int\limits_0^xe^{-\frac{t^2}2}\,dt\)</span> функцийн утга</a></li>
+  <li><a href="#tab3" id="toc-tab3" class="nav-link" data-scroll-target="#tab3">3-р хавсралт. <span class="math inline">\(\varphi(x)\)</span>, <span class="math inline">\(\Phi_0(x)\)</span> функцийг Python дээр бодох</a>
+  <ul class="collapse">
+  <li><a href="#функцүүдийг-тодорхойлох" id="toc-функцүүдийг-тодорхойлох" class="nav-link" data-scroll-target="#функцүүдийг-тодорхойлох">Функцүүдийг тодорхойлох</a></li>
+  <li><a href="#хүснэгтийн-мөр-гаргах" id="toc-хүснэгтийн-мөр-гаргах" class="nav-link" data-scroll-target="#хүснэгтийн-мөр-гаргах">Хүснэгтийн мөр гаргах</a></li>
+  <li><a href="#муаврлапласын-локал-томьёо" id="toc-муаврлапласын-локал-томьёо" class="nav-link" data-scroll-target="#муаврлапласын-локал-томьёо">Муавр–Лапласын локал томьёо</a></li>
+  <li><a href="#муаврлапласын-интеграл-томьёо" id="toc-муаврлапласын-интеграл-томьёо" class="nav-link" data-scroll-target="#муаврлапласын-интеграл-томьёо">Муавр–Лапласын интеграл томьёо</a></li>
+  <li><a href="#нормал-тархалт" id="toc-нормал-тархалт" class="nav-link" data-scroll-target="#нормал-тархалт">Нормал тархалт</a></li>
+  <li><a href="#урвуу-бодлого-phi_0xc" id="toc-урвуу-бодлого-phi_0xc" class="nav-link" data-scroll-target="#урвуу-бодлого-phi_0xc">Урвуу бодлого: <span class="math inline">\(\Phi_0(x)=c\)</span></a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -1651,7 +1695,7 @@ window.Quarto = {
 <td style="text-align: center;">0006</td>
 <td style="text-align: center;">0004</td>
 <td style="text-align: center;">0003<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></td>
-<td style="text-align: center;">0002<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></td>
+<td style="text-align: center;">0002</td>
 </tr>
 </tbody>
 </table>
@@ -1697,7 +1741,7 @@ window.Quarto = {
 <td style="text-align: center;">0,0000</td>
 <td style="text-align: center;">0040</td>
 <td style="text-align: center;">0080</td>
-<td style="text-align: center;">0120<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></td>
+<td style="text-align: center;">0120<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></td>
 <td style="text-align: center;">0160</td>
 <td style="text-align: center;">0199</td>
 <td style="text-align: center;">0239</td>
@@ -2017,16 +2061,132 @@ window.Quarto = {
 </table>
 </div>
 <p><span class="math inline">\(x\ge3{,}9\)</span> үед <span class="math inline">\(\Phi_0(x)\approx0{,}5000\)</span>. <span class="math inline">\(\varphi(-x)=\varphi(x)\)</span>, <span class="math inline">\(\Phi_0(-x)=-\Phi_0(x)\)</span>.</p>
+</section>
+<section id="tab3" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="tab3">3-р хавсралт. <span class="math inline">\(\varphi(x)\)</span>, <span class="math inline">\(\Phi_0(x)\)</span> функцийг Python дээр бодох</h2>
+<p>Энэ хавсралтыг орчуулагч нэмэв. Доорх кодод Python-ы стандарт сан л хэрэглэх тул нэмж суулгах зүйлгүй. Код бүрийн доор гаралтыг нь өгөв. Кодуудыг дарааллаар нь ажиллуулна (дараагийнх нь өмнө тодорхойлсон функцийг ашиглана).</p>
+<section id="функцүүдийг-тодорхойлох" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="функцүүдийг-тодорхойлох">Функцүүдийг тодорхойлох</h3>
+<p><span class="math inline">\(\Phi_0(x)\)</span> интеграл элементар функцээр илэрхийлэгдэхгүй. Түүнийг Python-ы <code>math.erf</code> алдааны функц <span class="math inline">\(\operatorname{erf}(z)=\dfrac2{\sqrt\pi}\displaystyle\int\limits_0^ze^{-u^2}\,du\)</span>-ээр бодно. <span class="math inline">\(t=u\sqrt2\)</span> орлуулга хийвэл <span class="math display">\[
+\Phi_0(x)=\frac12\operatorname{erf}\left(\frac x{\sqrt2}\right).
+\]</span></p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> math <span class="im">import</span> erf, exp, pi, sqrt</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> phi(x):</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Гауссын функц"""</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> exp(<span class="op">-</span>x<span class="op">**</span><span class="dv">2</span> <span class="op">/</span> <span class="dv">2</span>) <span class="op">/</span> sqrt(<span class="dv">2</span> <span class="op">*</span> pi)</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> Phi0(x):</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Лапласын функц"""</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> erf(x <span class="op">/</span> sqrt(<span class="dv">2</span>)) <span class="op">/</span> <span class="dv">2</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"phi(1.45)  = </span><span class="sc">{</span>phi(<span class="fl">1.45</span>)<span class="sc">:.4f}</span><span class="ss">"</span>)</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"Phi0(0.67) = </span><span class="sc">{</span>Phi0(<span class="fl">0.67</span>)<span class="sc">:.4f}</span><span class="ss">"</span>)</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"Phi0(-2)   = </span><span class="sc">{</span>Phi0(<span class="op">-</span><span class="dv">2</span>)<span class="sc">:.4f}</span><span class="ss">"</span>)</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>phi(1.45)  = 0.1394
+Phi0(0.67) = 0.2486
+Phi0(-2)   = -0.4772</code></pre>
+<p>Интегралыг тоон аргаар шууд бодож шалгая. <span class="math inline">\([0,x]\)</span> хэрчмийг <span class="math inline">\(n\)</span> (тэгш) хэсэгт хувааж Симпсоны томьёог хэрэглэнэ:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> Phi0_simpson(x, n<span class="op">=</span><span class="dv">100</span>):</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    h <span class="op">=</span> x <span class="op">/</span> n</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    s <span class="op">=</span> phi(<span class="dv">0</span>) <span class="op">+</span> phi(x)</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>    s <span class="op">+=</span> <span class="dv">4</span> <span class="op">*</span> <span class="bu">sum</span>(phi(k <span class="op">*</span> h) <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n, <span class="dv">2</span>))</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    s <span class="op">+=</span> <span class="dv">2</span> <span class="op">*</span> <span class="bu">sum</span>(phi(k <span class="op">*</span> h) <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">2</span>, n, <span class="dv">2</span>))</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> s <span class="op">*</span> h <span class="op">/</span> <span class="dv">3</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> x <span class="kw">in</span> (<span class="fl">0.5</span>, <span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>):</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(x, <span class="ss">f"</span><span class="sc">{</span>Phi0(x)<span class="sc">:.10f}</span><span class="ss">"</span>, <span class="ss">f"</span><span class="sc">{</span>Phi0_simpson(x)<span class="sc">:.10f}</span><span class="ss">"</span>)</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>0.5 0.1914624613 0.1914624613
+1 0.3413447461 0.3413447461
+2 0.4772498681 0.4772498680
+3 0.4986501020 0.4986501016</code></pre>
+</section>
+<section id="хүснэгтийн-мөр-гаргах" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="хүснэгтийн-мөр-гаргах">Хүснэгтийн мөр гаргах</h3>
+<p>Дээрх хоёр хүснэгтийн нэг мөрийг дахин гаргая. <code>phi</code>-г <code>Phi0</code>-оор соливол 2-р хавсралтын мөр гарна.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> row(f, x0):</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""x0-ээс эхлэн 0.01 алхамтай 10 утга"""</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="st">" "</span>.join(<span class="ss">f"</span><span class="sc">{</span>f(x0 <span class="op">+</span> j <span class="op">/</span> <span class="dv">100</span>)<span class="sc">:.4f}</span><span class="ss">"</span> <span class="cf">for</span> j <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">10</span>))</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"phi,  x = 0.4:"</span>, row(phi, <span class="fl">0.4</span>))</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Phi0, x = 1.9:"</span>, row(Phi0, <span class="fl">1.9</span>))</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>phi,  x = 0.4: 0.3683 0.3668 0.3653 0.3637 0.3621 0.3605 0.3589 0.3572 0.3555 0.3538
+Phi0, x = 1.9: 0.4713 0.4719 0.4726 0.4732 0.4738 0.4744 0.4750 0.4756 0.4761 0.4767</code></pre>
+<p>Дээрх хүснэгтэд <span class="math inline">\(\varphi(0{,}46)\)</span>-г 3588, <span class="math inline">\(\Phi_0(1{,}98)\)</span>-ыг 4762 гэсэн нь эх номын тоймлолтын зөрүү; кодын 0,3589 ба 0,4761 нь зөв тоймлосон утга.</p>
+</section>
+<section id="муаврлапласын-локал-томьёо" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="муаврлапласын-локал-томьёо">Муавр–Лапласын локал томьёо</h3>
+<p><a href="./17-7.html#p17-7-7">17.7.7</a> бодлого: <span class="math inline">\(n=1000\)</span>, <span class="math inline">\(p=0{,}05\)</span>, яг <span class="math inline">\(m=40\)</span> гологдол байх магадлал. Ойролцоо утгыг Бернуллийн томьёоны яг утгатай жишье.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> math <span class="im">import</span> comb</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>n, p, m <span class="op">=</span> <span class="dv">1000</span>, <span class="fl">0.05</span>, <span class="dv">40</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>q <span class="op">=</span> <span class="dv">1</span> <span class="op">-</span> p</span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> (m <span class="op">-</span> n <span class="op">*</span> p) <span class="op">/</span> sqrt(n <span class="op">*</span> p <span class="op">*</span> q)</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"x = </span><span class="sc">{</span>x<span class="sc">:.2f}</span><span class="ss">"</span>)</span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"ойролцоо: </span><span class="sc">{</span>phi(x) <span class="op">/</span> sqrt(n <span class="op">*</span> p <span class="op">*</span> q)<span class="sc">:.4f}</span><span class="ss">"</span>)</span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"яг утга:  </span><span class="sc">{</span>comb(n, m) <span class="op">*</span> p<span class="op">**</span>m <span class="op">*</span> q<span class="op">**</span>(n <span class="op">-</span> m)<span class="sc">:.4f}</span><span class="ss">"</span>)</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>x = -1.45
+ойролцоо: 0.0202
+яг утга:  0.0208</code></pre>
+</section>
+<section id="муаврлапласын-интеграл-томьёо" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="муаврлапласын-интеграл-томьёо">Муавр–Лапласын интеграл томьёо</h3>
+<p><a href="./17-7.html#p17-7-13">17.7.13</a> бодлого: <span class="math inline">\(n=300\)</span>, <span class="math inline">\(p=0{,}75\)</span>, <span class="math inline">\(210\le m\le230\)</span>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>n, p, m1, m2 <span class="op">=</span> <span class="dv">300</span>, <span class="fl">0.75</span>, <span class="dv">210</span>, <span class="dv">230</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>q <span class="op">=</span> <span class="dv">1</span> <span class="op">-</span> p</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>s <span class="op">=</span> sqrt(n <span class="op">*</span> p <span class="op">*</span> q)</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>x1, x2 <span class="op">=</span> (m1 <span class="op">-</span> n <span class="op">*</span> p) <span class="op">/</span> s, (m2 <span class="op">-</span> n <span class="op">*</span> p) <span class="op">/</span> s</span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>exact <span class="op">=</span> <span class="bu">sum</span>(comb(n, m) <span class="op">*</span> p<span class="op">**</span>m <span class="op">*</span> q<span class="op">**</span>(n <span class="op">-</span> m) <span class="cf">for</span> m <span class="kw">in</span> <span class="bu">range</span>(m1, m2 <span class="op">+</span> <span class="dv">1</span>))</span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"x1 = </span><span class="sc">{</span>x1<span class="sc">:.2f}</span><span class="ss">, x2 = </span><span class="sc">{</span>x2<span class="sc">:.2f}</span><span class="ss">"</span>)</span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"ойролцоо:     </span><span class="sc">{</span>Phi0(x2) <span class="op">-</span> Phi0(x1)<span class="sc">:.4f}</span><span class="ss">"</span>)</span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"засвартай:    </span><span class="sc">{</span>Phi0(x2 <span class="op">+</span> <span class="fl">0.5</span> <span class="op">/</span> s) <span class="op">-</span> Phi0(x1 <span class="op">-</span> <span class="fl">0.5</span> <span class="op">/</span> s)<span class="sc">:.4f}</span><span class="ss">"</span>)</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"яг утга:      </span><span class="sc">{</span>exact<span class="sc">:.4f}</span><span class="ss">"</span>)</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>x1 = -2.00, x2 = 0.67
+ойролцоо:     0.7248
+засвартай:    0.7489
+яг утга:      0.7458</code></pre>
+<p>Номын бодолтод <span class="math inline">\(x_2\)</span>-ыг <span class="math inline">\(0{,}67\)</span> гэж тоймлосон тул <span class="math inline">\(0{,}7258\)</span> гарсан.</p>
+<p>«Засвартай» мөрөнд завсрыг хоёр талаас нь <span class="math inline">\(\dfrac12\)</span>-оор өргөсгөв (<span class="math inline">\(m_1-\frac12\)</span>, <span class="math inline">\(m_2+\frac12\)</span>). Дискрет хэмжигдэхүүнийг тасралтгүйгээр сольж байгаа тул энэ засвар ойролцооллыг мэдэгдэхүйц нарийвчилдаг.</p>
+</section>
+<section id="нормал-тархалт" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="нормал-тархалт">Нормал тархалт</h3>
+<p><span class="math inline">\(X\)</span> нь <span class="math inline">\(a\)</span>, <span class="math inline">\(\sigma\)</span> параметртэй нормал тархалттай бол <span class="math inline">\(P\{\alpha&lt;X&lt;\beta\}=\Phi_0\left(\dfrac{\beta-a}\sigma\right)-\Phi_0\left(\dfrac{\alpha-a}\sigma\right)\)</span>. Жишээ болгон «гурван сигма»-гийн дүрмийг шалгая:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> P_normal(alpha, beta, a<span class="op">=</span><span class="dv">0</span>, sigma<span class="op">=</span><span class="dv">1</span>):</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> Phi0((beta <span class="op">-</span> a) <span class="op">/</span> sigma) <span class="op">-</span> Phi0((alpha <span class="op">-</span> a) <span class="op">/</span> sigma)</span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> k <span class="kw">in</span> (<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>):</span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f"P(|X - a| &lt; </span><span class="sc">{</span>k<span class="sc">}</span><span class="ss"> сигма) = </span><span class="sc">{</span>P_normal(<span class="op">-</span>k, k)<span class="sc">:.4f}</span><span class="ss">"</span>)</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>P(|X - a| &lt; 1 сигма) = 0.6827
+P(|X - a| &lt; 2 сигма) = 0.9545
+P(|X - a| &lt; 3 сигма) = 0.9973</code></pre>
+</section>
+<section id="урвуу-бодлого-phi_0xc" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="урвуу-бодлого-phi_0xc">Урвуу бодлого: <span class="math inline">\(\Phi_0(x)=c\)</span></h3>
+<p><a href="./17-7.html#p17-7-14">17.7.14</a> бодлогод <span class="math inline">\(\Phi_0(0{,}02\sqrt n)=0{,}45\)</span> тэгшитгэл гардаг. <span class="math inline">\(x\)</span>-ийг хүснэгтээс урвуугаар хайхын оронд <code>statistics.NormalDist</code> ашиглая. Түүний <code>inv_cdf</code> нь <span class="math inline">\(\Phi(x)=\dfrac12+\Phi_0(x)\)</span> функцийн урвуу юм.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> math <span class="im">import</span> ceil</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> statistics <span class="im">import</span> NormalDist</span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> Phi0_inv(c):</span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> NormalDist().inv_cdf(<span class="fl">0.5</span> <span class="op">+</span> c)</span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> Phi0_inv(<span class="fl">0.45</span>)</span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"x = </span><span class="sc">{</span>x<span class="sc">:.4f}</span><span class="ss">"</span>)</span>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"n ="</span>, ceil((x <span class="op">/</span> <span class="fl">0.02</span>)<span class="op">**</span><span class="dv">2</span>))</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>x = 1.6449
+n = 6764</code></pre>
+<p>Бодолтод хүснэгтийн тоймлосон <span class="math inline">\(x=1{,}65\)</span> утгыг ашигласан тул <span class="math inline">\(n=6807\)</span> гарсан; хоёулаа «7000 орчим» гэсэн хариунд нийцнэ.</p>
 
 
+</section>
 </section>
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr>
 <ol>
-<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын (2-р курс) 589-р хуудсанд <span class="math inline">\(\varphi(0{,}44)\)</span>, <span class="math inline">\(\varphi(3{,}8)\)</span>, <span class="math inline">\(\varphi(3{,}9)\)</span>-ийг харгалзан 3721, 0030, 0020 гэж хэвлэсэн. Хүснэгтийн бусад утгыг тооцоогоор шалгахад зөв, зөвхөн цөөн хэдийнх нь сүүлийн орон 1-ээр зөрнө (тоймлолтын алдаа); тэдгээрийг хэвээр үлдээв.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын (2-р курс) 589-р хуудсанд <span class="math inline">\(\varphi(0{,}44)\)</span>, <span class="math inline">\(\varphi(3{,}8)\)</span>, <span class="math inline">\(\varphi(3{,}9)\)</span>-ийг харгалзан 3721, 0030, 0020 гэж хэвлэсэн. Хүснэгтийн бусад утгыг тооцоогоор шалгахад зөв, зөвхөн цөөн хэдийнх нь сүүлийн орон 1-ээр зөрнө (тоймлолтын алдаа); тэдгээрийг хэвээр үлдээв.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын (2-р курс) 589-р хуудсанд <span class="math inline">\(\varphi(0{,}44)\)</span>, <span class="math inline">\(\varphi(3{,}8)\)</span>, <span class="math inline">\(\varphi(3{,}9)\)</span>-ийг харгалзан 3721, 0030, 0020 гэж хэвлэсэн. Хүснэгтийн бусад утгыг тооцоогоор шалгахад зөв, зөвхөн цөөн хэдийнх нь сүүлийн орон 1-ээр зөрнө (тоймлолтын алдаа); тэдгээрийг хэвээр үлдээв.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын (2-р курс) 590-р хуудсанд <span class="math inline">\(\Phi_0(0{,}03)\)</span>-ыг 0112 гэж хэвлэсэн. Хүснэгтийн бусад утгыг тооцоогоор шалгахад зөв, зөвхөн цөөн хэдийнх нь сүүлийн орон 1-ээр зөрнө (тоймлолтын алдаа); тэдгээрийг хэвээр үлдээв.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын (2-р курс) 589-р хуудсанд <span class="math inline">\(\varphi(0{,}44)\)</span>-ийг 3721 гэж хэвлэсэн. <span class="math inline">\(\varphi(3{,}8)\)</span>, <span class="math inline">\(\varphi(3{,}9)\)</span>-өөс бусад утгыг тооцоогоор шалгахад зөв, зөвхөн цөөн хэдийнх нь сүүлийн орон 1-ээр зөрнө (тоймлолтын алдаа); тэдгээрийг хэвээр үлдээв.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын (2-р курс) 589-р хуудсанд <span class="math inline">\(\varphi(3{,}8)\)</span>, <span class="math inline">\(\varphi(3{,}9)\)</span>-ийг харгалзан 0030, 0020 гэж хэвлэсэн.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын (2-р курс) 590-р хуудсанд <span class="math inline">\(\Phi_0(0{,}03)\)</span>-ыг 0112 гэж хэвлэсэн. Хүснэгтийн бусад утгыг тооцоогоор шалгахад зөв, зөвхөн цөөн хэдийнх нь сүүлийн орон 1-ээр зөрнө (тоймлолтын алдаа); тэдгээрийг хэвээр үлдээв.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
 
